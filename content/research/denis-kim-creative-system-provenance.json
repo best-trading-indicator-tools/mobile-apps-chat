@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-04",
+  "label": "shared general knowledge / paid ads creative strategy (Meta) / creative system at large DTC brands: market analysis, creative diversity, ascension rate, team and weekly cadence, reading the mix",
+  "requestedBy": "David shared the X post on 2026-12-04 as general marketing sauce, including the quoted post and the video.",
+  "sources": [
+    {
+      "url": "https://x.com/_deniskim/status/2128577885900353799",
+      "author": "Denis Kim (@_deniskim)",
+      "publishedAt": "2026-12-03T19:51:00Z",
+      "what": "Post with a 26:15 walkthrough video of his Miro board '9FI — The 9-Figure Acquisition Engine V1'",
+      "counters": "16,931 views, 298 likes, 640 bookmarks when read"
+    },
+    {
+      "url": "https://x.com/_deniskim/status/2127518193497346331",
+      "author": "Denis Kim (@_deniskim)",
+      "publishedAt": "2026-11-30T21:40:00Z",
+      "what": "Quoted post, 4,177 characters, four rules",
+      "counters": "77,737 views, 829 likes, 1,557 bookmarks when read"
+    }
+  ],
+  "coverage": "Both posts read in full through the FxTwitter mirror on 2026-12-04; replies not read. The video (1575.7 s) was downloaded, transcribed locally with faster-whisper small.en (865 segments) and the transcript read in full; three contact sheets and about 60 frames were inspected. The automatic transcript garbles some names (attribution tools; 'Rise' for a mushroom-coffee brand), so no tool or brand name is taken from it. Slides 02A, 10, 12, 14 and 15 appear only for a few seconds in a teaser of a longer version and are not narrated; they were not filed. The 'Bet Board' dashboard is described in text only: its numbers are fake by the author's statement.",
+  "notes": [
+    "denis-kim-ascension-rate-creative-intelligence-2026-11-30",
+    "denis-kim-meta-retrieval-two-kinds-of-diversity-2026-12-03",
+    "denis-kim-opportunity-map-format-gap-analysis-2026-12-03",
+    "denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03",
+    "denis-kim-new-visitor-share-concentration-mix-2026-12-03"
+  ],
+  "persona": "None created: filed as shared knowledge only, as requested.",
+  "assets": [
+    {
+      "visualId": "denis-kim-meta-retrieval-100-ads-to-1",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 250,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "e8225e0cf537578818613f689ad22b12e93e51eff7ad6f2be00b6abc8b376b48",
+      "crop": {
+        "left": 382,
+        "top": 184,
+        "width": 1324,
+        "height": 682
+      },
+      "path": "public/research/denis-kim-creative-system/meta-retrieval-100-ads-to-1.webp",
+      "width": 1324,
+      "height": 682,
+      "savedSha256": "d2bf5a6950520a5cb0b1447dffd2bd89e268fa84bbb4d451067314227e1c59f3",
+      "decodedPixelsSha256": "7ff425d19b614896423a0637e24bf45a0c3c34d561fc31fbc0ef4b2474db3d2b",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 02 with title, the three columns, the arrows and both closing lines. One mouse pointer sits left of \"Gut health · Pixar song\" without covering text. No webcam, no Miro chrome.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-team-structure-ownership",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 380,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "c900912c34e3a10c00d668eef9a29669a1a03ad5a950429b971a853ec5e8de61",
+      "crop": {
+        "left": 285,
+        "top": 185,
+        "width": 1143,
+        "height": 605
+      },
+      "path": "public/research/denis-kim-creative-system/team-structure-ownership.webp",
+      "width": 1143,
+      "height": 605,
+      "savedSha256": "9c28b8558c9015402261131c4177c226d70403e83af62f022f2fc21531915089",
+      "decodedPixelsSha256": "7f03f092c93298e09029eddc9b7c022ff2042ee51e5a1a04180caddc789924f0",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 03. The Lead Strategist box carries a pale selection rectangle from the recording and a pointer sits to its right; all labels are intact. No webcam, no Miro chrome.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-map-addressable-opportunity",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 626,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "48460fc3fc6304699491b5af1f08228c6b7afc45e1e4b3ef64ab7453a635f270",
+      "crop": {
+        "left": 262,
+        "top": 312,
+        "width": 1141,
+        "height": 610
+      },
+      "path": "public/research/denis-kim-creative-system/map-addressable-opportunity.webp",
+      "width": 1141,
+      "height": 610,
+      "savedSha256": "2113105cbaa9bb328391812f712761967192e1eab904fe41d1e9f8896afb8ddc",
+      "decodedPixelsSha256": "556d4823dab47dfab8cd6a1a48fb0b1e7c1b4e33418a43b4c2d9a615853bab0f",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 04: product bar, four markets, twelve sub-angles and both closing lines. Two small pointers near \"Skin health\"; no text covered. No webcam.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-two-dimensions-of-opportunity",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 980,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "b80c20aca2c480e76e4b8a8cd8fe6d3423864d0045db098791ac3c81d3527437",
+      "crop": {
+        "left": 139,
+        "top": 273,
+        "width": 720,
+        "height": 384
+      },
+      "path": "public/research/denis-kim-creative-system/two-dimensions-of-opportunity.webp",
+      "width": 720,
+      "height": 384,
+      "savedSha256": "83b8a602e4b8272bf3eb67a6df3811bb80551606eff4d164cabd218d21405cbe",
+      "decodedPixelsSha256": "87ae89810ec0f357bc948d6023e7f13fb03cd2ba2eb4aa8bbe03b786dcb9e5d4",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 05, captured while the board was zoomed out (45%), so the image is small (720 px wide) but every label is legible. The yellow highlight is the author's. No webcam.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-market-intelligence-gap-analysis",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 955,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "c568b50db0e75739ae4a0f3c6cd615da8034f6ac10cc3bc3a9542cc1b77baf48",
+      "crop": {
+        "left": 349,
+        "top": 315,
+        "width": 993,
+        "height": 531
+      },
+      "path": "public/research/denis-kim-creative-system/market-intelligence-gap-analysis.webp",
+      "width": 993,
+      "height": 531,
+      "savedSha256": "c8c8616d6ba149552329107a630651c1877c667171fb8fd6174de286a2b740dc",
+      "decodedPixelsSha256": "ee4232080c22b8ebfaafea86935f5a1fbe05f1dd26223425e8fe7219f51483c3",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 06: five macro-to-micro questions and the 6 x 4 grid with its legend. One pointer right of the last question. No webcam, no Miro chrome.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-analyse-mix-sub-angles",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 1065,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "1391c046b2c81c66c3063db028b5655b0dc6fae408023f8b4bffeb6209f00021",
+      "crop": {
+        "left": 262,
+        "top": 184,
+        "width": 1414,
+        "height": 744
+      },
+      "path": "public/research/denis-kim-creative-system/analyse-mix-sub-angles.webp",
+      "width": 1414,
+      "height": 744,
+      "savedSha256": "3658d49728ca0dc78e96d340f0cc64dff5967606bb9b0986ad879c7d88d1c258",
+      "decodedPixelsSha256": "331db07c89f806bd994e6a05740c3083564b92a4376ef1338b7ae9ba1f1cd3e4",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Slide 10A from its title to the closing bar, all 6 rows and 8 columns and the benchmark footnote. The right edge is cut 4 px inside the table to exclude a browser extension badge; no value is lost. A pointer sits right of 80.5%. No webcam.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-analyse-mix-formats",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 1412,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "cf137239c76ac0df41364acad1b2c0da245787c869aec9305cf294c47431c716",
+      "crop": {
+        "left": 258,
+        "top": 283,
+        "width": 1052,
+        "height": 562
+      },
+      "path": "public/research/denis-kim-creative-system/analyse-mix-formats.webp",
+      "width": 1052,
+      "height": 562,
+      "savedSha256": "f22c4cf08fb5c8bb186281d1bcd5372de3a62d8f3ba8a9423711a9f50ed05e9a",
+      "decodedPixelsSha256": "a4e054404cfcfc9e50ee4bba4353147a305344f8e8a67b86bb605c4c0bb43204",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 10B: 9 rows, 8 columns, footnote and closing bar, with its \"dummy data only\" label. No webcam, no Miro chrome.",
+      "reviewed": "2026-12-04"
+    },
+    {
+      "visualId": "denis-kim-ascension-rate-by-strategist",
+      "sourcePost": "https://x.com/_deniskim/status/2128577885900353799",
+      "sourceVideo": "https://video.twimg.com/amplify_video/2128577533482315776/vid/avc1/1718x1078/wGo439bCioJtFLOF.mp4?tag=29",
+      "timestampSeconds": 1545,
+      "sourceFrame": "1718x1078 frame decoded with ffmpeg at that timestamp",
+      "sourceFrameSha256": "6e5d52fd3c98f980fcbc8570c99977181dd9a501fb9cef691e0762e706fd5842",
+      "crop": {
+        "left": 246,
+        "top": 332,
+        "width": 874,
+        "height": 468
+      },
+      "path": "public/research/denis-kim-creative-system/ascension-rate-by-strategist.webp",
+      "width": 874,
+      "height": 468,
+      "savedSha256": "dd6888fabbea2b2cc1e2e0779f574027c47c55e84f857e3f7735325ec319286b",
+      "decodedPixelsSha256": "08186c5339e80dc84c86ee69cb5e7737ed7488249d216ac55396d012aa938af5",
+      "originalLanguage": "English",
+      "transformation": "Cropped to the slide card and saved as lossless WebP; decoded pixels compared with the crop. Nothing added, redrawn or cleaned.",
+      "visualReview": "Whole slide 11: cohort table, two bar comparisons, the note that the rates are hypothetical, and the closing bar. A pointer sits left of \"Strategist C\". No webcam.",
+      "reviewed": "2026-12-04"
+    }
+  ],
+  "comparison": [
+    {
+      "claim": "Team: lead strategist, strategists with 3-4 editors, a quality-control editor, ops",
+      "closest": "jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22",
+      "verdict": "complementary, near-duplicate structure from a second DTC practitioner; Denis adds strategist accountability (incremental spend, not brief count) and the weekly mix review"
+    },
+    {
+      "claim": "Track ascension rate (how far winners scale) rather than win rate alone",
+      "closest": "hamza-newform-creative-calculator-ads-per-month-2025-10-28, growth-gems-creative-testing-volume-and-hit-rate",
+      "verdict": "complementary: hit rate measures frequency, ascension rate measures size; no conflict found"
+    },
+    {
+      "claim": "3 mechanisms per market multiplied by structures and formats",
+      "closest": "jamil-rashid-hero-unique-mechanism-angles-2026-11-22",
+      "verdict": "context-dependent: one hero mechanism for a single product story, several mechanisms for a multi-benefit product at very large spend"
+    },
+    {
+      "claim": "Fill format gaps found in the market",
+      "closest": "alex-iterate-winning-ads-high-beta-variables-2026-11-23, jamil-rashid-creative-research-engine-2026-11-22",
+      "verdict": "context-dependent with Alex (iterate a fresh winner first; fill gaps when one lane holds most spend); complementary with Jamil"
+    },
+    {
+      "claim": "Creative diversity matters because of Meta's retrieval step",
+      "closest": "hector-serrano-open-briefs-creative-diversity, gessica-meta-2026-creative-capacity",
+      "verdict": "complementary"
+    },
+    {
+      "claim": "New-visitor share as the incrementality signal; fund fresh-reach lanes below target",
+      "closest": "gessica-meta-2026-measurement, adapty-meta-q3-concentration",
+      "verdict": "complementary with a stricter standard in Gessica's note (test incrementality); concentration on few ads is normal in Adapty's data, concentration on one angle or format is the risk Denis flags"
+    }
+  ],
+  "nextSteps": [
+    "For an app account, compute hit rate and ascension steps per format over the last 3 months and see whether the ranking of formats changes.",
+    "Test 3 untested grid cells adjacent to a validated one against 3 iterations of the current winner; compare spend reached at target cost after two weeks.",
+    "If the longer version of the video is published, read the unnarrated slides (horizontal scaling, ascension rate by format) before filing them."
+  ]
+}

@@ -34099,5 +34099,403 @@
         "decision": "What a paid-ads-only app's revenue curve looks like, including the bad weeks."
       }
     ]
+  },
+  {
+    "id": "denis-kim-ascension-rate-creative-intelligence-2026-11-30",
+    "title": "Denis Kim: be a market analyst first, combine 3 variables into 300 ad candidates, and track ascension rate instead of win rate",
+    "author": "Denis Kim (@_deniskim), creative strategy consultant; says he was Creative Lead and #1 strategist at the supplement brand IM8 and now advises DTC brands spending $400K to $1M a day on ads (self-reported)",
+    "url": "https://x.com/_deniskim/status/2127518193497346331",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full text of the Nov 30, 2026 X post (4,177 characters) read through the FxTwitter mirror on Dec 4, 2026; replies not read. The ascension-rate slide comes from his Dec 3, 2026 walkthrough video (25:45), where it is shown but not narrated.",
+    "topics": [
+      "ascension rate",
+      "creative win rate",
+      "creative strategist",
+      "creative diversification",
+      "script structure",
+      "visual format",
+      "mechanism",
+      "creative intelligence",
+      "market analysis for ads",
+      "meta ads creative",
+      "creative testing",
+      "ad concepts"
+    ],
+    "activationTopics": [
+      "ascension",
+      "strategist",
+      "diversification",
+      "mechanism"
+    ],
+    "activationPhrases": [
+      "ascension rate",
+      "strategist win rate",
+      "judge a creative strategist",
+      "creative diversification",
+      "script structure",
+      "visual format",
+      "creative intelligence",
+      "which ads should exist",
+      "1,000 ads",
+      "how big we win",
+      "evaluate a creative strategist"
+    ],
+    "summary": "Denis Kim (Nov 30, 2026 post) says he was Creative Lead and top strategist at IM8, with over $10M of ad spend in the previous 5 to 6 months, and gives four rules. 1) Be a market analyst before a creative strategist: winning ads reuse the same handful of script structures and visual formats (timelines, reverse psychology, animated songs, movie skits, 'yapper' talking ads). Look at the market like an investor: what works across DTC, in your category, outside DTC, and where the upside is largest relative to risk; exploit what the market has already discovered before inventing. 2) Diversification does not require innovation, it requires connecting dots. He uses three core variables: mechanism, script structure and visual format. His supplement example: 4 markets x 3 mechanisms x 5 script structures x 5 visual formats = 300 combinations before audiences or creators are even varied ('If a timeline works for hair loss, why haven't you tested it for joint pain?'). 3) Stop obsessing over win rate. He tracks what he calls ascension rate: for each monthly cohort of creatives, how many reach $5k, $15k, $25k, $50k and $100k+ of spend. A strategist with a 10% win rate can be worth more than one with 30% if the winners scale further: 'I care how big we win when we win.' 4) Build a creative intelligence system: every ad dollar buys a customer and information, so record which mechanisms, script structures, visual formats and audiences drove efficient and incremental spend. If everybody can produce 1,000 ads, knowing which 1,000 should exist is the advantage.",
+    "application": "Sauce synthesis for apps: tag every ad with three fields (the promise or mechanism, the script structure, the visual format) and plan new ads as untested combinations of fields that already won somewhere, in your account or a competitor's. Scale the ascension thresholds to your budget (for example the share of each month's ads reaching 1%, 5% and 10% of monthly spend) and judge a creator, freelancer or format on how far its winners climb, next to how often it wins.",
+    "limits": "Source context: DTC ecommerce brands selling physical products (supplements) on Meta at very large budgets, not apps. His role at IM8, the $10M of spend and the brands he advises are self-reported and unaudited; the post shows no account data. 'Ascension rate' is his own metric, and the $5k to $100k+ steps fit accounts spending hundreds of thousands a day; no evidence is given that it predicts profit better than win rate. The 300 figure is arithmetic on an illustrative supplement example, not a tested plan. He sells creative consulting and promotes a longer video. Compare: Hamza Alsamraee measures hit rate and counts a true winner at 2% or more of spend (complementary: frequency versus size of wins). Jamil Rashid keeps one hero mechanism and spins it into 10 to 20 angles, where Denis multiplies 3 mechanisms per market; that is a context-dependent difference (one proven product story versus a broad multi-benefit supplement). Proposed check: for the last 3 months of ads, compute both hit rate and the share reaching each spend step per format, and see whether the ranking of formats changes.",
+    "visuals": [
+      {
+        "id": "denis-kim-ascension-rate-by-strategist",
+        "title": "Ascension rate by strategist: share of launched concepts reaching $5K, $15K, $25K, $50K and $100K+ of spend (hypothetical)",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/ascension-rate-by-strategist.webp",
+        "timestampSeconds": 1545,
+        "basis": "illustrative",
+        "topics": [
+          "ascension rate",
+          "win rate",
+          "creative strategist",
+          "creative testing"
+        ],
+        "caption": "Denis Kim's slide 11 (Dec 3, 2026 video, 25:45). Hypothetical rates: Strategist A reaches $5K more often (30% vs 20%), Strategist B produces more $100K+ winners (4% vs 0%). Not real account data.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-meta-retrieval-two-kinds-of-diversity-2026-12-03",
+    "title": "Denis Kim: how Meta shortlists ads, and why to vary both the market and the execution (market versus executional diversity)",
+    "author": "Denis Kim (@_deniskim), creative strategy consultant; says he was Creative Lead and #1 strategist at the supplement brand IM8 and now advises DTC brands spending $400K to $1M a day on ads (self-reported)",
+    "url": "https://x.com/_deniskim/status/2128577885900353799",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full 26:15 video attached to the Dec 3, 2026 X post, transcribed locally (automatic transcript, some names garbled) and read in full; board frames inspected. This note covers 02:03-05:11 and 10:46-12:19.",
+    "topics": [
+      "andromeda",
+      "meta ad retrieval",
+      "creative diversity",
+      "market diversity",
+      "executional diversity",
+      "script structures",
+      "visual formats",
+      "creative diversification",
+      "meta ads creative",
+      "user-ad combinations"
+    ],
+    "activationTopics": [
+      "andromeda",
+      "diversity"
+    ],
+    "activationPhrases": [
+      "andromeda",
+      "how meta picks ads",
+      "how meta matches",
+      "creative diversity",
+      "market diversity",
+      "executional diversity",
+      "300 combinations",
+      "user-ad combinations",
+      "same ad format",
+      "all my ads look the same"
+    ],
+    "summary": "Denis Kim (Dec 3, 2026 video) explains why a creative team should widen what it tests. His account of Meta delivery has five steps: the eligible ad pool, a retrieval step (Andromeda) that shortlists relevant ads, a more detailed ranking, the auction, then the impression. His example: of 100 gut-health ads (25 timelines, 25 Pixar-style songs, 25 AI movies, 25 UGC stories), 4 are shortlisted for one shopper with post-meal bloating and 1 wins (the Pixar song); another person with the same problem might respond better to a UGC story or an AI movie. So the job is to maximise viable user-ad combinations within and across markets, including different visual styles inside one format (a timeline with a real creator, with an AI skeleton, in Pixar style). He separates two kinds of diversity. Market diversity (concept or market, angle or mechanism, audience) expands the demand you can address. Executional diversity (script structure, visual format, creator or messenger) expands your ability to penetrate that demand. In his supplement example, 4 markets x 3 mechanisms x 5 structures x 5 formats = 300 candidate combinations: 'collect more dots, connect them in commercially meaningful ways'.",
+    "application": "Sauce synthesis for apps: check both axes of your ad account. If every ad sells the same use case, add market diversity (another use case or audience your app really serves). If every ad is the same talking-head UGC, add executional diversity (another script structure, another visual format, another messenger) for the angle that already works. One strong angle in several executions is a cheaper first step than several new angles.",
+    "limits": "Source context: DTC ecommerce brands selling physical products (supplements) on Meta at very large budgets, not apps. The five-step delivery description and the 100 to 4 to 1 example are his simplified illustration, not Meta documentation or measured data. The 300 figure is arithmetic on an illustrative example, and no result is shown for accounts that applied it. His track record is self-reported; the video promotes a longer version and his consulting. Compare: Hector Serrano also ties creative diversity to Andromeda and Gessica Bicego's creative-capacity note makes volume and variety the lever on Meta in 2026 (complementary). Jamil Rashid keeps one hero mechanism and varies angles around it, where Denis also multiplies mechanisms and markets: a context-dependent difference (one proven product story versus a multi-benefit product at very large spend).",
+    "visuals": [
+      {
+        "id": "denis-kim-meta-retrieval-100-ads-to-1",
+        "title": "How Meta matches people to ads: 100 gut-health ads, 4 shortlisted, 1 winning ad (illustration)",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/meta-retrieval-100-ads-to-1.webp",
+        "timestampSeconds": 250,
+        "basis": "conceptual",
+        "topics": [
+          "andromeda",
+          "meta ad retrieval",
+          "creative diversity",
+          "ad formats"
+        ],
+        "caption": "Denis Kim's slide 02: 100 ads in four executions, 4 shortlisted by retrieval, 1 winner after ranking and auction; another person may respond to a different execution. His illustration, not Meta documentation.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "flow",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      },
+      {
+        "id": "denis-kim-two-dimensions-of-opportunity",
+        "title": "Two dimensions of opportunity: market diversity and executional diversity, 300 candidate combinations",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/two-dimensions-of-opportunity.webp",
+        "timestampSeconds": 980,
+        "basis": "conceptual",
+        "topics": [
+          "market diversity",
+          "executional diversity",
+          "creative diversification",
+          "300 combinations"
+        ],
+        "caption": "Denis Kim's slide 05: market diversity (concept, angle or mechanism, ICP) and executional diversity (script structure, visual format, creator); 4 markets x 3 mechanisms x 5 structures x 5 formats = 300 candidates.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-opportunity-map-format-gap-analysis-2026-12-03",
+    "title": "Denis Kim: map markets and sub-angles before making ads, then run a format gap analysis from the whole market down to your account",
+    "author": "Denis Kim (@_deniskim), creative strategy consultant; says he was Creative Lead and #1 strategist at the supplement brand IM8 and now advises DTC brands spending $400K to $1M a day on ads (self-reported)",
+    "url": "https://x.com/_deniskim/status/2128577885900353799",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full 26:15 video attached to the Dec 3, 2026 X post, transcribed locally (automatic transcript, some names garbled) and read in full; board frames inspected. This note covers 09:15-10:46 and 12:19-16:26.",
+    "topics": [
+      "opportunity map",
+      "angles and sub-angles",
+      "icp",
+      "gap analysis",
+      "competitor ad research",
+      "ad formats",
+      "script structures",
+      "untested opportunities",
+      "market intelligence",
+      "creative research"
+    ],
+    "activationTopics": [
+      "gap",
+      "angles",
+      "opportunity"
+    ],
+    "activationPhrases": [
+      "opportunity map",
+      "gap analysis",
+      "which ad formats",
+      "formats are missing",
+      "sub-angles",
+      "pixar song",
+      "timeline ad",
+      "reverse psychology ad",
+      "movie skit",
+      "what should we test next",
+      "map angles"
+    ],
+    "summary": "Denis Kim (Dec 3, 2026 video) describes the research his strategists do before briefing. First, map the addressable opportunity: start from the product's evidence and benefits, list the credible markets (for a supplement: gut, skin, heart and hair health), then the sub-angles under each (cortisol, wrinkles, blood pressure, thinning hair) and the audiences for each. He does this with deep research in several AI models, then tags what has evidence, what is already validated and what is untested. Second, a gap analysis from macro to micro, 'be a market analyst before you're a creative strategist': what is winning broadly across DTC, what transfers to your category, what competitors have validated, what your own account has unlocked, and what to test next. He says DTC runs on about 5 to 10 script structures and ad formats at a time, about 5 of them hot (movie skits, Pixar song ads, timelines, 'we lied to you' reverse-psychology apologies); if you find 20 you did it wrong, and each brand usually leans on about 5. Formats last: he says one mushroom-coffee brand has run timeline ads since 2024. The output is a grid of patterns against markets, each cell marked validated, testing or untested; the empty cells next to validated ones are the highest-value bets. He says one missing format can be the difference between spending an extra six figures a day or not. Find what works, identify what is missing, place your highest-value bets.",
+    "application": "Sauce synthesis for apps: build the same grid with your app's use cases as columns (for a calorie app: weight loss, muscle gain, a health condition) and the 5 or so formats currently winning in your category's ad libraries as rows. Mark each cell validated, testing or untested, and brief the untested cells where a format already works in a neighbouring column before inventing a new format.",
+    "limits": "Source context: DTC ecommerce brands selling physical products (supplements) on Meta at very large budgets, not apps. The opportunity map is labelled illustrative on his own slide ('validate product-specific claims before testing'); health angles like these need substantiation and platform-policy review. '5 to 10 formats', 'about 5 hot' and 'an extra six figures a day' are his estimates at budgets of $400K to $1M a day, and the grid shown is an example, not account data. His results are self-reported; the video promotes a longer version and his consulting. Compare: Jamil Rashid's weekly research engine finds newly scaling formats in competitor libraries (complementary: Jamil explains where to look, Denis how to lay the findings against your markets). Alex's high-beta rule says to iterate the few variables of your own winning ad first; that is context-dependent: iterate when you have a fresh winner, fill grid gaps when one lane already takes most of the spend. Proposed test: brief 3 untested cells adjacent to a validated one against 3 iterations of the current winner, and compare spend reached at target cost after two weeks.",
+    "visuals": [
+      {
+        "id": "denis-kim-map-addressable-opportunity",
+        "title": "Map the addressable opportunity: product, markets, sub-angles (illustrative supplement example)",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/map-addressable-opportunity.webp",
+        "timestampSeconds": 626,
+        "basis": "conceptual",
+        "topics": [
+          "opportunity map",
+          "angles and sub-angles",
+          "markets",
+          "icp"
+        ],
+        "caption": "Denis Kim's slide 04: product evidence, then four markets (gut, skin, heart, hair) with three sub-angles each. Labelled illustrative on the slide: validate product-specific claims before testing.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      },
+      {
+        "id": "denis-kim-market-intelligence-gap-analysis",
+        "title": "Market intelligence and gap analysis: macro to micro questions and a pattern-by-market grid",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/market-intelligence-gap-analysis.webp",
+        "timestampSeconds": 955,
+        "basis": "conceptual",
+        "topics": [
+          "gap analysis",
+          "competitor ad research",
+          "ad formats",
+          "untested opportunities"
+        ],
+        "caption": "Denis Kim's slide 06: DTC, category, competitors, own account, gap analysis; example grid of six ad patterns against four markets marked validated (V), testing (T) or untested. Example grid, not account data.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03",
+    "title": "Denis Kim: a creative department's job, strategist pods with 3-4 editors and a QC editor, and a weekly bet cadence",
+    "author": "Denis Kim (@_deniskim), creative strategy consultant; says he was Creative Lead and #1 strategist at the supplement brand IM8 and now advises DTC brands spending $400K to $1M a day on ads (self-reported)",
+    "url": "https://x.com/_deniskim/status/2128577885900353799",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full 26:15 video attached to the Dec 3, 2026 X post, transcribed locally (automatic transcript) and read in full; board frames inspected. This note covers 01:01-02:03, 05:11-09:15 and 22:35-25:07.",
+    "topics": [
+      "creative team structure",
+      "creative strategist",
+      "lead strategist",
+      "video editors",
+      "quality control editor",
+      "creative pods",
+      "weekly creative cadence",
+      "creative operations",
+      "strategist accountability",
+      "concepts per week",
+      "hooks per concept"
+    ],
+    "activationTopics": [
+      "pods",
+      "cadence",
+      "accountability",
+      "qc"
+    ],
+    "activationPhrases": [
+      "creative pods",
+      "strategist pod",
+      "qc editor",
+      "quality control editor",
+      "weekly cadence",
+      "weekly bets",
+      "concepts per week",
+      "strategist accountability",
+      "brief count",
+      "creative department",
+      "production department",
+      "lead strategist"
+    ],
+    "summary": "Denis Kim (Dec 3, 2026 video) starts from a definition: a creative department is not a production department; its job is to discover, validate and expand repeatable routes to new customers, and the goal is more efficient, incremental acquisition spend. His five steps: understand Meta, build the team, map the opportunity, place weekly bets (the most important), learn and multiply. Team: a lead strategist or head of creative strategy who is in the ad account every day, knows the efficiency and incrementality of each format, angle, audience and creator, owns the acquisition roadmap and resource allocation, and should be well incentivised. Under that person, strategists each run a pod of 3 to 4 editors. He adds a quality-control person, usually a top editor who was promoted, one for every one or two strategists, who reviews editors' first versions within hours so strategists are not the bottleneck, plus a basic operations manager for deadlines and backlog. An internal team retains knowledge; external partners add capacity and perspectives. Strategists are accountable for additional incremental spend at the efficiency target, not for the number of briefs. Weekly cadence: analyse (data and gaps), decide (the bets), brief (hypothesis and execution), produce (editors and creators), launch (an ABO test), measure (tag outcomes). Each week strategists present the planned mix: of the 10 or 20 concepts, how many go to each market, audience and format, and why. His planning baseline on the slide: 10 concepts a week per strategist, each with 1 body and 4 hooks, adapted to capacity.",
+    "application": "Sauce synthesis for apps: a solo maker can keep the weekly loop without the org chart. Once a week, read spend by angle and format, pick the bets, write each as a hypothesis, ship one body with several hooks, and tag the outcome. If you pay freelancers or an agency, judge them on new spend that holds at your target cost per trial or install, not on the number of videos delivered.",
+    "limits": "Source context: DTC ecommerce brands selling physical products (supplements) on Meta at very large budgets, not apps. His own practice and what he says he has seen at brands spending $400K to $1M a day; no comparison showing this structure beats another, and the roles and track record are self-reported. '10 concepts a week, 1 body + 4 hooks' is written on his slide as a planning baseline to adapt, not a benchmark. The video promotes a longer version and his consulting. Compare: Jamil Rashid describes nearly the same structure (lead strategist, strategists with about 3 editors each, a lead editor for quality control, ops) from another DTC brand, which is two practitioners agreeing, not independent measurement; Jamil adds the pipeline stages and daily updates, Denis adds the accountability rule and the weekly mix review. No conflict found in the material checked.",
+    "visuals": [
+      {
+        "id": "denis-kim-team-structure-ownership",
+        "title": "Team structure and ownership: lead strategist, three strategists with 3-4 editors each",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/team-structure-ownership.webp",
+        "timestampSeconds": 380,
+        "basis": "conceptual",
+        "topics": [
+          "creative team structure",
+          "creative strategist",
+          "editors",
+          "strategist accountability"
+        ],
+        "caption": "Denis Kim's slide 03: lead strategist (acquisition roadmap and resource allocation), strategists with 3-4 editors each, internal and external engines. Strategist accountability: additional incremental spend at efficiency target, not brief count. His model, not a measured benchmark.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "operations",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-new-visitor-share-concentration-mix-2026-12-03",
+    "title": "Denis Kim: read ads by angle and format with new-visitor share, fund fresh-reach lanes below target ROAS, and watch spend concentration",
+    "author": "Denis Kim (@_deniskim), creative strategy consultant; says he was Creative Lead and #1 strategist at the supplement brand IM8 and now advises DTC brands spending $400K to $1M a day on ads (self-reported)",
+    "url": "https://x.com/_deniskim/status/2128577885900353799",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Full 26:15 video attached to the Dec 3, 2026 X post, transcribed locally (automatic transcript; attribution tool names garbled) and read in full; board frames inspected. This note covers 16:26-24:07. The two tables are labelled 'simulated account, dummy data only' on his slides.",
+    "topics": [
+      "new visitor percentage",
+      "new customer roas",
+      "incrementality",
+      "top of funnel ads",
+      "spend concentration",
+      "creative mix by angle",
+      "creative mix by format",
+      "creative tagging",
+      "retargeting cap",
+      "meta ads measurement",
+      "creative reporting"
+    ],
+    "activationTopics": [
+      "incrementality",
+      "concentration",
+      "visitors"
+    ],
+    "activationPhrases": [
+      "new visitor",
+      "new visitors",
+      "new customer roas",
+      "nc roas",
+      "top of funnel",
+      "spend concentration",
+      "one format takes",
+      "one angle takes",
+      "70% of spend",
+      "65% of spend",
+      "below target roas",
+      "tag ads by angle",
+      "creative reporting",
+      "fresh reach"
+    ],
+    "summary": "Denis Kim (Dec 3, 2026 video) shows how his teams read an account before choosing the week's bets. Every ad is tagged by angle, sub-angle, audience, creator and visual format, and each group is read on spend, share of the mix, ROAS, new-customer ROAS, new-customer CPA and the share of new visitors. He places an ad in the funnel from data, not from the brief: under about 40% new visitors it behaves like bottom of funnel, about 40 to 60% is the middle, above 60% is top of funnel (he says the thresholds depend on the attribution tool). A lane with good ROAS but a low new-visitor share is capped: it is mostly reaching people who already know the brand. He tells strategists to prioritise the lanes with the highest new-visitor share even when they sit 10 to 20% below target ROAS, because top-of-funnel winners feed the middle and bottom, and when the top of the funnel dies the account dies. His dummy tables make the second point, concentration. By sub-angle: 727 ads, $1.29M in 30 days, and one sub-angle (post-meal bloating) takes 65.0% of spend, while 'daily digestive support' shows the best ROAS (1.56x) but only 30.2% new visitors. By format: Pixar song ads take 70.0% ($903K, 475 ads), while the two formats with the best ROAS (AI podcast 1.61x, educational static 1.67x) have 24.1% and 18.6% new visitors. His reading: expand other viable sub-angles and build additional formats that can absorb meaningful spend before the main lane slows.",
+    "application": "Sauce synthesis for apps: apps rarely have a new-visitor share, so use the closest signal you trust: the share of installs or trials from people new to the app (first-time installs rather than reinstalls, new-to-brand reach, first-click or incrementality tests). Each week compute the share of spend held by your top angle and top format; if one holds most of it, the next briefs go to other angles and formats, and a lane that brings mostly new users may deserve budget slightly below target.",
+    "limits": "Source context: DTC ecommerce brands selling physical products (supplements) on Meta at very large budgets, not apps. Both tables are simulated ('dummy data only' on the slides) and the Bet Board numbers are fake by his own statement; they illustrate a reading method, not results. The 40% and 60% thresholds and '10 to 20% below target' are his rules of thumb and depend on the attribution tool. His slide itself says a new-visitor share of 60% or more 'signals fresh reach, not causal lift': it is a proxy, not an incrementality measurement. Track record self-reported; he sells consulting. Compare: Gessica Bicego's Meta measurement note treats incrementality as something to test (complementary, stricter), and Adapty's concentration data and Hamza Alsamraee's spend-concentration figures show most spend landing on few ads as normal (context-dependent: concentration on a few ads is expected, concentration on one angle or one format is the risk Denis flags). Proposed check: move 10 to 20% of weekly spend to the highest new-user lane for two weeks and compare blended new-customer cost, with total trial or purchase volume as the guardrail.",
+    "visuals": [
+      {
+        "id": "denis-kim-analyse-mix-sub-angles",
+        "title": "Analyse the mix by sub-angle: 65% of spend in one sub-angle (simulated account, dummy data)",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/analyse-mix-sub-angles.webp",
+        "timestampSeconds": 1065,
+        "basis": "illustrative",
+        "topics": [
+          "spend concentration",
+          "creative mix by angle",
+          "new visitor percentage",
+          "new customer roas"
+        ],
+        "caption": "Denis Kim's slide 10A, dummy data only: 727 ads and $1.29M over 30 days; post-meal bloating takes 65.0% of spend; 'daily digestive support' has the best ROAS (1.56x) but 30.2% new visitors. Simulated, not real account data.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "chart",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      },
+      {
+        "id": "denis-kim-analyse-mix-formats",
+        "title": "Analyse the mix by format: 70% of spend in Pixar song ads (simulated account, dummy data)",
+        "url": "https://gimmethesauce.com/research/denis-kim-creative-system/analyse-mix-formats.webp",
+        "timestampSeconds": 1412,
+        "basis": "illustrative",
+        "topics": [
+          "spend concentration",
+          "creative mix by format",
+          "new visitor percentage",
+          "ad formats"
+        ],
+        "caption": "Denis Kim's slide 10B, dummy data only: Pixar song ads take 70.0% of spend ($903K, 475 ads); AI podcast and educational static show the best ROAS but 24.1% and 18.6% new visitors. Simulated, not real account data.",
+        "publisher": "Denis Kim (@_deniskim)",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "chart",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "metrics": []
+      }
+    ]
   }
 ]

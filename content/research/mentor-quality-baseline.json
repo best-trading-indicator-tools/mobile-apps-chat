@@ -4394,6 +4394,46 @@
         "question": "My ads are profitable but I wait for Apple to pay: should I use a daily payout service to fund my ad spend?",
         "guidance": "Cite Peter (@petersapps): at a self-reported 2x ROAS on TikTok and 2.5x on Meta he applied for a daily payout service to reinvest every day. Add Sauce's cautions: the fee comes out of the margin, ROAS should hold for several weeks first, and he says Meta banned him over 7 times, which stops revenue while an advance is still owed.",
         "answerBoundary": "He names no provider or fee and gives no margin; revenue is self-reported."
+      },
+      {
+        "sourceId": "denis-kim-ascension-rate-creative-intelligence-2026-11-30",
+        "sourceUrl": "https://x.com/_deniskim/status/2127518193497346331",
+        "sourceTitle": "Denis Kim: be a market analyst first, combine 3 variables into 300 ad candidates, and track ascension rate instead of win rate",
+        "question": "My freelance creative strategist only has a 10% win rate on our ads. Should I judge them on win rate, or is there a better metric like ascension rate?",
+        "guidance": "Cite Denis Kim: next to win rate, track ascension rate, the share of each monthly cohort of ads that reaches set spend steps ($5k, $15k, $25k, $50k, $100k+ at his scale); a 10% win rate can be worth more than 30% if the winners scale further. Scale the steps to the app's budget and compare with Hamza Alsamraee's hit rate.",
+        "answerBoundary": "Ascension rate is his own metric from DTC accounts at very large spend; his IM8 role and $10M of spend are self-reported, and the slide's rates are hypothetical."
+      },
+      {
+        "sourceId": "denis-kim-meta-retrieval-two-kinds-of-diversity-2026-12-03",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "sourceTitle": "Denis Kim: how Meta shortlists ads, and why to vary both the market and the execution (market versus executional diversity)",
+        "question": "All my ads look the same and Meta keeps spending on one of them. Does Andromeda mean I need more creative diversity, and what kind?",
+        "guidance": "Use Denis Kim's two axes: market diversity (use case, angle or mechanism, audience) and executional diversity (script structure, visual format, creator). His illustration: 100 ads, 4 shortlisted, 1 winner per person, so different executions reach different people. Start with several executions of the angle that works.",
+        "answerBoundary": "His description of Meta's delivery is a simplified illustration, not Meta documentation; the 300 combinations are arithmetic on a supplement example from DTC, not apps."
+      },
+      {
+        "sourceId": "denis-kim-opportunity-map-format-gap-analysis-2026-12-03",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "sourceTitle": "Denis Kim: map markets and sub-angles before making ads, then run a format gap analysis from the whole market down to your account",
+        "question": "How do I do a gap analysis to find which ad formats are missing from my account compared with competitors?",
+        "guidance": "Give Denis Kim's macro-to-micro order (what wins broadly, what transfers to the category, what competitors validated, what the account unlocked, what to test next) and the grid of about 5 formats against markets marked validated, testing or untested; brief the untested cells next to validated ones.",
+        "answerBoundary": "'About 5 formats' and 'six figures a day' are his estimates for DTC brands at $400K to $1M a day; the grid on his slide is an example."
+      },
+      {
+        "sourceId": "denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "sourceTitle": "Denis Kim: a creative department's job, strategist pods with 3-4 editors and a QC editor, and a weekly bet cadence",
+        "question": "How should I organise creative pods and a weekly cadence for my strategists and editors, and what should a strategist be accountable for?",
+        "guidance": "Cite Denis Kim: strategist pods with 3 to 4 editors, a QC editor reviewing first versions within hours, a weekly loop (analyse, decide, brief, produce, launch, measure) and accountability for additional incremental spend at the efficiency target, not brief count. Note Jamil Rashid describes nearly the same structure.",
+        "answerBoundary": "His practice at large DTC brands, self-reported; '10 concepts a week, 1 body + 4 hooks' is a planning baseline on his slide, not a benchmark. A solo maker keeps the loop, not the org chart."
+      },
+      {
+        "sourceId": "denis-kim-new-visitor-share-concentration-mix-2026-12-03",
+        "sourceUrl": "https://x.com/_deniskim/status/2128577885900353799",
+        "sourceTitle": "Denis Kim: read ads by angle and format with new-visitor share, fund fresh-reach lanes below target ROAS, and watch spend concentration",
+        "question": "One ad format takes 70% of spend in my account and my best-ROAS ads mostly reach people who already know us. How should I read new visitor share and spend concentration?",
+        "guidance": "Use Denis Kim's reading: tag ads by angle and format, read each on spend share, new-customer ROAS and new-visitor share; a high-ROAS lane with a low new-visitor share is capped, lanes above about 60% new visitors can be funded 10 to 20% below target, and one format or sub-angle holding most of the spend means building others.",
+        "answerBoundary": "His tables are dummy data and the thresholds are rules of thumb that depend on the attribution tool; his own slide says new-visitor share signals fresh reach, not causal lift. Apps need an equivalent new-user signal."
       }
     ]
   },
