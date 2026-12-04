@@ -4362,6 +4362,38 @@
         "question": "How can I see where our MCP connector ranks in the Claude and ChatGPT directories?",
         "guidance": "Point to mcptop.com, which Nevo David uses: its publisher page lists each directory's rank, e.g. Postiz on Dec 3 2026 at #593 of 14,930 in the Claude Connectors Directory (by popularity, Community label) and #153 of 19,246 in the ChatGPT Plugin Directory (by placement); show the saved screenshot. Add Nevo's point that Claude rarely suggests unverified connectors, so a decent rank can still bring few installs.",
         "answerBoundary": "Third-party ranks, each by its own measure; not install counts. Ranks move daily."
+      },
+      {
+        "sourceId": "eglitis-minimal-onboarding-paywall-94-paywall-rate-2026-12-03",
+        "sourceUrl": "https://x.com/eglitisX/status/2128328647807492565",
+        "sourceTitle": "Eglitis: minimal onboarding and paywall",
+        "question": "Should I remove the login screen in onboarding and keep the paywall minimal, without a timer on my paywall?",
+        "guidance": "Cite Eglitis (@eglitisX): no login screen, 5-10 pages with 2-3 interactive, a loading state before the app; on the paywall no timers, hidden prices or dark patterns, product motion at the top, 3 sentences max and smooth plan switching. His dashboard shows a 94.16% paywall rate and a 23.18% initial conversion rate. Add that longer personalised flows earn more per open in other categories and propose the 50/50 test on revenue per install.",
+        "answerBoundary": "Self-reported, one unnamed photo-and-video app; no period or sample, and the 23.18% can include trial starts."
+      },
+      {
+        "sourceId": "eglitis-minimal-onboarding-paywall-94-paywall-rate-2026-12-03",
+        "sourceUrl": "https://x.com/eglitisX/status/2128328647807492565",
+        "sourceTitle": "Eglitis: paywall rate screenshot",
+        "question": "What share of users reaching the paywall is good, is a 94% paywall rate realistic?",
+        "guidance": "Show Eglitis's screenshot (94.16% paywall rate, 23.18% initial conversion rate) as one maker's self-reported figure, reached with no login and a 5-10 page onboarding. Compare with Mau Baron (75% to 95% after instrumenting every screen) and say what the screenshot leaves out.",
+        "answerBoundary": "One app, no period, sample or definition; an initial conversion is not a paid rate."
+      },
+      {
+        "sourceId": "peter-paid-ads-only-app-99k-creator-diversity-daily-payouts-2026-12-03",
+        "sourceUrl": "https://x.com/petersapps/status/2128282249900503403",
+        "sourceTitle": "Peter: paid-ads-only app at $99K",
+        "question": "I'm growing with just paid ads: should I use the same creator in every ad or look for creator diversity?",
+        "guidance": "Cite Peter (@petersapps): he keeps trying new ad formats and new creators, cuts losers and scales winners, and calls creator diversity, not just creative diversity, underrated; he suggests a UGC platform such as Trybe. His screenshot shows $99,090 revenue from January 4 to December 3, 2026, all after mid-May. Add George Lampropoulos's point that new angles fight fatigue more than the same ad with another creator, and propose the 5 creators against 5 angles test.",
+        "answerBoundary": "Self-reported revenue, not profit; unnamed app, no spend or ROAS window."
+      },
+      {
+        "sourceId": "peter-paid-ads-only-app-99k-creator-diversity-daily-payouts-2026-12-03",
+        "sourceUrl": "https://x.com/petersapps/status/2128282249900503403",
+        "sourceTitle": "Peter: daily payouts to fund ad spend",
+        "question": "My ads are profitable but I wait for Apple to pay: should I use a daily payout service to fund my ad spend?",
+        "guidance": "Cite Peter (@petersapps): at a self-reported 2x ROAS on TikTok and 2.5x on Meta he applied for a daily payout service to reinvest every day. Add Sauce's cautions: the fee comes out of the margin, ROAS should hold for several weeks first, and he says Meta banned him over 7 times, which stops revenue while an advance is still owed.",
+        "answerBoundary": "He names no provider or fee and gives no margin; revenue is self-reported."
       }
     ]
   },

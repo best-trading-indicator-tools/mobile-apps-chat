@@ -1,0 +1,62 @@
+{
+ "day": "2026-12-03",
+ "askedAt": "2026-12-04T08:25:00Z",
+ "grok": "answered",
+ "candidates": [
+  {
+   "url": "https://x.com/eglitisX/status/2128328647807492565",
+   "author": "@eglitisX",
+   "verdict": "filed",
+   "reason": "Own app figures with a dashboard screenshot (94.16% paywall rate, 23.18% initial conversion rate) and a concrete rule list: no login, 5-10 pages, 2-3 interactive, loading state, minimal paywall with product motion, no timers or hidden prices, 3 sentences, smooth plan switching. Complementary with Lino Leighton (account after purchase) and Mau Baron (paywall rate 75% to 95%); context-dependent with the Adapty onboarding-length benchmark (21+ screens earn more per open; Photo & Video median 5 screens) and with countdown exit offers (Alex Vech); test proposed. The 23.18% is undefined (can include trial starts) and he did not answer the replies asking; stated in the note. Screenshot saved. Course: left out, one unnamed app with undefined metrics is too weak to teach, and step 5 already teaches length from measured benchmarks.",
+   "gate": "results:94.16% paywall rate and 23.18% initial conversion on his own app, stated in this post with a dashboard screenshot; earlier post https://x.com/eglitisX/status/2125937729200685569 reports ~30K attributed downloads and 3x MRR, self-reported",
+   "noteIds": [
+    "eglitis-minimal-onboarding-paywall-94-paywall-rate-2026-12-03"
+   ]
+  },
+  {
+   "url": "https://x.com/petersapps/status/2128282249900503403",
+   "author": "@petersapps",
+   "verdict": "filed",
+   "reason": "Paid-ads-only B2C app with a revenue screenshot ($99,090, January 4 to December 3, 2026, all after mid-May): creator diversity on top of creative diversity, constant onboarding/paywall/pricing tests (14% download to paid), a daily payout service to reinvest at 2x TikTok / 2.5x Meta ROAS, over 7 Meta bans. Daily payouts to fund spend are new to the library. Complementary with Hector Serrano (Trybe roster) and Hamza Alsamraee (creator effect); context-dependent with George Lampropoulos (new angles beat the same ad with another creator); test proposed. Revenue is not profit and the ROAS window, spend, app and payout fee are not given; stated in the note. Screenshot saved. Course: left out, no margins or method to teach from; step 8 already covers creative testing and scaling.",
+   "gate": "revenue:$99,090 revenue January 4 to December 3, 2026 (screenshot in this post), 14% download to paid, TikTok 2x and Meta 2.5x ROAS, self-reported",
+   "noteIds": [
+    "peter-paid-ads-only-app-99k-creator-diversity-daily-payouts-2026-12-03"
+   ]
+  },
+  {
+   "url": "https://x.com/surgieboi/status/2128546716219854856",
+   "author": "@surgieboi",
+   "verdict": "lead",
+   "reason": "Pre-launch messaging test on Meta: narrow ICP prospecting campaign at $25 a day with 10-15 ad designs, $0.19 per sign-up on a TestFlight app. One figure with no spend total, sign-up count or definition of a sign-up, and nothing on activation or payment; the attached images are promotional ad banners, not results. Testing messaging with cheap static ads is already covered by Hamza Alsamraee (test messaging before formats) and Ben Heath (small budgets). Conflict of interest: he offers to run the experiment for readers by DM. File if he publishes spend, sign-ups and what the sign-ups did next.",
+   "gate": "results:$0.19 per sign-up on his own TestFlight app, stated in this post, self-reported"
+  },
+  {
+   "url": "https://x.com/MattSwulinski/status/2128588088767381628",
+   "author": "@MattSwulinski",
+   "verdict": "rejected",
+   "reason": "no own results: an S-to-E ranking of 20 growth channels from a podcast (referrals, affiliates, guerrilla and events on top; performance UGC paid per asset that earns ad budget; X ads last) by the Head of Growth at Viktor, previously at Wispr Flow and Superhuman, with no figure from his own work in the post. Not on the roster; an earlier post of his is in the library only through Thomas Petit's endorsement. Worth filing if the podcast episode gives numbers, or if Dave wants operators with a known track record to pass the gate.",
+   "gate": "none"
+  },
+  {
+   "url": "https://x.com/aingeth/status/2128534732400967757",
+   "author": "@aingeth",
+   "verdict": "rejected",
+   "reason": "no own results: a nine-point distribution checklist with generic benchmarks (2-3% sign-up from paid ads, $1-10 a click) and no figure from his own product.",
+   "gate": "none"
+  },
+  {
+   "url": "https://x.com/abbasi_saas/status/2128549955673460912",
+   "author": "@abbasi_saas",
+   "verdict": "rejected",
+   "reason": "no own results: a 67-minute video summarising how other companies (Wispr Flow, Lovable, lemlist) got customers, by a founder-led-content consultant; the post gates a Claude Skill behind a comment (engagement bait). Video not transcribed.",
+   "gate": "none"
+  },
+  {
+   "url": "https://x.com/david_attisaas/status/2128580028568908217",
+   "author": "@david_attisaas",
+   "verdict": "rejected",
+   "reason": "Dave's own announcement of the Sauce course: a product post, not a source, and its content is already the course itself.",
+   "gate": "none"
+  }
+ ]
+}

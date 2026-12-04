@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-04",
+  "label": "shared general knowledge / onboarding and paywall design (Eglitis); shared general knowledge / paid ads scaling and cash flow (Peter) (Grok intake 2026-12-03)",
+  "requestedBy": "Daily Grok marketing intake for 2026-12-03 (docs/grok-marketing-daily.md).",
+  "coverage": "Two X posts read in full with their replies via the FxTwitter mirror on 2026-12-04; one screenshot saved per post. Both images are in English; no redraw needed. No video in either post.",
+  "notes": [
+    "eglitis-minimal-onboarding-paywall-94-paywall-rate-2026-12-03",
+    "peter-paid-ads-only-app-99k-creator-diversity-daily-payouts-2026-12-03"
+  ],
+  "assets": [
+    {
+      "visualId": "eglitis-paywall-rate-initial-conversion",
+      "sourcePost": "https://x.com/eglitisX/status/2128328647807492565",
+      "originalFile": "https://pbs.twimg.com/media/HYibLf4aIAATT7G.jpg?name=orig",
+      "originalSha256": "16368bfd37331bfdcdd4769d88e13d9cd34e337adc9e1bcdc0833d4f2f8a8426",
+      "path": "public/research/grok-marketing-2026-12-03/eglitis-paywall-rate-initial-conversion.webp",
+      "width": 1179,
+      "height": 439,
+      "savedSha256": "bdf1118af2bee3be341ee6ecfef2a5ac642ea23244e03418fa84e81b8c787ef5",
+      "decodedPixelsSha256": "1e34cd1e4fa0d1d52f95a133d66ee27197fc35e4328d95004e5f31cfccbf3499",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: two dark analytics panels, \"94.16%\" over \"Paywall Rate\" and \"23.18%\" with a green up arrow \"14%\" over \"Initial Conv. Rate\", each with an info icon and an unlabeled yellow trend line. No axes, period or app name in the original. No webcam, no photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "peter-paid-ads-revenue-chart",
+      "sourcePost": "https://x.com/petersapps/status/2128282249900503403",
+      "originalFile": "https://pbs.twimg.com/media/HYktbSZXEAAkFKM.jpg?name=orig",
+      "originalSha256": "c2b0be11520e4d571f1b3f29bd9489702c7d560804652ce99d66d088dfd469ca",
+      "path": "public/research/grok-marketing-2026-12-03/peter-paid-ads-revenue-chart.webp",
+      "width": 1206,
+      "height": 1938,
+      "savedSha256": "45b5c8e29d99df05c3e5fb3d3bbb553650d49c937e908283fe747132690525cf",
+      "decodedPixelsSha256": "7233545b255a6b02d511b42882e3dc9af6e8863d6118cdfa0232030609d938d9",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: \"January 4 - December 3, 2026\", \"$99,090 Revenue\", green weekly line, y axis $0 / $2,500 / $5,000 / $7,500, x axis Dec 28 to Nov 29 with several labels overlapping in the original, dotted last segment for the partial week; table Revenue $5,616 / $7,359 / $4,928 and Transactions 448 / 551 / 372 for Nov 15 / Nov 22 / Nov 29. No app name, no webcam, no photo.",
+      "reviewed": true
+    }
+  ]
+}

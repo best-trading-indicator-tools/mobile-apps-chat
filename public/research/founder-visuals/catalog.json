@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-03",
-  "count": 383,
+  "reviewedAt": "2026-12-04",
+  "count": 385,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -18258,6 +18258,146 @@
           "stage": "acquisition",
           "kind": "product screenshot",
           "decision": "Which AI assistant directories list your MCP and where it ranks in each."
+        }
+      ]
+    },
+    {
+      "id": "eglitis-minimal-onboarding-paywall-94-paywall-rate-2026-12-03",
+      "title": "Eglitis: no login, 5-10 onboarding pages and a minimal paywall with product motion; his dashboard shows a 94.16% paywall rate and a 23.18% initial conversion rate (self-reported)",
+      "author": "Eglitis (@eglitisX), 22-year-old founder of his own photo-and-video app for artists and musicians",
+      "url": "https://x.com/eglitisX/status/2128328647807492565",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
+      "topics": [
+        "onboarding without login",
+        "short onboarding",
+        "paywall rate",
+        "initial conversion rate",
+        "minimal paywall",
+        "paywall motion",
+        "no countdown timer",
+        "plan switching",
+        "loading screen before the app",
+        "eglitis"
+      ],
+      "activationTopics": [
+        "eglitisx",
+        "eglitis"
+      ],
+      "activationPhrases": [
+        "remove the login screen",
+        "login screen in onboarding",
+        "sign in during onboarding",
+        "minimal onboarding",
+        "minimal paywall",
+        "keep the paywall minimal",
+        "paywall without timers",
+        "no timer on the paywall",
+        "timer on my paywall",
+        "dark patterns on the paywall",
+        "motion on the paywall",
+        "video at the top of the paywall",
+        "animated paywall",
+        "static paywall",
+        "94% paywall rate",
+        "share of users reaching the paywall",
+        "how many users should reach the paywall"
+      ],
+      "coverage": "Full post, its dashboard screenshot and the replies read via the FxTwitter mirror on 2026-12-04; screenshot saved. He did not answer replies asking whether the rate is trial starts or purchases, which plan, or whether the paywall is hard.",
+      "summary": "Self-reported (X post, 3 Dec 2026, 31K views, 929 bookmarks): Eglitis says 94.16% of his users reach the paywall and 23.18% convert; his dashboard screenshot labels them \"Paywall Rate\" and \"Initial Conv. Rate\" (the second with a green +14%). His onboarding rules: remove the login screen; 5-10 pages max; 2-3 of them interactive; a loading state before users get into the app; keep the UI minimal. His paywall rules: no timers, no hidden prices, no dark patterns; motion at the top showing the product (\"static paywalls are boring\"); 3 sentences max; smooth switching between plans; keep it minimal. He gives no period, user count, traffic source, plan mix or revenue, and does not define \"convert\": an initial conversion usually counts trial starts as well as purchases, so 23.18% is not a paid rate. In an earlier post (13 Nov) he was testing a 3-day trial on a $39.99 yearly plan against a direct $9.99 weekly plan, so cheap or trial-led plans may explain part of the rate. A reply from another maker argued his prices are too low and that a lower rate at a higher price would earn more per user; he did not respond.",
+      "application": "Sauce synthesis: for a visual app whose value shows in seconds, start from this shape (no login before the paywall, under 10 screens, a short product loop at the top of the paywall, visible prices) and judge it on revenue per install, not on the conversion rate alone. Proposal.",
+      "limits": "Self-reported, one unnamed app, two dashboard numbers with no period, sample or definition; no before and after per rule. Conflict of interest: none sold in the post. Complementary with Lino Leighton (ask for the account after purchase, https://x.com/LinoLeighton/status/2098169349714726917) and Mau Baron (paywall rate 75% to 95% after instrumenting every screen, https://x.com/maubaron/status/2096731942263676958). Context-dependent with adapty-onboarding-2026-length-revenue: there 21+ screens earn $1.39 per open against $0.48 for 6-10, while Photo & Video apps have a median of 5 screens, his category. Context-dependent with countdown exit offers (Alex Vech, https://x.com/VechAlex/status/2045231932221321282). Proposed test: 50/50 new users, short flow against a longer personalised flow for two weeks; metric revenue per install at day 14, guardrails paywall rate and refund rate.",
+      "visuals": [
+        {
+          "id": "eglitis-paywall-rate-initial-conversion",
+          "title": "Eglitis's dashboard: 94.16% paywall rate and 23.18% initial conversion rate",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-03/eglitis-paywall-rate-initial-conversion.webp",
+          "sourceUrl": "https://x.com/eglitisX/status/2128328647807492565",
+          "basis": "reported",
+          "topics": [
+            "paywall rate",
+            "initial conversion rate",
+            "onboarding without login",
+            "minimal paywall"
+          ],
+          "caption": "Screenshot posted by Eglitis on 3 Dec 2026: two analytics panels, \"Paywall Rate\" 94.16% and \"Initial Conv. Rate\" 23.18% with a green +14%, each above an unlabeled trend line. No period, sample or axis values are shown, and an initial conversion can include trial starts.",
+          "publisher": "Eglitis (@eglitisX)",
+          "speaker": "Eglitis",
+          "stage": "activation",
+          "kind": "product screenshot",
+          "decision": "What share of new users should reach the paywall, and how to read an initial conversion rate."
+        }
+      ]
+    },
+    {
+      "id": "peter-paid-ads-only-app-99k-creator-diversity-daily-payouts-2026-12-03",
+      "title": "Peter: a paid-ads-only B2C app at $99K revenue in about six months, by rotating creators as well as creatives, a 14% download-to-paid rate and daily payouts to fund spend (self-reported)",
+      "author": "Peter (@petersapps), maker of an unnamed iOS app he calls stealth",
+      "url": "https://x.com/petersapps/status/2128282249900503403",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
+      "topics": [
+        "paid ads only",
+        "creator diversity",
+        "UGC creators for ads",
+        "download to paid",
+        "ROAS",
+        "daily payouts",
+        "cash flow for ad spend",
+        "Meta ad account ban",
+        "TikTok ads",
+        "petersapps"
+      ],
+      "activationTopics": [
+        "petersapps"
+      ],
+      "activationPhrases": [
+        "creator diversity",
+        "new creators for my ads",
+        "different creators in my ads",
+        "same creator in every ad",
+        "grow with only paid ads",
+        "growing with just paid ads",
+        "only paid ads",
+        "daily payout",
+        "daily payouts",
+        "get paid daily",
+        "wait for apple to pay",
+        "apple payout delay",
+        "cash flow to scale ads",
+        "fund my ad spend",
+        "banned on meta",
+        "meta banned my ad account",
+        "meta ad account banned",
+        "ad account keeps getting banned"
+      ],
+      "coverage": "Full post, its revenue screenshot and the replies read via the FxTwitter mirror on 2026-12-04; screenshot saved. He left the replies on margins, campaign structure, creators tested per week and the ban reasons unanswered.",
+      "summary": "Self-reported (X post, 3 Dec 2026): Peter says his B2C app \"is going to do $100K/rev in 6 months with just paid ads\". His screenshot shows $99,090 revenue for January 4 to December 3, 2026, flat at $0 until about mid-May, then weekly peaks near $5,500, $7,000 and $7,400; the week of Nov 15 shows $5,616 from 448 transactions and Nov 22 $7,359 from 551 (about $13 each). What he does: (1) keeps trying new ad formats, finds new creators, cuts losers and scales winners; he calls creator diversity, not just creative diversity, \"very slept on\" and suggests a UGC platform such as Trybe to find strong creators. (2) Always tests onboarding, paywall and pricing; he says he found the app's sweet spot at 14% download to paid. (3) Applied for a daily payout service to scale faster: he reports TikTok ads at a 2x ROAS and Meta at 2.5x, so he wants to reinvest every day instead of waiting for store payouts. (4) Never complacent: bad weeks are in the chart, he says Meta banned him over 7 times, and he assumes each day could be the app's last. He does not name the app, the price, the spend, the ROAS window, margins or the payout provider and its fee.",
+      "application": "Sauce synthesis: once an ad concept works, brief it to several different creators before inventing new concepts, and track results per creator. Price a payout advance only after ROAS holds for several weeks: the fee comes out of the margin, and a banned ad account stops revenue while the advance is still owed. Keep a second ad account and a second channel ready. Proposals.",
+      "limits": "Self-reported, unnamed app; revenue is not profit, and at a 2x to 2.5x ROAS before store commission, refunds and creator pay the margin may be thin. No ROAS window or attribution method. Conflict of interest: he names Trybe; no link or affiliation is shown. Complementary with hector-serrano-paid-ugc-roster-model (creators paid a share of spend through Trybe) and Hamza Alsamraee (the creator ranks third in what matters in Meta ads, https://x.com/HamzaAlsamraee/status/2108567873539154327). Context-dependent with George Lampropoulos (two creators making an identical ad fight fatigue less than two different angles, https://x.com/GeorgeLampro20/status/2119484452036575656): new creators extend a winning angle, new angles reach new people. Proposed test: one winning script, 5 new creators against 5 new angles from the same creator, equal budget for 14 days; metric cost per paying user, guardrail day-7 ROAS.",
+      "visuals": [
+        {
+          "id": "peter-paid-ads-revenue-chart",
+          "title": "Peter's revenue screen: $99,090 from January 4 to December 3, 2026, all after mid-May",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-03/peter-paid-ads-revenue-chart.webp",
+          "sourceUrl": "https://x.com/petersapps/status/2128282249900503403",
+          "basis": "reported",
+          "topics": [
+            "paid ads only",
+            "revenue chart",
+            "ROAS",
+            "Meta ad account ban"
+          ],
+          "caption": "Screenshot posted by Peter on 3 Dec 2026: \"January 4 - December 3, 2026, $99,090 Revenue\", a weekly line from $0 to peaks near $7,400 with two deep drops, and a table: Nov 15 $5,616 / 448 transactions, Nov 22 $7,359 / 551, Nov 29 (partial) $4,928 / 372. Revenue only: no spend, profit or app name; some x-axis labels overlap in the original.",
+          "publisher": "Peter (@petersapps)",
+          "speaker": "Peter",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "decision": "What a paid-ads-only app's revenue curve looks like, including the bad weeks."
         }
       ]
     },
