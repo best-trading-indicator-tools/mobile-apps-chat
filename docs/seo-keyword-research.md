@@ -12,7 +12,7 @@ Dave's rule, December 4, 2026: before an article is written, a process looks at 
 
 2. **Google Keyword Planner** (Dave's Chrome, his Google Ads account, already signed in; free). Open `https://ads.google.com/aw/keywordplanner/home`, then **Discover new keywords**. Set the location to **United States** and the language to **English** (they default to France and French). Enter the 10 seeds and get results. The table is sorted by monthly searches and shows ranges, because no campaign runs: `10-100`, `100-1K`, `1K-10K`, `10K-100K`. Read every idea at `100-1K` or more (a few hundred rows, 100 per page; the rows load as you scroll). Save the ones a maker would search:
    `npm run blog:research -- add keyword-planner --google=1K-10K "phrase" "phrase"`
-   Ignore the "three month change" and "YoY change" columns: with ranges they only show -90% or +900%. Never create a campaign, change billing or change an account setting. Do not download the CSV; read the table.
+   Ignore the "three month change" and "YoY change" columns: with ranges they only show -90% or +900%. Never create a campaign, change billing or change an account setting. Do not download the CSV; read the table. Each lookup leaves a draft named "Plan from <date>" in the account's plan list: it runs nothing and costs nothing, leave it.
 
 3. **Other places people ask.** Each one only proposes phrases; none proves volume.
    - **Autocomplete:** `npm run blog:research -- suggest "seed" "seed"` prints what Google completes after each seed. Most lines are off topic (jobs, agencies, other countries). Save the useful ones with `add autocomplete "phrase"`.
