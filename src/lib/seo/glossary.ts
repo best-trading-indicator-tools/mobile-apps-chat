@@ -3,6 +3,10 @@ import terms from '../../../content/glossary.json';
 export type GlossaryTerm = {
   slug: string;
   term: string;
+  /** Page title, led by the words people search ("Stripe Coupon", not "Coupon"). 60 characters at most. */
+  seoTitle: string;
+  /** The page's H1, a grammatical question that keeps the qualifier ("What is a Stripe coupon?"). */
+  heading: string;
   short: string;
   formula?: string;
   example: string;

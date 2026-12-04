@@ -8,7 +8,8 @@ import { Breadcrumb, displayDay } from '@/components/seo/PageParts';
 import { IdeaGrid } from '@/components/ideas/IdeaGrid';
 import './ideas.css';
 
-const title = 'App Ideas With Receipts: Niches Where Apps Already Make Money';
+// Leads with the measured search "app ideas that make money" (content/seo-keywords.json).
+const title = 'App Ideas That Make Money: Niches With Revenue Receipts';
 const description = 'App ideas backed by revenue founders reported, Adapty estimates, today’s App Store charts, creator videos and what users complain about. Every number is dated and sourced.';
 export const metadata: Metadata = { title, description, alternates: { canonical: '/ideas' }, openGraph: { title, description, url: '/ideas' } };
 

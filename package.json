@@ -38,6 +38,7 @@
     "blog:queue": "node scripts/build-blog.mjs && node scripts/check-blog-queue.mjs",
     "blog:links": "node scripts/build-blog.mjs && node scripts/build-search-sitemap.mjs && node --conditions=react-server --import tsx scripts/build-guide-paths.mts && node scripts/audit-blog-links.mjs",
     "blog:performance": "node scripts/build-blog.mjs && node scripts/blog-performance.mjs",
+    "blog:keywords": "node scripts/blog-keywords.mjs",
     "seo:health": "node scripts/seo-health.mjs",
     "course:match": "node --conditions=react-server --import tsx scripts/course-match.mts"
   },

@@ -58,7 +58,10 @@ async function fingerprint(url) {
     throw new Error(`Sitemap page is no longer indexable: ${url}`);
   }
   const structuredData = $('script[type="application/ld+json"]').map((_, el) => $(el).text()).get();
-  $('script, style, template, noscript, [role="dialog"]').remove();
+  // [data-search-ignore] marks blocks that change on every page when one page is released (the
+  // three newest articles beside the newsletter form). Counting them resubmitted every article
+  // each night: 14.2K IndexNow URLs in a month for a 500-URL site, and Bing crawled none of them.
+  $('script, style, template, noscript, [role="dialog"], [data-search-ignore]').remove();
   const body = $('main').length ? $('main') : $('body');
   const content = [ $('title').text(), $('meta[name="description" i]').attr('content'),
     body.text().replace(/\s+/g, ' ').trim(), body.find('a[href]').map((_, el) => $(el).attr('href')).get(), structuredData ];

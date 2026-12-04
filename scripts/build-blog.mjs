@@ -28,6 +28,8 @@ const schema = z.object({
   prompt: z.string().trim().min(40),
   // Optional reader questions answered in the article; rendered as a visible FAQ and FAQPage data.
   faq: z.array(z.object({ question: z.string().trim().min(8).max(160), answer: z.string().trim().min(20).max(600) }).strict()).max(6).optional(),
+  // The measured search query the article is written for, from content/seo-keywords.json.
+  keyword: z.string().trim().min(3).optional(),
 }).strict();
 const posts = [];
 const dates = new Map();
@@ -35,6 +37,31 @@ const dates = new Map();
 const ONE_PER_DAY_FROM = '2026-11-27';
 // Keyword-first title rule (docs/blog-editorial.md) applies to articles written after the overhaul.
 const TITLE_RULE_FROM = '2026-12-03';
+// Demand rule (docs/blog-editorial.md, "Demand first"). On December 4, 2026, 42 of the 60 queries the
+// published articles aimed at had no measurable searches and the rest averaged under 100 a month, so
+// 56 articles earned 41 Google impressions in 28 days. Later articles must name a measured keyword.
+const KEYWORD_RULE_FROM = '2026-12-09';
+const demand = JSON.parse(await readFile(new URL('../content/seo-keywords.json', import.meta.url), 'utf8'));
+const words = text => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+function checkKeyword(file, slug, data) {
+  const fix = ' Pick an open "article" keyword with `npm run blog:keywords`, or measure a new one (docs/blog-editorial.md, "Demand first").';
+  if (!data.keyword) throw new Error(file + ': articles dated ' + KEYWORD_RULE_FROM + ' or later need `keyword` in the front matter.' + fix);
+  const entry = demand.keywords.find(item => item.keyword === data.keyword.toLowerCase());
+  if (!entry) throw new Error(file + ': keyword "' + data.keyword + '" is not in content/seo-keywords.json.' + fix);
+  if (entry.volume < demand.minVolume || (entry.difficulty ?? 0) > demand.maxDifficulty) {
+    throw new Error(file + ': "' + entry.keyword + '" has ' + entry.volume + ' searches a month at difficulty ' + entry.difficulty + '; an article needs at least ' + demand.minVolume + ' searches and a difficulty of ' + demand.maxDifficulty + ' or less.' + fix);
+  }
+  if (entry.target && entry.target !== '/blog/' + slug) {
+    throw new Error(file + ': "' + entry.keyword + '" already belongs to ' + entry.target + '. Improve that page instead of writing a second one for the same search.' + fix);
+  }
+  if (entry.kind !== 'article') throw new Error(file + ': "' + entry.keyword + '" is kept for a ' + entry.kind + ' page, not an article.' + fix);
+  if (!entry.target) {
+    throw new Error(file + ': in content/seo-keywords.json, set "status": "live" and "target": "/blog/' + slug + '" on "' + entry.keyword + '" in the same commit, so no second article takes it.');
+  }
+  const title = words(data.title);
+  const missing = words(entry.keyword).filter(word => !title.includes(word) && !title.includes(word + 's'));
+  if (missing.length) throw new Error(file + ': the title must contain the keyword "' + entry.keyword + '" (missing: ' + missing.join(', ') + ').');
+}
 for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) {
   const slug = file.slice(0, -3);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('Invalid article slug: ' + slug);
@@ -55,6 +82,7 @@ for (const file of (await readdir(root)).filter(f => f.endsWith('.md')).sort()) 
   if (data.date >= TITLE_RULE_FROM && (data.title.length > 62 || data.title.trim().endsWith('?'))) {
     throw new Error('Title must start with the target query, stay under ~60 characters and not be a question: ' + file);
   }
+  if (data.date >= KEYWORD_RULE_FROM) checkKeyword(file, slug, data);
   dates.set(data.date, count);
   const cover = fileURLToPath(new URL(slug + '.webp', art));
   const { width, height, format } = await sharp(cover).metadata();
@@ -77,4 +105,10 @@ for (const topic of topics) {
   if (dates.length >= 2) calendar['topics/' + topic.slug] = dates[1];
 }
 await writeFile(new URL('../src/data/blog-calendar.generated.json', import.meta.url), JSON.stringify(calendar) + '\n');
+// A keyword marked as used by an article must point at an article that exists.
+for (const entry of demand.keywords) {
+  if (entry.target?.startsWith('/blog/') && !posts.some(post => '/blog/' + post.slug === entry.target)) {
+    throw new Error('content/seo-keywords.json: "' + entry.keyword + '" points at ' + entry.target + ', which is not an article.');
+  }
+}
 console.log('Validated ' + posts.length + ' articles and their mentor links.');

@@ -19,10 +19,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/glossary/[slug]'>): Promise<Metadata> {
   const term = getTerm((await params).slug);
   if (!term) return {};
-  const label = termInSentence(term);
-  const suffix = term.formula ? 'Definition, Formula & Example' : 'Definition & Example';
-  // Acronyms read well as a question ("What Is LTV?"); plain terms lead with the term itself.
-  const title = label === termLabel(term) ? `What Is ${label}? ${suffix}` : `${termLabel(term)}: ${suffix}`;
+  // Each term carries its own title: a computed one dropped the qualifier people search with
+  // ("Coupon" for a Stripe coupon, "GEO" for generative engine optimization).
+  const title = term.seoTitle;
   const description = truncate(`${term.short} ${term.formula ? 'Formula, worked example' : 'Worked example'} and the most common mistake.`, 300);
   return { title, description, alternates: { canonical: '/glossary/' + term.slug }, openGraph: { title, description, url: '/glossary/' + term.slug, type: 'article' } };
 }
@@ -42,7 +41,7 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
   const hubs = playbooks.map(playbookHub).filter(h => h !== undefined);
   const mentors = playbooks[0] ? playbookMentors(playbooks[0]).slice(0, 2) : [];
   const faq = [
-    { question: `What is ${label}?`, answer: term.short },
+    { question: term.heading, answer: term.short },
     ...(term.formula ? [{ question: `How do you calculate ${label}?`, answer: `${term.formula}. ${term.example}` }] : [{ question: `What is an example of ${label}?`, answer: term.example }]),
     { question: `What is the most common mistake with ${label}?`, answer: term.pitfall },
   ];
@@ -56,7 +55,7 @@ export default async function GlossaryTerm({ params }: PageProps<'/glossary/[slu
     <article>
       <header className="mt-6">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Growth glossary</p>
-        <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">What is {label}?</h1>
+        <h1 className="mt-3 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">{term.heading}</h1>
         <p className="mt-5 rounded-2xl border border-line-strong bg-panel p-5 text-lg leading-8 text-text"><span className="mb-1 block text-xs font-semibold uppercase tracking-[0.16em] text-dim">Short answer</span>{term.short}</p>
       </header>
       {term.formula && <><SectionTitle>Formula</SectionTitle><p className="mt-4 rounded-xl bg-panel px-4 py-3 font-mono text-[0.95rem] leading-7 text-text">{term.formula}</p></>}

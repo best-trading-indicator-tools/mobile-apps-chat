@@ -1,6 +1,7 @@
 [
   {
     "slug": "mrr", "term": "MRR (monthly recurring revenue)",
+    "seoTitle": "What Is MRR (Monthly Recurring Revenue)? Formula & Example", "heading": "What is MRR (monthly recurring revenue)?",
     "short": "MRR is the monthly value of all active subscriptions, with longer plans converted to a one-month amount.",
     "formula": "MRR = sum of active subscription prices, each normalized to one month (annual price ÷ 12, weekly price × 52 ÷ 12)",
     "example": "200 monthly subscribers at $10 and 60 annual subscribers at $60 give 200 × $10 + 60 × $60 ÷ 12 = $2,000 + $300 = $2,300 MRR.",
@@ -11,6 +12,7 @@
   },
   {
     "slug": "arr", "term": "ARR (annual recurring revenue)",
+    "seoTitle": "What Is ARR (Annual Recurring Revenue)? Formula & Example", "heading": "What is ARR (annual recurring revenue)?",
     "short": "ARR is recurring subscription revenue expressed as a yearly amount, usually MRR × 12.",
     "formula": "ARR = MRR × 12",
     "example": "A business at $2,300 MRR has $27,600 ARR.",
@@ -21,6 +23,7 @@
   },
   {
     "slug": "churn-rate", "term": "Churn rate",
+    "seoTitle": "Churn Rate Formula: How to Calculate It, With an Example", "heading": "What is churn rate, and how do you calculate it?",
     "short": "Churn rate is the share of subscribers at the start of a period who lose paid access during that period.",
     "formula": "Churn rate = subscribers who lost paid access in the period ÷ subscribers at the start of the period",
     "example": "If 1,000 subscribers are active on 1 March and 80 of them lose access by 31 March, monthly churn is 80 ÷ 1,000 = 8%.",
@@ -31,6 +34,7 @@
   },
   {
     "slug": "ltv", "term": "LTV (customer lifetime value)",
+    "seoTitle": "Customer Lifetime Value (LTV): Formula & Example", "heading": "What is customer lifetime value (LTV)?",
     "short": "LTV is the revenue or contribution you expect from one customer over the whole time they stay.",
     "formula": "Simple LTV = monthly revenue per customer × contribution margin ÷ monthly churn rate",
     "example": "At $10 a month, 85% margin after store fees and 8% monthly churn, LTV = $10 × 0.85 ÷ 0.08 = $106.25.",
@@ -41,6 +45,7 @@
   },
   {
     "slug": "arpu", "term": "ARPU and ARPPU",
+    "seoTitle": "What Is ARPU (Average Revenue per User)? Formula & Example", "heading": "What is ARPU (average revenue per user), and ARPPU?",
     "short": "ARPU is revenue divided by all active users; ARPPU divides the same revenue by paying users only.",
     "formula": "ARPU = revenue in the period ÷ active users · ARPPU = revenue in the period ÷ paying users",
     "example": "$23,000 of revenue from 10,000 monthly active users is $2.30 ARPU. If 2,300 of them pay, ARPPU is $10.",
@@ -51,6 +56,7 @@
   },
   {
     "slug": "cac", "term": "CAC (customer acquisition cost)",
+    "seoTitle": "Customer Acquisition Cost (CAC): Formula & Example", "heading": "What is customer acquisition cost (CAC)?",
     "short": "CAC is what you spend to win one new paying customer.",
     "formula": "CAC = acquisition spend in the period ÷ new paying customers from that spend",
     "example": "$3,000 of ads and creator fees that bring 60 new paying customers is a CAC of $50.",
@@ -61,6 +67,7 @@
   },
   {
     "slug": "payback-period", "term": "Payback period",
+    "seoTitle": "CAC Payback Period: Formula & Example", "heading": "What is the CAC payback period?",
     "short": "The payback period is how long a group of new customers takes to earn back what it cost to acquire them.",
     "formula": "Payback month = first month where cumulative contribution from the cohort ≥ acquisition cost",
     "example": "With a $50 CAC and $8.50 of monthly contribution per customer, payback takes 50 ÷ 8.50 ≈ 6 months if nobody churns. With 8% monthly churn, cumulative contribution first passes $50 in month 8.",
@@ -70,6 +77,7 @@
   },
   {
     "slug": "roas", "term": "ROAS (return on ad spend)",
+    "seoTitle": "What Is ROAS (Return on Ad Spend)? Formula & Example", "heading": "What is ROAS (return on ad spend)?",
     "short": "ROAS is revenue attributed to ads divided by what those ads cost.",
     "formula": "ROAS = attributed revenue ÷ ad spend",
     "example": "$4,500 of attributed revenue from $3,000 of spend is a ROAS of 1.5 (150%).",
@@ -79,6 +87,7 @@
   },
   {
     "slug": "cost-per-install", "term": "Cost per install (CPI)",
+    "seoTitle": "Cost per Install (CPI): Formula & Example", "heading": "What is cost per install (CPI)?",
     "short": "Cost per install is acquisition spend divided by the installs it produced.",
     "formula": "CPI = spend ÷ attributed installs",
     "example": "$3,000 of spend that drives 1,500 installs is a CPI of $2.",
@@ -88,6 +97,7 @@
   },
   {
     "slug": "cpm", "term": "CPM (cost per thousand views)",
+    "seoTitle": "What Is CPM (Cost per Thousand Views)? Formula & Example", "heading": "What is CPM (cost per thousand views)?",
     "short": "CPM is what you pay for 1,000 impressions or views.",
     "formula": "CPM = spend ÷ views × 1,000",
     "example": "A $500 creator post that gets 200,000 views costs $500 ÷ 200,000 × 1,000 = $2.50 CPM.",
@@ -97,6 +107,7 @@
   },
   {
     "slug": "trial-to-paid-conversion", "term": "Trial-to-paid conversion",
+    "seoTitle": "Trial-to-Paid Conversion Rate: Formula & Example", "heading": "What is the trial-to-paid conversion rate?",
     "short": "Trial-to-paid conversion is the share of free trials that become a paid subscription.",
     "formula": "Trial-to-paid rate = trials that converted to paid ÷ trials that ended in the period",
     "example": "If 400 trials ended last month and 120 of them converted, trial-to-paid conversion is 120 ÷ 400 = 30%.",
@@ -107,6 +118,7 @@
   },
   {
     "slug": "annual-plan-discount", "term": "Annual plan discount",
+    "seoTitle": "Annual Plan Discount: Formula & Example", "heading": "What is an annual plan discount?",
     "short": "The annual plan discount is how much cheaper a yearly plan is than 12 monthly payments.",
     "formula": "Annual discount = 1 − annual price ÷ (12 × monthly price)",
     "example": "A $60 annual plan next to a $10 monthly plan is 1 − 60 ÷ 120 = a 50% discount.",
@@ -116,6 +128,7 @@
   },
   {
     "slug": "grace-period", "term": "Billing grace period",
+    "seoTitle": "Billing Grace Period: What It Is & Example", "heading": "What is a billing grace period?",
     "short": "A billing grace period lets a subscriber keep access while the store retries a failed renewal payment.",
     "example": "If a card fails at renewal, the subscriber keeps using the app during the grace period. If a retry succeeds, the subscription continues without a gap.",
     "why": "Grace periods recover revenue that would otherwise be lost to failed payments, without making the customer lose access first.",
@@ -125,6 +138,7 @@
   },
   {
     "slug": "involuntary-churn", "term": "Involuntary churn",
+    "seoTitle": "Involuntary Churn: What It Is & Example", "heading": "What is involuntary churn?",
     "short": "Involuntary churn is a subscription ending because a payment failed, not because the customer chose to cancel.",
     "example": "An expired card at renewal ends the subscription unless a retry or a card update succeeds.",
     "why": "Failed payments are often recoverable with retries, grace periods and reminders, so this churn is usually the cheapest to reduce.",
@@ -134,6 +148,7 @@
   },
   {
     "slug": "contribution-margin", "term": "Contribution margin",
+    "seoTitle": "Contribution Margin: Formula & Example", "heading": "What is contribution margin?",
     "short": "Contribution margin is the share of revenue left after the costs that grow with each customer.",
     "formula": "Contribution margin = (revenue − variable costs) ÷ revenue",
     "example": "A $20 plan with a $3 store fee (15%) and $2 of AI usage leaves $15 of contribution, a 75% margin.",
@@ -143,6 +158,7 @@
   },
   {
     "slug": "app-store-conversion-rate", "term": "App Store conversion rate",
+    "seoTitle": "App Store Conversion Rate: Formula & Example", "heading": "What is the App Store conversion rate?",
     "short": "In App Store Connect, conversion rate is total downloads and pre-orders divided by unique-device impressions.",
     "formula": "Conversion rate = (total downloads + pre-orders) ÷ unique-device impressions",
     "example": "300 downloads from 10,000 unique-device impressions is a 3% conversion rate.",
@@ -153,6 +169,7 @@
   },
   {
     "slug": "custom-product-page", "term": "Custom product page",
+    "seoTitle": "Custom Product Pages (App Store): What They Are & Example", "heading": "What is a custom product page?",
     "short": "A custom product page is an alternate App Store page with its own screenshots, previews and promotional text, reached through its own link.",
     "example": "A creator campaign about studying links to a page that shows study screenshots, while the default page keeps its general screenshots.",
     "why": "Matching the page to the ad or creator that sent the visitor can raise conversion, and each page reports its own results.",
@@ -162,6 +179,7 @@
   },
   {
     "slug": "product-page-optimization", "term": "Product page optimization",
+    "seoTitle": "Product Page Optimization (App Store): What It Is", "heading": "What is product page optimization?",
     "short": "Product page optimization is Apple’s built-in A/B test of your default App Store page against alternate versions.",
     "example": "You test a new first screenshot against the current one, with a share of App Store visitors randomly shown each version.",
     "why": "It tests store creative on real store traffic instead of guessing from opinions.",
@@ -171,6 +189,7 @@
   },
   {
     "slug": "phased-release", "term": "Phased release (App Store)",
+    "seoTitle": "App Store Phased Release: What It Is & Example", "heading": "What is a phased release on the App Store?",
     "short": "A phased release delivers an iOS update to users with automatic updates gradually over seven days instead of all at once.",
     "example": "You ship version 2.4 with phased release on. If crash reports rise on day two, you pause the release while you fix the bug.",
     "why": "It limits how many people a bad update reaches before you notice.",
@@ -180,6 +199,7 @@
   },
   {
     "slug": "staged-rollout", "term": "Staged rollout (Google Play)",
+    "seoTitle": "Staged Rollout on Google Play: What It Is & Example", "heading": "What is a staged rollout on Google Play?",
     "short": "A staged rollout releases an Android update to a percentage of users first, which you can raise or halt.",
     "example": "You release to 10% of users, watch crash and ANR rates for a day, then raise to 50% and then 100%.",
     "why": "It lets you catch problems on a small share of devices before everyone gets the update.",
@@ -189,6 +209,7 @@
   },
   {
     "slug": "small-business-program", "term": "App Store Small Business Program",
+    "seoTitle": "App Store Small Business Program: 15% Rate & Who Qualifies", "heading": "What is the App Store Small Business Program?",
     "short": "The App Store Small Business Program lowers Apple’s commission to 15% for developers with up to $1 million in proceeds the previous year who enroll.",
     "example": "A developer with $400,000 of proceeds last year who enrolls pays a 15% commission instead of 30% on paid apps and in-app purchases.",
     "why": "The difference between 15% and 30% changes margin, payback and how much you can spend on acquisition.",
@@ -198,6 +219,7 @@
   },
   {
     "slug": "app-store-fees", "term": "App store fees",
+    "seoTitle": "App Store Fees: What Apple and Google Keep, With Example", "heading": "What are app store fees?",
     "short": "App store fees are the commission Apple and Google keep from paid apps, in-app purchases and subscriptions.",
     "example": "On a $9.99 monthly subscription with a 15% fee, you receive about $8.49 before taxes; at 30%, about $6.99.",
     "why": "Fees are usually the largest variable cost of a subscription app, so every revenue model should use proceeds after fees.",
@@ -207,6 +229,7 @@
   },
   {
     "slug": "activation-rate", "term": "Activation rate",
+    "seoTitle": "Activation Rate: Formula & Example", "heading": "What is activation rate?",
     "short": "Activation rate is the share of new users who reach the first useful outcome of your product within a set time.",
     "formula": "Activation rate = new users who reached the first useful outcome within N days ÷ new users",
     "example": "If 1,000 people sign up in a week and 380 complete their first export within seven days, activation is 38%.",
@@ -216,6 +239,7 @@
   },
   {
     "slug": "retention-curve", "term": "Retention curve",
+    "seoTitle": "Retention Curve: What It Is & Example", "heading": "What is a retention curve?",
     "short": "A retention curve shows what share of a group of new users is still active each day, week or month after they started.",
     "example": "Of 1,000 users who joined in March, 40% are active in week 1, 25% in week 4 and 22% in week 8. The curve is flattening around 22%.",
     "why": "A curve that flattens means a group of users found lasting value; a curve that keeps falling to zero means the product has not kept anyone yet.",
@@ -224,6 +248,7 @@
   },
   {
     "slug": "virality-coefficient", "term": "Virality coefficient (K-factor)",
+    "seoTitle": "Viral Coefficient (K-Factor): Formula & Example", "heading": "What is the viral coefficient (K-factor)?",
     "short": "The virality coefficient is how many new users each existing user brings in through invites or sharing.",
     "formula": "K = invites sent per user × share of invites that become new users",
     "example": "If each user sends 2 invites and 25% of invites convert, K = 2 × 0.25 = 0.5: every 100 users bring 50 more.",
@@ -233,6 +258,7 @@
   },
   {
     "slug": "generative-engine-optimization", "term": "GEO (generative engine optimization)",
+    "seoTitle": "Generative Engine Optimization (GEO): What It Is & Example", "heading": "What is generative engine optimization (GEO)?",
     "short": "GEO is the practice of making your pages easy for AI assistants and AI search features to find, understand and cite.",
     "example": "A calculator page that states its formula in the first sentence, shows a worked example and links its sources is easy for an AI answer to quote and cite.",
     "why": "More product research now starts in an AI assistant, and a cited page can send visitors who already trust the answer.",
@@ -242,6 +268,7 @@
   },
   {
     "slug": "indexnow", "term": "IndexNow",
+    "seoTitle": "What Is IndexNow? Definition & Example", "heading": "What is IndexNow?",
     "short": "IndexNow is a protocol that lets a site tell participating search engines, such as Bing, that a URL was added, changed or deleted.",
     "example": "When a new article goes live at midnight, the site sends its URL to IndexNow so Bing can schedule a crawl without waiting for the sitemap.",
     "why": "It shortens the time between publishing and discovery on participating search engines.",
@@ -251,6 +278,7 @@
   },
   {
     "slug": "app-review", "term": "App Review",
+    "seoTitle": "What Is App Review? Definition & Example", "heading": "What is App Review?",
     "short": "App Review is Apple’s check of every new app and update against the App Review Guidelines before it can be released on the App Store.",
     "example": "You submit version 1.3 with a demo account in the review notes. The reviewer signs in, completes the paid task and approves the build, so you can release it.",
     "why": "A rejection delays a launch or a fix, and most rejections come from things you can check before you submit: a broken demo login, missing account deletion, screenshots that don’t show the app.",
@@ -263,6 +291,7 @@
   },
   {
     "slug": "impressions", "term": "Impressions",
+    "seoTitle": "Impressions: What They Count & Example", "heading": "What are impressions?",
     "short": "An impression is one time your app, page or ad is shown to someone: in App Store search or browse, on a Google results page, or in an ad feed.",
     "example": "Your app appears 10,000 times in App Store search in a week (10,000 impressions), 1,200 of those views open the product page and 300 people download.",
     "why": "Impressions are the denominator of most visibility metrics: App Store conversion rate, search click-through rate and CPM all start from them.",
@@ -275,6 +304,7 @@
   },
   {
     "slug": "cohort", "term": "Cohort",
+    "seoTitle": "Cohort: What It Is & Example", "heading": "What is a cohort?",
     "short": "A cohort is a group of users who started in the same period or under the same conditions, followed over time so you can compare groups fairly.",
     "example": "Users who started a trial in the week of March 3 are one cohort. You compare how many of them pay in month 2 with the cohort from the week of March 10.",
     "why": "Averages over all users mix old and new behaviour. Cohorts show whether a change to pricing, onboarding or acquisition actually changed what new users do.",
@@ -286,6 +316,7 @@
   },
   {
     "slug": "introductory-offer", "term": "Introductory offer (App Store)",
+    "seoTitle": "App Store Introductory Offer: What It Is & Example", "heading": "What is an App Store introductory offer?",
     "short": "An introductory offer gives new subscribers of an auto-renewable subscription a free trial, a pay-as-you-go discount or a pay-up-front price for a set period.",
     "example": "A $9.99 monthly plan offers pay as you go at $2.99 a month for three months. After the third month the subscriber renews at $9.99 unless they cancel.",
     "why": "It lowers the first step for new subscribers, and the offer type changes how many start and how many still pay after the full price begins.",
@@ -298,6 +329,7 @@
   },
   {
     "slug": "testflight", "term": "TestFlight",
+    "seoTitle": "What Is TestFlight? Definition & Example", "heading": "What is TestFlight?",
     "short": "TestFlight is Apple’s beta testing service: you share iOS builds with internal testers at once and with up to 10,000 external testers after Beta App Review.",
     "example": "Build 12 goes to your team immediately. You add it to an external group, it passes Beta App Review, and 300 beta users test it for two weeks before you submit.",
     "why": "It lets real users find crashes and confusing steps before App Review and before paying customers see the update.",
@@ -310,6 +342,7 @@
   },
   {
     "slug": "google-play-testing-tracks", "term": "Testing tracks (Google Play)",
+    "seoTitle": "Google Play Testing Tracks: What They Are & Example", "heading": "What are Google Play testing tracks?",
     "short": "Google Play has three testing tracks before production: internal testing for your team, closed testing for invited testers and open testing that anyone can join.",
     "example": "You ship to internal testing on day 0, start a closed test on day 3 and apply for production on day 17, once the closed test has run for 14 days.",
     "why": "New personal developer accounts must run a closed test with enough opted-in testers before they can apply for production access.",
@@ -322,6 +355,7 @@
   },
   {
     "slug": "past-due", "term": "Past due (Stripe)",
+    "seoTitle": "Stripe Past Due: What It Means & Example", "heading": "What does past due mean in Stripe?",
     "short": "In Stripe Billing, a subscription is past_due when its latest invoice failed to be paid and Stripe is still retrying the payment.",
     "example": "A $49 renewal fails on May 1. The subscription becomes past_due and Smart Retries tries the card again up to 8 times within 2 weeks.",
     "why": "What happens after the last retry decides whether you keep charging, pause access or lose the customer, so pick it before failed payments pile up.",
@@ -334,6 +368,7 @@
   },
   {
     "slug": "google-search-console", "term": "Google Search Console",
+    "seoTitle": "What Is Google Search Console? Definition & Example", "heading": "What is Google Search Console?",
     "short": "Google Search Console is Google’s free tool that shows which queries show your pages, their clicks, impressions and position, and which URLs Google indexed.",
     "example": "The Performance report shows a page at position 2 for “staged rollout android” with 40 impressions and no clicks, so you check the title before writing a new page.",
     "why": "It is the only first-party record of how Google sees your site: real queries, indexing status and the reasons a page is not indexed.",
@@ -346,6 +381,7 @@
   },
   {
     "slug": "utm-parameters", "term": "UTM parameters",
+    "seoTitle": "UTM Parameters: What They Are & Example", "heading": "What are UTM parameters?",
     "short": "UTM parameters are tags added to a link (utm_source, utm_medium, utm_campaign…) that tell Google Analytics where a visit came from, so a launch post’s signups are not lumped into “direct”.",
     "example": "The X launch post links to yourapp.com/?utm_source=x&utm_medium=social&utm_campaign=nov-launch, so signups from that post show up under the nov-launch campaign.",
     "why": "Visits from apps, email and some social posts often arrive without a referrer, so without tags you cannot tell which launch channel brought the users who paid.",
@@ -358,6 +394,7 @@
   },
   {
     "slug": "show-hn", "term": "Show HN",
+    "seoTitle": "What Is Show HN? Definition & Example", "heading": "What is Show HN?",
     "short": "Show HN is the Hacker News section for something you made that other people can try; blog posts, sign-up pages, newsletters and landing pages are off topic.",
     "example": "A maker posts “Show HN: A CLI that turns logs into charts” with a link people can try right away, then stays in the thread to answer comments.",
     "why": "It puts a working product in front of technical early adopters who say plainly what is broken or missing.",
@@ -370,6 +407,7 @@
   },
   {
     "slug": "proration", "term": "Proration (Stripe)",
+    "seoTitle": "Stripe Proration: What It Is & Example", "heading": "What is proration in Stripe?",
     "short": "Proration is the credit and charge Stripe calculates when a subscription changes price or quantity mid-period: unused time on the old price is credited and the rest of the period on the new price is charged.",
     "example": "A customer moves from $20 to $50 a month halfway through a 30-day period: about $10 credit for unused time and $25 for the rest, so roughly $15 net.",
     "why": "It decides how much an upgrade costs the customer and when you get the money, so it shapes what they see on the upgrade screen and the next invoice.",
@@ -382,6 +420,7 @@
   },
   {
     "slug": "stripe-coupon", "term": "Coupon (Stripe)",
+    "seoTitle": "Stripe Coupon: What It Is & Example", "heading": "What is a Stripe coupon?",
     "short": "A Stripe coupon is a percentage or fixed discount on a subscription or invoice, with a duration of once, repeating (a set number of months) or forever; promotion codes are the customer-facing codes for a coupon.",
     "example": "A 20% coupon with duration repeating for 3 months on a $30 plan bills $24 three times, then $30 from the fourth invoice.",
     "why": "The duration decides how long the discount costs you and when customers first see the full price.",
@@ -394,6 +433,7 @@
   },
   {
     "slug": "webhook", "term": "Webhook",
+    "seoTitle": "Webhook: What It Is & Example", "heading": "What is a webhook?",
     "short": "A webhook is an HTTP request a service such as Stripe sends to your server when something happens, like a paid invoice or a cancelled subscription, so your app can update access without polling.",
     "example": "Stripe sends invoice.paid to your webhook endpoint; the handler finds the customer and extends their access by one month.",
     "why": "Billing, access and emails stay in step with what really happened at the payment provider, even when the customer closed the tab.",
@@ -406,6 +446,7 @@
   },
   {
     "slug": "idempotency-key", "term": "Idempotency key",
+    "seoTitle": "Idempotency Key: What It Is & Example", "heading": "What is an idempotency key?",
     "short": "An idempotency key is a unique value sent with an API request so that retrying it returns the first result instead of doing the action twice, for example one charge instead of two.",
     "example": "A payment request times out. You retry with the same key and Stripe returns the result of the first request, so the card is charged once.",
     "why": "Networks can fail after the server has acted; without a key, a safe-looking retry can double-charge or create a duplicate order.",
@@ -418,6 +459,7 @@
   },
   {
     "slug": "magic-link", "term": "Magic link",
+    "seoTitle": "Magic Link: What It Is & Example", "heading": "What is a magic link?",
     "short": "A magic link is a one-time sign-in link sent by email: the user clicks it instead of typing a password, and it stops working once used or when it expires.",
     "example": "A user asks for a link at 9:00 and opens it at 9:02; the auth provider checks the token, signs them in and marks the link as used.",
     "why": "It removes the password from signup, but every sign-in now depends on the email arriving and the link still being valid when it is opened.",
@@ -430,6 +472,7 @@
   },
   {
     "slug": "email-link-scanning", "term": "Email link scanning",
+    "seoTitle": "Email Link Scanning: What It Is & Example", "heading": "What is email link scanning?",
     "short": "Email link scanning is when a security service, such as Microsoft Defender’s Safe Links, checks or rewrites the links in incoming email and can open them before the recipient clicks.",
     "example": "A company mailbox receives your confirmation email; the scanner opens the link to check it, so the one-time token is already used when the employee clicks.",
     "why": "It explains sign-in and confirmation errors that hit only some company addresses and look like user mistakes in your logs.",
@@ -442,6 +485,7 @@
   },
   {
     "slug": "sign-in-with-google", "term": "Sign in with Google",
+    "seoTitle": "Sign In With Google: What It Is & Example", "heading": "What is Sign in with Google?",
     "short": "Sign in with Google lets people sign up with their Google Account through a button or the One Tap prompt; your server receives an ID token with their verified email and name.",
     "example": "A visitor clicks Continue with Google on the signup page and lands in the product signed in, without choosing a password or confirming an email.",
     "why": "It removes the password and the email-confirmation step, two places where SaaS signups drop off.",
@@ -454,6 +498,7 @@
   },
   {
     "slug": "sign-in-with-apple", "term": "Sign in with Apple",
+    "seoTitle": "Sign In With Apple: What It Is & Example", "heading": "What is Sign in with Apple?",
     "short": "Sign in with Apple lets people create an account with their Apple Account; they can share their real email or hide it behind a private relay address that forwards to them.",
     "example": "A user taps Sign in with Apple and chooses Hide My Email, so the app receives an address at privaterelay.appleid.com instead of their own.",
     "why": "When an app offers a third-party or social login, App Review guideline 4.8 asks for an equivalent privacy-focused option, and Sign in with Apple meets it.",
@@ -466,6 +511,7 @@
   },
   {
     "slug": "account-deletion", "term": "Account deletion (App Store)",
+    "seoTitle": "App Store Account Deletion Rule: What It Is & Example", "heading": "What is the App Store account deletion requirement?",
     "short": "Apps that let people create an account must also let them start deleting it from inside the app, under App Review guideline 5.1.1(v).",
     "example": "Settings has a Delete account button that starts the deletion; offering only to deactivate the account would not be enough.",
     "why": "An app with sign-in and no in-app deletion path can be rejected at App Review, which delays the release.",
@@ -478,6 +524,7 @@
   },
   {
     "slug": "notification-permission", "term": "Notification permission (iOS)",
+    "seoTitle": "iOS Notification Permission: What It Is & Example", "heading": "What is the iOS notification permission?",
     "short": "On iOS an app must ask before it shows notifications. The system prompt is shown once; provisional authorization delivers quietly to Notification Center without asking first.",
     "example": "A reminders app asks right after the user creates their first reminder, instead of at launch, so the prompt explains itself.",
     "why": "A user who taps Don’t Allow can only turn notifications back on in Settings, so the moment and context of that one prompt matter.",
@@ -490,6 +537,7 @@
   },
   {
     "slug": "rating-prompt", "term": "App Store rating prompt",
+    "seoTitle": "App Store Rating Prompt: What It Is & Example", "heading": "What is the App Store rating prompt?",
     "short": "The App Store rating prompt is Apple’s built-in request for a star rating (requestReview); the system decides whether it appears, up to three times in a 365-day period.",
     "example": "A photo app asks right after a successful export, when the user has just got what they came for.",
     "why": "Ratings and reviews are among the signals App Store search uses, and the moment of the ask decides which users answer.",
@@ -502,6 +550,7 @@
   },
   {
     "slug": "app-store-keyword-field", "term": "App Store keyword field",
+    "seoTitle": "App Store Keyword Field: What It Is & Example", "heading": "What is the App Store keyword field?",
     "short": "The keyword field is a hidden, comma-separated list of up to 100 characters in App Store Connect that, with your app name, subtitle and category, decides which searches your app can match.",
     "example": "A habit tracker drops “habit” and “tracker”, which its name already covers, and uses the space for terms such as “streak” and “routine”.",
     "why": "App Store search starts from text relevance to the title, subtitle, keywords and category, so wasted characters are searches you cannot appear for.",
@@ -514,6 +563,7 @@
   },
   {
     "slug": "in-app-events", "term": "In-app events (App Store)",
+    "seoTitle": "App Store In-App Events: What They Are & Example", "heading": "What are App Store in-app events?",
     "short": "In-app events are timely events inside your app, such as a challenge or a live session, shown as cards on the App Store product page, in search results and in editorial picks.",
     "example": "A fitness app publishes a 7-day challenge as an event; its card appears in search for people who have the app and for those who don’t.",
     "why": "An event can bring new downloads and win back lapsed users without shipping a new app version.",

@@ -58,7 +58,7 @@ export type DataIndexPath = (typeof DATA_INDEX_PATHS)[number];
 
 /** Last material content change of sections whose pages are generated from code-defined data. */
 export const SECTION_UPDATED = {
-  glossary: '2026-11-30', // content/glossary.json; 8 terms added on Nov 29 (App Review, impressions, cohort, introductory offer, TestFlight, Google Play testing tracks, past due, Search Console), 15 on Nov 30 (UTM, Show HN, proration, coupon, webhook, idempotency key, magic link, email link scanning, Sign in with Google/Apple, account deletion, notification permission, rating prompt, keyword field, in-app events)
+  glossary: '2026-12-04', // content/glossary.json; every term got a search-led title and a grammatical heading on Dec 4 (seoTitle, heading); 8 terms added on Nov 29 (App Review, impressions, cohort, introductory offer, TestFlight, Google Play testing tracks, past due, Search Console), 15 on Nov 30 (UTM, Show HN, proration, coupon, webhook, idempotency key, magic link, email link scanning, Sign in with Google/Apple, account deletion, notification permission, rating prompt, keyword field, in-app events)
   apps: '2026-11-28', // every app profile gained links to related app profiles on Nov 28; its sources and decisions carry their own dates
   playbooks: '2026-11-16', // src/lib/seo/playbooks.ts definitions; their decisions carry their own review date
   benchmarks: '2026-11-16', // src/lib/seo/benchmarks.ts and the Adapty report tables

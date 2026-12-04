@@ -6,10 +6,25 @@ Publish exactly one original field note per Europe/Paris calendar day, seven day
 
 Google impressions stayed at 3–9 a day after the November 2026 core update: the site looked like scaled AI content, and long question titles matched no real search. The only posts with impressions rank for short queries such as "staged rollout android" and "phased rollout". So every new article follows these rules:
 
-- Start from a real short search query: Search Console queries (the latest are in [the performance log](editorial-performance.md) and [the Search Console task](google-search-console-daily.md)), Google autocomplete, "People also ask" or the wording people use on Reddit. Write the query and its source in the commit message.
+- Start from a measured keyword (see "Demand first" below). Autocomplete, "People also ask" and Reddit wording are only places to find candidates: they show that a phrase exists, not that anyone searches it. Write the keyword and its monthly searches in the commit message.
 - The title starts with that keyword, stays under about 60 characters and is direct, for example "How to Run a Staged Rollout on Google Play". No long question titles. The build rejects titles over 62 characters or ending with a question mark for articles dated December 3, 2026 or later.
 - The summary (meta description) gives the answer in one sentence.
 - Link 3–5 `/glossary` terms, 2–3 `/questions` pages (the topic hubs once they exist) and the matching `/course` module, using only URLs that exist. `npm run blog:links` must pass.
+
+## Demand first (since December 4, 2026)
+
+On December 4, 2026 the site had 56 articles and 41 Google impressions on them in 28 days. Measured that day: of the 60 queries those articles aimed at, 42 had no measurable searches in the United States and most of the rest had 10 to 70 a month. Publishing more of them cannot raise impressions. So, for every article dated December 9, 2026 or later:
+
+1. **Pick the keyword before the topic.** Run `npm run blog:keywords`. It lists the open keywords in [`content/seo-keywords.json`](../content/seo-keywords.json), easiest and most searched first. Take an open `article` keyword that fits the day's audience (app or SaaS). An article needs at least 50 searches a month and a difficulty of 30 or less.
+2. **Answer that search.** Open the current results for the keyword before writing. Give the reader what those pages give, then the worked example, numbers or decision they lack. The title contains the keyword. Keep every other rule in this guide (sources, arithmetic, one original cover, links).
+3. **Record it in the same commit.** Add `keyword: <the keyword>` to the article's front matter. In `content/seo-keywords.json`, set that keyword to `"status": "live"` with `"target": "/blog/<slug>"`. The build refuses an article without a keyword, with one under the bar, or with one another page already owns.
+4. **One page per search.** A keyword whose `target` is a glossary term, a tool or another article belongs to that page. Improve that page instead of writing a second one.
+
+**Adding keywords.** Candidates come from Search Console queries, Bing Webmaster keywords, autocomplete and the questions makers ask. `npm run blog:keywords -- "phrase one" "phrase two"` says which are already measured. Measure the rest through treg (`serpstat.google.keywords.volume`, `se: "g_us"`, about $0.0005 per keyword found), then add each one to the file with its volume, difficulty and date: `open` when it clears the bar, `skip` when it doesn't, and under `noDemand` when the database doesn't know it. When fewer than 7 open article keywords remain, `npm run blog:keywords` fails: measure 30 to 50 new candidates that week. If treg has no balance, say so in the report ("Needs Dave: top up treg") and keep writing from the open list.
+
+**Open tool and glossary keywords** (a ROAS calculator, a burn rate calculator, net revenue retention…) are searches no page answers yet. They are items B11 and B12 of [the SEO backlog](seo-overhaul.md): the daily run builds the next one after its article.
+
+Searches are a floor, not the goal: an article must still be the most useful answer a maker can find. A keyword is never a reason to pad, to copy a competitor's outline or to drop the worked example.
 
 ## Choose the work
 
