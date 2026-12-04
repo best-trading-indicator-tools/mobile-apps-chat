@@ -87,7 +87,7 @@ test('every surface repeats that description instead of writing its own', () => 
 test('nothing public says Sauce pays for replies or roasts', () => {
   // Dave's rule, 29 Nov 2026: every answer runs on the visitor's own AI. /trust and get_capabilities kept the old allowance until 4 Dec.
   for (const path of ['src/app/trust/page.tsx', 'src/app/(guides)/security/page.tsx', 'src/app/(guides)/about/page.tsx', 'src/app/page.tsx', 'src/lib/integrations/tools.ts', 'src/lib/seo/agent-index.ts']) {
-    assert.doesNotMatch(read(path), /paid for by Sauce|free daily limit|own vision model|follow-ups per visitor|free replies|replies a day/i, path);
+    assert.doesNotMatch(read(path), /paid for by Sauce|owner-funded|free daily limit|own vision model|follow-ups per visitor|free (written )?replies|replies a day/i, path);
   }
 });
 
