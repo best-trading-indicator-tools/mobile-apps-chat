@@ -5,7 +5,7 @@ import { PERSONA_ROSTER } from '@/lib/founders';
 import { publishedArticles } from '@/lib/blog';
 import { publicGrowthTools } from '@/lib/growth-tools-server';
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
-import { breadcrumbs, ORIGIN, organization, X_PROFILE } from '@/lib/seo/site';
+import { breadcrumbs, ORIGIN, organization, SITE_DEFINITION, SITE_SUMMARY, X_PROFILE } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, PageHeader, SectionTitle } from '@/components/seo/PageParts';
 import { AssetPreviews } from '@/components/seo/PageVisuals';
@@ -17,7 +17,7 @@ export const metadata: Metadata = { title, description, alternates: { canonical:
 
 export const instant = false;
 
-const BOILERPLATE = 'GimmeTheSauce is a free directory of AI mentors for app and SaaS makers. Each mentor is grounded in a founder’s or specialist’s public posts, interviews and research, with its sources listed, so makers can test a plan against several documented playbooks at once. It also publishes free growth calculators, daily field notes and a public Revenue Index, and its research is available in other AI assistants through an MCP connector and an Agent Skill. GimmeTheSauce is independent and not affiliated with the founders featured.';
+const BOILERPLATE = `${SITE_DEFINITION} It also publishes daily field notes and a public Revenue Index of founder-reported revenue, and its research is available in other AI assistants through an MCP connector and an Agent Skill.`;
 
 const ASSETS = [
   { href: '/brand/gimmethesauce-logo.png', label: 'Logo, PNG (2172 × 724)', kind: 'logo' as const },
@@ -31,7 +31,7 @@ export default async function Press() {
   const articles = await publishedArticles();
   const tools = publicGrowthTools();
   const facts = [
-    ['What it is', 'AI mentors for app and SaaS makers, grounded in public founder material'],
+    ['What it is', SITE_SUMMARY],
     ['AI mentors', String(PERSONA_ROSTER.length)],
     ['Free calculators', String(tools.length)],
     ['Field notes published', String(articles.length)],

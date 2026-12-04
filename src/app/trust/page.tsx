@@ -6,7 +6,7 @@ import { KeyJourney } from '@/components/seo/SecurityDiagrams';
 
 export const metadata: Metadata = {
   title: 'Your API key: the route, controls and checks',
-  description: 'Try Sauce without a provider key. See how website keys are handled, what you can verify, and the limits of our application review.',
+  description: 'Use Sauce with your own AI plan and no provider key, or see how website keys are handled, what you can verify, and the limits of our application review.',
 };
 
 const flow = [
@@ -50,7 +50,7 @@ export default function TrustPage() {
       <section aria-label="Ways to use Sauce" className="grid gap-4 sm:grid-cols-2">
         <Link href="/chat/jesse-venticinque?mode=roast" className="rounded-3xl border border-[#684632] bg-sauce-soft p-6 transition hover:border-sauce">
           <p className="text-xs font-medium text-sauce">No provider key needed</p><h2 className="mt-2 text-xl font-semibold">Get my app roasted ↗</h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted">An initial reply and two follow-ups per visitor per day with one mentor, paid for by Sauce through OpenAI. A shared daily budget and abuse limits apply.</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">Pair the ChatGPT, Claude or Grok plan you already have. The assistant on your computer writes the reply with its own sign-in and billing, so no API key goes to Sauce.</p>
         </Link>
         <Link href="/connect" className="rounded-3xl border border-line bg-panel p-6 transition hover:border-line-strong">
           <p className="text-xs font-medium text-sauce">Keep your provider key out of Sauce</p><h2 className="mt-2 text-xl font-semibold">Use MCP or the skill ↗</h2>

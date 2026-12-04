@@ -41,6 +41,7 @@
     "blog:keywords": "node scripts/blog-keywords.mjs",
     "blog:research": "node scripts/keyword-research.mjs",
     "seo:health": "node scripts/seo-health.mjs",
+    "ai:visibility": "node scripts/ai-visibility.mjs",
     "course:match": "node --conditions=react-server --import tsx scripts/course-match.mts"
   },
   "dependencies": {

@@ -5,7 +5,7 @@ import { publicGrowthTools } from '@/lib/growth-tools-server';
 import { connection } from 'next/server';
 import './tools.css';
 
-export const metadata: Metadata = { title: 'Free growth tools for app & SaaS makers', description: 'Forecast content revenue and calculate advertising payback with free, transparent tools for app and SaaS makers.', alternates: { canonical: '/tools' } };
+export const metadata: Metadata = { title: 'Free growth tools for app & SaaS makers', description: 'Free tools for app and SaaS makers: roast your App Store page, paywall, onboarding or video hook, then run the numbers on views, ads, creators, pricing and retention.', alternates: { canonical: '/tools' } };
 export const instant=false;
 export default async function ToolsPage() {
   await connection();

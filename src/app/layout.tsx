@@ -9,6 +9,7 @@ import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { AccountBootstrap } from "@/components/AccountState";
 import { NewsletterPopup } from "@/components/NewsletterPopup";
 import { PairedNotice } from "@/components/PairedNotice";
+import { SITE_SUMMARY } from "@/lib/seo/site";
 import "./globals.css";
 import "./not-found.css";
 
@@ -36,13 +37,11 @@ export const metadata: Metadata = {
     default: "GimmeTheSauce — AI mentors for app & SaaS builders",
     template: "%s · GimmeTheSauce",
   },
-  description:
-    "Describe your product problem. Sauce matches you with AI mentors grounded in founder interviews, public posts and specialist research.",
+  description: SITE_SUMMARY,
   openGraph: {
     siteName: "GimmeTheSauce",
     title: "GimmeTheSauce — AI mentors for app & SaaS builders",
-    description:
-      "Describe your product problem. Find the right AI mentors, grounded in founder interviews, public posts and specialist research.",
+    description: SITE_SUMMARY,
     type: "website",
   },
   twitter: {

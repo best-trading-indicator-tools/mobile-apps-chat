@@ -7,7 +7,7 @@ import { publishedArticles } from '@/lib/blog';
 import { SPONSOR_EMAIL } from '@/lib/sponsorship';
 import { QUESTIONS } from '@/lib/seo/questions';
 import { BENCHMARKS } from '@/lib/seo/benchmarks';
-import { breadcrumbs, faqPage, ORIGIN, organization, SITE_SUMMARY, X_PROFILE } from '@/lib/seo/site';
+import { breadcrumbs, faqPage, ORIGIN, organization, SITE_DEFINITION, SITE_SUMMARY, X_PROFILE } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, FaqList, SectionTitle } from '@/components/seo/PageParts';
 import { MentorWall } from '@/components/seo/PageVisuals';
@@ -39,6 +39,7 @@ export default async function About() {
   // Real photos only (no illustrated personas), in the roster's recognition order.
   const faces = PERSONA_ROSTER.filter(m => /\.(jpe?g|png|webp)$/.test(m.avatar) && m.slug !== 'jake-mor').slice(0, 24);
   const faq = [
+    { question: 'What is GimmeTheSauce?', answer: SITE_DEFINITION },
     { question: 'Who is behind GimmeTheSauce?', answer: 'GimmeTheSauce is built by David Attias, an app maker who publishes as @david_attisaas on X.' },
     { question: 'Are the mentors the real founders?', answer: 'No. They are AI personas grounded in each founder’s public material. The real people haven’t reviewed or endorsed the answers.' },
     { question: 'How does GimmeTheSauce make money?', answer: 'Through clearly labeled sponsorships. Users never pay Sauce; if you connect your own AI key, your provider bills you directly.' },

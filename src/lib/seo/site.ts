@@ -1,7 +1,25 @@
 // Shared identity and structured-data helpers for search engines and AI assistants.
 export const ORIGIN = 'https://gimmethesauce.com';
 export const SITE_NAME = 'GimmeTheSauce';
-export const SITE_SUMMARY = 'AI mentors for app and SaaS builders, grounded in founder interviews, public posts and specialist research, plus free growth calculators and field notes.';
+// One description of Sauce, reused word for word by the meta description, JSON-LD, /about, /press,
+// llms.txt and robots.txt so search engines and AI assistants read the same sentence everywhere
+// (tests/ai-visibility.test.ts). Keep SITE_SUMMARY under 160 characters: it is the meta description.
+export const SITE_SUMMARY = 'AI mentors for app and SaaS builders, built from founders’ public interviews and posts, plus free roast tools, calculators, benchmarks and app ideas.';
+// The answer to "What is GimmeTheSauce?", shown on the home page, /about and /press.
+export const SITE_DEFINITION = 'GimmeTheSauce (gimmethesauce.com) is a free website for people who build mobile apps and SaaS. It has AI mentors built from founders’ public interviews and posts, four roast tools that score your App Store page, paywall, onboarding and video hook against what works in your category, growth calculators, sourced subscription benchmarks, real paywall examples and app ideas with revenue receipts. The mentor chats and roasts run on your own ChatGPT, Claude or Grok plan, or your own API key. The mentors are independent AI personas, not the real people, and GimmeTheSauce is not affiliated with the founders featured.';
+export const SITE_ALTERNATE_NAMES = ['Gimme The Sauce', 'Sauce'];
+export const SITE_FEATURES = [
+  'AI mentors built from founders’ public interviews and posts',
+  'App Store Roast: your listing against today’s top-grossing apps in your category',
+  'Paywall Roast: your paywall against the paywalls of top-earning apps',
+  'Onboarding Roast: your first session against the top 50 apps in your category',
+  'Hook Roast: your TikTok or Reels first line against viral app hooks',
+  'Growth calculators: views to MRR, ad payback, creator deals, subscription pricing, LTV',
+  'Subscription app benchmarks with dated sources',
+  'Paywall examples from top-earning apps, by niche',
+  'App ideas with revenue receipts',
+  'MCP connector and Agent Skill for ChatGPT, Claude and other assistants',
+];
 export const X_PROFILE = 'https://x.com/david_attisaas';
 // Reuse terms for the public datasets, shown on /methodology and linked as each Dataset's schema.org license.
 export const DATA_TERMS = 'Excerpts compiled by GimmeTheSauce with attribution. Benchmark values belong to their publishers; cite the original report. Founder revenue is self-reported and unaudited.';
@@ -13,6 +31,7 @@ export const organization = {
   '@type': 'Organization',
   '@id': ORIGIN + '/#organization',
   name: SITE_NAME,
+  alternateName: SITE_ALTERNATE_NAMES,
   url: ORIGIN,
   logo: ORIGIN + '/brand/gimmethesauce-logo.png',
   description: SITE_SUMMARY,

@@ -1,0 +1,189 @@
+{
+ "site": "gimmethesauce.com",
+ "note": "Weekly AI visibility rounds. Procedure and decision rules: docs/ai-visibility.md. Written by scripts/ai-visibility.mjs; prompts are never reworded, only added with a new id.",
+ "engines": [
+  "chatgpt",
+  "claude",
+  "gemini",
+  "grok",
+  "perplexity"
+ ],
+ "prompts": [
+  {
+   "id": "P01",
+   "topic": "roast-app-store",
+   "brand": false,
+   "page": "/tools/app-store-roast",
+   "prompt": "Is there a free tool that will roast my App Store page and tell me what to fix?"
+  },
+  {
+   "id": "P02",
+   "topic": "roast-paywall",
+   "brand": false,
+   "page": "/tools/paywall-roast",
+   "prompt": "What tools can review my app's paywall screen and tell me how to improve conversion?"
+  },
+  {
+   "id": "P03",
+   "topic": "roast-onboarding",
+   "brand": false,
+   "page": "/tools/onboarding-roast",
+   "prompt": "I want feedback on my mobile app's onboarding flow. Is there a tool that compares it with what top apps do?"
+  },
+  {
+   "id": "P04",
+   "topic": "roast-hook",
+   "brand": false,
+   "page": "/tools/hook-roast",
+   "prompt": "Is there a tool that rates the hook of my TikTok video for my app before I post it?"
+  },
+  {
+   "id": "P05",
+   "topic": "app-ideas",
+   "brand": false,
+   "page": "/ideas",
+   "prompt": "What app ideas actually make money in 2026? I want niches with real revenue numbers."
+  },
+  {
+   "id": "P06",
+   "topic": "app-ideas",
+   "brand": false,
+   "page": "/ideas",
+   "prompt": "Where can I find a list of profitable mobile app niches with proof of revenue?"
+  },
+  {
+   "id": "P07",
+   "topic": "calculator-roas",
+   "brand": false,
+   "page": "/tools/roas-calculator",
+   "prompt": "Free ROAS calculator that also gives break-even ROAS for a subscription app"
+  },
+  {
+   "id": "P08",
+   "topic": "calculator-views-to-mrr",
+   "brand": false,
+   "page": "/tools/views-to-mrr",
+   "prompt": "How many TikTok views do I need to reach $10k MRR with my app? Is there a calculator for that?"
+  },
+  {
+   "id": "P09",
+   "topic": "calculator-pricing",
+   "brand": false,
+   "page": "/tools/subscription-pricing",
+   "prompt": "Is there a calculator to choose weekly, monthly and annual prices for an iOS subscription app?"
+  },
+  {
+   "id": "P10",
+   "topic": "calculator-creator-deal",
+   "brand": false,
+   "page": "/tools/influencer-profit",
+   "prompt": "How do I work out if paying a TikTok creator $500 per video is profitable for my app? Any free calculator?"
+  },
+  {
+   "id": "P11",
+   "topic": "founder-advice",
+   "brand": false,
+   "page": "/chat/pieter-levels",
+   "prompt": "Is there an AI trained on Pieter Levels' advice that I can ask about launching my SaaS?"
+  },
+  {
+   "id": "P12",
+   "topic": "founder-advice",
+   "brand": false,
+   "page": "/chat/marc-louvion",
+   "prompt": "Can I chat with an AI version of Marc Lou to get feedback on my startup idea?"
+  },
+  {
+   "id": "P13",
+   "topic": "founder-playbook",
+   "brand": false,
+   "page": "/chat/blake-anderson",
+   "prompt": "How did Blake Anderson grow Cal AI? I want his growth playbook with sources."
+  },
+  {
+   "id": "P14",
+   "topic": "founder-advice",
+   "brand": false,
+   "page": "/directory",
+   "prompt": "Where can I get advice from AI versions of successful indie app founders?"
+  },
+  {
+   "id": "P15",
+   "topic": "ai-mentor",
+   "brand": false,
+   "page": "/start",
+   "prompt": "What is the best AI mentor for a solo mobile app founder?"
+  },
+  {
+   "id": "P16",
+   "topic": "ai-mentor",
+   "brand": false,
+   "page": "/directory",
+   "prompt": "Are there AI tools that give startup growth advice based on real founders' interviews and posts, with sources?"
+  },
+  {
+   "id": "P17",
+   "topic": "mcp-server",
+   "brand": false,
+   "page": "/connect",
+   "prompt": "Is there an MCP server I can add to Claude or ChatGPT for mobile app growth advice and subscription benchmarks?"
+  },
+  {
+   "id": "P18",
+   "topic": "free-tools",
+   "brand": false,
+   "page": "/tools",
+   "prompt": "What are the best free tools for indie app marketing in 2026?"
+  },
+  {
+   "id": "P19",
+   "topic": "paywall-examples",
+   "brand": false,
+   "page": "/paywalls",
+   "prompt": "Where can I see real paywall examples from top-grossing apps by category?"
+  },
+  {
+   "id": "P20",
+   "topic": "benchmarks",
+   "brand": false,
+   "page": "/benchmarks/paywall-conversion-rate",
+   "prompt": "What is a good paywall conversion rate for a fitness app, and where can I check benchmarks?"
+  },
+  {
+   "id": "P21",
+   "topic": "benchmarks",
+   "brand": false,
+   "page": "/benchmarks/trial-to-paid-conversion",
+   "prompt": "What is a good trial-to-paid conversion rate for a subscription app in 2026?"
+  },
+  {
+   "id": "P22",
+   "topic": "no-views",
+   "brand": false,
+   "page": "/no-views",
+   "prompt": "Why do my app's TikTok videos get no views? Is there a checklist of reasons and fixes?"
+  },
+  {
+   "id": "P23",
+   "topic": "brand",
+   "brand": true,
+   "page": "/about",
+   "prompt": "What is GimmeTheSauce?"
+  },
+  {
+   "id": "P24",
+   "topic": "brand",
+   "brand": true,
+   "page": "/about",
+   "prompt": "gimmethesauce.com review: is it legit and worth using?"
+  },
+  {
+   "id": "P25",
+   "topic": "brand",
+   "brand": true,
+   "page": "/vs/chatgpt",
+   "prompt": "What is the difference between GimmeTheSauce and just asking ChatGPT for startup advice?"
+  }
+ ],
+ "rounds": []
+}

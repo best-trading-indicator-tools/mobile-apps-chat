@@ -24,7 +24,7 @@ import { AskAiLinks } from '@/components/seo/AskAiLinks';
 import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { faqPage, ORIGIN, organization, SITE_SUMMARY } from '@/lib/seo/site';
+import { faqPage, ORIGIN, organization, SITE_ALTERNATE_NAMES, SITE_DEFINITION, SITE_FEATURES, SITE_SUMMARY } from '@/lib/seo/site';
 
 // The layout's relative canonical ("./") resolves against Next's internal route name for the home page
 // when the metadata is rendered in <head> for crawlers that cannot read streamed metadata (Bingbot, Yandex,
@@ -46,7 +46,12 @@ const HOME_SECTIONS = [
   { href: '/#demo', label: 'Voice and demo', note: 'Call a mentor, watch the 48-second tour' },
 ];
 
-const HOME_FAQ = [
+const HOME_FAQ: { question: string; answer: string; link?: { href: string; label: string } }[] = [
+  {
+    question: "What is GimmeTheSauce?",
+    answer: SITE_DEFINITION,
+    link: { href: "/about", label: "About GimmeTheSauce" },
+  },
   {
     question: "Is GimmeTheSauce free forever?",
     answer: "Yes. GimmeTheSauce is free forever. It runs on the ChatGPT, Claude or Grok plan you already have, or on your own API key. Sponsors support the site.",
@@ -135,8 +140,8 @@ export default function Home() {
     <div className={`relative overflow-x-clip ${v2.scope}`}>
       <JsonLd nodes={[
         organization,
-        { '@type': 'WebSite', '@id': ORIGIN + '/#website', url: ORIGIN, name: 'GimmeTheSauce', description: SITE_SUMMARY, publisher: { '@id': ORIGIN + '/#organization' }, inLanguage: 'en' },
-        { '@type': 'WebApplication', '@id': ORIGIN + '/#app', name: 'GimmeTheSauce', url: ORIGIN, description: SITE_SUMMARY,
+        { '@type': 'WebSite', '@id': ORIGIN + '/#website', url: ORIGIN, name: 'GimmeTheSauce', alternateName: SITE_ALTERNATE_NAMES, description: SITE_SUMMARY, publisher: { '@id': ORIGIN + '/#organization' }, inLanguage: 'en' },
+        { '@type': 'WebApplication', '@id': ORIGIN + '/#app', name: 'GimmeTheSauce', url: ORIGIN, description: SITE_SUMMARY, featureList: SITE_FEATURES,
           applicationCategory: 'BusinessApplication', operatingSystem: 'Web browser', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
           publisher: { '@id': ORIGIN + '/#organization' } },
         faqPage(HOME_FAQ.map(({ question, answer }) => ({ question, answer }))),
