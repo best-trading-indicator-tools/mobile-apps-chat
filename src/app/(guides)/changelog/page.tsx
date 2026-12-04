@@ -21,7 +21,7 @@ export default async function Changelog() {
   await connection();
   // Calculators appear here on their release day, like everywhere else on the site.
   const tools: Entry[] = publicGrowthTools().filter(t => TOOL_RELEASES[t.slug] && TOOL_RELEASES[t.slug] > '2026-11-10')
-    .map(t => ({ date: TOOL_RELEASES[t.slug], kind: 'Tool', title: `${t.name} calculator`, body: t.short, href: '/tools/' + t.slug }));
+    .map(t => ({ date: TOOL_RELEASES[t.slug], kind: 'Tool', title: /calculator$/i.test(t.name) ? t.name : `${t.name} calculator`, body: t.short, href: '/tools/' + t.slug }));
   const all = [...tools, ...(entries as Entry[])].sort((a, b) => b.date.localeCompare(a.date));
   const months = [...new Set(all.map(e => e.date.slice(0, 7)))];
   return <main className="mx-auto max-w-3xl px-5 pb-20 pt-9 sm:px-8">

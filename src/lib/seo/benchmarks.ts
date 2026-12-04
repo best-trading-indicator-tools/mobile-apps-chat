@@ -282,7 +282,7 @@ export const BENCHMARKS: Benchmark[] = [
       { label: 'Video hook rate', value: cell(T.metaOverall, 'Video hook rate', 'Median') },
     ],
     tables: [T.metaOverall, T.metaFormat, T.metaPlacements, T.metaHook, T.metaMonthly, T.metaCategory], reports: ['adapty-meta-ads'],
-    playbook: 'paid-acquisition', tools: ['ads-to-payback'], terms: ['cpm', 'cost-per-install', 'cac', 'roas'],
+    playbook: 'paid-acquisition', tools: ['cpm-calculator', 'roas-calculator', 'ads-to-payback'], terms: ['cpm', 'cost-per-install', 'cac', 'roas'],
     limits: 'App medians with separate distributions: don’t chain them into a synthetic funnel. Meta-reported installs include modelled iOS installs. An above-median cost does not by itself mean an unprofitable account.',
     faq: () => [
       { question: 'Do video or image ads work better on Meta for apps?', answer: `Video ads had a higher median CPM (${cell(T.metaFormat, 'Video', 'CPM')} vs ${cell(T.metaFormat, 'Image', 'CPM')}) and a higher D7 ROAS (${cell(T.metaFormat, 'Video', 'D7 ROAS')} vs ${cell(T.metaFormat, 'Image', 'D7 ROAS')}), while images had the lower cost per payer (${cell(T.metaFormat, 'Image', 'D7 cost per payer')}). These are observational medians, not causal effects.` },
@@ -301,7 +301,7 @@ export const BENCHMARKS: Benchmark[] = [
       { label: 'United States', value: cell(T.metaCountryRoas, 'United States', 'Median D7 ROAS') },
     ],
     tables: [T.metaPayback, T.metaCategory, T.metaCountryRoas], reports: ['adapty-meta-ads'],
-    playbook: 'paid-acquisition', tools: ['ads-to-payback'], terms: ['roas', 'payback-period', 'cac'],
+    playbook: 'paid-acquisition', tools: ['roas-calculator', 'ads-to-payback'], terms: ['roas', 'payback-period', 'cac'],
     limits: 'Seven-day gross revenue divided by spend, before fees, refunds and taxes. Only 27 countries qualify; the page prints the top 10 and bottom 8.',
     faq: () => [],
   },

@@ -83,7 +83,7 @@
     "example": "$4,500 of attributed revenue from $3,000 of spend is a ROAS of 1.5 (150%).",
     "why": "ROAS is a quick check on whether a campaign returns more than it costs within a chosen window.",
     "pitfall": "State the window (day 7, day 30, lifetime) and whether revenue is before or after store fees. A ROAS of 1.0 on gross revenue still loses money after a 15–30% store fee.",
-    "tools": ["ads-to-payback"], "playbooks": ["paid-acquisition"], "related": ["cac", "payback-period"], "guides": []
+    "tools": ["roas-calculator", "ads-to-payback"], "playbooks": ["paid-acquisition"], "related": ["cac", "payback-period"], "guides": []
   },
   {
     "slug": "cost-per-install", "term": "Cost per install (CPI)",
@@ -103,7 +103,7 @@
     "example": "A $500 creator post that gets 200,000 views costs $500 ÷ 200,000 × 1,000 = $2.50 CPM.",
     "why": "CPM lets you compare creators, ad platforms and organic content on the same reach basis.",
     "pitfall": "Views are not customers. Two posts with the same CPM can bring very different installs if the audiences differ.",
-    "tools": ["influencer-profit", "creator-deal"], "playbooks": ["ugc"], "related": ["cost-per-install", "cac"], "guides": []
+    "tools": ["cpm-calculator", "influencer-profit", "creator-deal"], "playbooks": ["ugc"], "related": ["cost-per-install", "cac"], "guides": []
   },
   {
     "slug": "trial-to-paid-conversion", "term": "Trial-to-paid conversion",

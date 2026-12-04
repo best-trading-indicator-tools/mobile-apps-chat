@@ -11,7 +11,7 @@ import { NumberField, ScenarioActions, usd } from './shared';
 const pct = (n: number, digits = 1) => `${(n * 100).toFixed(digits)}%`;
 const num = (n: number, digits = 1) => n.toLocaleString('en-US', { maximumFractionDigits: digits });
 
-function useScenario<T extends Record<string, number>>(defaults: T, first: string) {
+export function useScenario<T extends Record<string, number>>(defaults: T, first: string) {
   const [s, setS] = useState<T>({ ...defaults });
   const [example, setExample] = useState(first);
   const set = (key: keyof T, n: number) => { setS({ ...s, [key]: n }); setExample(''); };
@@ -19,11 +19,11 @@ function useScenario<T extends Record<string, number>>(defaults: T, first: strin
   return { s, setS, example, set, pick };
 }
 
-function Examples<T>({ items, active, pick }: { items: { name: string; values: Partial<T> }[]; active: string; pick: (name: string, values: Partial<T>) => void }) {
+export function Examples<T>({ items, active, pick }: { items: { name: string; values: Partial<T> }[]; active: string; pick: (name: string, values: Partial<T>) => void }) {
   return <div className="decision-examples" aria-label="Illustrative scenarios">{items.map(e => <button key={e.name} aria-pressed={active === e.name} onClick={() => pick(e.name, e.values)}>{e.name}</button>)}</div>;
 }
 
-function Mentor({ slug, mentors, roster, heading, body, label, title, report, ask }: { slug: string; mentors: string[]; roster: string[]; heading: string; body: string; label: string; title: string; report: string; ask: string }) {
+export function Mentor({ slug, mentors, roster, heading, body, label, title, report, ask }: { slug: string; mentors: string[]; roster: string[]; heading: string; body: string; label: string; title: string; report: string; ask: string }) {
   return <section className="decision-mentor"><p className="decision-kicker">A calculation, not a forecast</p><h2>{heading}</h2><p>{body}</p>
     <BlogMentorLink mentors={mentors} roster={roster} title={title} prompt={() => `${ask}\n\n${report}`} label={label} source={{ kind: 'tool', slug, placement: 'tool' }} /></section>;
 }

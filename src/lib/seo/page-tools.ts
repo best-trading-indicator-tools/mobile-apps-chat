@@ -34,14 +34,16 @@ const FLOWS: Record<string, [string[], string]> = {
   'churn-to-lifetime': [['Monthly churn'], 'Lifetime'],
   'influencer-profit': [['Views', 'Fee', 'Rev share'], 'Profit'],
   'creative-testing': [['CPA', 'Conversions', 'Win rate'], 'Tests a week'],
+  'roas-calculator': [['Ad spend', 'Revenue', 'Margin'], 'ROAS & break-even'],
+  'cpm-calculator': [['Cost', 'Impressions'], 'CPM'],
 };
 
 type Key = string; // calculator slug, or one of the extra keys below
 const BY_PLAYBOOK: Record<string, Key[]> = {
   paywalls: ['subscription-pricing', 'benchmark-check', 'iq:paywalls', 'paywalls'],
   subscriptions: ['ltv', 'churn-to-lifetime', 'trial-to-paid', 'iq:subscriptions', 'platform-rules'],
-  ugc: ['influencer-profit', 'creator-deal', 'views-to-mrr', 'iq:acquisition'],
-  'paid-acquisition': ['ads-to-payback', 'creative-testing', 'benchmark-check', 'iq:acquisition', 'app-store-fees'],
+  ugc: ['influencer-profit', 'creator-deal', 'views-to-mrr', 'cpm-calculator', 'iq:acquisition'],
+  'paid-acquisition': ['ads-to-payback', 'roas-calculator', 'creative-testing', 'benchmark-check', 'cpm-calculator', 'iq:acquisition', 'app-store-fees'],
   onboarding: ['templates', 'views-to-mrr', 'iq:paywalls'],
   'organic-growth': ['views-to-mrr', 'trends', 'influencer-profit'],
   'seo-and-aso': ['platform-rules', 'trends', 'views-to-mrr'],

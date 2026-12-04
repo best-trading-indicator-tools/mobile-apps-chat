@@ -4,6 +4,7 @@
 //   npm run blog:research -- add <source> [--google=1K-10K] [--signal="361 followers"] "phrase" "phrase"
 //   npm run blog:research -- measure <kind> "phrase" <volume|-> <difficulty|-> [--note="..."] [--skip] [--target=/ideas]
 //   npm run blog:research -- drop "phrase" "phrase"         off topic, stop proposing it
+//   npm run blog:research -- live </path> "phrase" "phrase"   the page that answers these measured keywords is published
 import { readFile, writeFile } from 'node:fs/promises';
 import { GOOGLE_FLOOR, SOURCES, clearsBar, parisDay, searches } from './keyword-demand.mjs';
 
@@ -140,4 +141,18 @@ if (!command) {
   store.candidates = store.candidates.filter(item => item.keyword !== phrase);
   await saveCandidates();
   console.log(report);
+} else if (command === 'live') {
+  // The page that answers a measured keyword is published: record where, so nobody builds it twice.
+  const [target, ...phrases] = args;
+  if (!/^\/[a-z0-9/-]*$/.test(target ?? '') || !phrases.length) fail('Usage: npm run blog:research -- live </path> "phrase" "phrase" [--note="..."]');
+  for (const phrase of phrases.map(clean)) {
+    const index = lines.findIndex(line => line.startsWith('    {"keyword": ' + JSON.stringify(phrase) + ','));
+    if (index < 0) fail(phrase + ' is not measured yet: npm run blog:research -- measure');
+    const entry = JSON.parse(lines[index].replace(/,$/, ''));
+    entry.target = target; entry.status = 'live';
+    if (typeof flags.note === 'string') entry.note = flags.note;
+    lines[index] = entryLine(entry) + (lines[index].endsWith(',') ? ',' : '');
+    console.log(phrase + ': live at ' + target);
+  }
+  await saveDemand();
 } else fail('Unknown command "' + command + '". Read the top of scripts/keyword-research.mjs.');

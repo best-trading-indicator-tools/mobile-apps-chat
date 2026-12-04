@@ -168,7 +168,7 @@ export const COURSE_STEPS: CourseStep[] = [
     ],
     actions: ['ltv', 'ads-to-payback', null],
     done: 'You know your payback month and the customer value it rests on.',
-    tools: ['ads-to-payback', 'ltv'], links: [
+    tools: ['ads-to-payback', 'roas-calculator', 'ltv'], links: [
       { href: '/playbooks/paid-acquisition', label: 'Paid acquisition playbook', note: 'Meta Ads, Apple Ads and ROAS' },
       { href: '/benchmarks', label: 'Benchmarks', note: 'Meta CPM and conversion by category' },
     ],

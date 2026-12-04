@@ -40,6 +40,18 @@ function ToolIcon({ slug }: { slug: string }) {
       <path d="m17.5 14 5 3-5 3v-6Z" fill="#ffc09b" />
       <circle cx="29" cy="28" r="8" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />
       <path d="m25.5 28 2.5 2.5 4.5-5" stroke="#56301e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </> : slug === 'roas-calculator' ? <>
+      <rect x="4" y="5" width="32" height="30" rx="6" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
+      <path d="M10 24h20" stroke="#6b4a3a" strokeWidth="5" strokeLinecap="round" />
+      <path d="M10 24h9" stroke="#b46742" strokeWidth="5" strokeLinecap="round" />
+      <path d="M19 17v14" stroke="#ffe9da" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="27" cy="24" r="4.5" fill="#ffd3b5" stroke="#221b17" strokeWidth="2" />
+      <path d="M10 13h8m3 0h3" stroke="#ffc09b" strokeWidth="2" strokeLinecap="round" />
+    </> : slug === 'cpm-calculator' ? <>
+      <rect x="4" y="5" width="32" height="30" rx="6" fill="#243d35" stroke="#77bda5" strokeWidth="1.5" />
+      <path d="M9 18c3.2-4.6 6.9-6.9 11-6.9S27.8 13.4 31 18c-3.2 4.6-6.9 6.9-11 6.9S12.2 22.6 9 18Z" fill="#16231e" stroke="#b2e9d5" strokeWidth="1.5" strokeLinejoin="round" />
+      <circle cx="20" cy="18" r="3.2" fill="#b2e9d5" />
+      <path d="M10 30h4m3 0h6m3 0h4" stroke="#b2e9d5" strokeWidth="2" strokeLinecap="round" />
     </> : slug === 'subscription-pricing' ? <>
       <rect x="4" y="8" width="23" height="24" rx="4" fill="#34231c" stroke="#d78357" strokeWidth="1.5" />
       <path d="M4 15h23M11 5v6M21 5v6" stroke="#ffc09b" strokeWidth="1.5" strokeLinecap="round" />
