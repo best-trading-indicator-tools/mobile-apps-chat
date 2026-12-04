@@ -48,6 +48,6 @@ Google Play uses its own controls: halting a staged rollout stops additional use
 
 ## Decide before the next release
 
-Write the pause rule down before you submit: which crash or support signal, for which version, triggers a pause. Decide at the same time whether the version needs a phased release at all; a crash fix usually doesn't, because [the seven-day schedule holds the fix back too](/blog/ios-phased-release-when-to-use). Add a remote switch to any risky feature in the build. Rehearse the expedited review request with a written reproduction. When you prepare the next review submission, [give App Review a path to every feature it needs to check](/blog/app-review-demo-account-rehearsal).
+Write the pause rule down before you submit: which crash or support signal, for which version, triggers a pause. Decide at the same time whether the version needs a phased release at all; a crash fix usually doesn't, because the seven-day schedule holds the fix back too. Add a remote switch to any risky feature in the build. Rehearse the expedited review request with a written reproduction. When you prepare the next review submission, [give App Review a path to every feature it needs to check](/blog/app-review-demo-account-rehearsal).
 
 Bring your release day, user counts and bug impact to [Adam Lyttle’s AI mentor to plan the recovery](/chat/adam-lyttle). Use aggregate numbers, not user identifiers.

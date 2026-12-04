@@ -1,7 +1,8 @@
 ---
 title: "Simple App Ideas People Pay For: How to Pick One"
 summary: "The simple app ideas people pay for do one recurring job on data the phone already holds, in a category where apps already earn, like the storage cleaners that held four of the top 18 Top Grossing spots in US Utilities on November 21, 2026; a plain timer or flashlight is simple too, but Apple no longer accepts those."
-date: '2026-12-08'
+date: '2026-12-05'
+keyword: simple app ideas
 audience: App makers
 topic: Choosing an app idea
 section: acquisition

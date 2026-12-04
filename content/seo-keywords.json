@@ -1,5 +1,5 @@
 {
-  "about": "Measured search demand for the editorial desk. Read docs/blog-editorial.md, \"Demand first\", before editing. An article dated 2026-12-09 or later must name one of these keywords in its front matter (scripts/build-blog.mjs checks it).",
+  "about": "Measured search demand for the editorial desk. Read docs/blog-editorial.md, \"Demand first\", before editing. An article dated 2026-12-05 or later must name one of these keywords in its front matter (scripts/build-blog.mjs checks it).",
   "market": "Google, United States, searches per month",
   "source": "Serpstat keyword database through treg (serpstat.google.keywords.volume, se g_us)",
   "minVolume": 50,

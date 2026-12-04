@@ -75,7 +75,7 @@ test('the newest-articles teaser does not make every article look changed to sea
 
 test('articles written under the demand rule name a measured keyword', () => {
   assert.ok(existsSync('scripts/blog-keywords.mjs'));
-  for (const post of (catalog as { slug: string; date: string; keyword?: string }[]).filter(item => item.date >= '2026-12-09')) {
+  for (const post of (catalog as { slug: string; date: string; keyword?: string }[]).filter(item => item.date >= '2026-12-05')) {
     const entry = entries.find(item => item.keyword === post.keyword?.toLowerCase());
     assert.ok(entry && entry.target === '/blog/' + post.slug, `${post.slug} has no measured keyword`);
   }

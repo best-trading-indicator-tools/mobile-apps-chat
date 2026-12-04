@@ -40,7 +40,7 @@ const TITLE_RULE_FROM = '2026-12-03';
 // Demand rule (docs/blog-editorial.md, "Demand first"). On December 4, 2026, 42 of the 60 queries the
 // published articles aimed at had no measurable searches and the rest averaged under 100 a month, so
 // 56 articles earned 41 Google impressions in 28 days. Later articles must name a measured keyword.
-const KEYWORD_RULE_FROM = '2026-12-09';
+const KEYWORD_RULE_FROM = '2026-12-05';
 const demand = JSON.parse(await readFile(new URL('../content/seo-keywords.json', import.meta.url), 'utf8'));
 const words = text => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
 function checkKeyword(file, slug, data) {

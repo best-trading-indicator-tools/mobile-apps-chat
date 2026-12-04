@@ -13,7 +13,7 @@ Google impressions stayed at 3–9 a day after the November 2026 core update: th
 
 ## Demand first (since December 4, 2026)
 
-On December 4, 2026 the site had 56 articles and 41 Google impressions on them in 28 days. Measured that day: of the 60 queries those articles aimed at, 42 had no measurable searches in the United States and most of the rest had 10 to 70 a month. Publishing more of them cannot raise impressions. So, for every article dated December 9, 2026 or later:
+On December 4, 2026 the site had 56 articles and 41 Google impressions on them in 28 days. Measured that day: of the 60 queries those articles aimed at, 42 had no measurable searches in the United States and most of the rest had 10 to 70 a month. Publishing more of them cannot raise impressions. So, for every article dated December 5, 2026 or later:
 
 1. **Pick the keyword before the topic.** Run `npm run blog:keywords`. It lists the open keywords in [`content/seo-keywords.json`](../content/seo-keywords.json), easiest and most searched first. Take an open `article` keyword that fits the day's audience (app or SaaS). An article needs at least 50 searches a month and a difficulty of 30 or less.
 2. **Answer that search.** Open the current results for the keyword before writing. Give the reader what those pages give, then the worked example, numbers or decision they lack. The title contains the keyword. Keep every other rule in this guide (sources, arithmetic, one original cover, links).
