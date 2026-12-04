@@ -12621,6 +12621,14 @@
           "answerBoundary": "Spotify is an outside product example. Tim’s interpretation does not establish referral conversion or a growth forecast.",
           "sourceUrl": "https://www.youtube.com/watch?v=Tpg0pxKHrCA",
           "sourceTitle": "Viral Design Tricks from Spotify (Founder Playbook)"
+        },
+        {
+          "sourceId": "tim-gabe-build-order",
+          "question": "Users keep asking for a quick-add button. Should we just build it?",
+          "guidance": "Ask why the request exists until you reach the cause in the first week of use, then list more than one fix and pick the one that fits the product strategy. Check the fix against the whole product, not only the screen the request names.",
+          "answerBoundary": "The quick-add example is Tim's hypothetical. Zipzap's process is a studio workflow, and the Juno 20% onboarding figure has no baseline or period.",
+          "sourceUrl": "https://www.youtube.com/watch?v=YFZYXjslN2o",
+          "sourceTitle": "How Top 1% Products Outperform Competition"
         }
       ],
       "supplementalEvidence": [
