@@ -34507,7 +34507,7 @@
     "evidence": "verified",
     "publishedAt": "2026-12-03",
     "checkedAt": "2026-12-04",
-    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly. Reviewed the full English chart at 3200 × 1800.",
     "topics": [
       "paid acquisition",
       "CAC payback",
@@ -34520,10 +34520,32 @@
       "cohort retention",
       "customer lifetime value"
     ],
-    "summary": "Nomaan compares acquiring 100,000 users per month at 80% retention with acquiring 200,000 at 50%. Activation and continued use determine how much value an acquired cohort generates and how quickly it pays back acquisition cost.",
+    "summary": "Nomaan compares acquiring 100,000 users per month at 80% retention with acquiring 200,000 at 50%. Activation and continued use determine how much value an acquired cohort generates and how quickly it pays back acquisition cost. In the illustrative chart, 100K new users per month at 80% monthly retention approaches 500K active users by year three. At 200K per month and 50% retention, the total approaches 400K.",
     "application": "Sauce application: Compare the acquisition cost and cumulative gross profit per customer for cohorts at the same age before raising spend. The two retention rates are illustrative.",
     "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
-    "visuals": []
+    "visuals": [
+      {
+        "id": "nomaan-monthly-active-users",
+        "title": "Monthly active users over three years",
+        "url": "https://gimmethesauce.com/research/nomaan-ahmed/monthly-active-users.webp",
+        "sourceUrl": "https://x.com/nomaanahmed/status/2128551590256685320/photo/1",
+        "basis": "illustrative",
+        "topics": [
+          "paid acquisition",
+          "CAC payback",
+          "cohort retention",
+          "customer lifetime value"
+        ],
+        "caption": "At month six, the faster-acquiring app leads 394K to 369K. By year three, the higher-retention app leads 500K to 400K. Both curves assume constant acquisition and monthly retention.",
+        "publisher": "Nomaan Ahmed (@nomaanahmed)",
+        "stage": "retention",
+        "kind": "chart",
+        "metrics": [
+          "monthly active users",
+          "monthly retention"
+        ]
+      }
+    ]
   },
   {
     "id": "nomaan-ahmed-2128551590655046141",

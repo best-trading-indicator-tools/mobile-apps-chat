@@ -47,12 +47,16 @@ export const chapters: Chapter[] = [
         p: [
           'When signups rise but retention is weak, Tobi Lütke’s advice is to choose a compass metric that reflects recurring customer value, give it a fixed time window and review every week what moved it. Keep acquisition counts separate, so purchased traffic cannot hide a leaking product [tobi].',
           'Joseph Choi argued in 2024 that cheap acquisition is wasted on a product that does not retain, and set himself a 30% day-30 target. That is his opinion for his own ambitions, not a standard: category, stage, usage frequency and cohort quality all change what good retention means [joseph].',
+          'Nomaan Ahmed models two apps that each acquire users at a steady monthly rate. One adds 100K per month and retains 80% of last month’s active users. The other adds 200K and retains 50%. By year three the first has about 500K monthly active users and the second has about 400K. These are illustrative assumptions. Use your own cohort data to decide what you can afford to spend [nomaan].',
+          'When that recurring-value metric falls, check where people disappeared. Did fewer newcomers return, did regulars stop doing the core action, or did fewer lapsed users come back? Each points to a different experiment [nomaan-stages].',
           'Wait for the curve before you pour money in. Jack Shukman’s team at The Way started growth work, mostly organic, only after three or four months of strong feedback, engagement and retention [gg-paid].',
         ],
+        fig: { visual: '/research/nomaan-ahmed/monthly-active-users.webp' },
       },
     ],
     takeaway: 'Write down your definition, compare it with the matching category and platform, and track one recurring-value number every week before you buy more installs.',
     sources: {
+      nomaan: note('nomaan-ahmed-2128551590256685320'), 'nomaan-stages': note('nomaan-ahmed-2128551591405814234'),
       adjust, mauro: d('mauro-botanes', 'Our day-30 fitness retention'), appsflyer: d('appsflyer', 'Our puzzle game'),
       'af-note': note('appsflyer-gaming-q3-2026-retention'), tobi: d('tobi-lutke', 'Which metric should I use'),
       joseph: doc('joseph-choi', 'retention-before-scale'), 'gg-paid': note('growth-gems-product-before-paid-and-channel-fit'),

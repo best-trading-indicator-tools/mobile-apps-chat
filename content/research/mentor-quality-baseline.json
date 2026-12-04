@@ -4434,6 +4434,30 @@
         "question": "One ad format takes 70% of spend in my account and my best-ROAS ads mostly reach people who already know us. How should I read new visitor share and spend concentration?",
         "guidance": "Use Denis Kim's reading: tag ads by angle and format, read each on spend share, new-customer ROAS and new-visitor share; a high-ROAS lane with a low new-visitor share is capped, lanes above about 60% new visitors can be funded 10 to 20% below target, and one format or sub-angle holding most of the spend means building others.",
         "answerBoundary": "His tables are dummy data and the thresholds are rules of thumb that depend on the attribution tool; his own slide says new-visitor share signals fresh reach, not causal lift. Apps need an equivalent new-user signal."
+      },
+      {
+        "sourceId": "nomaan-ahmed-2128551590256685320",
+        "sourceUrl": "https://x.com/nomaanahmed/status/2128551590256685320",
+        "sourceTitle": "When to scale paid acquisition",
+        "question": "Should I scale paid acquisition if installs are growing but cohort retention and CAC payback are weak?",
+        "guidance": "Nomaan compares acquiring 100,000 users per month at 80% retention with acquiring 200,000 at 50%. Activation and continued use determine how much value an acquired cohort generates and how quickly it pays back acquisition cost. In the illustrative chart, 100K new users per month at 80% monthly retention approaches 500K active users by year three. At 200K per month and 50% retention, the total approaches 400K.",
+        "answerBoundary": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here."
+      },
+      {
+        "sourceId": "nomaan-ahmed-2128551590655046141",
+        "sourceUrl": "https://x.com/nomaanahmed/status/2128551590655046141",
+        "sourceTitle": "Timing push notifications to a recurring need",
+        "question": "How do I choose push notification timing for a meal planner without making people opt out?",
+        "guidance": "Nomaan argues that reminders earn attention when they arrive as the user’s need recurs. Extra push, email or SMS messages at arbitrary times can prompt opt-outs or uninstalls.",
+        "answerBoundary": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here."
+      },
+      {
+        "sourceId": "nomaan-ahmed-2128551591405814234",
+        "sourceUrl": "https://x.com/nomaanahmed/status/2128551591405814234",
+        "sourceTitle": "Diagnosing which users drive a retention decline",
+        "question": "How do I turn a retention OKR into work for my team when fewer new users come back?",
+        "guidance": "Nomaan breaks retention into three behaviors teams can influence: new users getting activated, existing users staying engaged, and lapsed users coming back.",
+        "answerBoundary": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here."
       }
     ]
   },
