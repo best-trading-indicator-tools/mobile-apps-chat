@@ -35,6 +35,14 @@
       "google": "100-1K"
     },
     {
+      "keyword": "app rejected design spam",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/iOSProgramming 35 and 30 comments on rejections, Nov 2026"
+    },
+    {
       "keyword": "application ideas",
       "sources": [
         "keyword-planner"
@@ -99,6 +107,70 @@
       "google": "100-1K"
     },
     {
+      "keyword": "guideline 4.3 spam",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/iOSProgramming 35 and 30 comments on rejections, Nov 2026"
+    },
+    {
+      "keyword": "how to find a technical cofounder",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/startups 90 and 50 comments, Nov 2026"
+    },
+    {
+      "keyword": "how to find beta testers",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/startups 90 and 50 comments, Nov 2026"
+    },
+    {
+      "keyword": "how to get app downloads without ads",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/iOSProgramming 47 votes, r/AppBusiness 113 votes on 1,000 downloads with zero marketing, Nov 2026"
+    },
+    {
+      "keyword": "how to get customers from reddit",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/microsaas 54 comments, Nov 2026"
+    },
+    {
+      "keyword": "how to get first 1000 users for app",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/indiehackers 205 comments, r/startups 89, r/SaaS 50, r/microsaas 25: recurring first-users question, Nov 2026"
+    },
+    {
+      "keyword": "how to get first customers for saas",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/indiehackers 205 comments, r/startups 89, r/SaaS 50, r/microsaas 25: recurring first-users question, Nov 2026"
+    },
+    {
+      "keyword": "how to get first users",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/indiehackers 205 comments, r/startups 89, r/SaaS 50, r/microsaas 25: recurring first-users question, Nov 2026"
+    },
+    {
       "keyword": "ideas to start a startup",
       "sources": [
         "keyword-planner"
@@ -115,6 +187,22 @@
       "google": "100-1K"
     },
     {
+      "keyword": "lifetime deal app",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/AppBusiness 322 votes 170 comments, Nov 2026"
+    },
+    {
+      "keyword": "lifetime subscription vs monthly",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/AppBusiness 322 votes 170 comments, Nov 2026"
+    },
+    {
       "keyword": "mobile app advertising",
       "sources": [
         "keyword-planner"
@@ -123,12 +211,28 @@
       "google": "100-1K"
     },
     {
+      "keyword": "one time payment vs subscription",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/microsaas 111 votes 58 comments, Nov 2026"
+    },
+    {
       "keyword": "prayer lock app",
       "sources": [
         "keyword-planner"
       ],
       "seen": "2026-12-04",
       "google": "100-1K"
+    },
+    {
+      "keyword": "reddit marketing for saas",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/microsaas 54 comments, Nov 2026"
     },
     {
       "keyword": "return on ad spend formula",
@@ -163,6 +267,14 @@
       "google": "100-1K"
     },
     {
+      "keyword": "saas directories",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/SaaS 51 votes on a list of 800+ directories, r/indiehackers 93 comments, Nov 2026"
+    },
+    {
       "keyword": "saas email marketing",
       "sources": [
         "keyword-planner"
@@ -187,6 +299,14 @@
       "google": "100-1K"
     },
     {
+      "keyword": "sales for technical founders",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/startups 90 and 50 comments, Nov 2026"
+    },
+    {
       "keyword": "single page app ideas",
       "sources": [
         "keyword-planner"
@@ -203,12 +323,36 @@
       "google": "1K-10K"
     },
     {
+      "keyword": "startup directories list",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/SaaS 51 votes on a list of 800+ directories, r/indiehackers 93 comments, Nov 2026"
+    },
+    {
       "keyword": "startup ideas reddit",
       "sources": [
         "keyword-planner"
       ],
       "seen": "2026-12-04",
       "google": "100-1K"
+    },
+    {
+      "keyword": "stripe alternatives",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/SaaS 44 comments, r/microsaas 16, Nov 2026"
+    },
+    {
+      "keyword": "stripe alternatives for saas",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/SaaS 44 comments, r/microsaas 16, Nov 2026"
     },
     {
       "keyword": "top app ideas",
@@ -227,6 +371,14 @@
       "google": "100-1K"
     },
     {
+      "keyword": "usage based pricing saas",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/microsaas 111 votes 58 comments, Nov 2026"
+    },
+    {
       "keyword": "vibe coding ideas",
       "sources": [
         "keyword-planner"
@@ -241,6 +393,14 @@
       ],
       "seen": "2026-12-04",
       "google": "100-1K"
+    },
+    {
+      "keyword": "where to submit startup",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-04",
+      "signal": "r/SaaS 51 votes on a list of 800+ directories, r/indiehackers 93 comments, Nov 2026"
     },
     {
       "keyword": "y combinator startup ideas",

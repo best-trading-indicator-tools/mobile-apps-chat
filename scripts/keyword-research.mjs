@@ -1,6 +1,8 @@
 // Finds what people search before anything is written (docs/seo-keyword-research.md).
 //   npm run blog:research                                   candidates waiting for a measurement, strongest first
 //   npm run blog:research -- suggest "seed" "seed"          Google autocomplete for each seed (shown, not saved)
+//   npm run blog:research -- reddit [subreddit…] [--days=30]   the month's most discussed posts, from a free public archive (shown, not saved)
+//   npm run blog:research -- hn "seed" "seed"               Ask HN questions about each seed, by points (shown, not saved)
 //   npm run blog:research -- add <source> [--google=1K-10K] [--signal="361 followers"] "phrase" "phrase"
 //   npm run blog:research -- measure <kind> "phrase" <volume|-> <difficulty|-> [--note="..."] [--skip] [--target=/ideas]
 //   npm run blog:research -- drop "phrase" "phrase"         off topic, stop proposing it
@@ -80,6 +82,40 @@ if (!command) {
   }
   if (flags.save) { await saveCandidates(); console.log('\n' + added + ' candidates saved.'); }
   else console.log('\nNothing saved. Keep the ones a maker would search: npm run blog:research -- add autocomplete "phrase" "phrase"');
+} else if (command === 'reddit') {
+  // Arctic Shift: a free public archive of Reddit posts, no key and no account. reddit.com itself refuses
+  // direct requests. A post shows what people ask; it proves the wording, not the search volume.
+  const subs = args.length ? args : ['SaaS', 'startups', 'SideProject', 'iOSProgramming', 'microsaas', 'AppBusiness', 'indiehackers'];
+  const days = Number(flags.days) || 30;
+  const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+  const day = offset => new Date(Date.now() - offset * 86400000).toISOString().slice(0, 10);
+  for (const sub of subs) {
+    const posts = new Map();
+    // The archive returns the newest 100 of a window: one window per five days keeps old, well-voted posts in.
+    for (let start = days; start > 0; start -= 5) {
+      const url = 'https://arctic-shift.photon-reddit.com/api/posts/search?limit=100&sort=desc&subreddit=' + encodeURIComponent(sub) + '&after=' + day(start) + '&before=' + day(Math.max(start - 5, 0));
+      const response = await fetch(url, { headers: { 'User-Agent': 'keyword-research/1.0' }, signal: AbortSignal.timeout(40000) }).catch(() => null);
+      const data = response?.ok ? (await response.json().catch(() => ({}))).data : null;
+      for (const post of data || []) if (!post.removed_by_category && post.title) posts.set(post.id, post);
+      await pause(1500);
+    }
+    const top = [...posts.values()].sort((a, b) => (b.score + b.num_comments) - (a.score + a.num_comments)).slice(0, Number(flags.top) || 15);
+    console.log('r/' + sub + ': ' + posts.size + ' posts in ' + days + ' days' + (posts.size ? '' : ' (archive did not answer)'));
+    for (const post of top) console.log('  ' + String(post.score).padStart(4) + ' votes ' + String(post.num_comments).padStart(4) + ' comments  ' + post.title.replace(/\s+/g, ' ').slice(0, 110));
+  }
+  console.log('\nSave the search wording of a recurring question: npm run blog:research -- add reddit --signal="84 votes" "phrase"');
+} else if (command === 'hn') {
+  if (!args.length) fail('Give at least one seed, for example: npm run blog:research -- hn "app marketing" "saas pricing"');
+  // Hacker News search (Algolia), free and without a key: Ask HN questions of the last two years, by points.
+  const since = Math.floor(Date.now() / 1000) - 2 * 365 * 86400;
+  for (const seed of args) {
+    const url = 'https://hn.algolia.com/api/v1/search?tags=ask_hn&hitsPerPage=10&numericFilters=created_at_i>' + since + '&query=' + encodeURIComponent(seed);
+    const response = await fetch(url, { signal: AbortSignal.timeout(20000) }).catch(() => null);
+    const hits = response?.ok ? (await response.json()).hits : [];
+    console.log(seed + ': ' + hits.length + ' questions');
+    for (const hit of hits) console.log('  ' + String(hit.points).padStart(4) + ' points ' + String(hit.num_comments).padStart(4) + ' comments  ' + hit.title.slice(0, 110));
+  }
+  console.log('\nSave useful wording: npm run blog:research -- add hn --signal="120 points" "phrase"');
 } else if (command === 'add') {
   const [source, ...phrases] = args;
   if (!SOURCES.includes(source)) fail('Source must be one of: ' + SOURCES.join(', '));

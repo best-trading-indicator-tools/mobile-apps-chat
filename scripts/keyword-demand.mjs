@@ -3,7 +3,7 @@
 // floor for the search, and it counts when the Serpstat database understates a broad phrase
 // ("app ideas": 70 in Serpstat, 1K-10K in Keyword Planner, December 4, 2026).
 export const GOOGLE_FLOOR = { '10-100': 10, '100-1K': 100, '1K-10K': 1000, '10K-100K': 10000, '100K-1M': 100000 };
-export const SOURCES = ['keyword-planner', 'trends', 'autocomplete', 'reddit', 'quora', 'search-console', 'bing'];
+export const SOURCES = ['keyword-planner', 'trends', 'autocomplete', 'reddit', 'hn', 'quora', 'search-console', 'bing'];
 
 // Monthly US searches to plan with: the measured number, or Google's floor when it is higher.
 export const searches = entry => Math.max(entry.volume ?? 0, GOOGLE_FLOOR[entry.google] ?? 0);
