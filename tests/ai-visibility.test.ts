@@ -143,11 +143,28 @@ test('the round summary counts generic and brand prompts apart, per assistant', 
     result('P23', 'chatgpt', { named: true, knows: 'partly' }), result('P01', 'grok', { status: 'error', named: true }),
   ] };
   const s = summarize(rounds, round);
-  assert.deepEqual({ ...s.engines.chatgpt, namedIds: undefined, brand: undefined }, { asked: 3, answered: 3, generic: 2, named: 1, linked: 1, searched: 2, brandAsked: 1, namedIds: undefined, brand: undefined });
+  assert.deepEqual({ ...s.engines.chatgpt, namedIds: undefined, brand: undefined }, { asked: 3, answered: 3, generic: 2, named: 1, linked: 1, searched: 2, brandAsked: 1, connector: 0, ownConnector: 0, namedIds: undefined, brand: undefined });
   assert.equal(s.engines.chatgpt.brand.partly, 1);
   assert.deepEqual([s.engines.grok.asked, s.engines.grok.answered, s.engines.grok.named], [1, 0, 0]);
   // A domain counts once per answer, whatever the number of links.
   assert.deepEqual(s.cited.find(h => h.host === 'reddit.com'), { host: 'reddit.com', type: 'reddit', answers: 2, engines: ['chatgpt'], prompts: ['P01', 'P02'] });
+});
+
+test('a mention that comes from the asking account\'s own Sauce connector is recorded but never counted', () => {
+  const ids = rounds.prompts.map(p => p.id);
+  const base = { status: 'ok', searched: false, named: true, linked: true, hosts: { 'gimmethesauce.com': 1 }, recommended: ['GimmeTheSauce'] };
+  const own = cleanResult({ id: 'P11', engine: 'claude', ...base, connector: 'sauce' }, ids);
+  assert.equal(own.connector, 'sauce');
+  assert.equal('connector' in cleanResult({ id: 'P11', engine: 'grok', ...base }, ids), false, 'the field is stored only when a connector took part');
+  assert.throws(() => cleanResult({ id: 'P11', engine: 'claude', ...base, connector: 'yes' }, ids), /connector/);
+  const round = { date: '2026-01-01', results: [own, cleanResult({ id: 'P11', engine: 'grok', ...base }, ids),
+    cleanResult({ id: 'P05', engine: 'claude', ...base, named: false, linked: false, hosts: { 'reddit.com': 1 }, connector: 'other' }, ids),
+    cleanResult({ id: 'P23', engine: 'claude', ...base, knows: 'yes', connector: 'sauce' }, ids)] };
+  const s = summarize(rounds, round);
+  assert.deepEqual([s.engines.claude.named, s.engines.claude.linked, s.engines.claude.connector, s.engines.claude.ownConnector, s.engines.claude.brand.yes], [0, 0, 3, 2, 0]);
+  assert.deepEqual([s.engines.grok.named, s.engines.grok.linked], [1, 1]);
+  assert.deepEqual(s.cited.find(h => h.host === 'gimmethesauce.com')?.engines, ['grok']);
+  assert.deepEqual(s.perPrompt.find((p: { id: string }) => p.id === 'P11')?.named, ['grok']);
 });
 
 test('the stored prompts and rounds are well formed', () => {

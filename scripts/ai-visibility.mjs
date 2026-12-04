@@ -11,6 +11,10 @@ export const DATA_FILE = fileURLToPath(new URL('../docs/ai-visibility.json', imp
 export const ENGINES = ['chatgpt', 'claude', 'gemini', 'grok', 'perplexity'];
 export const OWN_HOST = 'gimmethesauce.com';
 const KNOWS = ['yes', 'partly', 'no', 'wrong'];
+// An answer built with a connector installed in the account that asks is not what a stranger gets.
+// 'sauce' = the account's own GimmeTheSauce connector answered: the mention is recorded but never counted.
+// 'other' = another connector of the account took part in the answer.
+const CONNECTOR = ['sauce', 'other'];
 const HOST = /^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,}$/;
 // Links that belong to the assistant's own page (its search button, account pages), not to a source.
 const INTERFACE = /^(google\.[a-z.]{2,6}|accounts\.google\.com|policies\.google\.com|chatgpt\.com|openai\.com|claude\.ai|anthropic\.com|gemini\.google\.com|grok\.com|x\.ai|perplexity\.ai)$/;
@@ -24,7 +28,7 @@ const TYPES = [
   ['github', /(^|\.)(github\.com|github\.io)$/],
   ['wikipedia', /(^|\.)wikipedia\.org$/],
   ['store', /^(apps\.apple\.com|play\.google\.com|chromewebstore\.google\.com)$/],
-  ['directory', /(^|\.)(producthunt\.com|hunted\.space|g2\.com|capterra\.com|trustradius\.com|alternativeto\.net|saashub\.com|futurepedia\.io|theresanaiforthat\.com|toolify\.ai|aitoolsdirectory\.com|betalist\.com|uneed\.best|peerlist\.io|microlaunch\.net|indiehackers\.com|mcpservers\.org|mcp\.so|glama\.ai|smithery\.ai|pulsemcp\.com|mcpmarket\.com|lobehub\.com|slashdot\.org|sourceforge\.net|getapp\.com|softwareadvice\.com|crunchbase\.com|trustmrr\.com|starterstory\.com)$/],
+  ['directory', /(^|\.)(producthunt\.com|hunted\.space|g2\.com|capterra\.com|trustradius\.com|alternativeto\.net|saashub\.com|futurepedia\.io|theresanaiforthat\.com|toolify\.ai|aitoolsdirectory\.com|betalist\.com|uneed\.best|peerlist\.io|microlaunch\.net|indiehackers\.com|mcpservers\.org|mcp\.so|glama\.ai|smithery\.ai|pulsemcp\.com|mcpmarket\.com|lobehub\.com|slashdot\.org|sourceforge\.net|toolradar\.com|peerpush\.com|twelve\.tools|getapp\.com|softwareadvice\.com|crunchbase\.com|trustmrr\.com|starterstory\.com)$/],
   ['social', /(^|\.)(linkedin\.com|medium\.com|substack\.com|quora\.com|facebook\.com|instagram\.com|tiktok\.com|threads\.net|threads\.com|news\.ycombinator\.com|dev\.to|hashnode\.dev|beehiiv\.com)$/],
   ['docs', /^(docs|developer|developers|support|help|learn)\./],
 ];
@@ -49,14 +53,20 @@ export function cleanResult(raw, promptIds) {
   const recommended = (raw.recommended ?? []).map(name => String(name).replace(/\s+/g, ' ').trim().slice(0, 60)).filter(Boolean).slice(0, 6);
   const knows = raw.knows ?? null;
   if (knows !== null && !KNOWS.includes(knows)) fail('knows must be yes, partly, no, wrong or null');
+  const connector = raw.connector ?? null;
+  if (connector !== null && !CONNECTOR.includes(connector)) fail('connector must be sauce, other or absent');
   const ok = raw.status === 'ok';
   return {
     id: raw.id, engine: raw.engine, status: raw.status,
     searched: typeof raw.searched === 'boolean' ? raw.searched : null,
     named: ok && raw.named === true, linked: ok && (raw.linked === true || OWN_HOST in hosts),
     knows, hosts: Object.fromEntries(Object.entries(hosts).sort(([a], [b]) => a.localeCompare(b))), recommended,
+    ...(ok && connector ? { connector } : {}),
   };
 }
+
+/** True when the answer found Sauce by itself, not through the asking account's own GimmeTheSauce connector. */
+const web = r => r.connector !== 'sauce';
 
 /** Per assistant: answers obtained, and on how many Sauce was named or linked. Brand prompts are counted apart. */
 export function summarize(data, round) {
@@ -67,15 +77,16 @@ export function summarize(data, round) {
     const own = rows.filter(r => brand.has(r.id));
     return [engine, {
       asked: round.results.filter(r => r.engine === engine).length, answered: rows.length,
-      generic: open.length, named: open.filter(r => r.named).length, linked: open.filter(r => r.linked).length,
-      namedIds: open.filter(r => r.named).map(r => r.id), searched: open.filter(r => r.searched).length,
-      brand: Object.fromEntries(KNOWS.map(k => [k, own.filter(r => r.knows === k).length])), brandAsked: own.length,
+      generic: open.length, named: open.filter(r => r.named && web(r)).length, linked: open.filter(r => r.linked && web(r)).length,
+      namedIds: open.filter(r => r.named && web(r)).map(r => r.id), searched: open.filter(r => r.searched).length,
+      brand: Object.fromEntries(KNOWS.map(k => [k, own.filter(r => r.knows === k && web(r)).length])), brandAsked: own.length,
+      connector: rows.filter(r => r.connector).length, ownConnector: rows.filter(r => r.connector === 'sauce').length,
     }];
   }));
   // A host counts once per answer, however many links the answer carried.
   const hosts = new Map();
   for (const r of round.results) {
-    if (r.status !== 'ok' || brand.has(r.id)) continue;
+    if (r.status !== 'ok' || brand.has(r.id) || !web(r)) continue;
     for (const host of Object.keys(r.hosts)) {
       const entry = hosts.get(host) ?? { host, type: hostType(host), answers: 0, engines: new Set(), prompts: new Set() };
       entry.answers += 1; entry.engines.add(r.engine); entry.prompts.add(r.id);
@@ -92,7 +103,7 @@ export function summarize(data, round) {
     for (const name of r.recommended) names.set(name, (names.get(name) ?? 0) + 1);
   }
   const recommended = [...names].map(([name, answers]) => ({ name, answers })).sort((a, b) => b.answers - a.answers || a.name.localeCompare(b.name));
-  const perPrompt = data.prompts.map(p => ({ id: p.id, brand: !!p.brand, named: ENGINES.filter(e => round.results.some(r => r.id === p.id && r.engine === e && r.named)), linked: ENGINES.filter(e => round.results.some(r => r.id === p.id && r.engine === e && r.linked)) }));
+  const perPrompt = data.prompts.map(p => ({ id: p.id, brand: !!p.brand, named: ENGINES.filter(e => round.results.some(r => r.id === p.id && r.engine === e && r.named && web(r))), linked: ENGINES.filter(e => round.results.some(r => r.id === p.id && r.engine === e && r.linked && web(r))) }));
   return { date: round.date, engines, cited, types, recommended, perPrompt };
 }
 
@@ -112,6 +123,8 @@ function report(data, round, md) {
   }
   const all = Object.values(s.engines).reduce((t, e) => ({ named: t.named + e.named, linked: t.linked + e.linked, generic: t.generic + e.generic }), { named: 0, linked: 0, generic: 0 });
   lines.push('', `All assistants, generic prompts: named ${share(all.named, all.generic)}, linked ${share(all.linked, all.generic)}.`);
+  const viaConnector = ENGINES.filter(e => s.engines[e].connector).map(e => `${e} ${s.engines[e].connector}${s.engines[e].ownConnector ? ` (${s.engines[e].ownConnector} through the GimmeTheSauce connector: not counted as named or linked)` : ''}`);
+  if (viaConnector.length) lines.push('', `Answers built with a connector of the asking account, which a stranger does not have: ${viaConnector.join(', ')}.`);
   const hit = s.perPrompt.filter(p => !p.brand && (p.named.length || p.linked.length));
   lines.push('', 'Prompts where Sauce appears: ' + (hit.length ? hit.map(p => `${p.id} (${[...new Set([...p.named, ...p.linked])].join(', ')})`).join('; ') : 'none') + '.');
   lines.push('', 'Source types, counted once per answer: ' + Object.entries(s.types).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', ') + '.');
