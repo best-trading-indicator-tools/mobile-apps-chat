@@ -34497,5 +34497,140 @@
         "metrics": []
       }
     ]
+  },
+  {
+    "id": "nomaan-ahmed-2128551590256685320",
+    "title": "When to scale paid acquisition",
+    "author": "Nomaan Ahmed (@nomaanahmed)",
+    "url": "https://x.com/nomaanahmed/status/2128551590256685320",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "topics": [
+      "paid acquisition",
+      "CAC payback",
+      "cohort retention",
+      "customer lifetime value"
+    ],
+    "activationPhrases": [
+      "paid acquisition",
+      "CAC payback",
+      "cohort retention",
+      "customer lifetime value"
+    ],
+    "summary": "Nomaan compares acquiring 100,000 users per month at 80% retention with acquiring 200,000 at 50%. Activation and continued use determine how much value an acquired cohort generates and how quickly it pays back acquisition cost.",
+    "application": "Sauce application: Compare the acquisition cost and cumulative gross profit per customer for cohorts at the same age before raising spend. The two retention rates are illustrative.",
+    "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
+    "visuals": []
+  },
+  {
+    "id": "nomaan-ahmed-2128551590655046141",
+    "title": "Timing push notifications to a recurring need",
+    "author": "Nomaan Ahmed (@nomaanahmed)",
+    "url": "https://x.com/nomaanahmed/status/2128551590655046141",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "topics": [
+      "push notifications",
+      "notification timing",
+      "lifecycle messaging",
+      "email engagement"
+    ],
+    "activationPhrases": [
+      "push notifications",
+      "notification timing",
+      "lifecycle messaging",
+      "email engagement"
+    ],
+    "summary": "Nomaan argues that reminders earn attention when they arrive as the user’s need recurs. Extra push, email or SMS messages at arbitrary times can prompt opt-outs or uninstalls.",
+    "application": "Sauce application: For a meal planner, test a reminder at the user’s chosen grocery-planning time. Compare completed plans and opt-outs against a holdout.",
+    "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
+    "visuals": []
+  },
+  {
+    "id": "nomaan-ahmed-2128551590978035951",
+    "title": "Measuring activation through repeat use",
+    "author": "Nomaan Ahmed (@nomaanahmed)",
+    "url": "https://x.com/nomaanahmed/status/2128551590978035951",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "topics": [
+      "activation metric",
+      "habit formation",
+      "first week retention",
+      "repeat use"
+    ],
+    "activationPhrases": [
+      "activation metric",
+      "habit formation",
+      "first week retention",
+      "repeat use"
+    ],
+    "summary": "Nomaan treats the first successful session as the start of activation. The early question is whether someone finds enough value to return and build a habit.",
+    "application": "Sauce application: For a weekly planning app, measure how many first-time planners make a second plan the following week. Investigate where people drop out between those two actions.",
+    "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
+    "visuals": []
+  },
+  {
+    "id": "nomaan-ahmed-2128551591405814234",
+    "title": "Diagnosing which users drive a retention decline",
+    "author": "Nomaan Ahmed (@nomaanahmed)",
+    "url": "https://x.com/nomaanahmed/status/2128551591405814234",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "topics": [
+      "retention OKR",
+      "reactivation",
+      "resurrection",
+      "retention decline"
+    ],
+    "activationPhrases": [
+      "retention OKR",
+      "reactivation",
+      "resurrection",
+      "retention decline"
+    ],
+    "summary": "Nomaan breaks retention into three behaviors teams can influence: new users getting activated, existing users staying engaged, and lapsed users coming back.",
+    "application": "Sauce application: Split the change by lifecycle stage before choosing an experiment. If fewer new users return for a second session while established users remain active, investigate the first-to-second-session gap.",
+    "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
+    "visuals": []
+  },
+  {
+    "id": "nomaan-ahmed-2128551591749808170",
+    "title": "Designing for product-channel fit",
+    "author": "Nomaan Ahmed (@nomaanahmed)",
+    "url": "https://x.com/nomaanahmed/status/2128551591749808170",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
+    "coverage": "Author’s numbered post in the consumer growth thread at https://x.com/nomaanahmed/status/2128551589992403372. Text reviewed directly.",
+    "topics": [
+      "product channel fit",
+      "distribution channel",
+      "channel fit",
+      "app distribution"
+    ],
+    "activationPhrases": [
+      "product channel fit",
+      "distribution channel",
+      "channel fit",
+      "app distribution"
+    ],
+    "summary": "Nomaan recommends choosing distribution early enough for the channel’s constraints to shape the product.",
+    "application": "Sauce application: For an app relying on organic sharing, prototype what recipients will see and why they would open it before building the full sharing flow.",
+    "limits": "Operator experience. The suggested app experiment is an editorial application, and its outcome has not been measured here.",
+    "visuals": []
   }
 ]
