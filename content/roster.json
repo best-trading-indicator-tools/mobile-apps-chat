@@ -921,5 +921,18 @@
     "accent": "#1f6feb",
     "avatar": "/avatars/ben-heath.jpg",
     "addedAt": "2026-11-28T14:56:47Z"
+  },
+  {
+    "slug": "wyatt-feaster",
+    "kind": "expert",
+    "name": "Wyatt Feaster",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@wyattfeaster"
+    },
+    "headline": "App design · trust, retention & AI-assisted UI",
+    "accent": "#d9480f",
+    "avatar": "/avatars/wyatt-feaster.jpg",
+    "addedAt": "2026-12-04T16:43:25Z"
   }
 ]

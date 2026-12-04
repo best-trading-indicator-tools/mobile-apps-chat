@@ -378,6 +378,7 @@ export const chapters: Chapter[] = [
           'A cancelled renewal is not lost access today. Vahe Baghdasaryan separates trials cancelled but still active, subscriptions with renewal switched off, and expired access, and tailors each message to what the person still has, how engaged they are and the timing [vahe][vahe-doc].',
           'Then learn their reasons. Daniel Layfield runs an open-ended cancellation survey for about a month, sorts the answers into categories and targets each one. Michael Stysin asks the reason at cancellation and offers a discount only when the reason is price [gg-cancel].',
           'Read the survey with usage data. Before any win-back discount, split cancellers by their activity in the 30 days before cancelling, and keep the discount for active cancellers who cite price [tideman-usage].',
+          'Keep the cancel screen honest while you ask. Wyatt Feaster sorts the in-app cancel flows he has reviewed into five patterns, from a single screen that hands off to Apple’s subscription settings, through a confirmation, an exit survey and a counteroffer, to a long flow that buries the button and stacks offers. He calls the long one the most effective, which is his judgment with no data, yet he also warns that a 10-step flow and vagueness about when cancellation takes effect erode trust. A short flow with one reason question, a pause option when non-use is temporary and one fair offer keeps the useful parts [wyatt-cancel][wyatt-trust].',
         ],
       },
       {
@@ -419,6 +420,7 @@ export const chapters: Chapter[] = [
       'push-crm': note('growth-gems-lifecycle-push-and-crm'), coches: note('app-case-visual-coches-channel-winback'),
       'david-quick': d('david-attias', 'Can I put a discount or trial in the menu'),
       'ml-cancel': note('monetization-ladder-2026-cancel-screen-winback'),
+      'wyatt-cancel': doc('wyatt-feaster', 'wyatt-feaster-cancellation-flows-study-2026'), 'wyatt-trust': doc('wyatt-feaster', 'wyatt-feaster-app-trust-signals-2026'),
     },
     quiz: [
       {

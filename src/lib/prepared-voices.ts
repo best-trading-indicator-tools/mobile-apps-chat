@@ -22,6 +22,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0"
     }
   },
+  "wyatt-feaster": {
+    "audio": "/voices/wyatt-feaster.wav",
+    "source": "https://www.youtube.com/watch?v=yW8JLZSWPvQ&t=196",
+    "title": "Wyatt Feaster \u00b7 what his app launch taught him",
+    "interval": "3:16.60\u20133:41.30",
+    "transcript": "Over the last 30 days, I've been creating between two to four shorts every single day and posting them, trying out different content angles. I did nostalgia content. I did showing the product. I did relatable PLVs. I tried to do a bunch of these different things, and none of them have really worked when it comes to driving downloads.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-12-04",
+      "audioSha256": "f35831fbcb1a8dc9b4506fea0e5bddedf0220420e77a51288eaed3666ff895d8"
+    }
+  },
   "ben-heath": {
     "audio": "/voices/ben-heath.wav",
     "source": "https://www.youtube.com/watch?v=S7K_RybaTmw&t=303",

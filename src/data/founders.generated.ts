@@ -57359,6 +57359,11 @@ export const FOUNDERS: Founder[] = [
         "title": "How Top 1% Products Are Designed for the AI Age",
         "url": "https://youtube.com/watch?v=2luSynpYbZQ",
         "type": "youtube"
+      },
+      {
+        "title": "How Top 1% Products Outperform Competition",
+        "url": "https://www.youtube.com/watch?v=YFZYXjslN2o",
+        "type": "youtube"
       }
     ],
     "library": [
@@ -57817,6 +57822,31 @@ export const FOUNDERS: Founder[] = [
           "Amplitude",
           "grant research software",
           "ai",
+          "revenue"
+        ]
+      },
+      {
+        "id": "tim-gabe-build-order",
+        "title": "How Top 1% Products Outperform Competition",
+        "url": "https://www.youtube.com/watch?v=YFZYXjslN2o",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "product design process",
+          "redesign",
+          "strategy document",
+          "product audit",
+          "grayscale wireframes",
+          "ask why",
+          "feature requests",
+          "design system",
+          "first impression",
+          "Juno",
+          "product",
+          "ai",
+          "onboarding",
           "revenue"
         ]
       }
@@ -79808,6 +79838,1014 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "experiment",
           "revenue"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wyatt-feaster",
+    "kind": "expert",
+    "name": "Wyatt Feaster",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@wyattfeaster"
+    },
+    "headline": "App design · trust, retention & AI-assisted UI",
+    "accent": "#d9480f",
+    "addedAt": "2026-12-04T16:43:25Z",
+    "avatar": "/avatars/wyatt-feaster.jpg",
+    "bio": "Independent AI mentor based on Wyatt Feaster (@wyattfeaster), a product designer with more than ten years of experience, formerly on Etsy's product design team, who now runs the design studio Dugdug Studios and builds his own apps (BlockWalk, Ralee). Make an app feel trustworthy and worth paying for, fix what makes it feel cheap, design for repeat use and honest cancellation, get premium screens out of AI tools, and learn from what his own app launches taught him.",
+    "apps": [
+      {
+        "name": "BlockWalk",
+        "note": "iOS app he built and launched in 2026: blocks distracting apps until you reach a daily step goal"
+      },
+      {
+        "name": "Ralee",
+        "note": "Chrome extension for reporting front-end design issues, built with a co-founder; closed in March 2026"
+      },
+      {
+        "name": "Dugdug Studios",
+        "note": "His product design studio for startups"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "His only revenue figure is self-reported: $526 in BlockWalk sales after 90 days, about half from family and friends. Client results he cites (a client raising over $6M) are the clients', unaudited. No revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Product Design",
+      "App design",
+      "Trust",
+      "Retention",
+      "Cancellation flows",
+      "Empty and error states",
+      "AI-assisted design",
+      "Indie app launch"
+    ],
+    "starters": [
+      "Why does my app feel cheap, and what should I fix first?",
+      "What makes people trust a new app enough to pay?",
+      "How should my cancellation flow work without trapping people?",
+      "My Claude or Cursor screens look like AI slop. How do I get better designs?",
+      "What should my empty states and error messages say?",
+      "I launched my app and nobody downloads it. What would you change?"
+    ],
+    "sources": [
+      {
+        "title": "Wyatt Feaster: 15 app design rules as an audit checklist: value before asking for money, progressive disclosure, contextual convenience, one primary action per screen, thumb-reachable targets, white space, chunked lists, contrast, consistency, speed, unhappy paths, clear labels, delight (2026)",
+        "url": "https://www.youtube.com/watch?v=vOZ93oivUVQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: getting non-generic app designs from Claude: write a PRD first, generate flow by flow in Figma with auto layout, pull real app references through a design-reference MCP, tell it to follow only one design style, add real profile photos (2026)",
+        "url": "https://www.youtube.com/watch?v=ZFMkX0WAiC4",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: ten ways to make an app feel trustworthy: real people and verification badges, Sign in with Apple and Apple Pay, no hidden fees, clear cancellation, consent checkboxes, status tracking, reachable support, logo bars, friction at risky moments (2026)",
+        "url": "https://www.youtube.com/watch?v=NshRPfcrVPo",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: 12 details that make an app feel cheap: missing terms copy, dead-end empty states, no helper text, no success state, generic errors, bare spinners, re-asking known info, mismatched icons, vague button labels, early permission asks, hard-to-reset filters, truncated key text (2026)",
+        "url": "https://www.youtube.com/watch?v=q4TdOOkCDbw",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: five subscription cancellation flow patterns from Quizlet, Canva, Lyft, Instacart, Strava, Uber Eats, Headspace, ClassPass and others: handoff, confirmation, exit survey, counteroffer, long flow with pause (2026)",
+        "url": "https://www.youtube.com/watch?v=ZBgFj2t-5u8",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: how addictive apps stack variable rewards, removed stopping cues, Zeigarnik open loops, social reinforcement and loss aversion, with TikTok, Instagram, Snapchat streak and Duolingo loop diagrams (2026)",
+        "url": "https://www.youtube.com/watch?v=OKOingYdtVw",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: what makes an app feel expensive: anticipating needs and prefill, paced transitions, delight micro-animations, knowing when not to animate, invisible consistency, empty states with a next step, hidden rewards, prescriptive errors (2026)",
+        "url": "https://www.youtube.com/watch?v=SAxKK5fbjbc",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: five psychology principles that make an app feel good: goal-gradient progress bars, peak-end success screens, labor illusion, Von Restorff highlighting, choice overload (2026)",
+        "url": "https://www.youtube.com/watch?v=MVOpq3WRnbo",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Five retention tactics he sees in high-retention apps: personalization, fast aha moment, habits and streaks, community, switching costs (Duolingo, Headspace, Granola, Oura, Strava, Brilliant) (2026)",
+        "url": "https://www.youtube.com/watch?v=ihWJtNaLYLo",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: 90 days of posting 3 videos a day for BlockWalk: nostalgia views vs downloads, two personas, missing attribution, 127 downloads and $526 (2026)",
+        "url": "https://www.youtube.com/watch?v=pUqwKGrsXyg",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Designing the Diner guest app: the why first, aligning the core journey, an AI avatar guiding onboarding, offer labels, wallet cash-out, prototypes for interactions (2026)",
+        "url": "https://www.youtube.com/watch?v=KucPWK3Fq00",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Five rules for better AI-generated UI: full product context or PRD, screen by screen, say what not to do, one reference image, revise hierarchy and spacing, with a live Cursor + Figma demo (2026)",
+        "url": "https://www.youtube.com/watch?v=q_lPRsCF7AU",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Design Lab podcast on BlockWalk: picking a proven niche, a two-week build with Claude and Cursor, onboarding priorities, hard paywall, paid vs free users, research, organic-first marketing and when design detail matters (2026)",
+        "url": "https://www.youtube.com/watch?v=temjvr7Kp70",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Five BlockWalk launch mistakes after 30 days: hiding in design work, perfect-task paralysis, no specific persona, chasing views, no attribution question at launch (2026)",
+        "url": "https://www.youtube.com/watch?v=yW8JLZSWPvQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Adding subtle delight with Figma Make: named SVG layers, one-step animation prompts, loading states, AI typing-speed prototypes for engineers (2026)",
+        "url": "https://www.youtube.com/watch?v=fUdw7R7COXE",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: BlockWalk pre-launch: filming walking footage, fixed back half with swapped visual hooks, three posts a day, then paid ads on the winner; closing Ralee (2026)",
+        "url": "https://www.youtube.com/watch?v=lCSkpERW5ow",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: BlockWalk launch demo: step-to-unlock screen-time app, goal and screen-time onboarding questions, projected results, Screen Time permission before account, custom block or full blackout, streaks and referral (2026)",
+        "url": "https://www.youtube.com/watch?v=0Dcwu0ftTjc",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Figma design to a working SwiftUI iOS app with Claude and Cursor: PRD first, one screen at a time, Figma MCP, auto layout before handoff, exported image assets, fresh chat near 80% context (2026)",
+        "url": "https://www.youtube.com/watch?v=DA68b1SI3bE",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Loom product-led growth teardown: record-share-view-signup loop, signed-out viewer CTA, role-specific landing pages, community use-case content, shareable moments and fast aha moment (2026)",
+        "url": "https://www.youtube.com/watch?v=sMpQamWpitM",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: 60-minute onboarding audit and redesign of a farm marketplace app: kill web views, native signup with Google and Apple, separate buy/sell education screen, explain location and notification asks, one listing per map pin, empty states that do not dead-end (2026)",
+        "url": "https://www.youtube.com/watch?v=EKLAN63ODHI",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: lessons from Etsy's product design team: buy-box type and hierarchy tests at scale, realistic prototype content for user tests, stop re-testing a settled experiment, take bigger risks, tie work to conversion rate (2026)",
+        "url": "https://www.youtube.com/watch?v=gm5B2pwXzQs",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: How he structures a client MVP Figma file: work-in-progress pages per flow, a separate review page, dev-ready pages per flow, happy paths first (2026)",
+        "url": "https://www.youtube.com/watch?v=2tZMHrqCgyk",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: when a client hates the design: Diner 'dine score' case, kickoff questions, structure before visuals, toast-progression concept rejected, pushback back to the original goal, landing on clear number plus emoji, colour and progress bar (2025)",
+        "url": "https://www.youtube.com/watch?v=dzN5jfnMYF8",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: Diagnosing why his free beta (Ralee) is not retained: positioning, wrong audience, product gaps, distribution, and a weekly discovery-call plus monthly channel-test plan (2025)",
+        "url": "https://www.youtube.com/watch?v=fq3Z5Y69uOA",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: five-step UX audit tied to business goals: find drop-offs and complaints first, set goals, audit clarity, flow, hierarchy, consistency and density, then prioritize by impact versus effort (2025)",
+        "url": "https://www.youtube.com/watch?v=X3Vvz-tOKjI",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: building Ralee's 14-day trial-to-paid email flows with ChatGPT: education, trust, urgency offers, emails every two days, purchase branch, trial-expired win-back, weekly nurture, one simple Figma template for SendGrid (2025)",
+        "url": "https://www.youtube.com/watch?v=sJMZItYfTLY",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: validating a startup idea: your own pain point, go where users hang out (Reddit survey), competitors as proof plus positioning, ~25 one-on-one interviews, and spotting workarounds like the Etsy spreadsheet QA process (2025)",
+        "url": "https://www.youtube.com/watch?v=gw2q-JhrB_Q",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: pre-launch design QA checklist for founders: bugs, visual inconsistencies against Figma, copy, 'other' tag, and the issue-ticket format (found vs intended behaviour, status, priority, video link) (2025)",
+        "url": "https://www.youtube.com/watch?v=PTiesenvmS4",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: prepping a $0 closed beta for Ralee: LinkedIn relationship-building, hand-picked 25-30 tester list with influencers, waitlist invite email for feedback calls, gated signup that collects demand, Framer template site, pre-launch QA (2025)",
+        "url": "https://www.youtube.com/watch?v=5I0cr4jKdHw",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: A/B testing a SaaS waitlist landing page (control vs variant headline 'Cut your designer review process in half', removed before/after block) and agency CTA 'book a call' vs form, inbound-lead plan, seeking an engineer co-founder, minimal screen-recording MVP (2024)",
+        "url": "https://www.youtube.com/watch?v=BF87QoAWBJA",
+        "type": "youtube"
+      },
+      {
+        "title": "Wyatt Feaster: three tips for design-led founders: work on the highest-leverage task, don't sink your week into visual polish, use user-research skills to talk to customers (2024)",
+        "url": "https://www.youtube.com/watch?v=o-0B_ncLr58",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "wyatt-feaster-15-app-design-rules-2026",
+        "title": "Wyatt Feaster: 15 app design rules as an audit checklist: value before asking for money, progressive disclosure, contextual convenience, one primary action per screen, thumb-reachable targets, white space, chunked lists, contrast, consistency, speed, unhappy paths, clear labels, delight (2026)",
+        "url": "https://www.youtube.com/watch?v=vOZ93oivUVQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-30",
+        "topics": [
+          "design fundamentals",
+          "value before paywall",
+          "progressive disclosure",
+          "one primary CTA",
+          "touch targets",
+          "thumb reach",
+          "white space",
+          "chunking",
+          "color contrast",
+          "design consistency",
+          "skeleton loaders",
+          "unhappy path",
+          "button labels",
+          "design audit checklist"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-claude-mobbin-mcp-design-workflow-2026",
+        "title": "Wyatt Feaster: getting non-generic app designs from Claude: write a PRD first, generate flow by flow in Figma with auto layout, pull real app references through a design-reference MCP, tell it to follow only one design style, add real profile photos (2026)",
+        "url": "https://www.youtube.com/watch?v=ZFMkX0WAiC4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-23",
+        "topics": [
+          "AI design prompts",
+          "Claude",
+          "Figma",
+          "Figma auto layout",
+          "project requirements document",
+          "PRD",
+          "MCP server",
+          "Mobbin",
+          "design references",
+          "AI slop",
+          "invite a friend flow",
+          "referral flow",
+          "profile photos",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-app-trust-signals-2026",
+        "title": "Wyatt Feaster: ten ways to make an app feel trustworthy: real people and verification badges, Sign in with Apple and Apple Pay, no hidden fees, clear cancellation, consent checkboxes, status tracking, reachable support, logo bars, friction at risky moments (2026)",
+        "url": "https://www.youtube.com/watch?v=NshRPfcrVPo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "trust signals",
+          "verification badges",
+          "Sign in with Apple",
+          "Apple Pay",
+          "hidden fees",
+          "fee transparency",
+          "cancellation clarity",
+          "consent checkbox",
+          "status tracking",
+          "customer support access",
+          "social proof logos",
+          "intentional friction",
+          "Airbnb",
+          "Uber",
+          "product"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-12-mistakes-cheap-app-2026",
+        "title": "Wyatt Feaster: 12 details that make an app feel cheap: missing terms copy, dead-end empty states, no helper text, no success state, generic errors, bare spinners, re-asking known info, mismatched icons, vague button labels, early permission asks, hard-to-reset filters, truncated key text (2026)",
+        "url": "https://www.youtube.com/watch?v=q4TdOOkCDbw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-03",
+        "topics": [
+          "UI polish",
+          "legal copy",
+          "terms of service line",
+          "empty states",
+          "helper text",
+          "success states",
+          "error messages",
+          "skeleton loaders",
+          "loading states",
+          "icon consistency",
+          "button labels",
+          "permission requests",
+          "filters reset",
+          "truncated text",
+          "product",
+          "ai",
+          "launch"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-cancellation-flows-study-2026",
+        "title": "Wyatt Feaster: five subscription cancellation flow patterns from Quizlet, Canva, Lyft, Instacart, Strava, Uber Eats, Headspace, ClassPass and others: handoff, confirmation, exit survey, counteroffer, long flow with pause (2026)",
+        "url": "https://www.youtube.com/watch?v=ZBgFj2t-5u8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-13",
+        "topics": [
+          "cancellation flow",
+          "churn reduction",
+          "subscription retention",
+          "exit survey",
+          "counteroffer",
+          "retention discount",
+          "pause subscription",
+          "Apple subscription management",
+          "Headspace",
+          "ClassPass",
+          "Strava",
+          "Instacart",
+          "dark patterns"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-addictive-app-loops-2026",
+        "title": "Wyatt Feaster: how addictive apps stack variable rewards, removed stopping cues, Zeigarnik open loops, social reinforcement and loss aversion, with TikTok, Instagram, Snapchat streak and Duolingo loop diagrams (2026)",
+        "url": "https://www.youtube.com/watch?v=OKOingYdtVw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-06",
+        "topics": [
+          "variable ratio reinforcement",
+          "stopping cues",
+          "infinite scroll",
+          "Zeigarnik effect",
+          "notifications",
+          "social reinforcement",
+          "loss aversion",
+          "streaks",
+          "Snapchat streaks",
+          "Duolingo",
+          "hook loop",
+          "retention psychology",
+          "engagement ethics",
+          "retention"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-premium-app-feel-2026",
+        "title": "Wyatt Feaster: what makes an app feel expensive: anticipating needs and prefill, paced transitions, delight micro-animations, knowing when not to animate, invisible consistency, empty states with a next step, hidden rewards, prescriptive errors (2026)",
+        "url": "https://www.youtube.com/watch?v=SAxKK5fbjbc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-22",
+        "topics": [
+          "premium app feel",
+          "prefilled information",
+          "recommendations",
+          "transition timing",
+          "micro-animations",
+          "moments of delight",
+          "when not to animate",
+          "visual consistency",
+          "icon consistency",
+          "empty states",
+          "reward discovery",
+          "error messages",
+          "Strava",
+          "Airbnb"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-app-psychology-principles-2026",
+        "title": "Wyatt Feaster: five psychology principles that make an app feel good: goal-gradient progress bars, peak-end success screens, labor illusion, Von Restorff highlighting, choice overload (2026)",
+        "url": "https://www.youtube.com/watch?v=MVOpq3WRnbo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-08",
+        "topics": [
+          "goal gradient effect",
+          "progress bars",
+          "onboarding completion",
+          "peak-end rule",
+          "success screens",
+          "labor illusion",
+          "Von Restorff effect",
+          "visual hierarchy",
+          "choice overload",
+          "navigation simplification",
+          "filtering and search",
+          "UX psychology",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-five-retention-tactics-top-apps-2026",
+        "title": "Wyatt Feaster: Five retention tactics he sees in high-retention apps: personalization, fast aha moment, habits and streaks, community, switching costs (Duolingo, Headspace, Granola, Oura, Strava, Brilliant) (2026)",
+        "url": "https://www.youtube.com/watch?v=ihWJtNaLYLo",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-24",
+        "topics": [
+          "retention",
+          "personalization in onboarding",
+          "aha moment",
+          "time to value",
+          "habit formation",
+          "streaks",
+          "community features",
+          "leaderboards",
+          "switching costs",
+          "Duolingo",
+          "Strava",
+          "Oura",
+          "Granola",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-90-day-organic-content-experiment-blockwalk-2026",
+        "title": "Wyatt Feaster: 90 days of posting 3 videos a day for BlockWalk: nostalgia views vs downloads, two personas, missing attribution, 127 downloads and $526 (2026)",
+        "url": "https://www.youtube.com/watch?v=pUqwKGrsXyg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-10",
+        "topics": [
+          "organic content experiment",
+          "TikTok for apps",
+          "views vs downloads",
+          "persona-targeted content",
+          "attribution survey",
+          "where did you hear about us",
+          "nostalgia content",
+          "posting volume vs quality",
+          "indie app results",
+          "B2B pivot",
+          "BlockWalk",
+          "burnout",
+          "onboarding",
+          "launch"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-diner-app-design-process-ai-avatar-onboarding-2026",
+        "title": "Wyatt Feaster: Designing the Diner guest app: the why first, aligning the core journey, an AI avatar guiding onboarding, offer labels, wallet cash-out, prototypes for interactions (2026)",
+        "url": "https://www.youtube.com/watch?v=KucPWK3Fq00",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-06-29",
+        "topics": [
+          "onboarding design",
+          "AI avatar onboarding",
+          "design process",
+          "client discovery",
+          "core user journey",
+          "visual design direction",
+          "Pinterest and app inspiration",
+          "marketplace app",
+          "wallet cash-out",
+          "prototyping interactions",
+          "Figma handoff",
+          "onboarding completion rate",
+          "onboarding",
+          "brand",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-five-rules-better-ai-design-output-2026",
+        "title": "Wyatt Feaster: Five rules for better AI-generated UI: full product context or PRD, screen by screen, say what not to do, one reference image, revise hierarchy and spacing, with a live Cursor + Figma demo (2026)",
+        "url": "https://www.youtube.com/watch?v=q_lPRsCF7AU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-06-09",
+        "topics": [
+          "AI design prompts",
+          "AI slop",
+          "Cursor",
+          "Claude",
+          "Figma MCP",
+          "PRD for AI",
+          "one reference image",
+          "prompting screen by screen",
+          "negative prompts",
+          "visual hierarchy",
+          "spacing and color consistency",
+          "milestone screen",
+          "streak milestone",
+          "BlockWalk",
+          "ai",
+          "product",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-design-lab-podcast-blockwalk-ship-fast-2026",
+        "title": "Wyatt Feaster: Design Lab podcast on BlockWalk: picking a proven niche, a two-week build with Claude and Cursor, onboarding priorities, hard paywall, paid vs free users, research, organic-first marketing and when design detail matters (2026)",
+        "url": "https://www.youtube.com/watch?v=temjvr7Kp70",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-05-25",
+        "topics": [
+          "onboarding priorities",
+          "hard paywall",
+          "freemium vs paid",
+          "annual plan with trial",
+          "PRD with Claude",
+          "Cursor and Figma MCP",
+          "vibe coding an iOS app",
+          "App Store submission",
+          "paywall testing",
+          "user research",
+          "what users say vs do",
+          "organic before paid ads",
+          "views vs conversions",
+          "when to invest in design",
+          "onboarding",
+          "paywall",
+          "revenue",
+          "ads",
+          "product",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-blockwalk-launch-mistakes-30-days-2026",
+        "title": "Wyatt Feaster: Five BlockWalk launch mistakes after 30 days: hiding in design work, perfect-task paralysis, no specific persona, chasing views, no attribution question at launch (2026)",
+        "url": "https://www.youtube.com/watch?v=yW8JLZSWPvQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-05-19",
+        "topics": [
+          "app launch mistakes",
+          "founder marketing",
+          "ICP targeting",
+          "persona-specific content",
+          "views vs downloads",
+          "attribution survey",
+          "where did you hear about us",
+          "onboarding attribution question",
+          "indie app founder",
+          "BlockWalk",
+          "distribution focus",
+          "onboarding",
+          "distribution",
+          "product"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-figma-make-micro-animations-2026",
+        "title": "Wyatt Feaster: Adding subtle delight with Figma Make: named SVG layers, one-step animation prompts, loading states, AI typing-speed prototypes for engineers (2026)",
+        "url": "https://www.youtube.com/watch?v=fUdw7R7COXE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-05-12",
+        "topics": [
+          "Figma Make",
+          "micro-interactions",
+          "animation prompts",
+          "AI design prompts",
+          "loading states",
+          "user delight",
+          "AI chat typing animation",
+          "design-to-engineering handoff",
+          "animated portfolio showcase",
+          "prompting step by step",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-blockwalk-prelaunch-content-hook-testing-2026",
+        "title": "Wyatt Feaster: BlockWalk pre-launch: filming walking footage, fixed back half with swapped visual hooks, three posts a day, then paid ads on the winner; closing Ralee (2026)",
+        "url": "https://www.youtube.com/watch?v=lCSkpERW5ow",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-03-23",
+        "topics": [
+          "pre-launch content",
+          "short-form video",
+          "hook testing",
+          "visual hooks",
+          "CapCut templates",
+          "TikTok organic",
+          "posting frequency",
+          "paid ads after organic",
+          "BlockWalk",
+          "app launch",
+          "shutting down a product",
+          "launch",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-blockwalk-launch-demo-2026",
+        "title": "Wyatt Feaster: BlockWalk launch demo: step-to-unlock screen-time app, goal and screen-time onboarding questions, projected results, Screen Time permission before account, custom block or full blackout, streaks and referral (2026)",
+        "url": "https://www.youtube.com/watch?v=0Dcwu0ftTjc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-03-16",
+        "topics": [
+          "BlockWalk",
+          "screen time app",
+          "app blocking",
+          "step goals",
+          "onboarding questions",
+          "personalized projection",
+          "Screen Time permission",
+          "HealthKit steps permission",
+          "streaks",
+          "refer a friend",
+          "waitlist",
+          "App Store review",
+          "founder story",
+          "launch",
+          "product",
+          "ai",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-figma-to-swiftui-cursor-workflow-2026",
+        "title": "Wyatt Feaster: Figma design to a working SwiftUI iOS app with Claude and Cursor: PRD first, one screen at a time, Figma MCP, auto layout before handoff, exported image assets, fresh chat near 80% context (2026)",
+        "url": "https://www.youtube.com/watch?v=DA68b1SI3bE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-03-09",
+        "topics": [
+          "Figma to code",
+          "Cursor",
+          "Claude",
+          "Figma MCP server",
+          "PRD",
+          "SwiftUI",
+          "Xcode",
+          "onboarding screens",
+          "auto layout",
+          "AI design output quality",
+          "context window",
+          "image assets",
+          "vibe coding",
+          "MVP scoping",
+          "onboarding",
+          "ai",
+          "mvp"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-loom-plg-growth-loop-teardown-2026",
+        "title": "Wyatt Feaster: Loom product-led growth teardown: record-share-view-signup loop, signed-out viewer CTA, role-specific landing pages, community use-case content, shareable moments and fast aha moment (2026)",
+        "url": "https://www.youtube.com/watch?v=sMpQamWpitM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-03-02",
+        "topics": [
+          "product-led growth",
+          "growth loop",
+          "viral loop",
+          "Loom",
+          "share flow",
+          "signed-out CTA",
+          "role-based landing pages",
+          "SEO landing pages",
+          "social proof",
+          "community-led growth",
+          "Dropbox referral",
+          "aha moment",
+          "Granola",
+          "shareable moments",
+          "brand",
+          "product",
+          "ai",
+          "seo"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-farmish-onboarding-audit-redesign-2026",
+        "title": "Wyatt Feaster: 60-minute onboarding audit and redesign of a farm marketplace app: kill web views, native signup with Google and Apple, separate buy/sell education screen, explain location and notification asks, one listing per map pin, empty states that do not dead-end (2026)",
+        "url": "https://www.youtube.com/watch?v=EKLAN63ODHI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-02-23",
+        "topics": [
+          "onboarding redesign",
+          "UX audit",
+          "permission priming",
+          "location permission",
+          "push notification permission",
+          "Sign in with Apple",
+          "web view",
+          "empty states",
+          "map pins",
+          "marketplace design",
+          "Mobbin",
+          "shadcn",
+          "stock photography",
+          "time-boxed redesign",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-etsy-product-design-lessons-2026",
+        "title": "Wyatt Feaster: lessons from Etsy's product design team: buy-box type and hierarchy tests at scale, realistic prototype content for user tests, stop re-testing a settled experiment, take bigger risks, tie work to conversion rate (2026)",
+        "url": "https://www.youtube.com/watch?v=gm5B2pwXzQs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-02-16",
+        "topics": [
+          "Etsy",
+          "A/B testing",
+          "buy box",
+          "typography hierarchy",
+          "conversion rate",
+          "north star metric",
+          "user testing",
+          "prototype realism",
+          "say versus do",
+          "recommendations placement",
+          "experiment stopping",
+          "marketplace design",
+          "product",
+          "experiment",
+          "revenue"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-figma-file-structure-client-mvp-2026",
+        "title": "Wyatt Feaster: How he structures a client MVP Figma file: work-in-progress pages per flow, a separate review page, dev-ready pages per flow, happy paths first (2026)",
+        "url": "https://www.youtube.com/watch?v=2tZMHrqCgyk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-01-12",
+        "topics": [
+          "Figma file organization",
+          "design handoff",
+          "dev-ready designs",
+          "design review process",
+          "happy path vs edge cases",
+          "MVP mobile app design",
+          "client design workflow",
+          "marketplace app",
+          "wallet and cash-out flow",
+          "booking flow",
+          "onboarding iterations",
+          "mvp",
+          "product",
+          "onboarding",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-client-rejected-design-dine-score-2025",
+        "title": "Wyatt Feaster: when a client hates the design: Diner 'dine score' case, kickoff questions, structure before visuals, toast-progression concept rejected, pushback back to the original goal, landing on clear number plus emoji, colour and progress bar (2025)",
+        "url": "https://www.youtube.com/watch?v=dzN5jfnMYF8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-11-24",
+        "topics": [
+          "client feedback",
+          "design critique",
+          "score design",
+          "gamification",
+          "playful vs clear UI",
+          "red yellow green scoring",
+          "progress bar",
+          "emoji in UI",
+          "AI feedback surfacing",
+          "design iteration",
+          "stakeholder pushback",
+          "Figma",
+          "two-sided marketplace app",
+          "kickoff questions",
+          "mvp",
+          "launch",
+          "ai"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-ralee-low-retention-diagnosis-2025",
+        "title": "Wyatt Feaster: Diagnosing why his free beta (Ralee) is not retained: positioning, wrong audience, product gaps, distribution, and a weekly discovery-call plus monthly channel-test plan (2025)",
+        "url": "https://www.youtube.com/watch?v=fq3Z5Y69uOA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-09-08",
+        "topics": [
+          "low retention diagnosis",
+          "beta product",
+          "positioning",
+          "target user definition",
+          "customer discovery calls",
+          "distribution testing",
+          "Product Hunt launch",
+          "B2B design tool",
+          "Chrome extension",
+          "build in public",
+          "free beta",
+          "product-market fit",
+          "product",
+          "distribution",
+          "launch"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-ux-audit-five-step-framework-2025",
+        "title": "Wyatt Feaster: five-step UX audit tied to business goals: find drop-offs and complaints first, set goals, audit clarity, flow, hierarchy, consistency and density, then prioritize by impact versus effort (2025)",
+        "url": "https://www.youtube.com/watch?v=X3Vvz-tOKjI",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-09-01",
+        "topics": [
+          "UX audit",
+          "conversion rate",
+          "drop-off analysis",
+          "user pain points",
+          "clarity",
+          "friction",
+          "visual hierarchy",
+          "design consistency",
+          "choice overload",
+          "cognitive load",
+          "impact effort matrix",
+          "prioritization",
+          "revenue"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-trial-to-paid-email-sequence-2025",
+        "title": "Wyatt Feaster: building Ralee's 14-day trial-to-paid email flows with ChatGPT: education, trust, urgency offers, emails every two days, purchase branch, trial-expired win-back, weekly nurture, one simple Figma template for SendGrid (2025)",
+        "url": "https://www.youtube.com/watch?v=sJMZItYfTLY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-08-18",
+        "topics": [
+          "email onboarding",
+          "trial to paid conversion",
+          "free trial emails",
+          "lifecycle email flows",
+          "win-back sequence",
+          "nurture emails",
+          "ChatGPT prompting",
+          "email copywriting",
+          "upgrade incentive",
+          "SendGrid",
+          "Figma email template",
+          "public launch prep",
+          "SaaS",
+          "launch",
+          "product",
+          "brand",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-validate-startup-idea-2025",
+        "title": "Wyatt Feaster: validating a startup idea: your own pain point, go where users hang out (Reddit survey), competitors as proof plus positioning, ~25 one-on-one interviews, and spotting workarounds like the Etsy spreadsheet QA process (2025)",
+        "url": "https://www.youtube.com/watch?v=gw2q-JhrB_Q",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-07-21",
+        "topics": [
+          "idea validation",
+          "founder pain point",
+          "customer interviews",
+          "Reddit survey",
+          "LinkedIn research",
+          "competitor analysis",
+          "positioning",
+          "workarounds as signal",
+          "user research questions",
+          "Etsy",
+          "Ralee",
+          "problem discovery",
+          "product"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-pre-launch-design-qa-checklist-2025",
+        "title": "Wyatt Feaster: pre-launch design QA checklist for founders: bugs, visual inconsistencies against Figma, copy, 'other' tag, and the issue-ticket format (found vs intended behaviour, status, priority, video link) (2025)",
+        "url": "https://www.youtube.com/watch?v=PTiesenvmS4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-03-24",
+        "topics": [
+          "design QA",
+          "pre-launch QA",
+          "bug reporting",
+          "visual consistency",
+          "Figma to code",
+          "copy review",
+          "issue tracker",
+          "bug ticket template",
+          "priority levels",
+          "screen recording",
+          "polish for designer audience",
+          "developer handoff",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-closed-beta-launch-prep-2025",
+        "title": "Wyatt Feaster: prepping a $0 closed beta for Ralee: LinkedIn relationship-building, hand-picked 25-30 tester list with influencers, waitlist invite email for feedback calls, gated signup that collects demand, Framer template site, pre-launch QA (2025)",
+        "url": "https://www.youtube.com/watch?v=5I0cr4jKdHw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2025-03-11",
+        "topics": [
+          "closed beta",
+          "beta launch checklist",
+          "waitlist",
+          "LinkedIn organic growth",
+          "influencer seeding",
+          "feedback calls",
+          "gated signup",
+          "demand validation",
+          "Framer landing page",
+          "pre-launch QA",
+          "App Store screenshots",
+          "build in public",
+          "product",
+          "launch"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-landing-page-ab-test-waitlist-2024",
+        "title": "Wyatt Feaster: A/B testing a SaaS waitlist landing page (control vs variant headline 'Cut your designer review process in half', removed before/after block) and agency CTA 'book a call' vs form, inbound-lead plan, seeking an engineer co-founder, minimal screen-recording MVP (2024)",
+        "url": "https://www.youtube.com/watch?v=BF87QoAWBJA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2024-12-23",
+        "topics": [
+          "A/B testing",
+          "landing page copy",
+          "waitlist signups",
+          "headline testing",
+          "split URL test",
+          "CTA testing",
+          "agency positioning",
+          "inbound leads",
+          "lead magnet",
+          "technical co-founder",
+          "MVP scope",
+          "validation before building",
+          "experiment",
+          "product",
+          "mvp"
+        ]
+      },
+      {
+        "id": "wyatt-feaster-design-led-founder-tips-2024",
+        "title": "Wyatt Feaster: three tips for design-led founders: work on the highest-leverage task, don't sink your week into visual polish, use user-research skills to talk to customers (2024)",
+        "url": "https://www.youtube.com/watch?v=o-0B_ncLr58",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2024-09-05",
+        "topics": [
+          "design-led founder",
+          "prioritization",
+          "leverage",
+          "visual polish",
+          "time blocking",
+          "customer research",
+          "talking to users",
+          "founder focus",
+          "business model iteration",
+          "build in public"
         ]
       }
     ]

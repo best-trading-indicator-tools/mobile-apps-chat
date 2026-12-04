@@ -13,7 +13,8 @@ import { KNOWLEDGE } from '../src/data/knowledge.generated';
 import { sharedMarketingDocuments } from '../src/lib/marketing-knowledge';
 
 test('Wyatt’s design references reach text, voice and host answers as shared research', () => {
-  assert.ok(!getFounder('wyatt-feaster'));
+  // Since 4 December 2026 Wyatt is also a mentor; his earlier shared notes stay shared background.
+  assert.ok(getFounder('wyatt-feaster'));
   const mentor = getFounder('marc-louvion')!;
   const cases = [
     ['Would a progress bar help users know how many steps are left?', 'wyatt-feaster-progress-and-choice'],

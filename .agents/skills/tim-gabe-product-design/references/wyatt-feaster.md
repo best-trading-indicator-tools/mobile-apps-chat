@@ -1,6 +1,6 @@
 # Wyatt Feaster’s compatible additions
 
-Each row connects a specific observation from Wyatt’s channel to Tim’s criterion for the same decision. The implementation and proposed checks below are design judgments. Use these as background knowledge. Wyatt is not a mentor persona.
+Each row connects a specific observation from Wyatt’s channel to Tim’s criterion for the same decision. The implementation and proposed checks below are design judgments. Use these as background knowledge. Since 4 December 2026 Wyatt is also a Sauce mentor in his own right ([his chat](https://gimmethesauce.com/chat/wyatt-feaster)); this table stays the short list of his points that fit Tim’s criteria.
 
 | Where to apply it | Compatible implementation | Tim’s corresponding criterion |
 | --- | --- | --- |

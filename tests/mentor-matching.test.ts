@@ -374,3 +374,13 @@ test('Lead magnet, headline, speed-to-lead, cost-per-lead and direct-response of
     assert.notEqual(recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'sabri-suby', problem);
   assert.equal(recommendMentors({ problem: 'Google Ads conversion tracking is broken', topicId: 'google-ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'max-crakanthorp');
 });
+
+test('AI-made screens, design QA, trust and cancel-flow design questions route to Wyatt Feaster first; other screen critiques keep Tim Gabe first', () => {
+  for (const problem of ['My Claude and Cursor screens look like AI slop. How do I design better with AI?', 'The built app doesn\'t match Figma. How should I run design QA?', 'Our checkout screen feels sketchy. How do I make the app feel trustworthy?', 'How should I design the cancellation flow in my subscription app?']) {
+    const matches = recommendMentors({ problem, topicId: 'product-design', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0]?.slug, 'wyatt-feaster', problem);
+    assert.ok(matches.some(m => m.slug === 'tim-gabe'), problem);
+  }
+  for (const problem of ['My onboarding screen looks generic and the button is unclear.', 'Review my landing page design.'])
+    assert.equal(recommendMentors({ problem, topicId: 'product-design', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'tim-gabe', problem);
+});

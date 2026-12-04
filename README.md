@@ -183,6 +183,10 @@ Alex Fedotoff (@AlexFedotofff on YouTube, about 87,000 subscribers), an e-commer
 
 Sabri Suby (@SabriSubyOfficial on YouTube, about 547,000 subscribers), founder of the Australian digital marketing agency King Kong, joins the experts as the direct-response mentor under the `ads` topic. His library is 37 videos (30 January to 4 December 2026) read in full through the YouTube transcript panel. Paid-ads questions about lead magnets and free reports, opt-ins, lead generation, speed to lead, cost per lead or earnings per lead, ad headlines and long copy, a hero mechanism or Godfather offer, book-a-call funnels, B2B lead gen or Black Friday route to him first; Meta account mechanics keep Ben Heath, creative testing Hamza Alsamraee, advertorials and e-commerce funnels Alex Fedotoff, offers and landing pages in general Alex Becker, sales calls Alex Hormozi, Google Ads tracking Max Crakanthorp, and app subscription economics Vahe Baghdasaryan. Calls use his own voice, from his 4 November 2026 video on Meta ads on a low budget.
 
+### Wyatt Feaster, 4 December 2026
+
+Wyatt Feaster (@wyattfeaster on YouTube), a former Etsy product designer who runs the design studio Dugdug Studios and builds the walking app BlockWalk, joins the experts as the second app design mentor under the `product-design` topic, next to Tim Gabe. His library is 31 videos (5 September 2024 to 30 November 2026, about 7.5 hours) read in full from YouTube automatic captions; 5 more were read and left out, and his 62 travel and founder-life vlogs were not read. His six earlier shared background notes stay in the product-design library. Product-design questions about AI-made screens (Claude, Cursor, Mobbin, Figma to code), design QA, trust signals, cheap-looking apps or cancellation flows route to him first; other screen critiques keep Tim Gabe first. His roster profile is his YouTube channel, so the Monday caption collector watches his new uploads. Calls use his own voice, from his 30-day BlockWalk launch video.
+
 ## Verify
 
 ```sh

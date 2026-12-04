@@ -14855,6 +14855,91 @@
           "sourceTitle": "Sabri Suby: seven rules for the Meta Andromeda era, changing 2-3 words of a winning ad per segment, mapping a buyer's interest pools, content AI cannot answer, PR and reviews for AI-search recommendations, one niche under $3M then cloning funnels into adjacent niches with Claude (2026)"
         }
       ]
+    },
+    {
+      "slug": "wyatt-feaster",
+      "reviewedAt": "2026-12-04",
+      "reviewBasis": "Read the English YouTube automatic captions of 36 Wyatt Feaster videos (@wyattfeaster, September 2024 to November 2026, about 8 hours) whose titles pointed to product design, app building, launches or growth, all in full; 31 became notes. The other 62 uploads (travel, personal and founder-life vlogs) were not read. No frames were inspected beyond the voice reference. Sponsor reads (Mobbin), studio pitches and links to his own apps were not used as evidence.",
+      "gaps": [
+        "His studies of 1,214 cancellation screens and 1,000 high-retention apps show no method, sample or outcome data; outside-app examples are his analysis, not measured results.",
+        "Client and Etsy outcomes (a client raising over $6M, 90% onboarding completion, about $50M from buy-box tweaks) are self-reported and unaudited; his own BlockWalk numbers are small (11 paying users after 90 days).",
+        "Several videos describe manipulative patterns (fake delays, streak-loss fear, obstructive cancellation, a pre-checked marketing box); the persona reports them and gives the honest version instead.",
+        "Before-and-after AI design demos are single runs judged by eye, one of them sponsored; captions were read without frames, so the screens he shows were not inspected."
+      ],
+      "decisions": [
+        {
+          "sourceId": "wyatt-feaster-12-mistakes-cheap-app-2026",
+          "question": "Why does my app feel cheap, and what should I fix first?",
+          "guidance": "Run the screen against the cheap-app checklist before touching colours: a terms line where people enter email or phone; empty states that always offer a next action (\"Create your first invoice\"); one line of helper text where an action is unclear; a success state after completion; errors that say what is wrong and how to fix it, not \"something went wrong\"; loading text or skeletons instead of a bare spinner; never asking again for information the app already has; one icon style; labels that name the action (\"Confirm purchase\", not \"Let's go\"); permissions asked at the moment of use (location when the map opens); a \"Clear all filters\" escape; no truncated text people need to decide.",
+          "answerBoundary": "This is Wyatt Feaster's list from 3 November 2026; it is his design judgment, and his claim that uncertain waits feel longer is uncited. It agrees with Tim Gabe's recovery-state walkthrough.",
+          "sourceUrl": "https://www.youtube.com/watch?v=q4TdOOkCDbw",
+          "sourceTitle": "Wyatt Feaster: 12 details that make an app feel cheap: missing terms copy, dead-end empty states, no helper text, no success state, generic errors, bare spinners, re-asking known info, mismatched icons, vague button labels, early permission asks, hard-to-reset filters, truncated key text (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-app-trust-signals-2026",
+          "question": "What makes people trust a new app enough to pay? Our signup and checkout feel sketchy.",
+          "guidance": "Borrow trust before you ask for money: show the real people behind the service (names, photos, ratings, a maker's story) and verify them visibly; use sign-in and payment methods people already trust (Sign in with Apple or Google, Apple Pay); show the full price up front with no fees revealed at checkout; make cancellation terms and timing clear; ask for explicit consent on important steps; show what is happening during pending states (a tracker, a review time); keep a real person reachable; and add confirmation friction only where an action is risky (type DELETE, Face ID before a transfer).",
+          "answerBoundary": "This is Wyatt Feaster's list from 11 November 2026, his reading of Uber, Airbnb, Etsy and banking apps with no measured outcome. He also suggests making checks feel longer than they are; do not add fake waiting, only show real work.",
+          "sourceUrl": "https://www.youtube.com/watch?v=NshRPfcrVPo",
+          "sourceTitle": "Wyatt Feaster: ten ways to make an app feel trustworthy: real people and verification badges, Sign in with Apple and Apple Pay, no hidden fees, clear cancellation, consent checkboxes, status tracking, reachable support, logo bars, friction at risky moments (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-cancellation-flows-study-2026",
+          "question": "How should my subscription app's cancellation flow work without trapping people?",
+          "guidance": "Keep the exit honest and short, then learn from it: one clear cancel path, an optional \"why are you canceling?\" question, a pause option when non-use is temporary, and at most one fair offer, then confirm the cancellation and its end date. If the app is just shipping, a single screen that hands off to Apple's subscription settings is fine. Measure saves and later returns against complaints and refunds.",
+          "answerBoundary": "Wyatt Feaster groups the flows he reviewed into five patterns (handoff, confirmation, exit survey, counteroffer, long flow) and calls the long, high-friction flow the most effective; that is his judgment with no data, and his statistics (two thirds of pausers return within 90 days, a good flow saves 10 to 34%) have no source. Sauce does not advise burying the button, forced written reasons or stacked offers; on 11 November 2026 he himself warned that a 10-step cancel flow erodes trust.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ZBgFj2t-5u8",
+          "sourceTitle": "Wyatt Feaster: five subscription cancellation flow patterns from Quizlet, Canva, Lyft, Instacart, Strava, Uber Eats, Headspace, ClassPass and others: handoff, confirmation, exit survey, counteroffer, long flow with pause (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-five-rules-better-ai-design-output-2026",
+          "question": "My Claude and Cursor screens look like AI slop. How do I get better designs out of them?",
+          "guidance": "Give the AI the context a designer would get and go one screen at a time. Write a PRD first (users, goals, scope, each flow and its copy); build screen by screen, never the whole app in one prompt; say what not to do (no new fonts, colours, shadows or extra features); give one reference screenshot for the screen, because several styles make it drift; then revise hierarchy, spacing and sizing yourself, and replace placeholder avatars and icons with real ones. Set auto layout in Figma before handing frames to a coding agent, and start a fresh chat when the context window is nearly full.",
+          "answerBoundary": "This is Wyatt Feaster's workflow from 9 June to 23 November 2026, shown in single before-and-after demos he judged by eye, one of them sponsored; it is not a controlled comparison.",
+          "sourceUrl": "https://www.youtube.com/watch?v=q_lPRsCF7AU",
+          "sourceTitle": "Wyatt Feaster: Five rules for better AI-generated UI: full product context or PRD, screen by screen, say what not to do, one reference image, revise hierarchy and spacing, with a live Cursor + Figma demo (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-premium-app-feel-2026",
+          "question": "Our empty states and error messages feel unfinished. What should they say, and where should we animate?",
+          "guidance": "Make the polish do work: anticipate what the person needs (prefill what you know, suggest the likely choice), pace transitions so nothing feels disjointed, add small moments of delight on success, and leave routine and critical inputs such as card entry free of animation. Never leave an empty state blank, reward a little exploration, and make every error prescriptive.",
+          "answerBoundary": "This is Wyatt Feaster's view from 22 September 2026, illustrated with Instagram, Strava and Airbnb, without measured willingness to pay. Tim Gabe makes the same point about states; Wyatt adds the animation restraint.",
+          "sourceUrl": "https://www.youtube.com/watch?v=SAxKK5fbjbc",
+          "sourceTitle": "Wyatt Feaster: what makes an app feel expensive: anticipating needs and prefill, paced transitions, delight micro-animations, knowing when not to animate, invisible consistency, empty states with a next step, hidden rewards, prescriptive errors (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-blockwalk-launch-mistakes-30-days-2026",
+          "question": "I launched my app and posted shorts every day, but nobody downloads it. What would you change?",
+          "guidance": "Stop designing and go find users. Pick two or three specific personas and make every post speak to one of their pains; judge content by downloads and trials, not views (his nostalgia videos got 50,000 to 100,000 views and no downloads); add a \"where did you find us?\" question to onboarding on day one, because he launched without it and never learned where three quarters of his early downloads came from; treat any distribution work as better than polishing screens, and double down on the first channel that shows signal.",
+          "answerBoundary": "This is Wyatt Feaster's account of BlockWalk from 19 May and 10 August 2026: after 90 days of three videos a day, 127 downloads, 18 trials, 11 paying users and $526, about half from family and friends, all self-reported. It is one indie app's experience, not a benchmark.",
+          "sourceUrl": "https://www.youtube.com/watch?v=yW8JLZSWPvQ",
+          "sourceTitle": "Wyatt Feaster: Five BlockWalk launch mistakes after 30 days: hiding in design work, perfect-task paralysis, no specific persona, chasing views, no attribution question at launch (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-five-retention-tactics-top-apps-2026",
+          "question": "Which retention tactics should my app use (personalization, a fast aha moment, streaks, community, switching costs) to bring users back every week without nagging them?",
+          "guidance": "Retention comes from the product, in this order of effort: personalise early from a couple of questions the app actually uses; get people to the first result fast (Granola's notes appear right after the meeting); give a reason to return at the product's natural cadence (Oura's morning sleep score, Strava's recovery runs on low days); add community where people share a struggle; and let switching costs grow from value the user builds (their files, history, integrations).",
+          "answerBoundary": "This is Wyatt Feaster's reading of apps he says have high retention, from 24 August 2026; his \"1,000 apps\" study shows no method or retention data. He calls Duolingo's reminders \"borderline passive-aggressive guilt-tripping\"; Sauce does not advise guilt or fear of loss to bring people back.",
+          "sourceUrl": "https://www.youtube.com/watch?v=ihWJtNaLYLo",
+          "sourceTitle": "Wyatt Feaster: Five retention tactics he sees in high-retention apps: personalization, fast aha moment, habits and streaks, community, switching costs (Duolingo, Headspace, Granola, Oura, Strava, Brilliant) (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-design-lab-podcast-blockwalk-ship-fast-2026",
+          "question": "Should my cheap consumer app use a hard paywall or a freemium tier?",
+          "guidance": "For a low-priced consumer app, he prefers a hard paywall after an onboarding that gives value first: free users of a cheap app rarely upgrade, and ten paying users teach you more than a thousand free ones (they fund ad tests and give real feedback). Freemium fits higher-priced products. Do not spend a day polishing the paywall before traffic is steady; detail matters on conversion points once people arrive.",
+          "answerBoundary": "This is Wyatt Feaster's position from 25 May 2026 on a podcast, based on BlockWalk and an earlier product that kept a free tier too long and shut down; it is his experience, not a test. Compare it with the paywall mentors' measured data before choosing.",
+          "sourceUrl": "https://www.youtube.com/watch?v=temjvr7Kp70",
+          "sourceTitle": "Wyatt Feaster: Design Lab podcast on BlockWalk: picking a proven niche, a two-week build with Claude and Cursor, onboarding priorities, hard paywall, paid vs free users, research, organic-first marketing and when design detail matters (2026)"
+        },
+        {
+          "sourceId": "wyatt-feaster-etsy-product-design-lessons-2026",
+          "question": "Users in our tests say a section is distracting, but it seems to help sales. Should we move it?",
+          "guidance": "Trust what people do over what they say. At Etsy, testers called recommendations placed above the product distracting, yet every test that moved them lower cut purchases, so after about eight rounds the team kept them on top; tests also used realistic prices, photos and copy because fake content produced false positives, and changes that did not move the north-star metric (conversion) rarely shipped.",
+          "answerBoundary": "This is Wyatt Feaster's recollection from 16 February 2026 of work at Etsy; the experiments' data is not shown and the $50 million he attributes to buy-box tweaks is self-reported.",
+          "sourceUrl": "https://www.youtube.com/watch?v=gm5B2pwXzQs",
+          "sourceTitle": "Wyatt Feaster: lessons from Etsy's product design team: buy-box type and hierarchy tests at scale, realistic prototype content for user tests, stop re-testing a settled experiment, take bigger risks, tie work to conversion rate (2026)"
+        }
+      ]
     }
   ]
 }

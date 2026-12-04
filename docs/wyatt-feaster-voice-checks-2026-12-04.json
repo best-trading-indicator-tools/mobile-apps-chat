@@ -1,0 +1,55 @@
+{
+  "checkedOn": "2026-12-04",
+  "slug": "wyatt-feaster",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=yW8JLZSWPvQ&t=196",
+    "title": "I flopped my app launch. Here's what I would change.",
+    "channel": "Wyatt Feaster (@wyattfeaster)",
+    "publishedAt": "2026-05-19",
+    "track": "Original English audio of a solo talking-head video on his own channel; he is the only speaker and the captions mark no music in this video.",
+    "startSeconds": 196.6,
+    "endSeconds": 221.3
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "f35831fbcb1a8dc9b4506fea0e5bddedf0220420e77a51288eaed3666ff895d8",
+    "sampleRate": 16000,
+    "durationSeconds": 24.699,
+    "clippedSamples": 0,
+    "peak": 0.95,
+    "musicScores": [0.0002, 0.0001],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals via npm run voice:prepare, no DNS64. Boundaries chosen from the caption word timings: it starts on 'Over the last 30 days' after he names his third lesson and ends on 'driving downloads.' before 'And what I realized'.",
+    "transcribedText": "Over the last 30 days, I've been creating between two to four shorts every single day and posting them, trying out different content angles. I did nostalgia content. I did showing the product. I did relatable PLVs. I tried to do a bunch of these different things, and none of them have really worked when it comes to driving downloads.",
+    "storedTranscript": "Identical to transcribedText (faster-whisper large-v3).",
+    "ending": {
+      "method": "faster-whisper large-v3 word timings and Praat pitch, last 400 ms before the last word end",
+      "meanSemitonesBelowMedian": -2.35,
+      "slopeSemitones": -1.47,
+      "verdict": "falling"
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 135,
+      "sha256Pcm": "09836b9afbe8f796d5eb94751f7b36cee2ea18f10cbb5d2729a813cd91312fdc",
+      "durationSeconds": 9.332,
+      "clippedSamples": 0,
+      "musicScores": [0.001, 0.001],
+      "retranscription": "Before you polish another screen, show me the empty state and the error because that is where people decide whether to trust your app.",
+      "match": "Same words; Whisper drops one comma.",
+      "endingSemitones": -1.23,
+      "endingNote": "Mean of the last 400 ms is 1.2 semitones below his median with a steep fall (-4.9 semitones over the window), so it ends lower but not by the 1.5-semitone screening mark."
+    }
+  ],
+  "limits": "English only. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. No listening review has been reported yet.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 135,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}
