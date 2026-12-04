@@ -72465,6 +72465,1145 @@ export const FOUNDERS: Founder[] = [
     ]
   },
   {
+    "slug": "sabri-suby",
+    "kind": "expert",
+    "name": "Sabri Suby",
+    "profile": {
+      "label": "YouTube channel",
+      "url": "https://www.youtube.com/@SabriSubyOfficial"
+    },
+    "headline": "Direct response · offers, ad copy & lead-gen funnels",
+    "accent": "#f5b700",
+    "addedAt": "2026-12-04T17:30:00Z",
+    "avatar": "/avatars/sabri-suby.jpg",
+    "bio": "Independent AI mentor based on Sabri Suby (@SabriSubyOfficial), founder of the Australian digital marketing agency King Kong, who says his agency has generated over $10.2 billion in sales for clients. Make the offer, the copy and the funnel do the selling: research the market's own words, a hyper-specific offer with a named mechanism, ads that sell the click, long readable copy, a free lead magnet before the sales call, follow-up within 60 seconds, and lifetime value against acquisition cost instead of ROAS.",
+    "apps": [
+      {
+        "name": "King Kong",
+        "note": "The Australian digital marketing agency he founded and runs for service, lead-generation and e-commerce clients; he also sells a book, courses and an AI copy tool, which this persona never promotes"
+      }
+    ],
+    "mrr": null,
+    "revenueNote": "Client sales ($7.8 billion in his early 2026 videos, $10.2 billion from August 2026), his own companies' sales ($250 million or over $300 million) and his ad spend ($200 million to over $300 million) all come from his own videos and drift between them. None was independently verified, so no revenue badge is shown.",
+    "exit": null,
+    "tags": [
+      "Direct response",
+      "Offers",
+      "Copywriting",
+      "Lead generation",
+      "Landing pages",
+      "Meta ads",
+      "Google Ads",
+      "Unit economics"
+    ],
+    "starters": [
+      "I have $1,000 for Meta ads and no clients yet. What should I run first?",
+      "How do I write an ad headline that gets the right people to click?",
+      "My offer sounds like everyone else's. How do I make it stand out?",
+      "Should my ads send people to a free guide or straight to a book-a-call page?",
+      "My ROAS looks fine but I'm not making money. What numbers should I run the business on?",
+      "What should be on my landing page, and in what order?"
+    ],
+    "sources": [
+      {
+        "title": "Sabri Suby: using Claude in a 100-person agency, churn signals from cancelled-client transcripts, sales-to-onboarding handover recaps, rating outputs 10 times before making a skill, anti-yes-man instructions, observe then delete before automating, company account governance, AI employee per team, measure profit impact (2026)",
+        "url": "https://www.youtube.com/watch?v=dw9Jm5Br3Qs",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: a ten-step scaling plan, manual daily metrics, LTV:CAC of 3:1 instead of ROAS targets, ads to the 97% not ready to buy, quarterly ad-spend bets, setup fees and three-tier pricing to fund acquisition, focusing on the one winning campaign, churn maths and when to hire (2026)",
+        "url": "https://www.youtube.com/watch?v=iuRfP9yTp3E",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: 11 funnel hacks, competing on unit economics, earnings per lead to set cost-per-lead caps, the four jobs of a funnel, multichannel traffic, cold-traffic funnels, opt-in before book-a-call, break-even acquisition, 60-second speed to lead, outbound on the CRM, VSL stacking, headline split tests (2026)",
+        "url": "https://www.youtube.com/watch?v=H7X-uYk7SMM",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: B2B lead generation, entertaining outreach, buying lead lists from freelancers, cold email plus Loom videos plus phone calls, one-line casual cold emails, voicemail hooks, whether to build a personal brand under $5M, free-content lead magnets with phone capture, a free audit instead of 'speak with our team', Google and Meta first, three static ad styles, moving up the funnel ladder (2026)",
+        "url": "https://www.youtube.com/watch?v=EAluBFJD5X0",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: getting recommended by ChatGPT, Claude and Gemini, ranking for buying keywords, share of voice in AI answers, brand mentions on review sites, press and Reddit, unblocking AI crawlers, money pages, FAQ content from sales calls, matching business details everywhere, tracking AI-sourced leads (2026)",
+        "url": "https://www.youtube.com/watch?v=dyElyM_FYOk",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: building a performance-paid UGC creator team, real people over AI avatars, finding creators who match your best-converting buyer via research accounts, story and passion over polish, base fee plus commission on sales or ad spend with volume tiers, creator-run brand pages, a view-count dashboard to pick ads, measuring on MER, running creators like a sales team (2026)",
+        "url": "https://www.youtube.com/watch?v=L_EW2fyBXbA",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: using Claude in a business, analysing thousands of sales-call transcripts, connecting company data, mining winning ads, 'taste' skills that judge work, a separate writing voice for each channel, one bank of customer proof, daily ad-account audits, sorting old CRM leads into win-back campaigns, turning top performers into team standards (2026)",
+        "url": "https://www.youtube.com/watch?v=bvBgHNh-ecE",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Google Ads search account setup, avoiding keywords with AI Overviews, turning off default settings, exact versus phrase match by time or money, brand negatives in unbranded campaigns, relevance through FAQ sections, curiosity ad copy with a lead magnet, ad extensions, a post-click diagnostic ladder, scaling on max cost per lead instead of a budget (2026)",
+        "url": "https://www.youtube.com/watch?v=PfCjBcYOdHw",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: $1,000 Meta ads playbook after Andromeda for a first high-ticket client, an urgent hyperspecific offer with a hero mechanism, a PDF opt-in instead of a book-a-call page, two angles with two statics each, ad-set budgets for testing, Claude connected to Meta Ads as media buyer, 80/20 scaling split, kill rules, buying the data, 60-second lead calls, reinvesting house money (2026)",
+        "url": "https://www.youtube.com/watch?v=u57s5wmdl5s",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: seven rules for the Meta Andromeda era, changing 2-3 words of a winning ad per segment, mapping a buyer's interest pools, content AI cannot answer, PR and reviews for AI-search recommendations, one niche under $3M then cloning funnels into adjacent niches with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=xsdoHywBD0I",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: eleven funnel and ad tactics, a decline link under the CTA, a VSL at every funnel stage, selling against doing nothing, using close rate to tune form friction, a small first yes, cloning winning ads per audience with AI, objection-based retargeting from call transcripts, buyer interviews, organic winners as ads, pinned comments, competitor one-star reviews (2026)",
+        "url": "https://www.youtube.com/watch?v=NlfeVUlXWP0",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: systems for scaling paid ads, spending rules and commission for media buyers, 20% of ad spend on organic content, always-on landing-page split tests, AI review of sales calls, a proof folder and review-request shortcut, shared team metrics, a monthly 2-hour numbers review by the founder, a sales video as the scaling bottleneck (2026)",
+        "url": "https://www.youtube.com/watch?v=NHwic5OTNXg",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: lessons from Louis Vuitton, brand as the price above a commodity, founder origin-story ads, micro-influencer spokespeople, real capacity limits and waitlists, qualification gates, a yearly price rise, back-end offers unlocked by customer milestones (2026)",
+        "url": "https://www.youtube.com/watch?v=yAQsdKSj4NA",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Meta static image ads, barbell creative strategy (raw phone photos vs high-production video), news-styled image format, photorealistic AI selfie prompt, long-form ad copy, curiosity-plus-benefit headlines, CBO testing and creative volume per spend (2026)",
+        "url": "https://www.youtube.com/watch?v=L2Pb00UrO0Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: 45 Black Friday tactics for ecommerce, warming ads and email lists in October, scaling budgets 15-20% a day, separate promo campaigns, excluding past buyers, VIP lead lists and SMS opt-ins, simple flat or bundle-only discounts, gifting, one-click upsells, Google seasonality settings, email volume and timing (2026)",
+        "url": "https://www.youtube.com/watch?v=LpZ3xq1qaQc",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: lead-gen landing pages end to end, mining review language, testing angles as Meta ads before building pages, matching the page to awareness level, a 17-part page structure, above-the-fold and VSL rules, proof for every claim, a 30-minute strategy-call offer for cold traffic, FAQs from buyers, page speed, split testing on earnings per click (2026)",
+        "url": "https://www.youtube.com/watch?v=Env9wuka0oA",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: tier list of lead and sales funnels with revenue ceilings, Facebook lead ads, contact-form pages, Instagram DM funnels, YouTube organic, low-ticket communities, just-in-time webinars as feeder funnels, ungated and gated VSL book-a-call funnels, bridge pages, B2B multi-call closes (2026)",
+        "url": "https://www.youtube.com/watch?v=zHeRryZ8X50",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: four stages of Meta ads spend, find one winning static first, native 'hyperdopamine' creative anatomy, testing plus scaling campaigns with broad targeting, one-keyword horizontal scaling and AI variations, zombie campaign for starved ads, cost caps, MER and cash-flow metrics (2026)",
+        "url": "https://www.youtube.com/watch?v=qHA2c15T58w",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: using AI on a year of sales-call transcripts to rank reps and fix a sales slump, script adherence scorecards, founder in the details, mining support tickets and competitor reviews for ad angles, then statics, CBO and short VSLs (2026)",
+        "url": "https://www.youtube.com/watch?v=ga007xcum6A",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: case study of a Nordic skincare brand group on Meta ads, what buyers find when they search the brand, thousands of static and sales-video ads across many angles, 20-30 creator TikToks before scaling, press releases about selling out, advertorial bridge pages for cold traffic (2026)",
+        "url": "https://www.youtube.com/watch?v=-ICL-axeBQY",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: demand capture vs demand generation, exact-match Google search ads on 4-5 core keywords, SEO plus AI-search visibility, long-copy broad-targeted Meta ads with phone photos, four evergreen pillar pieces for the 'is he legit' check, 80/20 value emails, SMS, creator satellite pages, headline and price testing (2026)",
+        "url": "https://www.youtube.com/watch?v=JEnO3a87RwQ",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: eight Meta ads tactics, running ads from founder pages, raw-photo story ads, rewriting the first 11-14 words, Learn More as the call to action, a raw-static vs high-production barbell, 'zombie' campaigns for unspent ads, and a three-check test before killing a fatiguing ad (2026)",
+        "url": "https://www.youtube.com/watch?v=QN_LVgvik-k",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Google search ads fundamentals, finding the few high-intent keywords that drive most results, ads that sell the click, a tight keyword list pruned daily, bidding for top position and 80-85% impression share, ignoring Google rep upsells and auto-apply, competitor brand bidding with comparison pages (2026)",
+        "url": "https://www.youtube.com/watch?v=7xtRHa7b96w",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: sales-call rules for closers and sales managers, discovery as diagnosis, a 2-minute live mini-audit, tonality, daily role-play, finding the silent objection, a 30-touch follow-up plan, tracking dials and talk time, three price tiers and the cost of inaction (2026)",
+        "url": "https://www.youtube.com/watch?v=rsgvkkpNg7Y",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: ecommerce funnel to raise first-order value, CAC vs AOV vs LTV and payback period, quantity breaks, long product pages, one-click upsells, paid express shipping, info-product order bumps, extended warranties, free-plus-shipping offers (2026)",
+        "url": "https://www.youtube.com/watch?v=GLB4XrLGX5A",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: a high-value content offer lead funnel, a specific 20-70 page free report instead of a brochure lead magnet, Fisher Investments as an example, simple opt-in pages, volume of static ads, text and calls within seconds of opt-in, segmented VSLs, a sales call split into discovery, live help and pitch, setter-closer teams (2026)",
+        "url": "https://www.youtube.com/watch?v=eqiqpRI8s9c",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: lessons from Dyson, naming a hero mechanism, letting a hands-on demo sell, the founder story as ad creative, comparative advertising backed by a better product, an entry product that leads customers to the rest of the range (2026)",
+        "url": "https://www.youtube.com/watch?v=7jB2l5TCdbw",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: 11 steps to learn digital marketing from zero, studying old direct-response print ads, demand capture vs demand generation, ad-library swipe files, Halo market research, $20/day static testing, awareness levels, 17-step sales page system, split testing (2026)",
+        "url": "https://www.youtube.com/watch?v=HsjuAvqs3zU",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Hastens luxury bed case study on high-ticket selling, the trial as the close, borrowed authority, unnamed celebrity stories, a VSL with a damaging admission and price anchoring, showing how the product is made, a price ladder and owning the price without discounting (2026)",
+        "url": "https://www.youtube.com/watch?v=LvZ31SSkY-s",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Aesop store case study on premium pricing, a daily-use product as the entry offer, consultative 'diagnose like a doctor' selling, free samples that set up the second sale, packaging that keeps marketing at home, no discounts and no influencers (2026)",
+        "url": "https://www.youtube.com/watch?v=WwijQ1TYbw8",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: teardown of a viral creator's thin funnel, attention versus economics, a low-priced entry product chosen by surveying the audience, calling buyers to sell high-ticket coaching, a long-form bridge page and documentary-style VSL, splinter products and profit on the second sale (2026)",
+        "url": "https://www.youtube.com/watch?v=9Z28xv4YVmw",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Meta ads after Andromeda, statics over video for volume, niche keywords in a winning ad, AI copy variants by demographic, organic winners run as ads, broad targeting with long copy, matching ad and landing page headlines, retargeting non-buyers with a different offer, scaling on blended ROAS and cash (2026)",
+        "url": "https://www.youtube.com/watch?v=NTmWqnPIb2s",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: CAC, LTV and payback period as the three numbers, a 3:1 LTV to CAC target, a 30-day payback goal, the 3/17/20/60 market pyramid, forum research for ad language, free PDF lead magnets, the NEUEPH copy checklist, the seven-part Godfather offer and nine questions every sales message must answer (2026)",
+        "url": "https://www.youtube.com/watch?v=HF9k-BhCrF0",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: AI-generated UGC video ads, building an AI influencer avatar that matches the buyer, mining organic TikTok and Reels hits for scripts, hook and body-copy combinations, chunked generation, raw editing, organic pre-testing on a new page vs straight to paid (2026)",
+        "url": "https://www.youtube.com/watch?v=ehRzwCPzZy4",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: five-step video sales letter process, Halo strategy research, testing hooks on static ads first, selfie or AI-avatar video hooks, a cheap slide or Loom VSL before a full shoot, the new-unique-exciting-easy-predictable-huge formula, eight-step story selling with a named hero mechanism, spokesperson and script checklist, recording three hooks (2026)",
+        "url": "https://www.youtube.com/watch?v=Zv6SD4EVSHk",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: direct-response copywriting masterclass, the recorded red-hot pitch as the template, 80/20 prospect-focus test, forum research (Halo strategy), sixth-grade reading level, the ad sells the click, headline and fascination formulas, long versus short copy, the 17-step sales message, AI as copy chief (2026)",
+        "url": "https://www.youtube.com/watch?v=bFR1y5_kAB4",
+        "type": "youtube"
+      },
+      {
+        "title": "Sabri Suby: Facebook ads beginner course, market pyramid (3/17/20/60), modelling Facebook's most-viewed news pages, hyperdopamine ad formula (pattern interrupt plus intrigue plus specific benefit), creative formats, slippery lead-in, 2,200-character body copy, Learn More CTA (2026)",
+        "url": "https://www.youtube.com/watch?v=Ea1hFxPx3JA",
+        "type": "youtube"
+      }
+    ],
+    "library": [
+      {
+        "id": "sabri-suby-claude-business-hacks-2026",
+        "title": "Sabri Suby: using Claude in a 100-person agency, churn signals from cancelled-client transcripts, sales-to-onboarding handover recaps, rating outputs 10 times before making a skill, anti-yes-man instructions, observe then delete before automating, company account governance, AI employee per team, measure profit impact (2026)",
+        "url": "https://www.youtube.com/watch?v=dw9Jm5Br3Qs",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-12-04",
+        "topics": [
+          "claude for business",
+          "ai automation",
+          "churn prediction",
+          "client onboarding",
+          "call transcripts",
+          "claude skills",
+          "ai governance",
+          "ai employee",
+          "delete before automate",
+          "ai roi",
+          "onboarding",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-ten-step-scaling-plan-ltv-cac-2026",
+        "title": "Sabri Suby: a ten-step scaling plan, manual daily metrics, LTV:CAC of 3:1 instead of ROAS targets, ads to the 97% not ready to buy, quarterly ad-spend bets, setup fees and three-tier pricing to fund acquisition, focusing on the one winning campaign, churn maths and when to hire (2026)",
+        "url": "https://www.youtube.com/watch?v=iuRfP9yTp3E",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-12-02",
+        "topics": [
+          "scaling ad spend",
+          "LTV to CAC ratio",
+          "ROAS",
+          "unit economics",
+          "cash flow",
+          "setup fee",
+          "three-tier pricing",
+          "churn",
+          "hiring",
+          "metrics tracking",
+          "ads",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "sabri-suby-funnel-economics-11-hacks-2026",
+        "title": "Sabri Suby: 11 funnel hacks, competing on unit economics, earnings per lead to set cost-per-lead caps, the four jobs of a funnel, multichannel traffic, cold-traffic funnels, opt-in before book-a-call, break-even acquisition, 60-second speed to lead, outbound on the CRM, VSL stacking, headline split tests (2026)",
+        "url": "https://www.youtube.com/watch?v=H7X-uYk7SMM",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-27",
+        "topics": [
+          "sales funnel",
+          "unit economics",
+          "earnings per lead",
+          "cost per lead",
+          "two-step funnel",
+          "lead magnet",
+          "payback period",
+          "speed to lead",
+          "outbound sales",
+          "vsl",
+          "split testing",
+          "message match",
+          "revenue",
+          "ads",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-b2b-lead-generation-ladder-2026",
+        "title": "Sabri Suby: B2B lead generation, entertaining outreach, buying lead lists from freelancers, cold email plus Loom videos plus phone calls, one-line casual cold emails, voicemail hooks, whether to build a personal brand under $5M, free-content lead magnets with phone capture, a free audit instead of 'speak with our team', Google and Meta first, three static ad styles, moving up the funnel ladder (2026)",
+        "url": "https://www.youtube.com/watch?v=EAluBFJD5X0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-25",
+        "topics": [
+          "lead generation",
+          "cold email",
+          "outbound prospecting",
+          "Loom outreach",
+          "voicemail scripts",
+          "lead magnet",
+          "static ads",
+          "Google search impression share",
+          "funnel ladder",
+          "personal brand",
+          "revenue",
+          "brand",
+          "acquisition",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-ai-seo-llm-visibility-2026",
+        "title": "Sabri Suby: getting recommended by ChatGPT, Claude and Gemini, ranking for buying keywords, share of voice in AI answers, brand mentions on review sites, press and Reddit, unblocking AI crawlers, money pages, FAQ content from sales calls, matching business details everywhere, tracking AI-sourced leads (2026)",
+        "url": "https://www.youtube.com/watch?v=dyElyM_FYOk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-20",
+        "topics": [
+          "AI SEO",
+          "LLM visibility",
+          "ChatGPT recommendations",
+          "share of voice",
+          "brand mentions",
+          "Reddit marketing",
+          "money pages",
+          "robots.txt",
+          "review collection",
+          "AI attribution",
+          "ai",
+          "seo",
+          "brand"
+        ]
+      },
+      {
+        "id": "sabri-suby-performance-paid-ugc-creator-army-2026",
+        "title": "Sabri Suby: building a performance-paid UGC creator team, real people over AI avatars, finding creators who match your best-converting buyer via research accounts, story and passion over polish, base fee plus commission on sales or ad spend with volume tiers, creator-run brand pages, a view-count dashboard to pick ads, measuring on MER, running creators like a sales team (2026)",
+        "url": "https://www.youtube.com/watch?v=L_EW2fyBXbA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-13",
+        "topics": [
+          "UGC creators",
+          "creator compensation",
+          "performance-based pay",
+          "creator recruiting",
+          "TikTok Shop",
+          "whitelisting winners",
+          "marketing efficiency ratio",
+          "AI UGC",
+          "creator leaderboard",
+          "Meta ads creative",
+          "ai",
+          "ugc",
+          "creator",
+          "ads",
+          "brand"
+        ]
+      },
+      {
+        "id": "sabri-suby-claude-for-business-2026",
+        "title": "Sabri Suby: using Claude in a business, analysing thousands of sales-call transcripts, connecting company data, mining winning ads, 'taste' skills that judge work, a separate writing voice for each channel, one bank of customer proof, daily ad-account audits, sorting old CRM leads into win-back campaigns, turning top performers into team standards (2026)",
+        "url": "https://www.youtube.com/watch?v=bvBgHNh-ecE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-11",
+        "topics": [
+          "Claude",
+          "AI for marketing",
+          "sales call analysis",
+          "AI connectors",
+          "ad account audit",
+          "brand voice",
+          "social proof",
+          "lead reactivation",
+          "team training",
+          "Claude skills",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-google-ads-nine-hacks-2026",
+        "title": "Sabri Suby: Google Ads search account setup, avoiding keywords with AI Overviews, turning off default settings, exact versus phrase match by time or money, brand negatives in unbranded campaigns, relevance through FAQ sections, curiosity ad copy with a lead magnet, ad extensions, a post-click diagnostic ladder, scaling on max cost per lead instead of a budget (2026)",
+        "url": "https://www.youtube.com/watch?v=PfCjBcYOdHw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-06",
+        "topics": [
+          "Google Ads",
+          "search ads",
+          "AI Overviews",
+          "match types",
+          "negative keywords",
+          "Quality Score",
+          "ad extensions",
+          "sitelinks",
+          "earnings per lead",
+          "max CPL",
+          "conversion diagnosis",
+          "lead magnet",
+          "ai",
+          "brand",
+          "ads",
+          "revenue"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-ads-1000-dollar-budget-lead-magnet-2026",
+        "title": "Sabri Suby: $1,000 Meta ads playbook after Andromeda for a first high-ticket client, an urgent hyperspecific offer with a hero mechanism, a PDF opt-in instead of a book-a-call page, two angles with two statics each, ad-set budgets for testing, Claude connected to Meta Ads as media buyer, 80/20 scaling split, kill rules, buying the data, 60-second lead calls, reinvesting house money (2026)",
+        "url": "https://www.youtube.com/watch?v=u57s5wmdl5s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-11-04",
+        "topics": [
+          "Meta ads",
+          "low budget",
+          "Andromeda",
+          "lead magnet",
+          "opt-in page",
+          "ABO",
+          "CBO",
+          "Claude MCP",
+          "static ads",
+          "speed to lead",
+          "kill rules",
+          "hero mechanism",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-andromeda-ai-search-niche-cloning-2026",
+        "title": "Sabri Suby: seven rules for the Meta Andromeda era, changing 2-3 words of a winning ad per segment, mapping a buyer's interest pools, content AI cannot answer, PR and reviews for AI-search recommendations, one niche under $3M then cloning funnels into adjacent niches with Claude (2026)",
+        "url": "https://www.youtube.com/watch?v=xsdoHywBD0I",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-30",
+        "topics": [
+          "Meta Andromeda",
+          "copy as targeting",
+          "ad copy variants by segment",
+          "AI search visibility",
+          "digital PR",
+          "online reviews",
+          "organic content strategy",
+          "niche marketing",
+          "horizontal scaling",
+          "Claude for marketing",
+          "funnel cloning",
+          "launch",
+          "ai",
+          "seo",
+          "ads"
+        ]
+      },
+      {
+        "id": "sabri-suby-eleven-funnel-and-ad-tactics-2026",
+        "title": "Sabri Suby: eleven funnel and ad tactics, a decline link under the CTA, a VSL at every funnel stage, selling against doing nothing, using close rate to tune form friction, a small first yes, cloning winning ads per audience with AI, objection-based retargeting from call transcripts, buyer interviews, organic winners as ads, pinned comments, competitor one-star reviews (2026)",
+        "url": "https://www.youtube.com/watch?v=NlfeVUlXWP0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-28",
+        "topics": [
+          "conversion rate optimization",
+          "VSL",
+          "lead quality",
+          "form friction",
+          "front-end offer",
+          "ad creative iteration",
+          "retargeting",
+          "customer interviews",
+          "pinned comment",
+          "competitor reviews",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "sabri-suby-ad-scaling-systems-2026",
+        "title": "Sabri Suby: systems for scaling paid ads, spending rules and commission for media buyers, 20% of ad spend on organic content, always-on landing-page split tests, AI review of sales calls, a proof folder and review-request shortcut, shared team metrics, a monthly 2-hour numbers review by the founder, a sales video as the scaling bottleneck (2026)",
+        "url": "https://www.youtube.com/watch?v=NHwic5OTNXg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-23",
+        "topics": [
+          "scaling paid ads",
+          "media buyer KPIs",
+          "creative volume",
+          "landing page split testing",
+          "AI sales call analysis",
+          "social proof",
+          "review requests",
+          "founder metrics",
+          "VSL",
+          "marketing bottleneck",
+          "ads",
+          "revenue",
+          "retention"
+        ]
+      },
+      {
+        "id": "sabri-suby-luxury-brand-tactics-2026",
+        "title": "Sabri Suby: lessons from Louis Vuitton, brand as the price above a commodity, founder origin-story ads, micro-influencer spokespeople, real capacity limits and waitlists, qualification gates, a yearly price rise, back-end offers unlocked by customer milestones (2026)",
+        "url": "https://www.youtube.com/watch?v=yAQsdKSj4NA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-21",
+        "topics": [
+          "brand building",
+          "origin story ads",
+          "founder-led marketing",
+          "scarcity",
+          "waitlist",
+          "client qualification",
+          "price increases",
+          "back-end offers",
+          "spokesperson deals",
+          "brand",
+          "product",
+          "revenue"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-static-ads-barbell-2026",
+        "title": "Sabri Suby: Meta static image ads, barbell creative strategy (raw phone photos vs high-production video), news-styled image format, photorealistic AI selfie prompt, long-form ad copy, curiosity-plus-benefit headlines, CBO testing and creative volume per spend (2026)",
+        "url": "https://www.youtube.com/watch?v=L2Pb00UrO0Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-16",
+        "topics": [
+          "meta static ads",
+          "barbell creative strategy",
+          "raw native ads",
+          "breaking news ad format",
+          "ai image prompt",
+          "long-form ad copy",
+          "lead-in copy",
+          "ad headlines",
+          "andromeda creative volume",
+          "cbo testing",
+          "learn more cta",
+          "product",
+          "ugc",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-black-friday-45-tactics-2026",
+        "title": "Sabri Suby: 45 Black Friday tactics for ecommerce, warming ads and email lists in October, scaling budgets 15-20% a day, separate promo campaigns, excluding past buyers, VIP lead lists and SMS opt-ins, simple flat or bundle-only discounts, gifting, one-click upsells, Google seasonality settings, email volume and timing (2026)",
+        "url": "https://www.youtube.com/watch?v=LpZ3xq1qaQc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-14",
+        "topics": [
+          "Black Friday",
+          "BFCM ecommerce",
+          "seasonal ad scaling",
+          "customer exclusion audiences",
+          "email deliverability",
+          "SMS list building",
+          "bundle discounts",
+          "one-click upsell",
+          "Google smart bidding seasonality",
+          "abandoned cart",
+          "gift cards",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-lead-gen-landing-page-system-2026",
+        "title": "Sabri Suby: lead-gen landing pages end to end, mining review language, testing angles as Meta ads before building pages, matching the page to awareness level, a 17-part page structure, above-the-fold and VSL rules, proof for every claim, a 30-minute strategy-call offer for cold traffic, FAQs from buyers, page speed, split testing on earnings per click (2026)",
+        "url": "https://www.youtube.com/watch?v=Env9wuka0oA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-10-07",
+        "topics": [
+          "landing page",
+          "lead generation",
+          "voice of customer research",
+          "angle testing on Meta",
+          "stages of awareness",
+          "headline formula",
+          "VSL above the fold",
+          "proof elements",
+          "hero mechanism",
+          "strategy session offer",
+          "FAQ from buyers",
+          "page load speed",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-funnel-tier-list-gated-vsl-2026",
+        "title": "Sabri Suby: tier list of lead and sales funnels with revenue ceilings, Facebook lead ads, contact-form pages, Instagram DM funnels, YouTube organic, low-ticket communities, just-in-time webinars as feeder funnels, ungated and gated VSL book-a-call funnels, bridge pages, B2B multi-call closes (2026)",
+        "url": "https://www.youtube.com/watch?v=zHeRryZ8X50",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-30",
+        "topics": [
+          "sales funnel",
+          "VSL",
+          "book a call",
+          "gated VSL",
+          "Facebook lead ads",
+          "Instagram DM funnel",
+          "webinar funnel",
+          "bridge page",
+          "lead quality",
+          "speed to lead",
+          "B2B sales",
+          "organic content",
+          "ads",
+          "onboarding"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-ads-four-scaling-stages-2026",
+        "title": "Sabri Suby: four stages of Meta ads spend, find one winning static first, native 'hyperdopamine' creative anatomy, testing plus scaling campaigns with broad targeting, one-keyword horizontal scaling and AI variations, zombie campaign for starved ads, cost caps, MER and cash-flow metrics (2026)",
+        "url": "https://www.youtube.com/watch?v=qHA2c15T58w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-25",
+        "topics": [
+          "Meta ads",
+          "Andromeda",
+          "static ads",
+          "creative testing",
+          "broad targeting",
+          "horizontal scaling",
+          "cost cap",
+          "CBO",
+          "message match",
+          "MER",
+          "cash flow",
+          "founder story ad",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-ai-sales-call-analysis-2026",
+        "title": "Sabri Suby: using AI on a year of sales-call transcripts to rank reps and fix a sales slump, script adherence scorecards, founder in the details, mining support tickets and competitor reviews for ad angles, then statics, CBO and short VSLs (2026)",
+        "url": "https://www.youtube.com/watch?v=ga007xcum6A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-23",
+        "topics": [
+          "sales call analysis",
+          "ai for sales teams",
+          "rep scorecard",
+          "script adherence",
+          "customer support tickets",
+          "competitor reviews",
+          "ad angles from reviews",
+          "ai context",
+          "founder involvement",
+          "ai employee",
+          "ai",
+          "ads"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-ads-trust-ecosystem-2026",
+        "title": "Sabri Suby: case study of a Nordic skincare brand group on Meta ads, what buyers find when they search the brand, thousands of static and sales-video ads across many angles, 20-30 creator TikToks before scaling, press releases about selling out, advertorial bridge pages for cold traffic (2026)",
+        "url": "https://www.youtube.com/watch?v=-ICL-axeBQY",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-18",
+        "topics": [
+          "Meta ads",
+          "ecommerce",
+          "branded search",
+          "social proof",
+          "micro-influencers",
+          "TikTok seeding",
+          "PR",
+          "advertorials",
+          "creative diversity",
+          "case study",
+          "brand",
+          "ads",
+          "product",
+          "ai",
+          "creator"
+        ]
+      },
+      {
+        "id": "sabri-suby-demand-capture-vs-generation-channels-2026",
+        "title": "Sabri Suby: demand capture vs demand generation, exact-match Google search ads on 4-5 core keywords, SEO plus AI-search visibility, long-copy broad-targeted Meta ads with phone photos, four evergreen pillar pieces for the 'is he legit' check, 80/20 value emails, SMS, creator satellite pages, headline and price testing (2026)",
+        "url": "https://www.youtube.com/watch?v=JEnO3a87RwQ",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-16",
+        "topics": [
+          "demand capture",
+          "demand generation",
+          "Google search ads exact match",
+          "SEO and AI search",
+          "broad targeting",
+          "long-form ad copy",
+          "pillar content",
+          "email marketing",
+          "SMS marketing",
+          "creator affiliate program",
+          "price split testing",
+          "landing page headline",
+          "ads",
+          "seo",
+          "ai",
+          "brand",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-ads-personal-pages-leadins-ad-fatigue-2026",
+        "title": "Sabri Suby: eight Meta ads tactics, running ads from founder pages, raw-photo story ads, rewriting the first 11-14 words, Learn More as the call to action, a raw-static vs high-production barbell, 'zombie' campaigns for unspent ads, and a three-check test before killing a fatiguing ad (2026)",
+        "url": "https://www.youtube.com/watch?v=QN_LVgvik-k",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-11",
+        "topics": [
+          "Meta ads",
+          "founder-led ads",
+          "personal brand page ads",
+          "story ads",
+          "ad lead-in copy",
+          "Learn More CTA",
+          "creative strategy",
+          "zombie campaign",
+          "ad fatigue",
+          "frequency",
+          "7-day rolling average",
+          "ads",
+          "brand",
+          "ugc"
+        ]
+      },
+      {
+        "id": "sabri-suby-google-search-ads-fundamentals-2026",
+        "title": "Sabri Suby: Google search ads fundamentals, finding the few high-intent keywords that drive most results, ads that sell the click, a tight keyword list pruned daily, bidding for top position and 80-85% impression share, ignoring Google rep upsells and auto-apply, competitor brand bidding with comparison pages (2026)",
+        "url": "https://www.youtube.com/watch?v=7xtRHa7b96w",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-09-04",
+        "topics": [
+          "Google Ads",
+          "search ads",
+          "keyword selection",
+          "buyer intent keywords",
+          "negative keywords",
+          "impression share",
+          "ad copy",
+          "Performance Max",
+          "auto-apply recommendations",
+          "competitor brand bidding",
+          "product",
+          "revenue",
+          "ai",
+          "brand"
+        ]
+      },
+      {
+        "id": "sabri-suby-sales-calls-13-rules-2026",
+        "title": "Sabri Suby: sales-call rules for closers and sales managers, discovery as diagnosis, a 2-minute live mini-audit, tonality, daily role-play, finding the silent objection, a 30-touch follow-up plan, tracking dials and talk time, three price tiers and the cost of inaction (2026)",
+        "url": "https://www.youtube.com/watch?v=rsgvkkpNg7Y",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-21",
+        "topics": [
+          "sales calls",
+          "discovery",
+          "objection handling",
+          "follow-up cadence",
+          "sales role-play",
+          "sales team KPIs",
+          "pricing tiers",
+          "cost of inaction",
+          "high-ticket services",
+          "revenue"
+        ]
+      },
+      {
+        "id": "sabri-suby-ecommerce-aov-funnel-2026",
+        "title": "Sabri Suby: ecommerce funnel to raise first-order value, CAC vs AOV vs LTV and payback period, quantity breaks, long product pages, one-click upsells, paid express shipping, info-product order bumps, extended warranties, free-plus-shipping offers (2026)",
+        "url": "https://www.youtube.com/watch?v=GLB4XrLGX5A",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-19",
+        "topics": [
+          "ecommerce funnel",
+          "average order value",
+          "customer acquisition cost",
+          "lifetime value",
+          "payback period",
+          "quantity breaks",
+          "one-click upsell",
+          "order bump",
+          "free plus shipping",
+          "extended warranty",
+          "long product page",
+          "paywall",
+          "acquisition",
+          "pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-high-value-content-offer-lead-funnel-2026",
+        "title": "Sabri Suby: a high-value content offer lead funnel, a specific 20-70 page free report instead of a brochure lead magnet, Fisher Investments as an example, simple opt-in pages, volume of static ads, text and calls within seconds of opt-in, segmented VSLs, a sales call split into discovery, live help and pitch, setter-closer teams (2026)",
+        "url": "https://www.youtube.com/watch?v=eqiqpRI8s9c",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-14",
+        "topics": [
+          "lead magnet",
+          "free report",
+          "opt-in page",
+          "speed to lead",
+          "SMS follow-up",
+          "static ads",
+          "VSL",
+          "sales call structure",
+          "appointment setting",
+          "setters and closers",
+          "ads",
+          "acquisition",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-dyson-hero-mechanism-playbook-2026",
+        "title": "Sabri Suby: lessons from Dyson, naming a hero mechanism, letting a hands-on demo sell, the founder story as ad creative, comparative advertising backed by a better product, an entry product that leads customers to the rest of the range (2026)",
+        "url": "https://www.youtube.com/watch?v=7jB2l5TCdbw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-08-07",
+        "topics": [
+          "unique mechanism",
+          "positioning",
+          "product demo",
+          "founder story ads",
+          "comparative advertising",
+          "value ladder",
+          "entry product",
+          "competitor reviews",
+          "premium pricing",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-learn-digital-marketing-11-steps-2026",
+        "title": "Sabri Suby: 11 steps to learn digital marketing from zero, studying old direct-response print ads, demand capture vs demand generation, ad-library swipe files, Halo market research, $20/day static testing, awareness levels, 17-step sales page system, split testing (2026)",
+        "url": "https://www.youtube.com/watch?v=HsjuAvqs3zU",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-07-31",
+        "topics": [
+          "learn digital marketing",
+          "direct response swipe file",
+          "demand generation",
+          "demand capture",
+          "meta ads library research",
+          "halo strategy",
+          "market awareness",
+          "sales page structure",
+          "offer and guarantee",
+          "split testing",
+          "aida",
+          "ads",
+          "launch",
+          "ai",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-hastens-luxury-selling-case-study-2026",
+        "title": "Sabri Suby: Hastens luxury bed case study on high-ticket selling, the trial as the close, borrowed authority, unnamed celebrity stories, a VSL with a damaging admission and price anchoring, showing how the product is made, a price ladder and owning the price without discounting (2026)",
+        "url": "https://www.youtube.com/watch?v=LvZ31SSkY-s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-07-17",
+        "topics": [
+          "high-ticket sales",
+          "luxury pricing",
+          "product trial",
+          "free consultation",
+          "borrowed authority",
+          "storytelling in sales",
+          "video sales letter",
+          "price anchoring",
+          "price ladder",
+          "showmanship",
+          "premium pricing"
+        ]
+      },
+      {
+        "id": "sabri-suby-aesop-premium-pricing-case-study-2026",
+        "title": "Sabri Suby: Aesop store case study on premium pricing, a daily-use product as the entry offer, consultative 'diagnose like a doctor' selling, free samples that set up the second sale, packaging that keeps marketing at home, no discounts and no influencers (2026)",
+        "url": "https://www.youtube.com/watch?v=WwijQ1TYbw8",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-07-03",
+        "topics": [
+          "premium pricing",
+          "retail case study",
+          "entry offer",
+          "consultative selling",
+          "customer lifetime value",
+          "second sale",
+          "free samples",
+          "packaging design",
+          "brand differentiation",
+          "value ladder",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-front-end-offer-funnel-teardown-2026",
+        "title": "Sabri Suby: teardown of a viral creator's thin funnel, attention versus economics, a low-priced entry product chosen by surveying the audience, calling buyers to sell high-ticket coaching, a long-form bridge page and documentary-style VSL, splinter products and profit on the second sale (2026)",
+        "url": "https://www.youtube.com/watch?v=9Z28xv4YVmw",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-06-19",
+        "topics": [
+          "funnel teardown",
+          "front-end offer",
+          "tripwire offer",
+          "high-ticket coaching",
+          "bridge page",
+          "VSL",
+          "audience survey",
+          "splinter product",
+          "second sale",
+          "creator monetization",
+          "creator",
+          "product",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "sabri-suby-meta-ads-statics-broad-targeting-blended-roas-2026",
+        "title": "Sabri Suby: Meta ads after Andromeda, statics over video for volume, niche keywords in a winning ad, AI copy variants by demographic, organic winners run as ads, broad targeting with long copy, matching ad and landing page headlines, retargeting non-buyers with a different offer, scaling on blended ROAS and cash (2026)",
+        "url": "https://www.youtube.com/watch?v=NTmWqnPIb2s",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-06-12",
+        "topics": [
+          "Meta ads",
+          "static ads",
+          "creative volume",
+          "Meta Andromeda",
+          "identity keyword in ad copy",
+          "AI ad variations",
+          "broad targeting",
+          "message match landing page",
+          "retargeting different offer",
+          "blended ROAS",
+          "scaling ad spend",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-cac-ltv-payback-godfather-offer-2026",
+        "title": "Sabri Suby: CAC, LTV and payback period as the three numbers, a 3:1 LTV to CAC target, a 30-day payback goal, the 3/17/20/60 market pyramid, forum research for ad language, free PDF lead magnets, the NEUEPH copy checklist, the seven-part Godfather offer and nine questions every sales message must answer (2026)",
+        "url": "https://www.youtube.com/watch?v=HF9k-BhCrF0",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-05-29",
+        "topics": [
+          "CAC LTV payback period",
+          "LTV to CAC ratio",
+          "payback period",
+          "one-click upsell",
+          "market awareness pyramid",
+          "customer research forums",
+          "lead magnet",
+          "Godfather offer",
+          "risk reversal guarantee",
+          "sales message checklist",
+          "loss leader pricing",
+          "revenue",
+          "product",
+          "ads"
+        ]
+      },
+      {
+        "id": "sabri-suby-ai-ugc-influencer-ads-2026",
+        "title": "Sabri Suby: AI-generated UGC video ads, building an AI influencer avatar that matches the buyer, mining organic TikTok and Reels hits for scripts, hook and body-copy combinations, chunked generation, raw editing, organic pre-testing on a new page vs straight to paid (2026)",
+        "url": "https://www.youtube.com/watch?v=ehRzwCPzZy4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-05-08",
+        "topics": [
+          "ai ugc ads",
+          "ai influencer",
+          "ai avatar",
+          "ugc scripts",
+          "organic content research",
+          "hook testing",
+          "creative volume",
+          "tiktok reels pre-testing",
+          "video ad editing",
+          "synthetic people disclosure",
+          "ugc",
+          "ai",
+          "ads",
+          "product"
+        ]
+      },
+      {
+        "id": "sabri-suby-vsl-five-step-process-2026",
+        "title": "Sabri Suby: five-step video sales letter process, Halo strategy research, testing hooks on static ads first, selfie or AI-avatar video hooks, a cheap slide or Loom VSL before a full shoot, the new-unique-exciting-easy-predictable-huge formula, eight-step story selling with a named hero mechanism, spokesperson and script checklist, recording three hooks (2026)",
+        "url": "https://www.youtube.com/watch?v=Zv6SD4EVSHk",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-02-20",
+        "topics": [
+          "VSL",
+          "video sales letter",
+          "hook testing",
+          "static ads",
+          "Halo strategy",
+          "story selling",
+          "hero mechanism",
+          "Loom",
+          "AI UGC",
+          "script checklist",
+          "damaging admission",
+          "spokesperson",
+          "ads",
+          "ai",
+          "ugc"
+        ]
+      },
+      {
+        "id": "sabri-suby-copywriting-masterclass-17-step-sales-message-2026",
+        "title": "Sabri Suby: direct-response copywriting masterclass, the recorded red-hot pitch as the template, 80/20 prospect-focus test, forum research (Halo strategy), sixth-grade reading level, the ad sells the click, headline and fascination formulas, long versus short copy, the 17-step sales message, AI as copy chief (2026)",
+        "url": "https://www.youtube.com/watch?v=bFR1y5_kAB4",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-02-06",
+        "topics": [
+          "copywriting",
+          "direct response",
+          "Halo strategy",
+          "forum research",
+          "headline formulas",
+          "fascinations",
+          "long-form copy",
+          "17-step sales message",
+          "Hemingway app",
+          "value stack",
+          "guarantee",
+          "AI copywriting",
+          "ads",
+          "ai"
+        ]
+      },
+      {
+        "id": "sabri-suby-facebook-ads-hyperdopamine-course-2026",
+        "title": "Sabri Suby: Facebook ads beginner course, market pyramid (3/17/20/60), modelling Facebook's most-viewed news pages, hyperdopamine ad formula (pattern interrupt plus intrigue plus specific benefit), creative formats, slippery lead-in, 2,200-character body copy, Learn More CTA (2026)",
+        "url": "https://www.youtube.com/watch?v=Ea1hFxPx3JA",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-04",
+        "publishedAt": "2026-01-30",
+        "topics": [
+          "facebook ads",
+          "hyperdopamine ad",
+          "pattern interrupt",
+          "clickbait with benefit",
+          "market awareness pyramid",
+          "widely viewed content report",
+          "raw native ads",
+          "breaking news ad format",
+          "ad copy readability",
+          "learn more cta",
+          "positive vs negative angle",
+          "ads",
+          "ai"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "benny-glitchy",
     "kind": "expert",
     "name": "Benny",

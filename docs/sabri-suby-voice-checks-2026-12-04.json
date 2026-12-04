@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-12-04",
+  "slug": "sabri-suby",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=u57s5wmdl5s&t=78",
+    "title": "How to Scale Meta Ads on a Low Budget (Post-Andromeda)",
+    "channel": "Sabri Suby (@SabriSubyOfficial)",
+    "publishedAt": "2026-11-04",
+    "track": "Original English audio of a solo video on his own channel; he is the only speaker. A light music bed was detected, so DNS64 was added after HTDemucs.",
+    "startSeconds": 78.25,
+    "endSeconds": 97.2
+  },
+  "reference": {
+    "language": "en",
+    "sha256": "aaeb84114bf364afe872b70d27ce38a8ff2e11f3abd4ce9a244ced6a94a17f22",
+    "sampleRate": 16000,
+    "durationSeconds": 18.949,
+    "clippedSamples": 0,
+    "peak": 0.656,
+    "musicScores": [
+      0.0095,
+      0.0068
+    ],
+    "musicScreening": "AudioSet AST (MIT/ast-finetuned-audioset-10-10-0.4593), first and last 10-second windows of the cleaned reference. The raw cut is not kept by voice:prepare, so no raw score is recorded.",
+    "cleanup": "HTDemucs vocals then DNS64 via npm run voice:prepare --speech-denoise. A first cut a fraction of a second earlier began on the tail of the previous word 'dollars' and was moved to 78.25 s; on that cut HTDemucs alone left music scores of 0.0135 and 0.0371 against 0.0048 and 0.0058 with DNS64, so the published reference uses DNS64.",
+    "transcribedText": "So first of all, it needs to be an urgent pressing problem that they're looking to solve. And the second thing that it must have is it must be hyper-specific. It can't be how to lose weight or how to grow your business. Narrow down to one specific problem that your prospect is looking to solve. And we do that by having something called a hero mechanism.",
+    "storedTranscript": "So first of all, it needs to be an urgent, pressing problem that they're looking to solve. And the second thing that it must have is it must be hyper-specific. It can't be how to lose weight or how to grow your business. Narrow down to one specific problem that your prospect is looking to solve. And we do that by having something called a hero mechanism.",
+    "transcriber": "faster-whisper large-v3, local, language en, word timestamps.",
+    "boundaries": "Starts on 'So' at 0.00 s; 'mechanism' ends at 18.68 s of 18.95 s.",
+    "ending": {
+      "lastWord": "mechanism",
+      "medianHz": 143.4,
+      "last400msMeanSemitones": -6.17,
+      "limit": "Automated Praat estimate: falling (more than 1.5 semitones below his median over the last 400 ms). No listening approval."
+    }
+  },
+  "generated": [
+    {
+      "language": "en",
+      "model": "s2.1-pro-free",
+      "reference": "published reference",
+      "textBytes": 142,
+      "sha256": "93f6d60ccc43e76c383236b47bffca0b806b8640f89c224520cc56ca42256479",
+      "shaOf": "16 kHz mono resample used for screening",
+      "durationSeconds": 8.916,
+      "clippedSamples": 0,
+      "musicScore": 0.0019,
+      "retranscription": "Your offer is the problem, not your ads. Pick one painful problem, name the mechanism that fixes it, and call every lead within 60 seconds.",
+      "match": "Exact."
+    }
+  ],
+  "limits": "English only: Sabri speaks English with an Australian accent, and French references are only for French mentors. Music scores, the transcript match and the pitch estimate are automated screening, not proof of likeness. No listening approval is recorded. His videos contain swearing; the excerpt has none.",
+  "cost": {
+    "fishRequests": 1,
+    "textBytes": 142,
+    "estimatedUsd": 0,
+    "note": "One request on the explicitly free S2.1 Pro Free model with the Fish key kept in the git-ignored .env.local. No paid fallback and no retry."
+  }
+}

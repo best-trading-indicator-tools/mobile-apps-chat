@@ -75,7 +75,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // Alex Hormozi's (the persona is at 43,352 with both). No section budget was raised.
   // 43,600 (November 28, 2026): Alex Fedotoff's directory line adds about 200 characters on top of
   // Ben Heath's (the persona is at 43,569 with both). No section budget was raised.
-  assert.ok(a.persona.length < 43600);
+  // 44,000 (December 4, 2026): Sabri Suby's directory line adds about 270 characters
+  // (the persona is at 43,837). No section budget was raised.
+  assert.ok(a.persona.length < 44000);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -112,7 +114,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // 87,300 (December 3, 2026): the December 2 rule that anchors first-person advice and sourced
   // observations to the active mentor (c6e6eb49) adds about 500 characters to the context
   // (total 87,175; persona unchanged at 43,569). No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 87300);
+  // 87,600 (December 4, 2026): Sabri Suby's directory line adds about 270 characters to the
+  // persona (total 87,443); context and mode are unchanged. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 87600);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

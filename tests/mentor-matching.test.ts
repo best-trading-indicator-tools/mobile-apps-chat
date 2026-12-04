@@ -361,3 +361,16 @@ test('Entity ID, creative diversity, advertorial, CPM and e-commerce funnel ques
     assert.notEqual(recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'alex-fedotoff', problem);
   assert.notEqual(recommendMentors({ problem: 'What CPM should I expect for my iPhone farm accounts?', topicId: 'account-warming', product: 'mobile', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'alex-fedotoff');
 });
+
+test('Lead magnet, headline, speed-to-lead, cost-per-lead and direct-response offer questions route to Sabri Suby first; account mechanics, creative testing, e-commerce and app questions keep their mentors', () => {
+  for (const [problem, product] of [['Should my Facebook ads send people to a free guide or a book-a-call page?', 'saas'], ['How do I write an ad headline that gets the right people to click?', 'mobile'], ['My Meta ads bring leads but I take a day to call them back. Does speed to lead matter?', 'saas'], ['What cost per lead can I afford on Facebook ads for my agency?', 'saas'], ['What free report should I offer in my Facebook ads for my B2B service?', 'saas'], ['How do I build a hero mechanism into my ad copy?', 'mobile']] as const) {
+    const topic = detectProblemTopics(problem)[0];
+    assert.equal(topic?.id, 'ads', problem);
+    const matches = recommendMentors({ problem, topicId: 'ads', product, team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER);
+    assert.equal(matches[0].slug, 'sabri-suby', problem);
+    assert.equal(new Set(matches.map(m => m.slug)).size, matches.length, problem);
+  }
+  for (const problem of ['Should I run paid ads for my app?', 'My Meta ad set is stuck in learning limited.', 'How many ad variations should I make per concept before I kill it?', 'Should my Facebook ads go to an advertorial or straight to the product page?', 'My paid ads get clicks but the landing page and the offer do not convert.', 'My trial starts from Meta ads are cheap but nobody subscribes.', 'Which headline should my App Store screenshots use to get more installs?'])
+    assert.notEqual(recommendMentors({ problem, topicId: 'ads', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'sabri-suby', problem);
+  assert.equal(recommendMentors({ problem: 'Google Ads conversion tracking is broken', topicId: 'google-ads', product: 'saas', team: false, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0].slug, 'max-crakanthorp');
+});

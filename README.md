@@ -179,6 +179,10 @@ Ben Heath (@BenHeath on YouTube, about 471,000 subscribers), founder of the UK M
 
 Alex Fedotoff (@AlexFedotofff on YouTube, about 87,000 subscribers), an e-commerce and branded-dropshipping operator who teaches Meta ads, joins the experts as a paid ads mentor under the `ads` topic. His library is 46 videos (12 March 2025 to 27 November 2026, about 13.4 hours) read in full through the YouTube transcript panel, plus a channel reference. Paid-ads questions about Andromeda, entity IDs, creative diversity, micro-angles, advertorials and native ads, pre-sell pages, Meta CPMs, e-commerce or Shopify funnels, upsells, order value, contribution margin or hiring a creative strategist route to him first; other paid-ads routes (Alex Becker, Vahe Baghdasaryan, Hamza Alsamraee, Apple Ads, Google Ads) are unchanged. His roster profile is his YouTube channel, so the Monday caption collector watches his new uploads. Calls use his own English voice.
 
+### Sabri Suby, 4 December 2026
+
+Sabri Suby (@SabriSubyOfficial on YouTube, about 547,000 subscribers), founder of the Australian digital marketing agency King Kong, joins the experts as the direct-response mentor under the `ads` topic. His library is 37 videos (30 January to 4 December 2026) read in full through the YouTube transcript panel. Paid-ads questions about lead magnets and free reports, opt-ins, lead generation, speed to lead, cost per lead or earnings per lead, ad headlines and long copy, a hero mechanism or Godfather offer, book-a-call funnels, B2B lead gen or Black Friday route to him first; Meta account mechanics keep Ben Heath, creative testing Hamza Alsamraee, advertorials and e-commerce funnels Alex Fedotoff, offers and landing pages in general Alex Becker, sales calls Alex Hormozi, Google Ads tracking Max Crakanthorp, and app subscription economics Vahe Baghdasaryan. Calls use his own voice, from his 4 November 2026 video on Meta ads on a low budget.
+
 ## Verify
 
 ```sh

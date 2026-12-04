@@ -83,6 +83,19 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "1ccc08142ab61b0428fccd1770a99468949e2b99b4335c17895ffe88b676f64d"
     }
   },
+  "sabri-suby": {
+    "audio": "/voices/sabri-suby.wav",
+    "source": "https://www.youtube.com/watch?v=u57s5wmdl5s&t=78",
+    "title": "Sabri Suby \u00b7 an urgent, hyper-specific offer",
+    "interval": "1:18.25\u20131:37.20",
+    "transcript": "So first of all, it needs to be an urgent, pressing problem that they're looking to solve. And the second thing that it must have is it must be hyper-specific. It can't be how to lose weight or how to grow your business. Narrow down to one specific problem that your prospect is looking to solve. And we do that by having something called a hero mechanism.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-12-04",
+      "audioSha256": "aaeb84114bf364afe872b70d27ce38a8ff2e11f3abd4ce9a244ced6a94a17f22",
+      "speechDenoiser": "dns64"
+    }
+  },
   "sam-gaudet": {
     "audio": "/voices/sam-gaudet.wav",
     "source": "https://www.youtube.com/watch?v=9aHU9JjttGg&t=374",
