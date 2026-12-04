@@ -2,7 +2,7 @@
 
 Part of the process in `docs/ai-visibility.md`. An assistant names a brand mostly because other sites already talk about it (section 2 of that file). This list says where a true and useful mention of Sauce could exist, ranked by how often assistants cited that kind of place in the weekly round, with the exact text for each.
 
-**Nothing here has been published.** Every item waits for Dave's yes. "Yes to 1 and 4" is enough: the session that receives it does the item, records it in the table at the bottom and never goes beyond what the item says. Accounts, passwords, one-time codes, sign-in clicks and the acceptance of a site's terms are always Dave's.
+**Status on 4 December 2026:** Dave said yes to items 3, 4, 5 and 6 (table at the bottom); the others wait for his yes. "Yes to 1 and 4" is enough: the session that receives it does the item, records it in the table at the bottom and never goes beyond what the item says. Accounts, passwords, one-time codes, sign-in clicks and the acceptance of a site's terms are always Dave's.
 
 ## Copy rules for every text below (from `AGENTS.md` and `docs/backlinks-kit.md`)
 
@@ -332,3 +332,7 @@ One listing does not make an assistant recommend Sauce. In the measured studies 
 
 | Date | Item | Dave's answer | Done by | Live link |
 |---|---|---|---|---|
+| 2026-12-04 | 3. GitHub repository | yes ("fait 3, 4, 5, 6") | Claude | Done: description, homepage, 8 topics and two README sections on https://github.com/best-trading-indicator-tools/gimmethesauce-mcp (commit `0373bf6`). |
+| 2026-12-04 | 4. MCP registries | yes | Claude | Nothing submitted. PulseMCP: submissions paused (its page, last updated 3 September 2026; it reads the Official MCP Registry, where Sauce is live). Smithery: now a curated directory, accounts and submissions closed since 31 October 2026. mcp.so: paid only ($39), excluded by rule 7. Glama: "Add Server" needs a new account (sign-up, robot check, terms): Dave's click, then Claude fills the form. |
+| 2026-12-04 | 5. Directories | yes | Claude | Nothing submitted yet. Toolradar asks for a sign-in first (Google, LinkedIn or an emailed code) and acceptance of its terms; PeerPush asks for an account too. Waiting for Dave to sign in on each site, then Claude fills the listing with the two texts. |
+| 2026-12-04 | 6. Reddit | yes | Dave | Text handed to Dave: Reddit refuses Claude's browser tools, so he posts it himself in r/SideProject. |
