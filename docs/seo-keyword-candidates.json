@@ -1,0 +1,255 @@
+{
+  "about": "Phrases seen in Google Keyword Planner, Google Trends, autocomplete, Reddit, Quora or Search Console that nobody has measured yet. Written by `npm run blog:research` (docs/seo-keyword-research.md): do not edit by hand. A candidate is not a reason to write; only a measured keyword in content/seo-keywords.json is.",
+  "candidates": [
+    {
+      "keyword": "app advertising",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "app design ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "app development ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "app ideas reddit",
+      "sources": [
+        "keyword-planner",
+        "autocomplete"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "application ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "1K-10K"
+    },
+    {
+      "keyword": "apps passive income",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "aso marketing",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "build in public",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "cal ai revenue",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "cluely revenue",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "easy apps to make",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "great startup ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "ideas to start a startup",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "1K-10K"
+    },
+    {
+      "keyword": "interesting app ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "mobile app advertising",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "prayer lock app",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "return on ad spend formula",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas advertising",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas content marketing",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas demand generation",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas email marketing",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas fees",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "saas lead generation",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "single page app ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "startup company ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "1K-10K"
+    },
+    {
+      "keyword": "startup ideas reddit",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "top app ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "unique app ideas for students",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "vibe coding ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "web application ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    },
+    {
+      "keyword": "y combinator startup ideas",
+      "sources": [
+        "keyword-planner"
+      ],
+      "seen": "2026-12-04",
+      "google": "100-1K"
+    }
+  ],
+  "dropped": []
+}

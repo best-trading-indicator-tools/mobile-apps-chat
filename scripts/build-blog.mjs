@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { load, JSON_SCHEMA } from 'js-yaml';
 import { z } from 'zod';
+import { clearsBar, searches } from './keyword-demand.mjs';
 
 const root = new URL('../content/blog/', import.meta.url);
 const art = new URL('../public/blog-art/', import.meta.url);
@@ -48,8 +49,8 @@ function checkKeyword(file, slug, data) {
   if (!data.keyword) throw new Error(file + ': articles dated ' + KEYWORD_RULE_FROM + ' or later need `keyword` in the front matter.' + fix);
   const entry = demand.keywords.find(item => item.keyword === data.keyword.toLowerCase());
   if (!entry) throw new Error(file + ': keyword "' + data.keyword + '" is not in content/seo-keywords.json.' + fix);
-  if (entry.volume < demand.minVolume || (entry.difficulty ?? 0) > demand.maxDifficulty) {
-    throw new Error(file + ': "' + entry.keyword + '" has ' + entry.volume + ' searches a month at difficulty ' + entry.difficulty + '; an article needs at least ' + demand.minVolume + ' searches and a difficulty of ' + demand.maxDifficulty + ' or less.' + fix);
+  if (!clearsBar(entry, demand)) {
+    throw new Error(file + ': "' + entry.keyword + '" has ' + searches(entry) + ' searches a month at difficulty ' + entry.difficulty + '; an article needs at least ' + demand.minVolume + ' searches and a difficulty of ' + demand.maxDifficulty + ' or less.' + fix);
   }
   if (entry.target && entry.target !== '/blog/' + slug) {
     throw new Error(file + ': "' + entry.keyword + '" already belongs to ' + entry.target + '. Improve that page instead of writing a second one for the same search.' + fix);
