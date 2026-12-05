@@ -2,7 +2,7 @@
 
 David finds most Sauce sources by chance on his X **For You** feed, which is well tuned to app and SaaS growth. On November 24, 2026 he asked for a daily scout: Claude reads his For You feed once a day, spots posts worth adding to Sauce and sends him a short French report. **He approves or rejects each candidate. Nothing is ingested without his yes.**
 
-A local scheduled task (`x-for-you-sauce-scout`, Claude desktop app on David's Mac, every day at 08:40 Paris) runs this runbook. It reads it first on every run.
+A local scheduled task (`x-for-you-sauce-scout`, Claude desktop app on David's Mac, every day at 08:40 and 19:40 Paris) runs this runbook. It reads it first on every run. The evening pass exists because one morning read misses everything posted during the day (December 5, 2026: Johnny Kam's 11:57 post was missed by the 08:40 run).
 
 How it differs from the other X intakes:
 
@@ -22,7 +22,7 @@ How it differs from the other X intakes:
 
 ## 1. Read the For You feed (Claude in Chrome)
 
-0. If `output/x-for-you-scout/<today, Paris>.md` already exists, today's scout is done: stop without sending anything (a manual run earlier in the day already reported).
+0. Morning run (before 14:00 Paris): the report file is `output/x-for-you-scout/<today, Paris>.md`. Evening run (14:00 or later): it is `output/x-for-you-scout/<today, Paris>-soir.md`. If that file already exists, this pass is done: stop without sending anything. The evening pass skips everything already in `seen.json`, so it only proposes what came in since the morning; if nothing new qualifies, send nothing (no "Rien de bon" report in the evening).
 1. Load the Chrome tools in one ToolSearch call: `tabs_context_mcp`, `tabs_create_mcp`, `navigate`, `computer`, `javascript_tool`, `get_page_text`, `find`, `tabs_close_mcp`. Call `tabs_context_mcp` with `createIfEmpty: true`, open a new tab, go to `https://x.com/home`.
 2. Check you are signed in and that **For you** is the selected tab:
 
@@ -68,7 +68,9 @@ Keep a post for a closer look only if it is useful to app and SaaS makers (the S
 
 Drop: news, politics, memes, motivation, fundraising announcements, pure product promos, engagement bait ("comment X and I'll DM you"), lists without content, and anything already reported (see `seen.json` below).
 
-Prefer, in this order: a concrete tactic with numbers or a case, from someone who did the work; a roster mentor's post; substance (thread, long post, X article, video) over a one-liner; strong bookmarks-to-views ratio (bookmarks signal reference value).
+**Views don't decide** (David, December 5, 2026): founders, media buyers and operators who built or scaled big brands, apps or SaaS and share their playbook are good sauce even at a few hundred views. Example: Johnny Kam (@johnnykam20), "$5.5k/day to $50k/day spend in 90 days", 867 views, DTC (https://x.com/johnnykam20/status/2129168372915204096). When a post claims operator-scale results, or the author is unknown, check the author's bio and pinned post (FxTwitter `https://api.fxtwitter.com/<handle>`) for their track record and write it in the report.
+
+Prefer, in this order: a concrete tactic with numbers or a case, from someone who did the work, ranked by the size of the author's own results (revenue, spend scaled, brands grown), not by the post's views; a roster mentor's post; substance (thread, long post, X article, video) over a one-liner; strong bookmarks-to-views ratio (bookmarks signal reference value).
 
 ## 3. Read each shortlisted post in full
 
@@ -99,7 +101,7 @@ Label proposal: a roster mentor's own post → that mentor's library (`content/f
 
 ## 5. Report and delivery
 
-Write `output/x-for-you-scout/YYYY-MM-DD.md` (Paris date) in French, short, best first, at most 8 proposals. "Rien de bon aujourd'hui" is a valid outcome. Template:
+Write the report file from step 0 (`YYYY-MM-DD.md` in the morning, `YYYY-MM-DD-soir.md` in the evening, Paris date) in French, short, best first, at most 8 proposals. "Rien de bon aujourd'hui" is a valid outcome. Template:
 
 ```md
 # Scout X « Pour toi » du <date> — <N> posts lus, <K> à valider

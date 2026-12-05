@@ -24,11 +24,13 @@ cp /Users/dave/sauce/.env.local "$WT/.env.local"   # DeepSeek key for the answer
 - Use https://x.com/i/grok only, not grok.com. Load it fresh to get an empty chat. Set the model to Auto: the "Select a model …" button opens Auto / Fast / Expert.
 - To type, focus `[aria-label="Ask Grok (AI agent)"]`, run `document.execCommand('insertText', false, question)`, check the length, then click `button[aria-label="Send"]`. To clear a draft, press cmd+a then Backspace.
 - Wait until the "Stop" button disappears. Read the answer with get_page_text. If the URLs aren't in the text, read the link hrefs inside the answer with javascript_tool.
-- Ask exactly this, with the dates filled in:
+- **Who posted matters more than how viral the post is** (Dave, December 5, 2026). A post by someone who built or scaled big brands, apps or SaaS (7–8 figure revenue, large ad spend scaled, exits) sharing their playbook is good sauce even at 800 views. Example Dave found by hand that the old "most viral" question missed: Johnny Kam (@johnnykam20), "$5.5k/day to $50k/day spend in 90 days", 867 views (https://x.com/johnnykam20/status/2129168372915204096). DTC/ecom operators count when the tactic transfers to apps (Meta spend structure, creatives, scaling, new markets).
+- Ask both questions, every run, in the same chat, with the dates filled in. First:
 
-> Find the most viral posts on X published on {DAY} (Paris time) about marketing or growth for mobile apps or SaaS: organic content and UGC, short-form video formats and hooks, paid ads (Meta, TikTok, Apple Ads, Google), ASO, onboarding and paywalls, pricing, launches, distribution and creator programs. Keep only posts with concrete, reusable tactics, numbers, frameworks or case results, from people who actually do the work. Exclude memes, giveaways, pure product promos, engagement bait, AI-generated threads and reposts. For each post give: author name and @handle, the exact post URL (x.com/<handle>/status/<19-digit id>), views, likes and bookmarks, whether it is a text post, a thread, a video or a linked article, and one line on the tactic. List up to 15, most useful first.
+> Find posts on X published on {DAY} (Paris time) by proven operators: founders, growth leads, media buyers and agency owners who state big results of their own (revenue or MRR, ad spend they scaled, brands, apps or SaaS they grew, exits), sharing how they did it. View count does not matter: include small accounts and posts under 1,000 views. Topics: marketing or growth for mobile apps, SaaS and DTC brands: paid ads (Meta, TikTok, Apple Ads, Google), creative strategy, scaling ad spend, UGC and creator programs, organic short-form, hooks and formats, ASO, onboarding and paywalls, pricing, launches, new markets. Keep only posts with concrete, reusable tactics, numbers, frameworks or case results. Exclude memes, giveaways, pure product promos, engagement bait, AI-generated threads and reposts. For each post give: author name and @handle, the result they claim and where they state it, the exact post URL (x.com/<handle>/status/<19-digit id>), views, likes and bookmarks, whether it is a text post, a thread, a video or a linked article, and one line on the tactic. List up to 15, strongest author results first.
 
-- If the answer is thin (fewer than 5 posts), ask one follow-up in the same chat: "Also search for viral posts from {DAY} about app marketing, SaaS growth, UGC, TikTok for apps, paywalls or Meta ads for apps, with the same rules."
+- Then, in the same chat: "Now the most viral posts from {DAY} about app marketing, SaaS growth, UGC, TikTok for apps, paywalls or Meta ads, with the same rules and the same fields. Skip any post you already listed."
+- Merge both answers before the shortlist. The author gate in step 3 still applies to everything.
 - On an X login page, a CAPTCHA or a Grok usage limit, stop asking. Say what you saw, and keep whatever answers you already have.
 
 ## 3. Shortlist
@@ -42,8 +44,9 @@ For every URL Grok gave:
    - **Announced results:** the author reports concrete results from their own work: revenue or MRR, downloads, signups, paying users, CAC or ROAS, or views on their own or their clients' content. Independent verification is not required, but the figure must be the author's own claim about work they did, and it stays labeled self-reported in the note. Record the figure and where the author states it (this post, their bio or an earlier post) in the leads log.
    - **Not enough:** advice with no result of the author's own; summaries of other people's results or interviews; restated public reports; follower counts or funding alone. Log those as `rejected` with the reason `no own results`.
    Prefer stronger evidence when ranking: revenue over downloads, and downloads over views. An independent source (TrustMRR, Sensor Tower, press) raises the score but is not required.
-4. Score what is left on decision value for an app or SaaS maker:
+4. Score what is left on decision value for an app or SaaS maker. Views and likes are not a criterion; the size of the author's own results is:
    - a concrete tactic, number or case beats opinion;
+   - a bigger, operator-scale result (scaled brands, large spend, 7–8 figure revenue) beats a viral post by a small account;
    - an operator's own result beats a commentator's;
    - substance (a thread, a long post, a video or an article) beats a one-liner.
    Note any conflict of interest, such as the author selling the tool they recommend.
