@@ -107,3 +107,6 @@ Same text for every form; only the fields each form asks for.
 |---|---|---|---|
 | 2026-12-03 (before) | #9,967 of 14,930 (▼614 in 7 days; popularity score 3,000) | 733rd of 1,022 | not listed |
 | 2026-12-03 (after submissions) | unchanged (mcptop snapshots once a day; recheck from 2026-12-04) | unchanged | not listed (blocked on the ID check) |
+| 2026-12-05 | #10,282 of 15,514 (▼152 in 24 h, ▼990 in 7 days; popularity score flat at 3,000, trending not ranked) | 752nd of 1,066 | not listed |
+
+The slide is the same trend as before the submissions: other connectors are gaining installs while Sauce's stay flat. None of the new directories is live yet, so they can't have moved the rank; recheck once one goes live.
