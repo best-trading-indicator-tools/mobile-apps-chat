@@ -143,3 +143,10 @@ test('app, idea and newsletter pages are linked from related pages, not only fro
   const menu = [...NAV_GROUPS, ...FOOTER_EXTRA].flatMap(group => group.links.map(link => link.href));
   assert.ok(menu.includes('/newsletter'));
 });
+
+test('a glossary term no article mentions yet is listed as a related term of another term', () => {
+  for (const slug of ['net-revenue-retention']) {
+    assert.ok(getTerm(slug), slug);
+    assert.ok(GLOSSARY.some(t => t.slug !== slug && t.related.includes(slug)), `${slug} is only linked from /glossary`);
+  }
+});

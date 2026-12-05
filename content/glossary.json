@@ -8,7 +8,7 @@
     "why": "MRR shows the size of the recurring business independently of when customers happen to pay, so you can compare months with different plan mixes.",
     "pitfall": "MRR is not cash. Those 60 annual subscribers paid $3,600 up front but add only $300 of MRR. Store fees, refunds and taxes are usually excluded, so check whether a reported figure is gross or net.",
     "source": { "title": "RevenueCat’s MRR chart definition", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts/monthly-recurring-revenue-mrr-chart" },
-    "tools": ["views-to-mrr", "subscription-pricing"], "playbooks": ["subscriptions", "bootstrapping"], "related": ["arr", "churn-rate", "arpu"], "guides": ["annual-discount-cash-versus-contribution"]
+    "tools": ["views-to-mrr", "subscription-pricing"], "playbooks": ["subscriptions", "bootstrapping"], "related": ["arr", "churn-rate", "arpu", "net-revenue-retention"], "guides": ["annual-discount-cash-versus-contribution"]
   },
   {
     "slug": "arr", "term": "ARR (annual recurring revenue)",
@@ -19,7 +19,7 @@
     "why": "ARR is the headline figure founders and buyers use to compare subscription businesses of different sizes.",
     "pitfall": "Some public claims call annualized total revenue “ARR”, including one-time purchases or a single strong month. Ask what is included and which month was multiplied.",
     "source": { "title": "RevenueCat’s chart definitions", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts" },
-    "tools": ["views-to-mrr"], "playbooks": ["bootstrapping", "app-acquisitions"], "related": ["mrr"], "guides": []
+    "tools": ["views-to-mrr"], "playbooks": ["bootstrapping", "app-acquisitions"], "related": ["mrr", "net-revenue-retention"], "guides": []
   },
   {
     "slug": "churn-rate", "term": "Churn rate",
@@ -30,7 +30,7 @@
     "why": "Churn sets how long revenue from each customer lasts, which drives lifetime value and how much you can spend to acquire a customer.",
     "pitfall": "A cancellation request is not churn yet: the subscriber usually keeps access until the period ends. Separate voluntary cancellations from failed payments, which you can often recover.",
     "source": { "title": "RevenueCat’s churn chart definition", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts/churn-chart" },
-    "tools": ["churn-to-lifetime", "ltv"], "playbooks": ["subscriptions"], "related": ["involuntary-churn", "ltv", "retention-curve"], "guides": ["scheduled-cancellations-vs-churn"]
+    "tools": ["churn-to-lifetime", "ltv"], "playbooks": ["subscriptions"], "related": ["involuntary-churn", "ltv", "retention-curve", "net-revenue-retention"], "guides": ["scheduled-cancellations-vs-churn"]
   },
   {
     "slug": "net-revenue-retention", "term": "Net revenue retention (NRR)",
