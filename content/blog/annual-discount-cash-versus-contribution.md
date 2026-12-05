@@ -17,6 +17,8 @@ prompt: "I’m deciding between monthly and annual subscription offers. I’ll a
 
 A $60 annual offer is a 50% discount against twelve $10 monthly payments. It also collects six times the gross amount at the first payment. Neither observation tells you which offer contributes more over a year. For that, count how many monthly renewals you expect and what each paid month costs to serve.
 
+The billing period is the second pricing choice. The first, for a SaaS sold to teams, is [what you charge for](/blog/saas-pricing-models): one flat price, each seat, a tier or each unit of usage.
+
 In the hypothetical example below, a monthly payer contributes **$59.28** in the first year and an annual payer contributes **$39**. Increasing monthly renewal loss from 8% to 20% reverses that result. Use the [Subscription Pricing calculator](/tools/subscription-pricing) to compare your own offer mix; these inputs are invented, not plan benchmarks.
 
 ## Hold the customer horizon fixed

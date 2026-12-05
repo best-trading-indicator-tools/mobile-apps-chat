@@ -33,6 +33,17 @@
     "tools": ["churn-to-lifetime", "ltv"], "playbooks": ["subscriptions"], "related": ["involuntary-churn", "ltv", "retention-curve"], "guides": ["scheduled-cancellations-vs-churn"]
   },
   {
+    "slug": "net-revenue-retention", "term": "Net revenue retention (NRR)",
+    "seoTitle": "Net Revenue Retention (NRR): Formula & Example", "heading": "What is net revenue retention (NRR), and how do you calculate it?",
+    "short": "Net revenue retention is the share of recurring revenue you still collect from a group of existing customers after a period, counting their upgrades, downgrades and cancellations but no new customers.",
+    "formula": "NRR = (starting MRR + expansion MRR + reactivation MRR − contraction MRR − churned MRR) ÷ starting MRR, usually measured over 12 months",
+    "example": "Customers who paid $10,000 of MRR a year ago now pay $10,500: they added $1,800 in upgrades and extra seats, downgraded $400 and cancelled $900. NRR = ($10,000 + $1,800 − $400 − $900) ÷ $10,000 = 105%.",
+    "why": "Above 100%, existing customers grow revenue on their own, so each new customer adds to a base that is already growing. It is the clearest sign that a per-seat or usage price grows with the value customers get.",
+    "pitfall": "Revenue from customers who joined during the period must stay out, or NRR is inflated. Gross revenue retention leaves expansion out and can never exceed 100%; report both, because a few large upgrades can hide heavy churn.",
+    "source": { "title": "ChartMogul’s net revenue retention definition", "url": "https://chartmogul.com/saas-metrics/nrr/" },
+    "tools": [], "playbooks": ["subscriptions", "bootstrapping"], "related": ["churn-rate", "mrr", "arr"], "guides": []
+  },
+  {
     "slug": "ltv", "term": "LTV (customer lifetime value)",
     "seoTitle": "Customer Lifetime Value (LTV): Formula & Example", "heading": "What is customer lifetime value (LTV)?",
     "short": "LTV is the revenue or contribution you expect from one customer over the whole time they stay.",
