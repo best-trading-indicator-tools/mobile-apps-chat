@@ -20,6 +20,7 @@ export const chapters: Chapter[] = [
         p: [
           'Gabe Kwakyi’s warning is blunt: pushing marketing money into a weak product kills it faster, while a product with good conversion, retention and ratings scales once the right creatives are found. Jack Shukman’s team at The Way worked on the product first and only started growth work after three or four months of strong feedback, engagement and retention [kwakyi].',
           'When downloads and usage grow but almost nobody pays, Adam Lyttle locates the weak step in the existing funnel before buying more traffic [lyttle]. Alex Slater goes the same way when ads get attention but nobody subscribes: check product quality, price and trust before you blame the marketing [slater].',
+          'If organic converts and cold ads stall, ask what organic viewers learned before they arrived. Jeremy Haynes saw this in businesses selling through calls: warm viewers knew the offer before booking, while cold traffic needed the missing education. For an app, test whether a quick demonstration in the ad or store listing improves activation and payer cost before adding another step [haynes-cold].',
           'Scaling can also change who you buy. When a paywall that used to work loses conversion as ad spending grows, Jake Mor first checks whether scaling changed the audience before treating the old winner as permanent [mor]. So write down your install-to-paid rate and early retention before you start, to see what paid traffic changes.',
         ],
       },
@@ -28,6 +29,7 @@ export const chapters: Chapter[] = [
         p: [
           'Guillem Ros checks lifetime value, margin and payback against acquisition cost before expanding ads; Hevy’s low price is why its paid tests stayed cautious [guillem]. Vitaly from Adapty knows no one who started paid performance before meaningful revenue or investment: in his simple model, breaking even means spending roughly one year of LTV, about $40–60, per customer upfront [payback].',
           'Max Crakanthorp traces the chain from cost per click through paid conversion rate to cost per acquisition, then compares it with what a customer contributes over a consistent payback window [cpa]. His promotion example shows why margin matters: at $100 of revenue and $50 of variable cost, break-even ROAS is 2, and a 30% discount raises it to 3.5 if those costs stay fixed [roas].',
+          'Write down when you would scale, hold or pull back before the test. Haynes starts with guessed thresholds and models the change from an early event to a paying customer. For trials, multiply trial-to-paid conversion by net contribution per payer inside your payback window to get a break-even cost per trial. Leave a margin below it and update the thresholds as cohorts mature [haynes-cost].',
           'Compare like with like. Subscriber LTV and install LTV use different denominators, so align the population, observation window and plan mix before you set either against acquisition cost [ltv]. Jake Mor adds that LTV is an average hiding a wide spread of customers [payback].',
           'Alex Becker, founder of the ad-tracking company Hyros, sets what he pays from lifetime value rather than from the first sale: he says Hyros sometimes pays about $500 for a sales call from ads, breaks even after about four months and makes about $2K per call over two years, which lets it outbid competitors who need a profit at once. That is a B2B product sold on calls with years of retention behind it and the figures are self-reported; apply the principle with your own measured payback, never with an assumed lifetime value [becker-ltv].',
           'Alex Hormozi checks three numbers before he buys traffic: the full cost of getting a customer, lifetime value counted as gross profit and not revenue, and the cash a new customer pays in the first 30 days. He wants lifetime gross profit above 3 to 1 against that cost, and the 30-day cash to cover it, so each customer pays for the next. When the 30-day cash falls short, he adds something to buy early, such as an upsell or an add-on, before cutting spend. These are his rules of thumb with invented examples, from services, not measured app benchmarks [hormozi-cac].',
@@ -49,6 +51,7 @@ export const chapters: Chapter[] = [
         h: 'Keep cash for the payback window',
         p: [
           'Anada Lakra leads with annual plans partly for measurement: the cash arrives right after the 7-day trial, so first-year LTV to CAC per channel is known at once and can be reinvested, while a monthly subscriber may stay one month or 24 [payback]. Cash collected is still not profit: separate when money arrives from refunds, costs and acquisition payback [cash].',
+          'When payback is too slow, Haynes suggests testing whether more of the value can be collected up front. His example is a service that combined prepayment and bundling, so treat it as a hypothesis for app billing. Compare a clear prepaid option against the current plan on net contribution per install, cash payback and refunds [haynes-cash].',
           'Thomas Petit advises gambling only money you can afford to lose, because returns may not come back quickly; one of his clients funded only initiatives promising at least a two-week return [petit-2023]. David Vargas describes the opposite failure: tourists who launch Meta, TikTok and Apple Ads at $100–200 a day and drop most of them after five days [vargas].',
         ],
         fig: { visual: '/research/adapty-meta-q3-2026/payers.webp' },
@@ -57,6 +60,9 @@ export const chapters: Chapter[] = [
     takeaway: 'Fix the weakest step of your funnel first, know what one paying customer is worth after costs, and start only when you can fund enough conversions for the platform to learn.',
     sources: {
       'organic-cost': note('khennavong-martin-organic-cost'), 'warm-first': note('khennavong-martin-warm-before-cold'),
+      'haynes-cold': note('jeremy-haynes-warm-organic-to-cold-paid'),
+      'haynes-cost': note('jeremy-haynes-cost-per-result-thresholds'),
+      'haynes-cash': note('jeremy-haynes-upfront-cash-payback'),
       'offer-test': note('terry-khennavong-ads-vs-organic-offer-validation'),
       'becker-ltv': doc('alex-becker', 'alex-becker-ads-ltv-niche-offer-brand-flywheel-2026'), 'hormozi-cac': doc('alex-hormozi', 'alex-hormozi-acq-cac-ltv-30-day-cash-2026'),
       kwakyi: note('growth-gems-product-before-paid-and-channel-fit'),
@@ -78,6 +84,7 @@ export const chapters: Chapter[] = [
       { q: 'Downloads grow but almost nobody pays. What do Adam Lyttle and Alex Slater check before buying more traffic?', options: ['Which ad network is cheapest', 'The weak step in the funnel: product, price and trust', 'Whether a bigger creator would help', 'The CPM of each placement'], answer: 1, why: 'Adam Lyttle locates the weak step in the existing funnel before increasing acquisition [lyttle], and Alex Slater checks product quality, price and trust before buying more traffic [slater].' },
       { q: 'At $100 of revenue and $50 of variable cost, break-even ROAS is 2. What does a 30% discount do to it if costs stay fixed?', options: ['Lowers it to 1.4', 'Leaves it at 2', 'Raises it to 3.5', 'Raises it to 2.6'], answer: 2, why: 'In Max Crakanthorp’s example, a 30% price discount raises break-even ROAS from 2 to 3.5 when variable costs stay fixed [roas].' },
       { q: 'What does Thomas Petit (November 2026) say you should be able to fund before starting conversion-optimized ads?', options: ['100+ conversions at a high CAC, judged over the following weeks', 'One week at a small daily budget', 'A single winning creative', 'Nothing: start small and scale later'], answer: 0, why: 'If you cannot commit to 100+ conversions at a high CAC just for the machine to learn, better not even start [budget].' },
+      { q: 'What two inputs set a break-even cost per trial?', options: ['CPM and click-through rate', 'Annual list price and install count', 'Trial-to-paid conversion and net contribution per payer in the payback window', 'The network average and your daily budget'], answer: 2, why: 'Use the conversion from trial to paying customer and what each payer contributes in the same window. Leave room below that ceiling when deciding whether to scale [haynes-cost].' },
       { q: 'Why do some founders lead with annual plans when they start paid ads?', options: ['Annual plans are never refunded', 'Ad platforms charge less for annual subscribers', 'Annual cash equals profit', 'Cash arrives after the trial, so first-year LTV to CAC per channel is known at once'], answer: 3, why: 'Anada Lakra leads with annual plans partly for measurement: cash arrives right after the 7-day trial, so first-year LTV to CAC per channel is known at once [payback]. That cash is still not profit [cash].' },
       { q: 'Your paywall converted well, then conversion fell as you scaled ads. What does Jake Mor check first?', options: ['Whether Apple changed its fees', 'Whether scaling changed the audience', 'Whether the paywall colors are wrong', 'Whether to double the budget'], answer: 1, why: 'He checks whether scaling acquisition changed the audience before treating an old paywall winner as permanent [mor].' },
     ],
@@ -111,6 +118,7 @@ export const chapters: Chapter[] = [
         p: [
           'Ad dashboards stop at clicks, installs and cost; what matters happens later, in the app. Airbridge illustrates it with invented example data: a discount ad at $0.70 per install brings 6 subscribers while a founder story ad at $2.10 per install brings 38, at about the same spend. Per subscriber that is roughly $356 against $56: the most expensive install was the cheapest subscriber [airbridge].',
           'The example is a vendor’s sales pitch, but the habit holds: rank ads and campaigns by cost per trial and cost per paying subscriber on matured cohorts, and keep spend per ad comparable before you judge [airbridge]. Hannah Parvaz anchors on the blended number: $200K of spend that brings 4K new payers is a $50 CAC, whatever each platform claims [hannah].',
+          'If cheap acquisition still produces weak subscriber revenue, inspect the promise as well as the tracking. Haynes describes a webinar that attracted the wrong prospects even when its early metrics looked healthy. Interview retained payers, test a message that speaks to their situation, and measure payer cost with the same offer and observation window [haynes-message].',
           'Matured cohorts are slow, so attribution tools now forecast them. Adapty’s sales material shows a predicted ROAS curve per campaign from its first days, with a confidence band and a projected payback day, to scale or cut a campaign while it still runs [adapty-attr]. Use a forecast like that to cut clear losers early, then confirm the winners on matured cohorts: a prediction is not revenue.',
         ],
         fig: { visual: '/research/airbridge-ad-truth/dashboard-vs-in-app-example.webp' },
@@ -140,6 +148,7 @@ export const chapters: Chapter[] = [
       hannah: note('subscription-playbook-measurement-decisions'),
       gessica: note('gessica-meta-2026-measurement'),
       airbridge: note('airbridge-ad-truth-dashboard-vs-in-app'),
+      'haynes-message': note('jeremy-haynes-messaging-and-payer-quality'),
       view: note('adapty-meta-q3-attribution'),
       read: d('thomas-petit', 'My Apple Ads installs and cost'),
       brand: d('max-crakanthorp', 'My Google Ads branded ROAS'),
@@ -511,6 +520,7 @@ export const chapters: Chapter[] = [
         p: [
           'AppsFlyer’s 2026 Performance Index ranks Apple Ads first for iOS non-gaming apps, then Meta Ads, Google Ads and TikTok for Business [pi]. On Android non-gaming, Google Ads leads, followed by Meta Ads and TikTok for Business [pia].',
           'A rank is not a return. The 2026 power rank combines install volume with the change in advertisers’ spend; it does not measure ROAS, retention or profit for any app [rank]. Use it to shortlist, then test one higher-ranked alternative with a fixed budget, a payer-cost metric and a refund or retention guardrail [next].',
+          'Haynes generally prioritizes Meta for high-ticket services because he expects faster profitable payback there. For an app, compare the cost of testing another message on the current network with the cost and time to learn on a second one. A search-led app and an app with proven TikTok formats may start with different advantages [haynes-channel].',
           'Google App Campaigns give no keyword choice, and brand searches can inflate their results. Lucas Moscon, whose company sells the tracking links this needs, describes enhanced app campaigns: web campaigns that redirect to the store, unlocking keyword-level Search and YouTube Shorts placements, starting with brand defense and aiming for about 10 primary conversions per campaign per day [eac]. On Google iOS campaigns, Ashley Black adds that without substantial video you limit reach [tg].',
         ],
         fig: { visual: '/research/appsflyer-performance-index-2026/ios-non-gaming.webp' },
@@ -558,6 +568,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Scale in measured steps with creative ready, hedge against a single platform, add one network at a time judged on payer cost, and cut channels with a written diagnosis rather than a CPM.',
     sources: {
+      'haynes-channel': note('jeremy-haynes-which-paid-channel-next'),
       'hamza-buffer': doc('hamza-alsamraee', 'hamza-alsamraee-do-not-scale-at-breakeven-cpa-2026-08-26'), 'hamza-doubling': doc('hamza-alsamraee', 'hamza-alsamraee-cpa-rise-when-doubling-budget-2026-09-16'),
       vech: doc('alex-vech', '92b6b34524238241'),
       maxscale: d('max-crakanthorp', 'When should I scale Google Ads'),

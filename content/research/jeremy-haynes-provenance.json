@@ -1,0 +1,65 @@
+{
+  "publisher": "Jeremy Haynes (Jeremy Haynes Q&A)",
+  "channelUrl": "https://www.youtube.com/@TheHaynesFeed/videos",
+  "checkedAt": "2026-12-05",
+  "scope": "Shared general marketing knowledge for mobile app makers. Six selected public videos, chosen for decision usefulness.",
+  "method": "Original watch pages, descriptions, dates, chapter markers and full English auto-captions read in connected Chrome. Figures are illustrative or speaker-reported as applicable. Account-level analytics and advertising claims were not independently audited.",
+  "visualReview": "Sampled the cost-model walkthrough at 03:23, 03:49, 04:24, 06:11 and around 07:12. Sampled overlays were either an iPad home screen or incomplete handwritten notes without all column labels. Kept the arithmetic in text. The other five videos had transcript and watch-page review only.",
+  "sources": [
+    {
+      "noteId": "jeremy-haynes-cost-per-result-thresholds",
+      "url": "https://www.youtube.com/watch?v=C3Uk3aFyD54",
+      "publishedAt": "2026-10-04",
+      "sections": [
+        "2:36–3:23 guess the ranges",
+        "3:23–7:12 model the funnel and costs",
+        "7:12–9:33 define actions"
+      ]
+    },
+    {
+      "noteId": "jeremy-haynes-upfront-cash-payback",
+      "url": "https://www.youtube.com/watch?v=_758oFN5_sk",
+      "publishedAt": "2026-10-21",
+      "sections": [
+        "0:21–3:42 delayed payback, prepayment and reported outcome",
+        "3:42–6:16 bundles and optional cross-sells"
+      ]
+    },
+    {
+      "noteId": "jeremy-haynes-messaging-and-payer-quality",
+      "url": "https://www.youtube.com/watch?v=gfeHdODSBps",
+      "publishedAt": "2026-10-26",
+      "sections": [
+        "0:28–2:47 weak economics despite healthy metrics",
+        "2:47–4:36 change the promise and interview buyers"
+      ]
+    },
+    {
+      "noteId": "jeremy-haynes-organic-content-after-the-click",
+      "url": "https://www.youtube.com/watch?v=nC5MWa6cfGQ",
+      "publishedAt": "2026-11-05",
+      "sections": [
+        "0:10–5:04 buyer journey and call booking",
+        "5:04–7:44 nonattendance and content across stages"
+      ]
+    },
+    {
+      "noteId": "jeremy-haynes-warm-organic-to-cold-paid",
+      "url": "https://www.youtube.com/watch?v=atjLdeV26Ng",
+      "publishedAt": "2026-11-11",
+      "sections": [
+        "0:00–2:36 the missing education and the team’s job",
+        "4:32–7:30 capped learning and diagnosing the next test"
+      ]
+    },
+    {
+      "noteId": "jeremy-haynes-which-paid-channel-next",
+      "url": "https://www.youtube.com/watch?v=IWQG2Mdl9mg",
+      "publishedAt": "2026-12-03",
+      "sections": [
+        "0:10–2:52 platform preferences and scope",
+        "2:52–4:22 profitability, message angles and next channel"
+      ]
+    }
+  ]
+}

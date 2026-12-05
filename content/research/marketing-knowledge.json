@@ -1,5 +1,200 @@
 [
   {
+    "id": "jeremy-haynes-cost-per-result-thresholds",
+    "title": "Jeremy Haynes: set hold, scale and pullback thresholds from downstream funnel economics",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=C3Uk3aFyD54",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-04",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "cost per result",
+      "maximum CAC",
+      "break-even CPA",
+      "net contribution",
+      "cost per trial",
+      "scale triggers",
+      "payback window"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "what should my cost per result be",
+      "maximum cost per trial",
+      "scale hold or cut",
+      "cost per result thresholds",
+      "good great and intolerable"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "Haynes suggests sketching good, great and intolerable costs per result, then replacing the guesses with a downside model and linking each range to a scale, hold or pullback action. His illustrative call funnel spends $15,000 at $300 per booked call, producing 50 bookings, a 50% show rate, a 20% close rate on attended calls, five deals at $7,000 collected, and $35,000 gross cash for 2.33 gross ROAS. That is before commissions, software, labor and fulfillment. His model tests a higher cost per call against what the business keeps.",
+    "application": "Sauce synthesis: For an app, choose a payback window that runway can fund. Multiply conservative trial-to-paid conversion by net contribution per payer within that window to get the break-even cost per trial. Net contribution uses collected proceeds after platform fees, refunds and variable delivery costs. Set a lower scale threshold with a margin buffer, hold when evidence is immature and pull back above the ceiling once the cohort is mature and attribution reconciled.",
+    "limits": "The call model is illustrative, and Haynes’s call and webinar cost ranges are practitioner observations for high-ticket sales. Neither those numbers nor his spreadsheet ratio are app benchmarks. Complementary with Max Crakanthorp’s margin-adjusted CPA and Hamza Alsamraee’s incremental CPA buffer. Compare incremental spend with matured cohorts, because an average can hide expensive new conversions."
+  },
+  {
+    "id": "jeremy-haynes-upfront-cash-payback",
+    "title": "Jeremy Haynes: test a higher upfront order value when acquisition pays back too slowly",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=_758oFN5_sk",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-21",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "upfront cash",
+      "cash payback",
+      "average order value",
+      "aov",
+      "annual plan",
+      "subscription economics",
+      "bundles"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "ads lose money upfront",
+      "paid ads pay back too slowly",
+      "raise the aov",
+      "monthly plan covers cac too slowly"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "Haynes reports that one VA placement business sold a $1,000 monthly service, whose clients typically stayed at least three months. He advised charging $3,000 upfront, keeping monthly billing as a fallback with a three-month agreement, and offering relevant multi-seat bundles. He reports ROAS moving from 0.6–0.8 to a little over 2 after the changes. Several levers moved together.",
+    "application": "Sauce synthesis: If recurring demand is real and the problem is cash timing, compare a clear prepaid annual option with the current plan in a randomized test of new paid users. Track net contribution per install over the same cohort window, cash payback, paid conversion and refunds. If prepaid cash rises while contribution per install falls, keep investigating price, mix or acquisition quality before increasing spend.",
+    "limits": "Unaudited service case with no spend, measured term mix or margin data. No causal separation of prepayment, contract and bundling. Agreeing with BoldVoice’s early cash rationale does not establish an annual-first default: Nick Godwin reports an app where weekly-first raised day-60 revenue per user. Use measured net contribution per install, and never transpose service lock-ins to consumer subscription terms."
+  },
+  {
+    "id": "jeremy-haynes-messaging-and-payer-quality",
+    "title": "Jeremy Haynes: diagnose who the promise attracts when conversion metrics look healthy",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=gfeHdODSBps",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-10-26",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "lead quality",
+      "payer quality",
+      "ad messaging",
+      "audience fit",
+      "cheap installs",
+      "subscriber acquisition"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "wrong people keep coming through",
+      "good metrics but wrong users",
+      "cheap installs but no subscribers",
+      "wrong people with my ads"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "Haynes recounts a webinar with healthy upper funnel activity but poor collected order value or weak closing because it attracted prospects who could not afford the offer. He describes changing the promise and aligning the pitch and follow-up with the intended buyer. He recommends talking to desirable buyers about their situation, pain and desired outcome before rewriting the message.",
+    "application": "Sauce synthesis: Compare the current high-click angle with one that names the right buyer, their actual problem and a demonstrable outcome. Carry the promise through the store page and first session, hold the offer and measurement window steady, and rank the variants on cost per paying subscriber and net contribution per visitor. Interview retained payers and look for the context missing from the cheaper variant.",
+    "limits": "Anonymous webinar anecdote. His suggested relationship between an earnings claim and the income of people it attracts is unvalidated and unsuitable as a targeting rule. Complementary with the Airbridge install-versus-payer illustration and Jake Mor’s warning that scaling can shift the audience. Cheap traffic can still work if downstream economics hold."
+  },
+  {
+    "id": "jeremy-haynes-organic-content-after-the-click",
+    "title": "Jeremy Haynes: keep answering buyer questions after a paid click or signup",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=nC5MWa6cfGQ",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-11-05",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "organic content",
+      "paid and organic",
+      "paid lead nurture",
+      "trial nurture",
+      "awareness",
+      "buyer education"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "organic content to make paid ads more profitable",
+      "what happens after the ad click",
+      "paid signups do not activate",
+      "content after paid signup"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "In Haynes’s first-person landscaping example, educational posts helped him understand his options. He booked a call after an ad, then found a better fit through subsequent content and missed the call. He uses the anecdote to advocate educational content for awareness, consideration and conversion, including after a prospect takes the first action.",
+    "application": "Sauce synthesis: Map one genuine buying question to each stage: problem awareness, how the app achieves the outcome, and getting to a first result. Put one useful demo or answer in the app or a consented message after signup. Test it against the current flow on new paid signups, comparing first meaningful action and paid conversion with opt-outs or unsubscribes as a guardrail.",
+    "limits": "Personal purchase anecdote and hypothesis about recommendation systems. It does not show how platform algorithms use booking signals or prove that adding organic content increases incremental profit. Related to Alex Becker’s self-reported branded-search spillover in the opposite direction. A comparison group is needed to quantify either effect."
+  },
+  {
+    "id": "jeremy-haynes-warm-organic-to-cold-paid",
+    "title": "Jeremy Haynes: restore the education cold audiences missed when copying an organic funnel",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=atjLdeV26Ng",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-11-11",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "cold traffic",
+      "organic to paid",
+      "education-first funnel",
+      "organic funnel",
+      "paid ads failing",
+      "product education"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "organic works but paid ads fail",
+      "organic converts but paid does not",
+      "cold traffic needs education",
+      "copy our organic funnel for paid"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "Haynes argues that warm content viewers often understand and trust the offer before a sales funnel sees them. Copying a direct-to-call funnel onto paid cold traffic removes that preparation. His high-ticket decision is to add authentic education before booking if closers cannot teach during the call, or let a capable sales team handle it. Initial tests buy learning and should be judged against the problem they were designed to diagnose.",
+    "application": "Sauce synthesis: For a self-serve app, compare cold ads sending users to the current store or web flow with a cold path that shows the missing proof or product demo before the paywall. Keep warm and cold cohorts separate. Hold the offer fixed, measure cost per activated user and matured cost per payer, and cap test spend. Use the extra step only if its conversion lift outweighs the friction.",
+    "limits": "Practitioner guidance for high-ticket closers with anecdotal webinar timelines. It complements Derick Carneiro’s education inside the ad and Terry Khennavong and Martin’s warm-first test. A simple, familiar app can explain itself in the creative or store page without an extra step."
+  },
+  {
+    "id": "jeremy-haynes-which-paid-channel-next",
+    "title": "Jeremy Haynes: compare channels on time to profitable return and cost of learning",
+    "author": "Jeremy Haynes (Jeremy Haynes Q&A)",
+    "url": "https://www.youtube.com/watch?v=IWQG2Mdl9mg",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-05",
+    "topics": [
+      "paid-channel selection",
+      "Meta versus TikTok",
+      "Google Search ads",
+      "when to diversify",
+      "paid media budget",
+      "incremental CAC"
+    ],
+    "activationTopics": [
+      "jeremy haynes"
+    ],
+    "activationPhrases": [
+      "which platform should my next ad dollars go to",
+      "meta google or tiktok for paid ads",
+      "when should i add a second ad network",
+      "where should my next ad dollars go"
+    ],
+    "coverage": "Original YouTube watch page, dated description, chapter markers and complete English auto-caption transcript reviewed in Chrome on December 5, 2026. Captions are automated. Visual review was limited to sampled cost-model frames.",
+    "visuals": [],
+    "summary": "For high-ticket products and services, Haynes generally starts with Meta, likes Google Search more than Google Display and expects YouTube to take longer to tune. Before opening a new platform, he suggests finding further opportunities in a profitable first channel, including substantively different messages. His new-channel decision weights probability, speed of payback and cost of learning.",
+    "application": "Sauce synthesis: For a mobile app choose using whichever source can reach and measure the next incremental payer within the available budget and staff time. Where the core channel has headroom, test a new proven-audience angle there against a ring-fenced exploration budget for one alternative. Compare matched new-payer cohorts on net contribution and time to payback, and consider channel concentration.",
+    "limits": "Agency experience with no comparative app cohort data. His Meta-first claim is scoped to high-ticket services, and his total ad-spend claim is unsupported here. Janis Zi sees faster TikTok creative iteration for his offers, a different outcome from speed to profitable payback. Prayer Lock’s founder reports organic-to-Spark traction for a consumer app. Apple Ads or Google Search may fit existing search intent."
+  },
+  {
     "id": "adapty-apple-ads-2026-vs-other-paid",
     "title": "Adapty Apple Ads 2026: Apple Ads users convert to trial and paid about 2x users from other paid channels",
     "url": "https://uploads.adapty.io/apple_ads_for_subscription_apps_2026.pdf#page=7",
