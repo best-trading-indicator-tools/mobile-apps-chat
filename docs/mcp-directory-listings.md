@@ -66,13 +66,13 @@ Full endpoint (`/mcp`), all read-only:
 
 Checked and submitted 3 December 2026 (David approved the batch in chat; contact email daveatt.attias@gmail.com).
 
-**Live:** Claude directory, official MCP Registry. **Pending:** Muse, Rakazo, Composio, Perplexity, Grok Bot/Cursor, Gemini/Search waitlist. **Blocked:** ChatGPT (OpenAI ID check), and the directories with no route (Anthropic verified, Treg, Manus, OpenBot, Canva, Vercel, HubSpot, Paperclip, Kimi).
+**Live:** Claude directory, official MCP Registry. **Pending:** Muse, Rakazo, Composio, Perplexity, Grok Bot/Cursor, Gemini/Search waitlist. **Blocked:** ChatGPT (ID approved, upload still refused), and the directories with no route (Anthropic verified, Treg, Manus, OpenBot, Canva, Vercel, HubSpot, Paperclip, Kimi).
 
 | Directory | Status | Date | Link | Next step |
 |---|---|---|---|---|
 | Claude connectors directory | **Live** (Community badge), `/mcp/directory` | listed 2026-11-02 | https://claude.ai/directory/f317e6b4-5f84-4009-9331-e5e10994f5e1 | Nothing to submit. Climb the ranking by getting people to add it. |
 | Anthropic "verified" connector | **Blocked: no application exists.** Anthropic upgrades Community listings on its own. Escalations go to mcp-review@anthropic.com. | 2026-12-03 | https://claude.com/docs/connectors/verification.md | Optional: a short email to mcp-review@anthropic.com once usage grows (needs David's OK to send). |
-| ChatGPT plugin directory | **Blocked: OpenAI identity check.** The package is built (`node scripts/package-openai-plugin.mjs`), but platform.openai.com/plugins refuses any upload until the account owner completes "verified developer identity". | 2026-12-03 | https://platform.openai.com/plugins | David completes the ID check (government ID) on platform.openai.com. Then: upload the ZIP, add the domain token at `/.well-known/openai-apps-challenge`, pass the automated checks and submit for review (3–6+ weeks by forum reports). |
+| ChatGPT plugin directory | **Blocked: upload still refused.** David's individual verification shows Approved (Organization settings → Verifications, 2026-12-05), but platform.openai.com/plugins still answers "You need a verified developer identity" when uploading. The package is built (`node scripts/package-openai-plugin.mjs`). | 2026-12-05 | https://platform.openai.com/plugins | Retry the upload later (the plugin page may lag the approval, or need a fresh sign-in). Then: upload the ZIP, add the domain token at `/.well-known/openai-apps-challenge`, pass the automated checks and submit for review (needs David's yes on the listing text). |
 | Official MCP Registry | **Live** as `io.github.best-trading-indicator-tools/gimmethesauce` (`/mcp/directory`) | before 2026-12-03 | https://registry.modelcontextprotocol.io/v0/servers?search=gimmethesauce | Nothing. HubSpot and several small directories copy this registry. |
 | Grok Bot / Cursor marketplace | **Submitted, in review** (Grok, Grok Bot, Cursor; `/mcp/directory`; handle `@gimmethesauce`; contact email dattias@adapty.io, since the form refuses Gmail). xAI follows up by email. | 2026-12-03 | https://grok.com/marketplace/submit-a-plugin | Watch dattias@adapty.io for the review email. |
 | Perplexity | **Submitted, pending** (Perplexity Connector Submission form, 8 pages: remote MCP `/mcp`, no auth, SVG logo, headline "Look up how real founders grew their apps, with dated, linked sources."). Perplexity only emails if the connector goes live; no progress updates. | 2026-12-03 | https://www.perplexity.ai/help-center/en/articles/2026092501-submit-a-connector-proposal | Wait for Perplexity's email. Users can already add the URL as a custom connector. |
@@ -108,5 +108,8 @@ Same text for every form; only the fields each form asks for.
 | 2026-12-03 (before) | #9,967 of 14,930 (▼614 in 7 days; popularity score 3,000) | 733rd of 1,022 | not listed |
 | 2026-12-03 (after submissions) | unchanged (mcptop snapshots once a day; recheck from 2026-12-04) | unchanged | not listed (blocked on the ID check) |
 | 2026-12-05 | #10,282 of 15,514 (▼152 in 24 h, ▼990 in 7 days; popularity score flat at 3,000, trending not ranked) | 752nd of 1,066 | not listed |
+
+
+Status check 2026-12-05: Muse shows "Submitted" (not yet under review); Rakazo and Perplexity sent receipts only; no Rakazo page, Composio toolkit page or Grok marketplace entry yet; no Google reply.
 
 The slide is the same trend as before the submissions: other connectors are gaining installs while Sauce's stay flat. None of the new directories is live yet, so they can't have moved the rank; recheck once one goes live.
