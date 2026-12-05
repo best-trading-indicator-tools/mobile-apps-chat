@@ -4538,6 +4538,30 @@
         "question": "Should I build comparison pages against bigger competitors for my app?",
         "guidance": "Cite Brandon Holt (@brandonholt94): honest comparison tables against every bigger competitor were one of the three things he says moved his niche iOS app to $4,134 MRR, alongside one page per buyer question and weekly re-checks of the same questions in AI assistants; show his dashboard screenshot. Note that building in public on X and Reddit did not work for him.",
         "answerBoundary": "Self-reported; no page count, traffic split or price given."
+      },
+      {
+        "sourceId": "johnny-kam-awareness-matrix-spend-buckets-2026-12-05",
+        "sourceUrl": "https://x.com/johnnykam20/status/2129168372915204096",
+        "sourceTitle": "Johnny Kam: the awareness matrix as spend buckets — small DTC brands should start at the most aware stage, not copy the giants' unaware drama and song ads",
+        "question": "We spend about $4k a day on Meta and want to try drama ads like the big brands in our category. Is that the right next move?",
+        "guidance": "Cite Johnny Kam (@johnnykam20): at $3-5k a day he would not start with the giants' unaware drama or song ads; max out the most aware buckets first (ranking and timeline ads, product and mechanism aware), then move up one stage at a time. Show his awareness matrix with the spend each stage can hold.",
+        "answerBoundary": "DTC on Meta, not apps; the per-stage spend ranges and his $5.5k to $49.5k a day result are self-reported estimates."
+      },
+      {
+        "sourceId": "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05",
+        "sourceUrl": "https://x.com/johnnykam20/status/2129168372915204096",
+        "sourceTitle": "Johnny Kam: past $20-30K a day, more net-new concepts lower profit and hit rate — iterate the winner instead (retell the story, re-cut the opening, swap the ingredients)",
+        "question": "Our Meta account is stuck and every new concept we test loses. Should we keep making new concepts or iterate the ad that already spends?",
+        "guidance": "Cite Johnny Kam: past a plateau, more net-new means more cost and a lower hit rate; iterate the winner by retelling the story, re-cutting the opening (new first line, lead with the peak, new editor) or swapping the ingredients (recast, relocate, new voice, translate). Show his iteration framework and compare with Pok Pok's 70/30 rule.",
+        "answerBoundary": "His plateau level ($20-30K a day) and $70K+ claim are DTC observations, not measured; self-reported."
+      },
+      {
+        "sourceId": "johnny-kam-cracking-new-market-four-mechanisms-2026-12-05",
+        "sourceUrl": "https://x.com/johnnykam20/status/2129168372915204096",
+        "sourceTitle": "Johnny Kam: crack a new market with zero innovation — copy markets competitors already pay to reach, test four mechanisms in one winning format, start at the most aware stage",
+        "question": "How do I find a new market or angle for my product when the current one is maxed out on ads?",
+        "guidance": "Cite Johnny Kam: don't invent; pick a market where competitors or adjacent products already pay to reach buyers, find its four most common winning mechanisms, test all four inside one proven format, then start that market at the most aware stage. Use AI only to check the product can credibly serve each angle. Compare with Denis Kim's opportunity map.",
+        "answerBoundary": "DTC physical products on Meta; four mechanisms and one CBO per market are his practice, not a measured method."
       }
     ]
   },

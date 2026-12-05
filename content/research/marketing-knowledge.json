@@ -35068,5 +35068,189 @@
         "decision": "What an app grown from AI search and Google earns in its first weeks."
       }
     ]
+  },
+  {
+    "id": "johnny-kam-awareness-matrix-spend-buckets-2026-12-05",
+    "title": "Johnny Kam: the awareness matrix as spend buckets — small DTC brands should start at the most aware stage, not copy the giants' unaware drama and song ads",
+    "author": "Johnny Kam (@johnnykam20), DTC creative strategist; his bio says 'Millionaire CS, $1M/month adspend for clients: Resilia, Quasi, and other 9+ figure' (self-reported)",
+    "url": "https://x.com/johnnykam20/status/2129168372915204096",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "coverage": "Dec 5, 2026 X post and the full 17:50 YouTube breakdown it links (captions read in full, slides inspected). This note: 00:00-06:50, 16:10-17:20.",
+    "topics": [
+      "awareness stages",
+      "awareness matrix",
+      "spend buckets",
+      "scaling ad spend",
+      "meta ads",
+      "top of funnel",
+      "drama ads",
+      "ranking ads",
+      "small brand strategy",
+      "dtc"
+    ],
+    "activationTopics": [
+      "awareness",
+      "unaware",
+      "spend"
+    ],
+    "activationPhrases": [
+      "awareness matrix",
+      "awareness stage",
+      "spend bucket",
+      "unaware",
+      "problem aware",
+      "product aware",
+      "drama ads",
+      "compete with bigger brands",
+      "start most aware"
+    ],
+    "summary": "Johnny Kam (Dec 5, 2026 video) says he took a DTC client from $5.5k to $49.5k a day of Meta spend in about 90 days. Most accounts he audits at about $5k a day run the giants' most unaware formats (drama, song ads); the giants educated the market, so a small brand should convert that traffic, not copy them. His awareness matrix gives each stage the daily spend he says it can hold: unaware $30K-$100K, symptom aware $10K-$30K, cause aware $10K-$20K, alternative aware $5K-$10K, mechanism aware $3K-$5K, product aware $500-$3K, then brand aware. More aware means easier to crack but less spend. Max out the aware buckets first and move up one stage at a time: at $3-5K a day, ranking and timeline ads before drama ads; that got this account to about $10-20K a day, where drama ads then worked.",
+    "application": "For apps: spend first where intent is highest (people comparing apps, competitor users), then the problem, then broad entertainment formats once spend plateaus; record what each stage absorbs at target cost per trial.",
+    "limits": "DTC physical products on Meta, not apps; results self-reported, no account data, and the video promotes his services. Spend ranges are his rule of thumb. Complements Denis Kim's new-visitor share (reads funnel position from data). Context-dependent vs Jamil Rashid's drama-ads scaling: Johnny agrees drama works at $10-20K+ a day, not as a $3-5K account's first format. Test: under $5K a day, one ranking concept vs one drama concept for two weeks, compare spend reached at target CPA.",
+    "visuals": [
+      {
+        "id": "johnny-kam-awareness-matrix-spend-buckets",
+        "title": "The awareness matrix: seven awareness stages with the daily spend each can hold",
+        "url": "https://gimmethesauce.com/research/johnny-kam-dtc-scaling/awareness-matrix-spend-buckets.webp",
+        "timestampSeconds": 1000,
+        "basis": "conceptual",
+        "topics": [
+          "awareness stages",
+          "spend buckets",
+          "scaling ad spend"
+        ],
+        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): unaware $30K-$100K, symptom aware $10K-$30K, cause aware $10K-$20K, alternative aware $5K-$10K, mechanism aware $3K-$5K, product aware $500-$3K per day, brand aware; harder to crack and more spend toward the unaware end. His estimates, not measured caps.",
+        "publisher": "Johnny Kam (@johnnykam20)",
+        "speaker": "Johnny Kam",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05",
+    "title": "Johnny Kam: past $20-30K a day, more net-new concepts lower profit and hit rate — iterate the winner instead (retell the story, re-cut the opening, swap the ingredients)",
+    "author": "Johnny Kam (@johnnykam20), DTC creative strategist; his bio says 'Millionaire CS, $1M/month adspend for clients: Resilia, Quasi, and other 9+ figure' (self-reported)",
+    "url": "https://x.com/johnnykam20/status/2129168372915204096",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "coverage": "Dec 5, 2026 X post and the full 17:50 YouTube breakdown it links (captions read in full, slides inspected). This note: 06:50-11:50.",
+    "topics": [
+      "creative iteration",
+      "net-new concepts",
+      "scaling plateau",
+      "ad fatigue",
+      "hooks",
+      "meta ads",
+      "creative strategy",
+      "dtc"
+    ],
+    "activationTopics": [
+      "iteration",
+      "iterate",
+      "plateau"
+    ],
+    "activationPhrases": [
+      "iterate the ad",
+      "iterate a winning ad",
+      "iteration framework",
+      "net new",
+      "new concepts keep losing",
+      "account is stuck",
+      "plateau",
+      "retell the story",
+      "recut the opening",
+      "swap the ingredients"
+    ],
+    "summary": "Johnny Kam (Dec 5, 2026 video) says accounts tend to plateau at about $20-30K a day on Meta, and adding net-new concepts there means more strategists, editors and cost, less profit and a lower hit rate; his slide calls iteration 'the missing link to scale to $70k+/day'. Fatigue is normal; what matters is a steady supply of variants of what already spends. From a spend or KPI winner: retell the story (new format, narrator, story in the winning category, audience, or warmer buyers); re-cut the opening (new opening shots, a new first line keeping the body, lead with the peak moment at 0:00, a new editor on the same brief); swap the ingredients (recast the face, relocate, new voice, translate word for word). He says this took the client past about $20K a day.",
+    "application": "For apps: when one ad carries the spend and new concepts keep losing, brief 5-10 variants of it before the next concept, starting with a new first line, leading with the peak and a new editor; judge variants on spend reached, not hook rate.",
+    "limits": "DTC on Meta at $20K+ a day, not apps; plateau and $70K+ figures are his observations, self-reported. Complements Alex (@heyitsalexP) high-beta variables and Hamza Alsamraee's ~10 variations per concept. Context-dependent: Pok Pok's 70/30 flips to new concepts when iterations stop paying; Johnny's rule applies once a winner exists and spend has plateaued. Test: split two weeks of output between iterations of the top spender and new concepts; compare the share reaching a set daily spend at target CPA.",
+    "visuals": [
+      {
+        "id": "johnny-kam-iteration-framework",
+        "title": "When more net-new becomes detrimental: three ways to iterate a winning ad",
+        "url": "https://gimmethesauce.com/research/johnny-kam-dtc-scaling/iteration-framework.webp",
+        "timestampSeconds": 470,
+        "basis": "conceptual",
+        "topics": [
+          "creative iteration",
+          "net-new concepts",
+          "scaling plateau"
+        ],
+        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): more strategists, more concepts, less profitable, hit rate goes down; from a breakthrough/spend/KPI winner, retell the story (5 ways), re-cut the opening (4) or swap the ingredients (4).",
+        "publisher": "Johnny Kam (@johnnykam20)",
+        "speaker": "Johnny Kam",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+        "metrics": []
+      }
+    ]
+  },
+  {
+    "id": "johnny-kam-cracking-new-market-four-mechanisms-2026-12-05",
+    "title": "Johnny Kam: crack a new market with zero innovation — copy markets competitors already pay to reach, test four mechanisms in one winning format, start at the most aware stage",
+    "author": "Johnny Kam (@johnnykam20), DTC creative strategist; his bio says 'Millionaire CS, $1M/month adspend for clients: Resilia, Quasi, and other 9+ figure' (self-reported)",
+    "url": "https://x.com/johnnykam20/status/2129168372915204096",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "coverage": "Dec 5, 2026 X post and the full 17:50 YouTube breakdown it links (captions read in full, slides inspected). This note: 11:50-17:20.",
+    "topics": [
+      "new markets",
+      "market expansion",
+      "angles",
+      "mechanism testing",
+      "competitor ad research",
+      "one variable test",
+      "claude code",
+      "meta ads",
+      "dtc"
+    ],
+    "activationTopics": [
+      "mechanism",
+      "mechanisms"
+    ],
+    "activationPhrases": [
+      "crack a new market",
+      "new market",
+      "market expansion",
+      "adjacent products",
+      "four mechanisms",
+      "test mechanisms",
+      "don't invent"
+    ],
+    "summary": "Johnny Kam (Dec 5, 2026 video) says the client needed more than one market to reach about $50K a day. Step 0: ask Claude Code for 10+ angles and buyer avatars the product can credibly serve, only to check fit: under $100K a day, inventing an angle nobody runs is the expensive mistake. 1) Copy where competitors already spend: direct competitors in an ad-spy tool, then adjacent products and the markets they advertise to; pick one where someone already pays to reach buyers (he runs one CBO per market). 2) Four mechanisms, one format: take the four most common winning mechanisms in that market, test each inside one format that already won for you so only the mechanism changes, keep the winner, then iterate. Avoid angles so close to the old one they reach the same buyers. 3) A new market is a new brand: start product or ingredient aware (his route to the first $3-5K a day), then alternative aware for about $10K, and widen as spend grows.",
+    "application": "For apps: a new market is a new use case or audience. List the apps already advertising to it, note the 3-4 promises they repeat, and test them inside your one proven format before inventing a hook.",
+    "limits": "DTC physical products on Meta, not apps; self-reported; four mechanisms and one CBO per market are his practice. Complements Denis Kim's opportunity map and gap analysis. No conflict found in the material checked. Test: in one new market, four mechanisms in your best format vs one invented angle at equal spend for 10 days, compare cost per purchase or trial.",
+    "visuals": [
+      {
+        "id": "johnny-kam-cracking-a-new-market",
+        "title": "Cracking a new market takes zero innovation: copy proven spend, four mechanisms in one format, start aware",
+        "url": "https://gimmethesauce.com/research/johnny-kam-dtc-scaling/cracking-a-new-market.webp",
+        "timestampSeconds": 900,
+        "basis": "conceptual",
+        "topics": [
+          "new markets",
+          "mechanism testing",
+          "competitor ad research"
+        ],
+        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): Step 0 in Claude Code, then copy where they already spend, four mechanisms in one format, start aware and build back up. 'Don't invent. Find what's already working in the market and run it.'",
+        "publisher": "Johnny Kam (@johnnykam20)",
+        "speaker": "Johnny Kam",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+        "metrics": []
+      }
+    ]
   }
 ]

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-05",
+  "label": "shared general knowledge / paid ads (Meta) for DTC brands / scaling spend: awareness-stage spend buckets, iterating winners past a plateau, cracking new markets",
+  "requestedBy": "David shared the X post on 2026-12-05 ('tous ceux qui ont fait des gros brands ... qui partagent leur sauce, c'est de la bonne sauce') and approved ingestion the same day.",
+  "sources": [
+    {
+      "url": "https://x.com/johnnykam20/status/2129168372915204096",
+      "author": "Johnny Kam (@johnnykam20)",
+      "publishedAt": "2026-12-05T10:57:52Z",
+      "what": "Post with a 40.9 s teaser video and a reply linking the full YouTube breakdown",
+      "counters": "1,108 views, 39 likes, 39 bookmarks when read"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+      "author": "Johnny Kam",
+      "publishedAt": "2026-12-05",
+      "what": "YouTube video 'Full Playbook: Scale a 4 Figure Day DTC Brand To Multiple 5 Figure Day In Adspend In 90 Days', 1070 s"
+    }
+  ],
+  "coverage": "Post and replies read through the FxTwitter mirror on 2026-12-05. The YouTube video's English captions (automatic) were read in full; brand names in them are garbled ('Lymphoria', 'Brazilia'), so only the slide wording is quoted. 16 frames inspected on a contact sheet and 10 at full resolution. The opening funnel slide ('The giants already built the top-of-funnel market for you') is described in text, not saved.",
+  "notes": [
+    "johnny-kam-awareness-matrix-spend-buckets-2026-12-05",
+    "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05",
+    "johnny-kam-cracking-new-market-four-mechanisms-2026-12-05"
+  ],
+  "persona": "None created: filed as shared knowledge credited to Johnny Kam.",
+  "assets": [
+    {
+      "visualId": "johnny-kam-awareness-matrix-spend-buckets",
+      "sourcePost": "https://x.com/johnnykam20/status/2129168372915204096",
+      "sourceVideo": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+      "timestampSeconds": 1000,
+      "sourceFrame": "1920x1080 frame decoded with ffmpeg at that timestamp from the YouTube video",
+      "sourceFrameSha256": "a2c1e94daa3b045ddb5c2bb742e21e374b372cf14a5e8fb19db27f3c8852848b",
+      "path": "public/research/johnny-kam-dtc-scaling/awareness-matrix-spend-buckets.webp",
+      "width": 1600,
+      "height": 860,
+      "savedSha256": "db6567c5618460a003b1dd66f331ff495ae7055f1b7541b7067b31af597752ff",
+      "decodedPixelsSha256": "e3326b743b965695cfcae0062c404f4863079978bff44254ddf18b05e6038eb5",
+      "originalLanguage": "English",
+      "transformation": "Deterministic HTML redraw rendered with headless Chrome and saved as lossless WebP, because the presenter's webcam bubble covers part of every frame of the slide. Same title, layout, order, colours, numbers and wording as the Miro slide (read across several frames: 3:10, 4:09, 7:49-12:39, 14:09-16:39); nothing added; Miro toolbar, cursor and webcam left out.",
+      "visualReview": "Compared side by side with the source frames: every label, number and highlight matches; no webcam, no Miro chrome.",
+      "reviewed": "2026-12-05"
+    },
+    {
+      "visualId": "johnny-kam-iteration-framework",
+      "sourcePost": "https://x.com/johnnykam20/status/2129168372915204096",
+      "sourceVideo": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+      "timestampSeconds": 470,
+      "sourceFrame": "1920x1080 frame decoded with ffmpeg at that timestamp from the YouTube video",
+      "sourceFrameSha256": "2e327fe82f465f83baae5d1f5b1fb1d2ed2aafd1ef15ee22c0918a80fc0164a7",
+      "path": "public/research/johnny-kam-dtc-scaling/iteration-framework.webp",
+      "width": 1600,
+      "height": 1060,
+      "savedSha256": "91b8ca81d9130acf20194c0f885bba558f4b6e7db72d52a251546f169ddc07f7",
+      "decodedPixelsSha256": "ef9ace30ef9150ff1f092c0192767097d899e23cab902d949ea1c16e5840d467",
+      "originalLanguage": "English",
+      "transformation": "Deterministic HTML redraw rendered with headless Chrome and saved as lossless WebP, because the presenter's webcam bubble covers part of every frame of the slide. Same title, layout, order, colours, numbers and wording as the Miro slide (read across several frames: 3:10, 4:09, 7:49-12:39, 14:09-16:39); nothing added; Miro toolbar, cursor and webcam left out.",
+      "visualReview": "Compared side by side with the source frames: every label, number and highlight matches; no webcam, no Miro chrome.",
+      "reviewed": "2026-12-05"
+    },
+    {
+      "visualId": "johnny-kam-cracking-a-new-market",
+      "sourcePost": "https://x.com/johnnykam20/status/2129168372915204096",
+      "sourceVideo": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+      "timestampSeconds": 900,
+      "sourceFrame": "1920x1080 frame decoded with ffmpeg at that timestamp from the YouTube video",
+      "sourceFrameSha256": "2ec5f972f6d9d17ca8690c0a44d8410ff9c2d4865561508031c80282fc0bab1e",
+      "path": "public/research/johnny-kam-dtc-scaling/cracking-a-new-market.webp",
+      "width": 1600,
+      "height": 940,
+      "savedSha256": "58dab5d3d1e7f28b2ff77eb5edf02b6fcbf5a84dd958996b33c91cfc5ae67c67",
+      "decodedPixelsSha256": "93f6b4b34b91b6a0d46c1099c7b446f24b7b5f35d4a737e6d93271a75cf076a5",
+      "originalLanguage": "English",
+      "transformation": "Deterministic HTML redraw rendered with headless Chrome and saved as lossless WebP, because the presenter's webcam bubble covers part of every frame of the slide. Same title, layout, order, colours, numbers and wording as the Miro slide (read across several frames: 3:10, 4:09, 7:49-12:39, 14:09-16:39); nothing added; Miro toolbar, cursor and webcam left out.",
+      "visualReview": "Compared side by side with the source frames: every label, number and highlight matches; no webcam, no Miro chrome.",
+      "reviewed": "2026-12-05"
+    }
+  ]
+}
