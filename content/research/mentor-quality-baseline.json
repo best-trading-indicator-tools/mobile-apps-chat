@@ -4474,6 +4474,38 @@
         "question": "How do bounty ads work, paying people only for ads that get approved and spend?",
         "guidance": "Explain Shaun Eng's bounty engine: outside marketers pick brands, make ads, and only approved ads reach you; payout follows spend; run them in a separate CBO from in-house ads to see who performs; the brand must approve, launch and feed back on time. A cheap version: editors apply via a form and the good ones make ads for a % of spend. Note his conflict of interest.",
         "answerBoundary": "His own program's claims ($100K+ a day added), self-reported and unaudited."
+      },
+      {
+        "sourceId": "vu-tiktok-multi-account-slideshows-one-angle-per-account-2026-12-04",
+        "sourceUrl": "https://x.com/TeeDevh/status/2128778381923959156",
+        "sourceTitle": "Vu: one angle per TikTok account",
+        "question": "I run several TikTok accounts for one app: should each account have a different angle, or post the same formats everywhere?",
+        "guidance": "Cite Vu (@TeeDevh): every account promotes the same app but speaks to a different viewer (e.g. the app itself, money tips for people in their twenties, one small habit a day); two accounts with the same angle post near copies and compete. Show his one-angle-per-account diagram. Add yanme's limit of about 5 accounts per phone and propose the 4-account test on installs per 1,000 views.",
+        "answerBoundary": "Self-reported views only (57.4K from 140 posts in 30 days); he sells the tool the setup runs on."
+      },
+      {
+        "sourceId": "vu-tiktok-multi-account-slideshows-one-angle-per-account-2026-12-04",
+        "sourceUrl": "https://x.com/TeeDevh/status/2128778381923959156",
+        "sourceTitle": "Vu: series vs one-offs and a weekly agent prompt",
+        "question": "Do series beat one-offs for TikTok slideshows, and how do I decide each week which formats to keep?",
+        "guidance": "Cite Vu (@TeeDevh): on his guitar account series posts got 2.3K to 5.9K views and one-offs 1.7K to 2.6K. His weekly rule per account: read the last 14 days, keep the 2 formats with the most views, drop any under the account's usual, try 1 new saved winner; 5-7 slides, hook on slide 1, the app only on the last slide, everything reviewed before posting.",
+        "answerBoundary": "One maker's accounts, views not installs; conflict of interest: he sells Reelazy."
+      },
+      {
+        "sourceId": "brandon-holt-ai-search-question-pages-4k-mrr-2026-12-04",
+        "sourceUrl": "https://x.com/brandonholt94/status/2128910394311778329",
+        "sourceTitle": "Brandon Holt: AI search question pages",
+        "question": "I launched a niche iOS app with no audience and no ads: how do I get it recommended by ChatGPT?",
+        "guidance": "Cite Brandon Holt (@brandonholt94): 43 days after a launch with no audience, ads or launch post he reports $4,134 MRR and 599 subscribers, mostly from Google and ChatGPT; named in 28 of 32 category questions across ChatGPT, Gemini, Perplexity and Claude. His moves: one page per question with the answer in the first two sentences, honest comparison pages against bigger competitors, weekly re-checks. Add OpenAEO's warning that third-party lists decide crowded categories and Tally's signup question to confirm the source.",
+        "answerBoundary": "Self-reported, one niche app, no per-source split; AI answers vary run to run."
+      },
+      {
+        "sourceId": "brandon-holt-ai-search-question-pages-4k-mrr-2026-12-04",
+        "sourceUrl": "https://x.com/brandonholt94/status/2128910394311778329",
+        "sourceTitle": "Brandon Holt: comparison pages",
+        "question": "Should I build comparison pages against bigger competitors for my app?",
+        "guidance": "Cite Brandon Holt (@brandonholt94): honest comparison tables against every bigger competitor were one of the three things he says moved his niche iOS app to $4,134 MRR, alongside one page per buyer question and weekly re-checks of the same questions in AI assistants; show his dashboard screenshot. Note that building in public on X and Reddit did not work for him.",
+        "answerBoundary": "Self-reported; no page count, traffic split or price given."
       }
     ]
   },

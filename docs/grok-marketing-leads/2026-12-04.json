@@ -1,0 +1,125 @@
+{
+ "day": "2026-12-04",
+ "askedAt": "2026-12-05T07:10:00Z",
+ "grok": "answered",
+ "candidates": [
+  {
+   "url": "https://x.com/brandonholt94/status/2128910394311778329",
+   "author": "@brandonholt94",
+   "verdict": "filed",
+   "reason": "Niche iOS app at $4,134 MRR and 599 subscribers 43 days after a launch with no audience, ads or launch post, mostly from Google and AI assistants: one page per buyer question, honest comparison pages, weekly re-checks of 32 questions (named in 28). Complementary with OpenAEO question pages and Tally; context-dependent with OpenAEO's third-party-lists finding; test proposed. Dashboard inconsistency (89 new customers in 28 days vs 599 subscribers in 43 days) stated in the note. Screenshot saved. Course: added a paragraph to step 4 organic > search-and-ai-answers > 'Build the pages buyers read just before they choose'.",
+   "gate": "revenue:$4,134 MRR, 599 active subscriptions, $16,122 revenue last 28 days, stated in this post with a dashboard screenshot, self-reported",
+   "noteIds": [
+    "brandon-holt-ai-search-question-pages-4k-mrr-2026-12-04"
+   ]
+  },
+  {
+   "url": "https://x.com/TeeDevh/status/2128778381923959156",
+   "author": "@TeeDevh",
+   "verdict": "filed",
+   "reason": "X article: TikTok slideshows from many accounts, one angle per account, cloned winning layouts, series vs one-offs (2.3K-5.9K vs 1.7K-2.6K views), a weekly keep-2/drop/try-1 agent prompt, TikTok Account check. Complementary with yanme and Matheus Gobbi; no conflict found; test proposed. Views only, and he sells Reelazy (stated). Two images saved. Course: left out, step 4 volume-cadence-accounts and formats-that-work already teach accounts, cloning winners and series; views-only results too weak to add.",
+   "gate": "results:140 posts, 57.4K views, 264 followers in 30 days on his own app accounts (stats screenshot in the article); bio states 85K+ users on his guitar app; self-reported",
+   "noteIds": [
+    "vu-tiktok-multi-account-slideshows-one-angle-per-account-2026-12-04"
+   ]
+  },
+  {
+   "url": "https://x.com/kisacaOzzy/status/2128793364220785107",
+   "author": "@kisacaOzzy",
+   "verdict": "filed",
+   "reason": "Follow-up to his Nov 21 post already in the library: subs 17 to 31, MRR $244 to $387, 2,323 new users and $574 revenue in 28 days, now testing a trial on top of one free result. Added to the existing note tarik-one-free-use-instead-of-trial-2026-11-21 instead of a new note. Screenshot not saved (vendor branding, no extra number). Course: left out, one small app mid-test.",
+   "gate": "revenue:MRR $387, 31 active subscriptions, $574 revenue last 28 days, stated in this post with a screenshot, self-reported",
+   "noteIds": [
+    "tarik-one-free-use-instead-of-trial-2026-11-21"
+   ]
+  },
+  {
+   "url": "https://x.com/Superwall/status/2128968847441211482",
+   "author": "@Superwall",
+   "verdict": "rejected",
+   "reason": "no own results: vendor's aggregate benchmark report and product promotion (paywall conversion by revenue tier), not the author's own app results.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/Superwall/status/2128968596613435606",
+   "author": "@Superwall",
+   "verdict": "rejected",
+   "reason": "no own results: vendor's aggregate benchmark (time to climb revenue tiers) with a product pitch.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/Jinlikethedrink/status/2128937132722933865",
+   "author": "@Jinlikethedrink",
+   "verdict": "rejected",
+   "reason": "no own results: App Store funnel diagnostic checklist (reply to another post); advice with no figures from his own apps.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/Jinlikethedrink/status/2128895111970930867",
+   "author": "@Jinlikethedrink",
+   "verdict": "rejected",
+   "reason": "no own results: list of 15 free Apple Ads and ASO resources, mostly Apple's docs, with tool promotion.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/kisacaOzzy/status/2128829961272217730",
+   "author": "@kisacaOzzy",
+   "verdict": "rejected",
+   "reason": "no own results: restates Apple's Billing Grace Period setting with a doc link; no result of his own.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/chhddavid/status/2128673906030760435",
+   "author": "@chhddavid",
+   "verdict": "rejected",
+   "reason": "no own results: a study of other people's 241 launch posts (50 hooks image), not results from his own work.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/RevenueCat/status/2128878206463754679",
+   "author": "@RevenueCat",
+   "verdict": "rejected",
+   "reason": "no own results: vendor summary of Apple subscription bundles vs suites linking its own blog.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/drbarnard/status/2128983675882684893",
+   "author": "@drbarnard",
+   "verdict": "rejected",
+   "reason": "no own results: a call for help building an affiliate UGC program for an unlaunched app; no tactic results. Not on the roster.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/luizfeer/status/2129013630259658980",
+   "author": "@luizfeer",
+   "verdict": "rejected",
+   "reason": "Outside the window: published 5 Dec 2026 01:42 Paris, after DAY. Content: launch-day revenue from a warmed account and a new onboarding, no figures beyond a 'first million' joke and screenshots.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/Ishikorodesu00/status/2129036011850412238",
+   "author": "@Ishikorodesu00",
+   "verdict": "rejected",
+   "reason": "Outside the window: published 5 Dec 2026 03:11 Paris, after DAY. Content (Japanese): about 1 in 100 downloads came from X links, most from App Store search; overlaps existing ASO and awareness notes.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/ahboyash/status/2129060533341155447",
+   "author": "@ahboyash",
+   "verdict": "rejected",
+   "reason": "Outside the window (5 Dec 2026 Paris) and mostly a crypto market post; 'millions of impressions' claim with no figures.",
+   "gate": "none",
+   "noteIds": []
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-05",
+  "label": "shared general knowledge / TikTok multi-account slideshows (Vu); shared general knowledge / AI search and question pages (Brandon Holt); update of shared knowledge / free result vs trial (Tarık) (Grok intake 2026-12-04)",
+  "requestedBy": "Daily Grok marketing intake for 2026-12-04 (docs/grok-marketing-daily.md).",
+  "coverage": "Vu's X article and its 17 images, Brandon Holt's post and screenshot, and Tarık's update post and screenshot read via the FxTwitter mirror on 2026-12-05. Three images saved, all in English; no redraw needed. No video. Tarık's screenshot not saved: it carries a billing vendor's branding and adds no number beyond his text.",
+  "notes": [
+    "vu-tiktok-multi-account-slideshows-one-angle-per-account-2026-12-04",
+    "brandon-holt-ai-search-question-pages-4k-mrr-2026-12-04"
+  ],
+  "updatedNotes": [
+    "tarik-one-free-use-instead-of-trial-2026-11-21"
+  ],
+  "assets": [
+    {
+      "visualId": "vu-one-angle-per-account",
+      "sourcePost": "https://x.com/TeeDevh/status/2128778381923959156",
+      "originalFile": "https://pbs.twimg.com/media/HYrs5EcasAEnKDj.jpg?name=orig",
+      "originalSha256": "fd1ea81565230d108438e27fa497a23f125c2d36d072869cc5a7a294f28d0d61",
+      "path": "public/research/grok-marketing-2026-12-04/vu-one-angle-per-account.webp",
+      "width": 2400,
+      "height": 1280,
+      "savedSha256": "1dbba1f1464e194e8e2512da138542ddcccb8a0ddc4c24f8b697f2e30cbc4629",
+      "decodedPixelsSha256": "cb73d07ed44e1fdc8cea34ad3db18b785cee4a1a59c55591e0f8ac441bfc43b1",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: title \"One app, one angle per account\", subtitle \"Same product. A different viewer for each account, so they never post copies.\", example \"yourapp.com, a budgeting app (example)\", three cards @yourapp / @yourapp.tips / @yourapp.daily with sample slideshow covers (stock photos with overlaid hooks) and one-line angles. Conceptual example, no real account; no webcam, no author photo.",
+      "reviewed": true
+    },
+    {
+      "visualId": "vu-tiktok-30-day-stats",
+      "sourcePost": "https://x.com/TeeDevh/status/2128778381923959156",
+      "originalFile": "https://pbs.twimg.com/media/HYrtmpuacAE644a.jpg?name=orig",
+      "originalSha256": "42e37805400930ecb298f3646e7fdcc826ce1f420cf99998859f2db6912d56a8",
+      "path": "public/research/grok-marketing-2026-12-04/vu-tiktok-30-day-stats.webp",
+      "width": 2164,
+      "height": 710,
+      "savedSha256": "08f9e6f95d2fc6b755b2e65b553276246afd85955e29bf770b220d550745017f",
+      "decodedPixelsSha256": "ce1effd148c95f4c43b149dc0ec1ca27397bbf0fb917b83052682cc6b4c737eb",
+      "transformation": "Full original article image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: tiles Views 57.4K (+2124% vs prior 30 d...), Likes 1,642 (+3470%), Comments 17, Shares 112 (+11100%), New followers 264, Posts 140 (+259%); chart \"Views a day\", left scale 0-6,000, right scale 0-29 posts, x axis Nov 6 to Dec 3, note \"One point a day, TikTok gives no hourly numbers\". Percent labels truncated in the original. No logo, no webcam.",
+      "reviewed": true
+    },
+    {
+      "visualId": "brandon-holt-revenue-overview",
+      "sourcePost": "https://x.com/brandonholt94/status/2128910394311778329",
+      "originalFile": "https://pbs.twimg.com/media/HYtoEAKWwAAFqRE.jpg?name=orig",
+      "originalSha256": "f5e79089ee4c477f43960907697b3d1603bb7f2b7ba55dcf7f3ddcf03d9d958a",
+      "path": "public/research/grok-marketing-2026-12-04/brandon-holt-revenue-overview.webp",
+      "width": 1600,
+      "height": 900,
+      "savedSha256": "2ee0cdd79da5265d09e8d3cf3b9a16bf25aef4da84cf3325646af7a737fc3a27",
+      "decodedPixelsSha256": "6e1c956a23da59ca54bb7093146a3c5ed320a929e061bacffb8e2885a5d16698",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected: \"Overview\", project \"Torahish\", \"Last 28 days\"; tiles Active trials 12, Active subscriptions 599, MRR $4,134, Revenue $16,122 (last 28 days), New customers 89 (last 28 days), Active customers 611 (last 28 days), each with an unlabeled trend line. No vendor logo, no webcam.",
+      "reviewed": true
+    }
+  ]
+}

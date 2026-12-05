@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-04",
-  "count": 394,
+  "reviewedAt": "2026-12-05",
+  "count": 397,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -18845,6 +18845,170 @@
             "monthly active users",
             "monthly retention"
           ]
+        }
+      ]
+    },
+    {
+      "id": "vu-tiktok-multi-account-slideshows-one-angle-per-account-2026-12-04",
+      "title": "Vu (@TeeDevh): many TikTok slideshow accounts, one angle each, cloned winning layouts and a weekly agent prompt; 140 posts, 57.4K views in 30 days (self-reported)",
+      "author": "Vu (@TeeDevh), solo maker of a guitar app with 85K+ users and of the slideshow tool Reelazy",
+      "url": "https://x.com/TeeDevh/status/2128778381923959156",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
+      "topics": [
+        "tiktok slideshows",
+        "multiple tiktok accounts",
+        "one angle per account",
+        "clone winning layouts",
+        "series vs one-offs",
+        "weekly content prompt",
+        "ai agent for content",
+        "tiktok account check",
+        "tiktok account country",
+        "teedevh",
+        "series",
+        "one-offs",
+        "which formats to keep"
+      ],
+      "activationTopics": [
+        "teedevh"
+      ],
+      "activationPhrases": [
+        "account check on tiktok",
+        "accounts compete with each other",
+        "agent to make my tiktok posts",
+        "claude code for tiktok",
+        "clone a winning slideshow",
+        "different angle for each account",
+        "each account have a different angle",
+        "formats to keep",
+        "many tiktok accounts for one app",
+        "multiple tiktok accounts",
+        "one angle per account",
+        "one offs",
+        "same formats everywhere",
+        "same formats on every account",
+        "series beat one offs",
+        "series vs one offs",
+        "several tiktok accounts",
+        "several tiktok accounts for my app",
+        "tiktok account check",
+        "views suddenly died on tiktok",
+        "weekly prompt for my posts",
+        "which formats to keep"
+      ],
+      "coverage": "Full X article and its 17 images read via FxTwitter on 2026-12-05; two images saved.",
+      "summary": "Self-reported (X article, 4 Dec 2026): Vu, solo maker of a guitar app (85K+ users), runs TikTok slideshows from many accounts in about an hour a week, no ads or creators. Each account tests a few formats; a winner is cloned to the others. Set each phone up before opening TikTok (the account's country is set at signup), warm up, then check Studio > Viewers > Locations; when views die, run Settings > Account > Account check: no issues means change the posts. Every account promotes the same app to a different viewer; two accounts with the same angle post near copies and compete. Copy a winner's layout (hook position, slide count, where the app shows), never its words or pictures. A series beats one-offs: series posts got 2.3K to 5.9K views, one-offs 1.7K to 2.6K. Weekly agent prompt per account: read the last 14 days, keep the 2 formats with the most views, drop any under the account's usual, try 1 new; 2 posts a day, 5-7 slides, hook on slide 1, app only on the last slide; review before posting via TikTok's API. Results, 30 days: 140 posts, 57.4K views (about 410 per post), 264 followers. He calls TikTok his second traffic source after Google, with no installs or revenue.",
+      "application": "Sauce synthesis: give each account one distinct viewer, review formats weekly (keep 2, drop, try 1) and turn winning hooks into series; judge on installs per 1,000 views. Proposal.",
+      "limits": "Self-reported views only, no installs or revenue. Conflict of interest: he sells Reelazy, the tool the setup runs on. Complementary with yanme (up to 5 accounts per phone, about 3 days of warm-up, https://x.com/wbyanme/status/2109562886037364920) and Matheus Gobbi (16 persona accounts, https://x.com/matheusgobbidev/status/2123077912052080669); no conflict found. Proposed test: 4 accounts for 30 days, 2 with distinct angles against 2 with the same formats; metric installs per 1,000 views, guardrail views per post.",
+      "visuals": [
+        {
+          "id": "vu-one-angle-per-account",
+          "title": "Vu's diagram: one app, one angle per account",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-04/vu-one-angle-per-account.webp",
+          "sourceUrl": "https://x.com/TeeDevh/status/2128778381923959156",
+          "basis": "conceptual",
+          "topics": [
+            "one angle per account",
+            "multiple tiktok accounts",
+            "tiktok slideshows"
+          ],
+          "caption": "Vu's diagram (4 Dec 2026), example budgeting app: @yourapp shows the app, @yourapp.tips money tips for people in their twenties, @yourapp.daily one small habit a day. One viewer per account, so they never post copies.",
+          "publisher": "Vu (@TeeDevh)",
+          "speaker": "Vu",
+          "stage": "acquisition",
+          "kind": "framework diagram",
+          "decision": "How to split one app's TikTok accounts so they do not compete with each other."
+        },
+        {
+          "id": "vu-tiktok-30-day-stats",
+          "title": "Vu's TikTok stats: 140 posts, 57.4K views and 264 new followers in 30 days",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-04/vu-tiktok-30-day-stats.webp",
+          "sourceUrl": "https://x.com/TeeDevh/status/2128778381923959156",
+          "basis": "reported",
+          "topics": [
+            "tiktok slideshows",
+            "multiple tiktok accounts",
+            "organic views"
+          ],
+          "caption": "Vu's stats, all accounts, 30 days to 3 Dec 2026: 57.4K views, 1,642 likes, 112 shares, 264 new followers, 140 posts; daily views rise from about 1,300 to about 4,000. Views only.",
+          "publisher": "Vu (@TeeDevh)",
+          "speaker": "Vu",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "decision": "What a solo multi-account slideshow setup returns in its first month."
+        }
+      ]
+    },
+    {
+      "id": "brandon-holt-ai-search-question-pages-4k-mrr-2026-12-04",
+      "title": "Brandon Holt: a niche iOS app at $4,134 MRR and 599 subscribers 43 days after launch, mostly from Google and AI assistants, via one page per buyer question and honest comparison pages (self-reported)",
+      "author": "Brandon Holt (@brandonholt94), maker of a niche iOS app (the dashboard project is named Torahish); says he exited a seven-figure agency",
+      "url": "https://x.com/brandonholt94/status/2128910394311778329",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-04",
+      "checkedAt": "2026-12-05",
+      "topics": [
+        "ai search",
+        "chatgpt recommendations",
+        "answer engine optimization",
+        "question pages",
+        "comparison pages",
+        "seo for apps",
+        "launch without audience",
+        "niche app",
+        "brandonholt94",
+        "recommended by chatgpt",
+        "bigger competitors"
+      ],
+      "activationTopics": [
+        "brandonholt94"
+      ],
+      "activationPhrases": [
+        "ai search for my app",
+        "bigger competitors",
+        "build in public didn t work",
+        "comparison page vs competitors",
+        "comparison pages",
+        "comparison pages against competitors",
+        "get recommended by chatgpt",
+        "grow without social media",
+        "launch with no audience",
+        "no audience",
+        "no audience no ads",
+        "one page per question",
+        "page for each question",
+        "recommended by ai assistants",
+        "recommended by chatgpt",
+        "show up in chatgpt",
+        "traffic from chatgpt",
+        "users from chatgpt"
+      ],
+      "coverage": "Full post and its dashboard screenshot read via FxTwitter on 2026-12-05; screenshot saved. His pages were not audited.",
+      "summary": "Self-reported (X post, 4 Dec 2026): 43 days after launching a niche iOS app with no audience, ads or launch post, Brandon reports $4,134 MRR and 599 active subscribers, most new users from Google and ChatGPT, not the App Store or social. He asked ChatGPT, Gemini, Perplexity and Claude 32 questions people ask about his category; his app was named in 28, usually first, ahead of far bigger apps including Duolingo. What moved it: one page per question with the answer in the first two sentences; honest comparison tables against every bigger competitor; re-checking the same questions weekly and fixing the ones he lost. Building in public on X and Reddit did not work. His dashboard (28 days): $16,122 revenue, 89 new customers, 12 trials. Revenue four times MRR suggests annual plans; 89 new customers against 599 subscribers in 43 days is unexplained. No source split, price or page count.",
+      "application": "Sauce synthesis: in a niche the big apps cover only in passing, publish one page per buyer question, add honest comparison pages, rerun the questions weekly and ask new users where they found you. Proposal.",
+      "limits": "Self-reported, one niche app; the 28 of 32 is his own one-off check and AI answers vary. Conflict of interest: none sold. Complementary with OpenAEO (question-titled pages moved fastest, https://github.com/wespreadjam/openaeo/blob/7a580e6483da95d94522f4256ea52c9a9561b562/knowledge/case-studies/what-moved-after-shipping.md) and Tally (ask which assistant, https://x.com/MarieMartens/status/2125530130126680303). Context-dependent with OpenAEO's finding that own pages did not win categories decided by third-party lists (https://github.com/wespreadjam/openaeo/blob/7a580e6483da95d94522f4256ea52c9a9561b562/knowledge/playbooks/third-party-lists-and-listicles.md). Proposed test: 30 questions, 3 runs on 4 assistants before and 4 weeks after the pages; metric share of answers naming you first, guardrail AI-attributed signups.",
+      "visuals": [
+        {
+          "id": "brandon-holt-revenue-overview",
+          "title": "Brandon Holt's dashboard: $4,134 MRR, 599 active subscriptions, $16,122 revenue in 28 days",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-04/brandon-holt-revenue-overview.webp",
+          "sourceUrl": "https://x.com/brandonholt94/status/2128910394311778329",
+          "basis": "reported",
+          "topics": [
+            "ai search",
+            "launch without audience",
+            "mrr"
+          ],
+          "caption": "Brandon Holt's overview, project Torahish, 28 days to 4 Dec 2026: 12 trials, 599 subscriptions, $4,134 MRR, $16,122 revenue, 89 new customers, 611 active customers. No sources or prices.",
+          "publisher": "Brandon Holt (@brandonholt94)",
+          "speaker": "Brandon Holt",
+          "stage": "acquisition",
+          "kind": "product screenshot",
+          "decision": "What an app grown from AI search and Google earns in its first weeks."
         }
       ]
     },
