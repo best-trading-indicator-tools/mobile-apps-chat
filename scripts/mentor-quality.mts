@@ -23,6 +23,9 @@ const baselineSchema = z.object({ version: z.literal(1), reviewedAt: z.string(),
   slug: z.string(), reviewedAt: z.string(), reviewBasis: z.string(), gaps: z.array(z.string().min(20)).min(1), decisions: z.array(decision).min(2),
 })), sharedMarketing: z.object({ reviewedAt: z.string(), reviewBasis: z.string(), decisions: z.array(decision).min(1) }) });
 // Scenarios are compared with the library as chat sees it, after the publisher filter.
+// Read the stored persona and baseline: the publisher filter rewrites some links in both, differently.
+const rawBaseline = JSON.parse(readFileSync(new URL('../content/research/mentor-quality-baseline.json', import.meta.url), 'utf8'));
+const principlesBlock = (slug: string) => /<!-- mentor-quality-baseline:start -->([\s\S]*?)<!-- mentor-quality-baseline:end -->/.exec(readFileSync(new URL(`../content/founders/${slug}/persona.md`, import.meta.url), 'utf8'))?.[1] || '';
 export const baseline = scrubPublisherDeep(baselineSchema.parse(JSON.parse(readFileSync(new URL('../content/research/mentor-quality-baseline.json', import.meta.url), 'utf8'))));
 
 export function auditMentorQuality() {
@@ -51,6 +54,8 @@ export function auditMentorQuality() {
       if (!web.persona.includes(d.guidance)) fail('website decision guidance missing');
       if (!host.personaContext.includes(discoveryPersona(founder).bestFor) || host.personaContext.includes(d.guidance)) fail('public brief must use the directory perspective without exporting private guidance');
       if (!isReport && (!source || !['verified', 'curated'].includes(source.evidence) || source.url !== d.sourceUrl)) fail('supporting note missing, downgraded or mismatched');
+      // build-founders.mjs anchors the notes linked from the principles block, so each one must link its own note.
+      if (!isReport && !principlesBlock(entry.slug).includes(`](${rawBaseline.entries.find((x: { slug: string }) => x.slug === entry.slug).decisions[i].sourceUrl})`)) fail('principle does not link its supporting note');
       const reportEvidence = core + '\n' + research;
       const keywordHit = isReport ? !!d.sourceSection && reportEvidence.includes(d.sourceSection) && reportEvidence.includes(d.sourceUrl) : notes.some(n => n.id === d.sourceId);
       const publicReport = host.reportEvidence;

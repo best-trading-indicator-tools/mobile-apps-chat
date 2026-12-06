@@ -58495,7 +58495,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 0:00 to 4:21. What he says: (1) Taking other people's ads and editing them slightly is a means to an end. If you cannot find the winning ad someone else is scaling, your revenue stops, and you never get a first-to-market advantage. (2) His claim: being first with a new strategy, a new channel or a type of offer nobody else runs gives 'three to four times better results on average', not 1.5 times. (3) Competitors are slower than you think: they see it, take a few days or a week, copy it, and then it works less well. A slight variation of what already works does not count as original. (4) Two ways he gives to slow copycats: put the call to action where other marketers do not expect it (slide seven of a slideshow when everyone uses slide three), or use a format so different that other marketers scroll past without seeing it is an ad. Limits: the 3 to 4 times figure comes with no data, sample or definition; it is his experience running affiliate offers, not an app's own ads. An ad built so people do not realise it is an ad must still be labelled as the platform requires. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
       "publishedAt": "2026-11-27",
       "checkedAt": "2026-11-28",
-      "excerpt": "First to market advantage isn't 1.5 times better. It's three to four times better."
+      "excerpt": "First to market advantage isn't 1.5 times better. It's three to four times better.",
+      "principle": true
     },
     {
       "id": "benny-creative-inspiration-and-getting-unstuck-2026-11-27",
@@ -58580,7 +58581,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Local automatic transcript of his 32-minute X video (posted 27 November 2026), read in full; the slides he points at were not seen. He is speaking to Glitchy affiliates who run other companies' offers. 25:58 to the end. He calls A/B testing the most underrated thing in marketing: a creative that is 1.3 times better, a strategy that buys traffic 2 times cheaper and a funnel that loses 1.8 times fewer people multiply together, and the parts competitors cannot see are hard to copy. His rules: (1) do not mix variables: when testing five creatives, keep the same funnel and the same ad setup; (2) make sure each version gets an equal share of traffic, because a campaign-level budget will pour the money into one creative before you have data; (3) start with versions that are very different, and only once something works move to small changes such as colour, font and wording, which he says move conversion more than people expect; (4) work on one goal at a time, either quality or revenue. For affiliates squeezed between quality and return he suggests two campaigns at once: a small, tightly targeted one with a deeper funnel for quality, and a broad one with an obvious call to action for return, scaled together, because the brand looks at your overall quality. He adds that better-quality users should earn a higher payout. Limits: no test data is shown; the multipliers are illustrations. The two-campaign idea blends good and weaker traffic so the brand sees an average: a brand buying from affiliates should ask for quality by source for that reason. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
       "publishedAt": "2026-11-27",
       "checkedAt": "2026-11-28",
-      "excerpt": "Don't mix variables. If you're testing five creatives, use the same funnel, use the same strategy for all of them."
+      "excerpt": "Don't mix variables. If you're testing five creatives, use the same funnel, use the same strategy for all of them.",
+      "principle": true
     },
     {
       "id": "benny-sell-before-you-build-ad-test-2022-12-22",
@@ -58601,7 +58603,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Thread 'My MVP Advertising Secret' read in full through the public X mirror, published 22 December 2022; he quoted it as 'Still valid' on 14 October 2025. Method: once you know what you want to build but not whether anyone wants it, do not spend 12 hours building. Make an ad that shows exactly what you intend to sell, aim it at a very broad audience, with no product built. Send it to a 'coming soon' page with a form that collects contact details and asks 'what would you like to get out of our product'. His reading: the ad's click-through rate tells you how many people are interested; the form submissions tell you how many are very interested. He says it applies to products and to seeking investment. Limits: no numbers or thresholds are given, and he does not say what result is enough. His example ad is a news-style snippet citing 'new surveys' that do not exist; Sauce does not advise invented surveys or fake news formats, and an ad for a product that does not exist yet should say it is early access. The closest library advice is Arnaud Labossiere on validating demand before building.",
       "publishedAt": "2022-12-22",
       "checkedAt": "2026-11-28",
-      "excerpt": "The ads CTR will tell you how many people are interested. The form submissions tell you how many are VERY interested."
+      "excerpt": "The ads CTR will tell you how many people are interested. The form submissions tell you how many are VERY interested.",
+      "principle": true
     },
     {
       "id": "benny-equal-tests-and-primitive-mvp-2022-12-22",
@@ -58697,7 +58700,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Three posts of 7 July 2024, read through the public X mirror. He ran two ads for Glitchy with two screenshots, both from real users by his account: one of a user making $20,000 in a day, one of a user making $1,000 in his first week. He reports that the $1,000 screenshot got 3 times the clicks. His explanation: people call the product 'too good to be true', smaller numbers lower that doubt, and it is easier to say something is impossible than to try it. Limits: one self-reported test with no impressions, spend or conversions given, measured on clicks only; the product is a money-making offer, so the effect may be weaker elsewhere. Earnings shown in ads need to be typical or clearly labelled as not typical; Sauce adds that. In an app ad the same idea means leading with a result a new user can believe in their first week.",
       "publishedAt": "2024-07-07",
       "checkedAt": "2026-11-28",
-      "excerpt": "The $1000 screenshot got 3X the clicks, even though both screenshots were from real users."
+      "excerpt": "The $1000 screenshot got 3X the clicks, even though both screenshots were from real users.",
+      "principle": true
     },
     {
       "id": "benny-advice-to-brands-starting-an-affiliate-program-2025-10-14",
@@ -58718,7 +58722,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "Reply in his 14 October 2025 ask-me-anything to someone asking about an affiliate program for their own product, read through the public X mirror. His answer: 'The only issue is who your affiliates are.' People from outside the affiliate industry usually struggle to make sales and stop posting. Real marketers will only keep promoting if the offer converts well for them. It works when the incentive is there, and his recommendation is to give affiliates as much as possible and sacrifice as much margin as you can at the start, so nobody can outprice you. Related, same day: he says it is much easier to get someone to download an app or fill in a form than to pay by card, and on 5 March 2026 he wrote that Glitchy 'pivoted heavily into marketing apps and digital products' a year earlier. Limits: opinion from the network's side with no data, and a higher payout is in his interest. He does not cover fraud, incentivised traffic or how an app should check the quality of what affiliates send; those are Sauce additions. Conflict of interest: he owns Glitchy, an affiliate platform paid by brands per result, so advice to use affiliates or pay-per-result marketing matches what he sells.",
       "publishedAt": "2025-10-14",
       "checkedAt": "2026-11-28",
-      "excerpt": "Give as much as possible to your affiliates, and sacrifice as much margin as you can at the start, so nobody can outprice you."
+      "excerpt": "Give as much as possible to your affiliates, and sacrifice as much margin as you can at the start, so nobody can outprice you.",
+      "principle": true
     },
     {
       "id": "benny-pay-per-result-pitch-to-brands-2025-10-06",
@@ -64063,7 +64068,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "English automatic captions of an interview on CloutProfit, read in full (115 min), published 8 November 2026. Eli Pampa (who introduces himself as Andrew Tate's former director of marketing and sales) interviews him. At 14:19 he says the first course he bought (Corey Rudl's AdWords course, a few hundred dollars) took him from $47 in the bank to $10-30k a month recurring within nine months (self-reported, unaudited), which taught him 'info's big'. At 15:26 he says with free YouTube and podcasts people now pay for curation and confidence: he is a 'tastemaker', e.g. people try an affiliate offer because he tested it (the offer is not named; not used as evidence). At 16:19 he says the biggest problem is following too many people: follow one business mentor per year, maybe two, then switch. At 16:41 his analogy: one year with a bodybuilding coach made him strong but fat, the next with an endurance coach made him lean but weak; both worked, not in the same year. At 18:30 he applies it: one guru says paid ads, another organic, both have receipts; follow one for a year. At 18:50 his filter: ask who is top 10 in the world at anything (he would hire someone top 10 at knife sharpening), e.g. a restaurant billionaire he calls a mentor. At 19:49 life is an odds game; he cites Annie Duke's Thinking in Bets. At 20:11 he gives Colin Powell's 40/70 rule: act once 40% sure, past 70% you probably waited too long; he claims poor people want 95% certainty while billionaires move at about 41% (his generalisation, no data). At 112:47 he says AI is 'selling IQ', so become more intellectual: he pays geniuses in different fields for calls about three times a week and listens to classic thinkers rather than pop culture. Mentions of his $100k and $1M mentoring programs are not used as evidence.",
       "publishedAt": "2026-11-08",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "principle": true
     },
     {
       "id": "tai-lopez-honest-claims-refund-rate-haters-framework-2026",
@@ -64089,7 +64095,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "English automatic captions of an interview on CloutProfit, read in full (115 min), published 8 November 2026. Eli Pampa (who introduces himself as Andrew Tate's former director of marketing and sales) interviews him. At 51:06 the host asks how truthful his marketing has been. He says he put strong disclaimers on ads from 2014-15 ('this testimonial is rare, almost nobody gets it') and that it 'didn't hurt at all' (no data). At 52:52 he says he understates his numbers and tells people to drop theirs by a third, because the FTC will act if you claim $101 million and did $99 million. At 53:07 he adds that men 'need to' exaggerate a little when starting, comparing it to makeup; Sauce does not coach this: state verifiable numbers, label typical results, and let disclaimers do the work. At 53:30 he says he records every sales call; his AI flagged reps promising buyers $90,000 a month and he fired them. At 54:07 he calls refund and chargeback rates the best scam test and reports about 2% refunds on his main course over 12 years, zero refund requests on his $100k program since 2013, about one refund per 500 event attendees (all self-reported, unaudited). At 59:09 on haters: reply selectively, since answering everyone looks desperate. At 60:10 he says he invited a YouTuber who mocked him home for a funny part two that turned many critics (his account). At 60:57 his framework: first ask if the hate is true (in 2015-16 he decided he posted too much materialism and toned it down); then ask whether you add more value than you take, and check with close friends. At 61:11 aim for at most 20% haters (he claims about 10%). At 62:11 answer like a robot: concede the true part, reject the rest, move on; hater channels hold people who were never going to buy, so speak to the persuadable middle. At 66:02 pick fights rarely; vindictive clips get used against you in court and online. Legal context: in September 2025 the SEC sued Tai Lopez and others over Retail Ecommerce Ventures; a proposed $6.8 million settlement was reported in November 2026, pending approval, with no admission reported; this interview does not discuss it.",
       "publishedAt": "2026-11-08",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "principle": true
     },
     {
       "id": "tai-lopez-personal-brand-10-10-10-rule-reach-velocity-aura-2026",
@@ -64169,7 +64176,8 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "English automatic captions of an interview on CloutProfit, read in full (115 min), published 8 November 2026. Eli Pampa (who introduces himself as Andrew Tate's former director of marketing and sales) interviews him. At 99:44 asked for today's biggest opportunity, he says 'the return of affiliate marketing' and gives three reasons. At 99:59 (1) growing a personal brand is now a clear path: he says following his '1-2-3 formula' gets 10,000 to 50,000 followers (not explained here). At 100:11 (2) companies tired of rising Facebook and Google ad costs, and TV, would rather give creators a flat fee plus commission on sales. At 100:37 (3) enough high-ticket products exist that one sale can pay an affiliate $300, $500 or $700. At 100:48 his split: if you are extroverted and poor, do sales; if introverted, poor or middle class, do affiliate marketing, which can be faceless. At 101:11 he says companies such as Shopify pay $50 to $330 per signup, and recalls Amazon paying him $10-12k a month in commissions from his book list without ad spend, including on unrelated items buyers added (self-reported, unaudited). At 101:43 it all still sits on a social media brand 'with your face or with an AI face or somebody else's face', and you need eyeballs and authority. At 101:58 for people without authority: he says a Vegas-event speaker, a medical doctor, does $10 million with his son running the business; he says he knows two people doing a billion a year who make a medical doctor the face for about 1% of profits, and one who pays a doctor $40,000 on $4 million (all second-hand, unverified). Sauce reading: an expert face only builds honest authority if that expert really uses and vouches for the product; paid endorsements and AI faces must be disclosed (FTC endorsement rules), and the expert should get fair terms. Mention of an affiliate offer he is testing (at 15:55) is not used as evidence.",
       "publishedAt": "2026-11-08",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-06",
+      "principle": true
     },
     {
       "id": "tai-lopez-personal-brand-mad-scientist-soup-divisive-2026",
@@ -64279,6 +64287,59 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "English automatic captions of a livestream re-uploaded on the Daniel Jin channel, read in full (80 min), published 5 February 2026. There is no interviewer: he speaks alone and answers viewer comments. At 0:53 he lists four things you need: confidence ('like oxygen'), focus, skill and energy; at 2:03 discipline comes after those, since undisciplined people still make money. At 2:50 don't overpromise to yourself: each missed goal (a New Year's 20-pound goal, 'billionaire by year end') crushes confidence; at 3:34 he says his own goals worked when stated once from quiet confidence, not repeated. At 9:13 leave gossip and news. At 10:04 'you'll be a hero, then the villain, then a hero again'; he says he has been through both, and at 55:22 that he chooses not to fight critics; he names no case. In September 2025 the SEC sued Tai Lopez, Alex Mehr and Maya Burkenroad over Retail Ecommerce Ventures (REV: RadioShack, Pier 1 and other brands), alleging a $112 million Ponzi-like scheme; in November 2026 a proposed $6.8 million settlement was reported, pending SEC and court approval, no admission reported. At 15:25 to a viewer with $200,000 he only says 'divide it into three buckets' (no detail, not advice). At 16:09 'always be a seven', which he credits to a GTA co-founder he calls Walter: pull yourself down from a 10, up from a low. At 55:03 'stay in your own three-foot world' about 90% of the time; at 56:49 comparing yourself to others is why people feel lost. At 1:05:52 to his 20-year-old self: be extremely confident inside your deep domain expertise, and focus: read at least five minutes a day. At 1:06:36 quiet confidence is not delusion (thinking you beat people who are better than you). At 1:08:29 at your lowest point, don't isolate; call someone. At 1:10:15 six months, even four, of focus can erase ten wasted years; he'd bet on high focus with low confidence over the reverse. At 59:13 health is the foundation, wealth the fuel, happiness the compass, love the purpose. At 1:16:12 his best modern year was 2013, as a local 'prince' rather than a global 'emperor'; his father's advice: be a big fish in a small pond.",
       "publishedAt": "2026-02-05",
       "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "tai-lopez-new-67-steps-five-levels-launch-imperfect-anti-cynicism-2025",
+      "title": "Tai Lopez: his 'new 67 Steps' talk: a five-level ladder from Maslow (food and shelter, savings, love, achievement, then doing what you would do if money didn't matter), four habits that changed his life (mentors who have actually done it, rereading the best books, killing procrastination, taking action) and launching something imperfect instead of staying a cynic, on Best of Tai Lopez (2025)",
+      "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=62",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "67 Steps",
+        "new 67 Steps",
+        "Maslow hierarchy",
+        "five levels",
+        "level five life",
+        "four pillars health wealth love happiness",
+        "mentors who have done it",
+        "books",
+        "procrastination",
+        "action",
+        "launch imperfect",
+        "skepticism and cynicism",
+        "Google AdWords 2001",
+        "multiple streams of income"
+      ],
+      "summary": "English automatic captions of a solo talk to camera on the Best of Tai Lopez channel, read in full (63 min), published 3 October 2025. It is the sales video for his relaunched 67 Steps program; the pitch is recorded in a separate note and not used as evidence here. At 1:02 he redraws Maslow's hierarchy as five levels: food and shelter, savings and safety (both are money), relationships, achievement, and level five, which he tests with one question: if you had all the money in the world and anything you did would succeed, would you be living the life you live today? At 1:28 he warns that level four, ambition, is a danger zone where people chase the wrong thing out of greed. At 15:01 his formula is health plus wealth plus love plus happiness; at 16:09 health is the foundation, wealth the acceleration, love the purpose and happiness the compass, so a nagging feeling that something is off is the compass telling you to change direction. At 17:43 the four things he says changed his life: at 18:15 mentors, defined as people who have done the thing, like a safari guide who knows where the lions are, not teachers who have never started a business; at 20:12 books; at 21:36 habits, above all killing procrastination, with the example of his mentor Joel Salatin writing every morning from 5 to 6; at 22:44 action, which he says is the second half of the word 'attraction'. At 24:11 action means not being afraid of launching something imperfect. At 25:07 his origin story (self-reported, unaudited): working on commission with no set pay, he clicked an internet-marketing ad he first took for a scam, spent about $300 of his roughly $500 on a binder course and learned Google AdWords and landing pages in 2001. At 27:13 he says over-skepticism is a bad habit: a little protects you from being naive, but skeptics miss every trend. At 29:17 he added a second income stream, email marketing for nightclubs, and says that took him to $20,000-50,000 a month (self-reported). At 30:52 he lists revenue, follower and student numbers for his companies; all are self-reported and unaudited and are not evidence that the advice works. In September 2025 the SEC sued him over Retail Ecommerce Ventures; a proposed $6.8 million settlement was reported in November 2026, pending approval, with no admission reported.",
+      "publishedAt": "2025-10-03",
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "tai-lopez-offer-stack-guarantee-one-payment-fake-scarcity-2025",
+      "title": "Tai Lopez: how he builds an 'irresistible offer' in the new 67 Steps sales video: stack bonus systems instead of selling them separately, a 100% money-back guarantee with a claimed 1% refund rate, one payment framed as $1 a video, ask buyers to email results as testimonials, and a 'first thousand people only' bonus claim that Sauce does not coach, on Best of Tai Lopez (2025)",
+      "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=2440",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "irresistible offer",
+        "offer stack",
+        "bonuses",
+        "money-back guarantee",
+        "refund rate",
+        "one-time payment",
+        "price anchoring",
+        "$1 a video",
+        "testimonials",
+        "course sales video",
+        "long-form sales video",
+        "fake scarcity",
+        "risk reversal",
+        "upsell"
+      ],
+      "summary": "English automatic captions of a solo talk to camera on the Best of Tai Lopez channel, read in full (63 min), published 3 October 2025. The video sells his relaunched 67 Steps program; this note records how he builds the offer, not whether the product works. At 40:20 he offers a 100% money-back guarantee and says refund requests are rare; at 40:51 he tells how a consultant (John Benson, around 2015) asked his refund rate, he answered about 1% against the 6-18% the consultant saw elsewhere (self-reported, unaudited). At 41:57 he stacks 'unannounced bonuses' that are separate products he sells (a dating system, his 39 persuasion triggers, an anti-aging system, a personality test, a travel-business course) and at 43:18 calls persuasion the one skill behind health, wealth, love and happiness. At 49:38 he names his own moves for marketers watching: reduce the risk with the refund, raise the value with the bonuses, and make it an irresistible offer; at 49:54 he says if you believe your product changes lives, don't be afraid to be persuasive. At 53:51 he asks buyers to email him their results so his team can collect and post testimonials. At 58:46 the price is one payment, framed as $1 a video, with no recurring billing, and monthly coaching as a later upsell. At 62:04 he says his marketing chief wanted the bonuses sold separately for more revenue and he chose to bundle them to push the refund rate down. At 42:10 he says only the first thousand buyers will get the bonuses and that a second version of the video will be edited without them. Sauce does not coach invented or unverifiable scarcity: if a bonus or price really ends, state the real date or quantity and keep it; otherwise sell on the guarantee and the value. Testimonials should be real buyers with consent, shown as typical or not. All revenue, student and refund figures are his, self-reported and unaudited. In September 2025 the SEC sued him over Retail Ecommerce Ventures; a proposed $6.8 million settlement was reported in November 2026, pending approval, with no admission reported.",
+      "publishedAt": "2025-10-03",
+      "checkedAt": "2026-12-06",
+      "principle": true
     },
     {
       "id": "tai-lopez-lamborghini-ad-grandfather-rule-affiliate-vs-brand-2025",
@@ -64817,6 +64878,32 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-12-06"
     },
     {
+      "id": "tai-lopez-here-in-my-garage-ad-script-structure-2019",
+      "title": "Tai Lopez: the full script of his 'here in my garage' ad: a Lamborghini hook that pivots to books and knowledge, a $47-in-the-bank origin story, mentors as the mechanism, 'not a get-rich-quick scheme' disclaimers, disqualifying cynics, and one low-friction call to action to a free two-minute video repeated four times, on Tai Lopez Partners (2019)",
+      "url": "https://www.youtube.com/watch?v=uOPuqdn62OE",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "here in my garage",
+        "Lamborghini ad",
+        "YouTube pre-roll ad",
+        "ad script",
+        "hook",
+        "pattern interrupt",
+        "origin story",
+        "underdog story",
+        "call to action",
+        "free video lead magnet",
+        "disqualify the audience",
+        "disclaimer",
+        "video ad structure",
+        "contrast"
+      ],
+      "summary": "English automatic captions of his official upload of the ad on the Tai Lopez Partners channel, read in full (3:54), published 28 June 2019; he has said elsewhere in this library that the ad first ran in 2015. The structure, in order: at 0:01 the hook is a new Lamborghini in his Hollywood Hills garage, and within ten seconds he pivots to 'what I like a lot more than materialistic things: knowledge' and points to seven new bookshelves holding 2,000 books, with Buffett's line 'the more you learn, the more you earn'. At 0:28 he borrows proof from his TEDx talk about reading a book a day. At 0:37 the car becomes a reminder of where he started: sleeping on a couch in a mobile home with $47 in the bank, no degree (self-reported). At 0:51 the mechanism is mentors: he found five who showed him what they did. At 1:02 he widens the promise from money to health, wealth, love and happiness. At 1:13 the call to action is low friction: a free, two-minute video on his site with three things you can implement today. At 1:25 he pre-empts doubt: 'this isn't a get-rich-quick scheme', 'if things sound too good to be true, they are', 'I'm not promising you can buy a Lamborghini tomorrow'. At 1:50 he frames it as shot on an iPhone, 'not the most professional, but it's real'. At 2:15 he disqualifies cynics ('if you're a pessimist, you don't need to click') and at 2:42 widens the dream to a new job, a company or less stress. He repeats the click-the-link call to action four times (1:13, 1:50, 3:18, 3:43). His view counts for the ad are self-reported elsewhere and not used as evidence here. In September 2025 the SEC sued him over Retail Ecommerce Ventures; a proposed $6.8 million settlement was reported in November 2026, pending approval, with no admission reported.",
+      "publishedAt": "2019-06-28",
+      "checkedAt": "2026-12-06"
+    },
+    {
       "id": "tai-lopez-conscientiousness-hard-work-is-25-percent-2017",
       "title": "Tai Lopez: hard work is only 25% on Tom Bilyeu's Impact Theory: hustle is a necessity not a goal, the four parts of conscientiousness (diligence, organization, perfectionism as double-checking, prudence as right decisions), a 10-minute morning plan of three projects, the backwards-compass problem and 'admit you're lost' (2017)",
       "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=203",
@@ -64898,6 +64985,35 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "checkedAt": "2026-12-06"
     },
     {
+      "id": "tai-lopez-67-steps-welcome-drip-unlock-end-goal-reliability-2017",
+      "title": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)",
+      "url": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "67 Steps",
+        "course design",
+        "drip content",
+        "lesson unlock",
+        "completion rate",
+        "onboarding goal question",
+        "end game",
+        "habit formation",
+        "66 days habit",
+        "community comments",
+        "social commitment",
+        "journal worksheet",
+        "charge for attention",
+        "upsell",
+        "reliability",
+        "inversion"
+      ],
+      "summary": "English automatic captions of the 67 Steps welcome lesson on his own channel, read in full (26 min), published 12 March 2017. It is the first lesson of his paid program; this note records how he designs it for completion. At 0:24 he picked about 66-67 days because he read a University College London study saying that is roughly the average time to form a habit (his reading of the study). At 0:55 he says users taper off after the first lessons; at 1:07, inverting with Charlie Munger, failure comes from sloth and unreliability, so at 1:37 he says at least half the goal is the habit of sticking with something for 67 days. At 2:42 a new lesson is released each day with an email; at 3:02 the lessons are built as a whole, so listening to three is like listening to none. At 3:31 users comment on the page, which he says he reads, and print a worksheet journal for a binder. At 6:03 he points users to other people's comments because humans are 'hive animals' (Jonathan Haidt) and willpower alone runs out, so things done in a group get finished. At 10:03 he says many drop off by day three and a partner told him people won't finish 67. At 17:51 a lesson is marked complete only after you enter a comment, and the next one unlocks 24 hours later and stacks up if you miss days. At 18:42 he says he pays more attention to the most engaged users. At 19:10 he presents paid upgrades and says he charges because 'no one pays attention if I give stuff away completely for free' (his view, from his own tests). At 21:08 the first task is to write your one specific end-game goal (lose 30 pounds, $10,000 more a month), because people never state an end game; start at the end and work backwards (inversion). At 23:46 set realistic timeframes: start immediately, judge results over about 18 months (attributed to Peter Drucker). No completion or outcome data are given. In September 2025 the SEC sued him over Retail Ecommerce Ventures; a proposed $6.8 million settlement was reported in November 2026, pending approval, with no admission reported.",
+      "publishedAt": "2017-03-12",
+      "checkedAt": "2026-12-06",
+      "principle": true
+    },
+    {
       "id": "tai-lopez-kse-agf-pvp-frameworks-virality-before-paid-2015",
       "title": "Tai Lopez: his marketing frameworks: KSE (knowledge, strategy as personalisation, execution), AGF adaptive growth framework (launch hypotheses, double down on what gets engagement), PVP (product, virality, then paid as a booster), video on your homepage, a separate strategy per social network, the 'here in my garage' hook, on Nick Unsworth's Life On Fire (2015)",
       "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=1702",
@@ -64975,6 +65091,34 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       ],
       "summary": "English automatic captions of an interview on Life On Fire, read in full (78 min), published 30 November 2015. Nick Unsworth interviews him at Tai's Beverly Hills house. At 52:08 he recalls buying Corey Rudl's home-study course with a few hundred dollars after seeing an ad ('how I made $30,000 today on the beach in Hawaii'); he says he buys 'every get-rich-quick scheme' because some are real; the course pointed him to Google AdWords and he says he made about $72,000 in eight months (self-reported, unaudited). At 53:10 he links this to a Nobel economist's finding that about $70k is where happiness rises (his paraphrase), and at 55:10 to the contrast bias: progress, not absolute numbers, makes you happy, so a drop from $10M to $5M feels worse than $70k to $100k. At 62:15 on pricing: his first plan was a $60,000-a-year online university taught by self-made people; he tested it, found interest only from people who already had money, and priced his program at about a community college semester, $997 one-time. At 63:15 he says if $997 feels like too much you will miss opportunities (a pressure line; Sauce does not coach it). At 64:17 his $67 course is '67 videos, $1 a video'. At 65:18 his team stopped moderating comments after a month with no negative ones; he claims 68,000 comments with about 10 negative (self-reported). At 65:18 the $69-a-month VIP tier sends a text and email five days before each charge, like GEICO, 'so there's no tricky billing'. At 66:19 both offers have a 100% money-back guarantee for any reason; he reports 8.4% refunds, under 5% excluding accidental rebills, versus a consultant's 15-30% norm (self-reported, unaudited). At 66:19 to 67:19 he lists student wins ($2M raised, $500k a year); these are testimonials, not used as evidence. At 50:07 he says he wants to buy big mainstream brands in 2016 and is putting a fund together; recorded only, not advice: in September 2025 the SEC sued Tai Lopez and others over Retail Ecommerce Ventures (RadioShack, Pier 1 and other brands), with a proposed $6.8 million settlement reported in November 2026, pending approval, no admission reported.",
       "publishedAt": "2015-11-30",
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "tai-lopez-tedx-law-of-33-percent-10x-mentor-rule-reading-2015",
+      "title": "Tai Lopez: his TEDx talk on the law of 33% (a third of your time with people below you, a third with peers, a third with people 10-20 years ahead), the 10x mentor rule, offering to work for free to get a mentor, humility, persistence, rereading about 150 books with a three-pass method, and choosing stoic over epicurean, at TEDxUBIWiltz (2015)",
+      "url": "https://www.youtube.com/watch?v=7bB_fVDlvhc",
+      "type": "youtube",
+      "evidence": "verified",
+      "topics": [
+        "TEDx",
+        "law of 33%",
+        "10x rule",
+        "mentors",
+        "find a mentor",
+        "work for free",
+        "cold outreach",
+        "humility",
+        "perseverance",
+        "book a day",
+        "reread books",
+        "three-pass reading",
+        "stoic vs epicurean",
+        "four pillars",
+        "good life",
+        "delayed gratification"
+      ],
+      "summary": "English automatic captions of his talk on the TEDx Talks channel, read in full (18 min), published 15 January 2015, given at TEDxUBIWiltz in Luxembourg. At 4:32 he names the good life after Aristotle: health, wealth, love and happiness. At 5:05 at 16 he wrote to his grandfather asking for one person with all the answers; the reply said nobody has them and a handful of people will point the way, and a box of Will Durant's history books followed. At 7:26 with about $47 in the bank (self-reported) he found a finance professional in the Yellow Pages, and at 8:38 he says he offered: 'if you show me what you know, I'll work for you for free'; the man agreed and became his first business mentor. At 9:14 his claim: your ability to copy is the biggest predictor of success. At 10:06 the law of 33%: spend a third of your time with people below you whom you can mentor, a third with peers and a third with people 10-20 years ahead who make you uncomfortable. At 10:41 the 10x rule: avoid the blind leading the blind; to learn to build a $1 million company, find someone with a $10 million company, and don't be afraid to ask people at the top. At 11:34 humility (Sam Walton arrested in a Brazilian store while measuring aisle widths) and at 12:30 perseverance (a friend who asked to meet a developer 17 times, then rode down in the elevator with him). At 14:55 books: treat a book like a friend you reread; pick about 150 books and reread them; at 15:27 most books have one or two ideas worth having, so skim three times (table of contents first, then faster, then one chapter) like a gold miner looking for one nugget; read at least one a week. At 16:03 'a nation is born stoic and dies epicurean': sacrifice present pleasure for something better later, toughen up (a week without sugar, cold showers) and don't be the sucker the 2,000 daily ads are selling to. His 'book a day' claim is self-reported, and at 15:16 he says some books take him a week.",
+      "publishedAt": "2015-01-15",
       "checkedAt": "2026-12-06"
     }
   ]

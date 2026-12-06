@@ -80950,6 +80950,16 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube"
       },
       {
+        "title": "Tai Lopez: his 'new 67 Steps' talk: a five-level ladder from Maslow (food and shelter, savings, love, achievement, then doing what you would do if money didn't matter), four habits that changed his life (mentors who have actually done it, rereading the best books, killing procrastination, taking action) and launching something imperfect instead of staying a cynic, on Best of Tai Lopez (2025)",
+        "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=62",
+        "type": "youtube"
+      },
+      {
+        "title": "Tai Lopez: how he builds an 'irresistible offer' in the new 67 Steps sales video: stack bonus systems instead of selling them separately, a 100% money-back guarantee with a claimed 1% refund rate, one payment framed as $1 a video, ask buyers to email results as testimonials, and a 'first thousand people only' bonus claim that Sauce does not coach, on Best of Tai Lopez (2025)",
+        "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=2440",
+        "type": "youtube"
+      },
+      {
         "title": "Tai Lopez: ads and offers on Money Mondays: risky marketing and the 'here in my garage' Lamborghini ad built from watching where men's eyes go, one good ad or funnel behind a $67 program, the 'grandfather rule' (old categories are easy to sell, you only prove yours is best), and the affiliate route vs building a product with an AI app for recurring revenue (2025)",
         "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=121",
         "type": "youtube"
@@ -81050,6 +81060,11 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube"
       },
       {
+        "title": "Tai Lopez: the full script of his 'here in my garage' ad: a Lamborghini hook that pivots to books and knowledge, a $47-in-the-bank origin story, mentors as the mechanism, 'not a get-rich-quick scheme' disclaimers, disqualifying cynics, and one low-friction call to action to a free two-minute video repeated four times, on Tai Lopez Partners (2019)",
+        "url": "https://www.youtube.com/watch?v=uOPuqdn62OE",
+        "type": "youtube"
+      },
+      {
         "title": "Tai Lopez: hard work is only 25% on Tom Bilyeu's Impact Theory: hustle is a necessity not a goal, the four parts of conscientiousness (diligence, organization, perfectionism as double-checking, prudence as right decisions), a 10-minute morning plan of three projects, the backwards-compass problem and 'admit you're lost' (2017)",
         "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=203",
         "type": "youtube"
@@ -81065,6 +81080,11 @@ export const FOUNDERS: Founder[] = [
         "type": "youtube"
       },
       {
+        "title": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)",
+        "url": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
+        "type": "youtube"
+      },
+      {
         "title": "Tai Lopez: his marketing frameworks: KSE (knowledge, strategy as personalisation, execution), AGF adaptive growth framework (launch hypotheses, double down on what gets engagement), PVP (product, virality, then paid as a booster), video on your homepage, a separate strategy per social network, the 'here in my garage' hook, on Nick Unsworth's Life On Fire (2015)",
         "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=1702",
         "type": "youtube"
@@ -81077,6 +81097,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Tai Lopez: pricing and offer decisions: testing a $60,000-a-year online 'university' and pricing at a community college semester ($997) instead, a $67 course at $1 a video, a $69 monthly tier with text and email reminders 5 days before billing, a 100% money-back guarantee with an 8.4% refund rate, unmoderated comments, the first-$70k and incremental-progress happiness point, on Nick Unsworth's Life On Fire (2015)",
         "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=3128",
+        "type": "youtube"
+      },
+      {
+        "title": "Tai Lopez: his TEDx talk on the law of 33% (a third of your time with people below you, a third with peers, a third with people 10-20 years ahead), the 10x mentor rule, offering to work for free to get a mentor, humility, persistence, rereading about 150 books with a three-pass method, and choosing stoic over epicurean, at TEDxUBIWiltz (2015)",
+        "url": "https://www.youtube.com/watch?v=7bB_fVDlvhc",
         "type": "youtube"
       }
     ],
@@ -81354,6 +81379,59 @@ export const FOUNDERS: Founder[] = [
           "fame",
           "big fish small pond",
           "four pillars"
+        ]
+      },
+      {
+        "id": "tai-lopez-new-67-steps-five-levels-launch-imperfect-anti-cynicism-2025",
+        "title": "Tai Lopez: his 'new 67 Steps' talk: a five-level ladder from Maslow (food and shelter, savings, love, achievement, then doing what you would do if money didn't matter), four habits that changed his life (mentors who have actually done it, rereading the best books, killing procrastination, taking action) and launching something imperfect instead of staying a cynic, on Best of Tai Lopez (2025)",
+        "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=62",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-06",
+        "publishedAt": "2025-10-03",
+        "topics": [
+          "67 Steps",
+          "new 67 Steps",
+          "Maslow hierarchy",
+          "five levels",
+          "level five life",
+          "four pillars health wealth love happiness",
+          "mentors who have done it",
+          "books",
+          "procrastination",
+          "action",
+          "launch imperfect",
+          "skepticism and cynicism",
+          "Google AdWords 2001",
+          "multiple streams of income",
+          "revenue"
+        ]
+      },
+      {
+        "id": "tai-lopez-offer-stack-guarantee-one-payment-fake-scarcity-2025",
+        "title": "Tai Lopez: how he builds an 'irresistible offer' in the new 67 Steps sales video: stack bonus systems instead of selling them separately, a 100% money-back guarantee with a claimed 1% refund rate, one payment framed as $1 a video, ask buyers to email results as testimonials, and a 'first thousand people only' bonus claim that Sauce does not coach, on Best of Tai Lopez (2025)",
+        "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=2440",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-06",
+        "publishedAt": "2025-10-03",
+        "topics": [
+          "irresistible offer",
+          "offer stack",
+          "bonuses",
+          "money-back guarantee",
+          "refund rate",
+          "one-time payment",
+          "price anchoring",
+          "$1 a video",
+          "testimonials",
+          "course sales video",
+          "long-form sales video",
+          "fake scarcity",
+          "risk reversal",
+          "upsell",
+          "product",
+          "revenue"
         ]
       },
       {
@@ -81910,6 +81988,31 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "tai-lopez-here-in-my-garage-ad-script-structure-2019",
+        "title": "Tai Lopez: the full script of his 'here in my garage' ad: a Lamborghini hook that pivots to books and knowledge, a $47-in-the-bank origin story, mentors as the mechanism, 'not a get-rich-quick scheme' disclaimers, disqualifying cynics, and one low-friction call to action to a free two-minute video repeated four times, on Tai Lopez Partners (2019)",
+        "url": "https://www.youtube.com/watch?v=uOPuqdn62OE",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-06",
+        "publishedAt": "2019-06-28",
+        "topics": [
+          "here in my garage",
+          "Lamborghini ad",
+          "YouTube pre-roll ad",
+          "ad script",
+          "hook",
+          "pattern interrupt",
+          "origin story",
+          "underdog story",
+          "call to action",
+          "free video lead magnet",
+          "disqualify the audience",
+          "disclaimer",
+          "video ad structure",
+          "contrast"
+        ]
+      },
+      {
         "id": "tai-lopez-conscientiousness-hard-work-is-25-percent-2017",
         "title": "Tai Lopez: hard work is only 25% on Tom Bilyeu's Impact Theory: hustle is a necessity not a goal, the four parts of conscientiousness (diligence, organization, perfectionism as double-checking, prudence as right decisions), a 10-minute morning plan of three projects, the backwards-compass problem and 'admit you're lost' (2017)",
         "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=203",
@@ -81985,6 +82088,33 @@ export const FOUNDERS: Founder[] = [
           "tombstone goal",
           "reverse engineering goals",
           "long-term vision"
+        ]
+      },
+      {
+        "id": "tai-lopez-67-steps-welcome-drip-unlock-end-goal-reliability-2017",
+        "title": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)",
+        "url": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-06",
+        "publishedAt": "2017-03-12",
+        "topics": [
+          "67 Steps",
+          "course design",
+          "drip content",
+          "lesson unlock",
+          "completion rate",
+          "onboarding goal question",
+          "end game",
+          "habit formation",
+          "66 days habit",
+          "community comments",
+          "social commitment",
+          "journal worksheet",
+          "charge for attention",
+          "upsell",
+          "reliability",
+          "inversion"
         ]
       },
       {
@@ -82066,6 +82196,34 @@ export const FOUNDERS: Founder[] = [
           "happiness and income",
           "incremental growth",
           "info products"
+        ]
+      },
+      {
+        "id": "tai-lopez-tedx-law-of-33-percent-10x-mentor-rule-reading-2015",
+        "title": "Tai Lopez: his TEDx talk on the law of 33% (a third of your time with people below you, a third with peers, a third with people 10-20 years ahead), the 10x mentor rule, offering to work for free to get a mentor, humility, persistence, rereading about 150 books with a three-pass method, and choosing stoic over epicurean, at TEDxUBIWiltz (2015)",
+        "url": "https://www.youtube.com/watch?v=7bB_fVDlvhc",
+        "type": "youtube",
+        "evidence": "verified",
+        "checkedAt": "2026-12-06",
+        "publishedAt": "2015-01-15",
+        "topics": [
+          "TEDx",
+          "law of 33%",
+          "10x rule",
+          "mentors",
+          "find a mentor",
+          "work for free",
+          "cold outreach",
+          "humility",
+          "perseverance",
+          "book a day",
+          "reread books",
+          "three-pass reading",
+          "stoic vs epicurean",
+          "four pillars",
+          "good life",
+          "delayed gratification",
+          "ads"
         ]
       }
     ]
