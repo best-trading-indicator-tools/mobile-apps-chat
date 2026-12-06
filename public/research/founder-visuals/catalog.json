@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-06",
-  "count": 410,
+  "count": 411,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -19614,6 +19614,83 @@
           "kind": "framework",
           "metrics": [],
           "decision": "Which creative variable to test first on Meta."
+        }
+      ]
+    },
+    {
+      "id": "wari-tiktok-ads-ten-a-week-keep-two-52k-spend-2026-12-06",
+      "title": "wari: €52K of TikTok ads and 3,474 orders came from launching 10 ads a week, keeping the 2 winners and remaking them, not from one magic ad",
+      "author": "wari (@roaswari), ecom ads freelancer; his bio says $350K+ in ecom sales and sells help to store owners (self-reported)",
+      "url": "https://x.com/roaswari/status/2129596475034189857",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-06",
+      "checkedAt": "2026-12-06",
+      "coverage": "Full post and its two images read via FxTwitter on 2026-12-06, found by the X For You scout and approved by David. The ads-manager table is saved; the second image (a villa photo) is decorative and not saved. Ad names and dates are cropped out of the table.",
+      "topics": [
+        "tiktok ads",
+        "creative testing",
+        "ad iteration",
+        "winning ads",
+        "hit rate",
+        "creative volume",
+        "ads per week",
+        "spend share",
+        "ecom",
+        "dtc"
+      ],
+      "activationTopics": [
+        "wari",
+        "roaswari"
+      ],
+      "activationPhrases": [
+        "how many ads per week",
+        "how many ads should i launch",
+        "ads a week",
+        "10 ads a week",
+        "launch 10 ads",
+        "no magic ad",
+        "winning ad",
+        "keep the winners",
+        "most ads lose",
+        "iterate winners",
+        "tiktok ads testing",
+        "ads should i launch",
+        "new ads each week",
+        "ads each week",
+        "new ads per week",
+        "launch each week",
+        "do with the winners"
+      ],
+      "summary": "Self-reported (X post, 6 Dec 2026): €52,038.81 spent on what he says are TikTok ads, 3,474 conversions, 2.92 purchase ROAS overall. His method: launch 10 ads at a time, most lose, keep the 2 that win, make new versions of them and test again, every week; 'I never found a magic ad.' The attached ads-manager table (column names match Meta Ads Manager; the platform is not visible) lists 11 ads by spend: the top ad took €5,224.68 (about 10% of total spend, 304 conversions, ROAS 3.0); the 11 shown took about 30% of spend and 1,056 conversions; per-ad ROAS ranges from 1.716 to 4.767, CTR 0.76-1.89%, CPM €2.11-4.70.",
+      "application": "Sauce synthesis: for a small app budget, a fixed weekly batch (about 10 new ads), cutting losers and remaking the 1-2 winners, is a simpler rhythm than hunting for one breakthrough ad; judge winners on cost per trial or payer. Proposal.",
+      "limits": "Self-reported ecom, small account (about €52K total); the 2-in-10 rate is his rule of thumb, not computed; the period is not shown and the screenshot does not show which platform it comes from. Duplicate in substance of Pok Pok's 70/30 iterations vs new concepts (https://www.youtube.com/watch?v=9P6XRxYWNxs&t=741s) and Alex on iterating a winner's high-beta variables (https://x.com/heyitsalexP/status/2124911127511404944). Context-dependent with Hamza Alsamraee's NewForm data (https://blog.newform.com/p/the-creative-calculator-how-many-ads-should-you-be-making): there 8-9% of tested ads win a test and the top ad takes 11.5% of spend on average across 20 larger accounts; his 2-in-10 'win' is a looser, keep-and-iterate bar at a small budget. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "wari-tiktok-ads-spend-table",
+          "title": "€52K ads account: the 11 top ads by spend, with ROAS, conversions, CPC, CPM and CTR",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-06/wari-ads-table-52k-spend.webp",
+          "sourceUrl": "https://x.com/roaswari/status/2129596475034189857",
+          "basis": "self-reported",
+          "topics": [
+            "creative testing",
+            "spend share",
+            "hit rate"
+          ],
+          "caption": "wari's ads-manager screenshot: the top ad took €5,224.68 of €52,038.81 (about 10%), the 11 ads shown about 30%; ROAS per ad 1.716 to 4.767, 3,474 conversions in total. Ad names and dates cropped by the author.",
+          "publisher": "wari (@roaswari)",
+          "speaker": "wari",
+          "stage": "acquisition",
+          "kind": "table",
+          "metrics": [
+            "spend",
+            "purchase ROAS",
+            "conversions",
+            "CPC",
+            "CPM",
+            "CTR"
+          ],
+          "decision": "How many ads to launch and keep each week."
         }
       ]
     },

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-06",
+  "label": "shared general knowledge / paid ads creative strategy: swiping vs ripping competitor ads (Tom Gorecki), AI micro-drama and song ad story beats (Alex Gatehouse), weekly 10-ad testing rhythm with a spend table (wari) (X For You scout 2026-12-06 evening, approved by David)",
+  "requestedBy": "David approved items 1, 2 and 3 of the X For You scout report of 2026-12-06 evening (output/x-for-you-scout/2026-12-06-soir.md) with 'ok 1, 2, 3'.",
+  "coverage": "Three X posts read in full via the FxTwitter mirror on 2026-12-06: Tom Gorecki's long post (text only), Alex Gatehouse's post (text plus a meme GIF, not saved) and wari's post with two images. One image saved, in English, no redraw needed: wari's ads-manager table. His second image (a villa at sunset) is decorative and not saved. Publication times decoded from the status IDs (X snowflake): Gorecki 2026-12-06T18:05:53Z, Gatehouse 2026-12-06T17:25:53Z, wari 2026-12-06T15:19:00Z.",
+  "authorGate": "No operator results are verified for any of the three. Gorecki: creative strategist at Ryze, '$7M+ in ad spend' (bio). Gatehouse: creative strategist at Roly Poly Digital, '$3M+ spent on my ads for D2C brands' (bio), account with about 30 followers. wari: '$350K+ in ecom sales' (bio); his table shows €52,038.81 of spend. Conflicts of interest: Gatehouse's post ends with a comment-for-swipe-file ask; wari's bio sells help to store owners.",
+  "notes": [
+    "tom-gorecki-swipe-why-not-rip-top-library-ads-2026-12-06",
+    "alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06",
+    "wari-tiktok-ads-ten-a-week-keep-two-52k-spend-2026-12-06"
+  ],
+  "updatedNotes": [],
+  "assets": [
+    {
+      "visualId": "wari-tiktok-ads-spend-table",
+      "sourcePost": "https://x.com/roaswari/status/2129596475034189857",
+      "originalFile": "https://pbs.twimg.com/media/HY3CWAWXQAABZvy.jpg?name=orig",
+      "originalSha256": "a923bef2ac77b5b1832fe194638148095959796a157d980476684eb043903fd2",
+      "path": "public/research/x-for-you-scout-2026-12-06/wari-ads-table-52k-spend.webp",
+      "width": 1200,
+      "height": 694,
+      "savedSha256": "11401d02bf178ca1037a361adccd8790df8e5f56207070798eaab62cb965b02c",
+      "decodedPixelsSha256": "e6ba6cdca73aa6f6244054b3a89ec8d4e93ffa5635f9b4aea95145f1e3877d99",
+      "transformation": "Full original post image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No AI cleanup.",
+      "visualReview": "Inspected after saving: ads-manager table with columns Spend, Purchase ROAS (website), Conversions, CPC (destination), CPM, CTR (destination), Impressions, Clicks (destination); 11 ad rows from 5,224.68 EUR down to 487.79 EUR, totals 52,038.81 EUR, ROAS 2.920, 3,474 conversions, CPC 0.22 EUR, CPM 2.49 EUR, CTR 1.13%, 20,857,419 impressions, 236,343 clicks, all legible. Ad names, dates and the platform header are cropped by the author; a floating 'Ask anything...' assistant widget covers one clicks cell. No webcam, no author photo, no promotional banner.",
+      "reviewed": true
+    }
+  ],
+  "comparison": [
+    {
+      "note": "tom-gorecki-swipe-why-not-rip-top-library-ads-2026-12-06",
+      "verdict": "complementary to Jamil Rashid (format fatigue) and TJ Pounds (don't invent, add a twist); context-dependent with Alex Fedotoff (swipe visibly scaled ads with 100+ active ads and 3+ duplicates) and Ben Heath (sort the Meta Ad Library by impressions)",
+      "nextStep": "Test 3 ads swiped from mid-sized advertisers' new formats vs 3 close copies of the category leader's top-impression ads, equal spend for 7 days; metric new winners at target cost per trial, guardrail cost per trial."
+    },
+    {
+      "note": "alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06",
+      "verdict": "complementary to TJ Pounds, Jamil Rashid and Avery; context-dependent with Pounds on the arc (he prefers rise, fall, rise to the usual fall-then-rise; Gatehouse opens on the crisis and ends on the payoff)",
+      "nextStep": "Same product and characters scripted crisis → payoff vs rise → fall → rise, equal spend for 7 days; metric 3-second hold and cost per trial, guardrail trial-to-paid."
+    },
+    {
+      "note": "wari-tiktok-ads-ten-a-week-keep-two-52k-spend-2026-12-06",
+      "verdict": "duplicate in substance of Pok Pok's iterations-vs-new-concepts and Alex's high-beta iteration; context-dependent with Hamza Alsamraee's NewForm hit-rate and spend-share data (larger accounts, stricter winner definition); no conflict found"
+    }
+  ]
+}
