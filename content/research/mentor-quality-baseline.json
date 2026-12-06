@@ -4562,6 +4562,38 @@
         "question": "How do I find a new market or angle for my product when the current one is maxed out on ads?",
         "guidance": "Cite Johnny Kam: don't invent; pick a market where competitors or adjacent products already pay to reach buyers, find its four most common winning mechanisms, test all four inside one proven format, then start that market at the most aware stage. Use AI only to check the product can credibly serve each angle. Compare with Denis Kim's opportunity map.",
         "answerBoundary": "DTC physical products on Meta; four mechanisms and one CBO per market are his practice, not a measured method."
+      },
+      {
+        "sourceId": "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21",
+        "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+        "sourceTitle": "William Kast: stagnating Meta accounts repeat one winning angle — map research demand against ad spend and brief the biggest gap",
+        "question": "Our Meta ads keep running the same winning angle and the account stopped growing. How do I pick the next angle to test?",
+        "guidance": "Cite William Kast (@williamkast_): stagnation comes from repeating one angle, not from too few ads; count each angle's share of mentions in reviews, ad comments, Reddit and competitor ads, tag every ad that spent by angle, and brief the angle with the biggest research-vs-spend gap first (his sleep-supplement example: 24% of mentions, 4% of spend). Show the gap-map chart and compare with Denis Kim's opportunity map.",
+        "answerBoundary": "DTC on Meta, not apps; the example is illustrative and his $70M+ claim is self-reported."
+      },
+      {
+        "sourceId": "william-kast-meta-flywheel-awareness-hook-script-2026-11-21",
+        "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+        "sourceTitle": "William Kast: write each ad for the buyer's awareness level — the hook does three jobs from frame 1, and the script starts lower the more aware the buyer",
+        "question": "How should my ad script change for a problem aware audience versus a product aware audience?",
+        "guidance": "Cite William Kast: awareness sets the opening (problem aware: lead with the problem and show the solution; product aware: why you beat rival products); his 12-step script starts lower the more aware the buyer (problem aware skips steps 1-2, product aware 1-6); the hook stops the scroll, names the right person and opens a loop from frame 1. Show the script framework.",
+        "answerBoundary": "His framework and age-to-format table are practice, not measured; DTC, self-reported."
+      },
+      {
+        "sourceId": "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21",
+        "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+        "sourceTitle": "William Kast: how long to run a Meta creative test and how to judge which ads won — one Main CBO, hands off for 7 days, then four verdicts by share of spend",
+        "question": "How long should I leave a new Meta ads creative test before judging it, and how do I decide which ads won?",
+        "guidance": "Cite William Kast: one concept per ad set in a Main CBO, no edits or budget pushes for 7 days (14 in an ABO), then verdicts by share of campaign spend: Banger (target CPA/ROAS, 10-30%+ of spend, budget scales), Spend Winner, KPI Winner (under 10% but better CPA), Loser; aim for a 10-20% Banger hit rate. Compare with Gessica Bicego's three-day test budgets.",
+        "answerBoundary": "His thresholds are self-reported DTC rules, not Meta guidance; judge app ads on cost per payer."
+      },
+      {
+        "sourceId": "william-kast-meta-flywheel-iteration-roadmap-2026-11-21",
+        "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+        "sourceTitle": "William Kast: turn one winning ad into 5-10+ more winning ads — decode why it won and repackage it across formats; fix a Spend Winner, broaden a KPI Winner",
+        "question": "One of our Meta ads is a clear winner. How do we turn it into more winning ads instead of just swapping hooks?",
+        "guidance": "Cite William Kast: decode the winning combination (desire, persona, angle, emotion, narrative) and write by hand why it won, then repackage the same combination into other formats (UGC testimonial, AI song, listicle video), since each format reaches its own sub-audience; a Spend Winner gets its bottleneck fixed and a KPI Winner a broader hook. Compare with Johnny Kam's iteration framework.",
+        "answerBoundary": "'5-10+ winners per angle' is his self-reported claim from DTC on Meta."
       }
     ]
   },

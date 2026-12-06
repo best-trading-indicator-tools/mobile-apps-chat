@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-06",
+ "label": "shared general knowledge / paid ads (Meta) for DTC brands / creative strategy system: gap map, awareness-level packaging and scripts, CBO testing and verdicts, iterating winners",
+ "requestedBy": "Dave shared the X post on 2026-12-06 as 'general shared sauce for gimmethesauce' and, since the post could not be fetched from the session, sent its 7 slide images from his phone ('it contains text and images').",
+ "sources": [
+  {
+   "url": "https://x.com/williamkast_/status/2124167990484807723",
+   "author": "William Kast (@williamkast_)",
+   "publishedAt": "2026-11-21T15:48:08Z",
+   "publishedAtBasis": "decoded from the 19-digit status ID (X snowflake timestamp)",
+   "what": "X post with 7 slide images, 'The $100K/Day Meta Ads Flywheel with Claude' (Aether Ads)"
+  }
+ ],
+ "coverage": "All 7 slide images read in full and every section inspected. They were supplied by Dave from the X app at 683x1075 px (JPEG, saved from his phone), not the ?name=orig files: x.com, the FxTwitter mirror and his Chrome and Mac were unreachable from this session on 2026-12-06. The post's own text, replies and engagement counters were not read; nothing from them is quoted. Author background (founder of Aether Ads, Dubai; claims of $9M+ generated and 7-8 figure DTC clients) from his X bio, LinkedIn and YouTube channel description seen in web search results.",
+ "authorGate": "Announced results: slide 1 claims '$70M+ in Meta sales', '8 Figure Money Printers' and '53+ scaling advertisers'; his YouTube channel says he has generated over $9M on Meta for 7-8 figure DTC brands. Self-reported, not independently verified. Conflict of interest: the slides advertise his agency.",
+ "notes": [
+  "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21",
+  "william-kast-meta-flywheel-awareness-hook-script-2026-11-21",
+  "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21",
+  "william-kast-meta-flywheel-iteration-roadmap-2026-11-21"
+ ],
+ "slides": [
+  {
+   "slide": 1,
+   "title": "Top 5 problems in stagnating ad accounts; how Meta advertisers spending $1M+/mo operate",
+   "noteIds": [
+    "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21"
+   ]
+  },
+  {
+   "slide": 2,
+   "title": "The new winning angle gap map",
+   "noteIds": [
+    "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21"
+   ]
+  },
+  {
+   "slide": 3,
+   "title": "Packaging the message: awareness level, funnel stage and ad format, ad formats by age group",
+   "noteIds": [
+    "william-kast-meta-flywheel-awareness-hook-script-2026-11-21"
+   ]
+  },
+  {
+   "slide": 4,
+   "title": "Writing the hook; writing the script",
+   "noteIds": [
+    "william-kast-meta-flywheel-awareness-hook-script-2026-11-21"
+   ]
+  },
+  {
+   "slide": 5,
+   "title": "The testing setup; the winning performance KPIs",
+   "noteIds": [
+    "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21"
+   ]
+  },
+  {
+   "slide": 6,
+   "title": "Iteration playbook; turning a Banger into 5-10+ new winners",
+   "noteIds": [
+    "william-kast-meta-flywheel-iteration-roadmap-2026-11-21"
+   ]
+  },
+  {
+   "slide": 7,
+   "title": "The $100K/day Meta ads flywheel roadmap; the brand brain behind it",
+   "noteIds": [
+    "william-kast-meta-flywheel-iteration-roadmap-2026-11-21"
+   ]
+  }
+ ],
+ "comparison": [
+  {
+   "note": "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21",
+   "verdict": "complementary",
+   "closest": [
+    "https://x.com/_deniskim/status/2128577885900353799 (denis-kim-opportunity-map-format-gap-analysis-2026-12-03: grid of validated/testing/untested cells)",
+    "https://x.com/johnnykam20/status/2129168372915204096 (johnny-kam-cracking-new-market-four-mechanisms-2026-12-05: copy where competitors already spend)",
+    "marcus-meta-workflows-2026-audience-research (six research pools)"
+   ],
+   "why": "Same research-first direction; Kast adds a ranking rule (share of mentions minus share of spend) and AI tagging of every ad that spent. No conflict found in the material checked."
+  },
+  {
+   "note": "william-kast-meta-flywheel-awareness-hook-script-2026-11-21",
+   "verdict": "complementary",
+   "closest": [
+    "johnny-kam-awareness-matrix-spend-buckets-2026-12-05 (start at the most aware stage on small budgets)",
+    "derick-carneiro-cold-ads-* (https://x.com/DerickCarneiro_/status/2123414633935520052)"
+   ],
+   "why": "Both use awareness stages; Kast gives the script steps per stage and a format by age table, Johnny the spend each stage holds. No conflict found in the material checked."
+  },
+  {
+   "note": "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21",
+   "verdict": "context-dependent",
+   "closest": [
+    "https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026 (gessica-meta-2026-creative-testing: three-day test budgets per concept)",
+    "https://blog.newform.com/p/how-many-ad-variations-should-you-make (hamza-newform-ad-variations-per-concept-2026-01-26: winners defined per client KPI, ~25% of ads win inside winning concepts)",
+    "growth-gems-meta-campaign-structure-and-diversification (Manson Chen: winners to bid or cost caps)"
+   ],
+   "why": "Gessica prices a three-day test per concept from CPA; Kast lets a CBO run 7 days untouched and judges by spend share. Hit rates use different definitions (Banger vs winner vs Shaun Eng's breakthrough), so they cannot be compared directly."
+  },
+  {
+   "note": "william-kast-meta-flywheel-iteration-roadmap-2026-11-21",
+   "verdict": "complementary",
+   "closest": [
+    "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05 (retell, re-cut, swap)",
+    "https://x.com/heyitsalexP/status/2124911127511404944 (alex-iterate-winning-ads-high-beta-variables-2026-11-23)"
+   ],
+   "why": "All three iterate a winner across formats while keeping its core; Kast's decode step names desire, persona, angle, emotion and narrative. No conflict found in the material checked."
+  }
+ ],
+ "proposedTests": [
+  "Gap map: brief the top research-vs-spend gap angle against an iteration of the top spender, equal spend for 7 days; metric spend share at target cost per trial or purchase.",
+  "Awareness: one promise written as a problem-aware and a product-aware script at equal spend; metric cost per trial and spend reached; guardrail trial-to-paid.",
+  "Test window: judge one batch at day 3 and the next at day 7 at equal spend; count day-3 losers that became Bangers by day 7.",
+  "Iteration: from one Banger, 3 new formats keeping the decoded combination vs 3 hook swaps at equal spend; metric winners per $1,000."
+ ],
+ "course": {
+  "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21": "updated: step 8 paid > creative-testing > 'Find angles cheaply and keep the promise' (gap-map paragraph); no quiz question added because the chapter already has the maximum of 6",
+  "william-kast-meta-flywheel-awareness-hook-script-2026-11-21": "updated: one sentence in the same paragraph (script starts lower the more aware the buyer)",
+  "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21": "updated: step 8 paid > creative-testing > 'Budget the testing, not just the media' (7-day window and verdicts, contrasted with Gessica's three-day tests)",
+  "william-kast-meta-flywheel-iteration-roadmap-2026-11-21": "left out: the chapter already teaches iterating a winner across formats (Alex, Johnny Kam); the roadmap and Claude brand brain are agency process, not a maker decision"
+ },
+ "assets": [
+  {
+   "visualId": "william-kast-stagnating-vs-scaling",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 1,
+   "uploadedFile": "IMG_7074.jpeg",
+   "originalSha256": "3948560afebd9d1a2bc1e95fa376d5cad7e0a83009857e524570971f12eb6214",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 570,
+    "width": 623,
+    "height": 442
+   },
+   "path": "public/research/william-kast-meta-flywheel/stagnating-vs-scaling-advertisers.webp",
+   "width": 623,
+   "height": 442,
+   "savedSha256": "53fcdc5bf289ae832a72fb462ebcdc9b8438f12870e02987c68f9f432ed4d8ac",
+   "decodedPixelsSha256": "c835dd05315d50442468f0fbfbce32f1c767cf2d9c5a943245a0e2d500e452d2",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 02 'How Meta Advertisers Spending $1M+/Mo Operate': six rows Stagnating Brands vs Scaling Brands and the closing callout, all text complete. Slide 1 copy is softer (JPEG artefacts) but every word reads.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-gap-map-sleep-supplement",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 2,
+   "uploadedFile": "IMG_7075.jpeg",
+   "originalSha256": "f567b87eff9bb87211cd235f458f31d127bc7b678eda372a0695ee6a72696d1c",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 415,
+    "width": 623,
+    "height": 253
+   },
+   "path": "public/research/william-kast-meta-flywheel/gap-map-sleep-supplement-example.webp",
+   "width": 623,
+   "height": 253,
+   "savedSha256": "a6434a10295203dd7b5a3707bd5f707280d2865713cfab14f53c156ecfa84e34",
+   "decodedPixelsSha256": "a3c2480b9ebf682ca7b6b1b1278b620cc9ee88087ea4b78e8f1f68330d27577b",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Example case, sleep supplement: 1 Research says (% of mentions) 34/24/18/14/10; 2 The account runs (% of ad spend) 70/4/12/0/14; 3 Leverage gap +20 (sleep all night), +6 (no pills), +14 (morning energy), 'served' for melatonin grogginess and calm mind; legend of five angles and the star line '24% bring it up, it gets 4% of spend'. All labels and values complete.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-awareness-levels-hooks",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 3,
+   "uploadedFile": "IMG_7076.jpeg",
+   "originalSha256": "7cf178f8c61514d6eed7e1830e4c89aff8409053e7efc4f9bbe61d470b6af6d7",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 150,
+    "width": 623,
+    "height": 350
+   },
+   "path": "public/research/william-kast-meta-flywheel/awareness-levels-hook-examples.webp",
+   "width": 623,
+   "height": 350,
+   "savedSha256": "aeb519fb073b0966bd50b2ea3421979a78724826e0410688ab939b66a4a69b59",
+   "decodedPixelsSha256": "7b546cf9cd57acdd6fcaf13c359c3ae6e4d99aecc7cbef06c418526f4d41cb8b",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Awareness Level table: five rows (Unaware, Problem Aware, Solution Aware, Product Aware, Most Aware) with who they are, focus of the ad and hook example; intro line included. Complete.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-script-by-awareness",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 4,
+   "uploadedFile": "IMG_7077.jpeg",
+   "originalSha256": "18db25f724b6f2d9bef1d83e3566c8348455659dd9f3a6168ca69ac1d7833bd8",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 370,
+    "width": 623,
+    "height": 545
+   },
+   "path": "public/research/william-kast-meta-flywheel/script-framework-by-awareness.webp",
+   "width": 623,
+   "height": 545,
+   "savedSha256": "96024b7a52e9f56517e3adb513183490691d47158370e5d500cb821201345d4d",
+   "decodedPixelsSha256": "494b73457f6d4decf95862708d5c70764f166ecfa96d11b55bd071d4441333a1",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 06 'Writing The Script': intro and the four-column 12-step grid with SKIP 2 / SKIP 4 / SKIP 6 blocks. The 'with Claude' callout below is left out (product pitch, text kept in the note).",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-main-cbo-testing-setup",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 5,
+   "uploadedFile": "IMG_7078.jpeg",
+   "originalSha256": "681c7573d5c6d731268194a0b955d40952b4693ee0afb02123df3d1bddb7e682",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 50,
+    "width": 623,
+    "height": 582
+   },
+   "path": "public/research/william-kast-meta-flywheel/main-cbo-testing-setup.webp",
+   "width": 623,
+   "height": 582,
+   "savedSha256": "007324eb638d3a564ae2009c339dac91a68d5f4874f86eb9574b701c617f37e7",
+   "decodedPixelsSha256": "f9b432b15c508a9e4ec452b96dcdbe49c1ce13801ff61167f1eceb8db6ae4591",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 07 'The Testing Setup': three campaign cards, the Main CBO diagram (statics ad set 62/24/14% by persona, videos ad set 8/91/1% by hook, '7 days - Meta decides the spend'), 'Why 3?' line and the Hands off / Then rules. Complete.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-winning-ad-verdicts",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 5,
+   "uploadedFile": "IMG_7078.jpeg",
+   "originalSha256": "681c7573d5c6d731268194a0b955d40952b4693ee0afb02123df3d1bddb7e682",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 668,
+    "width": 623,
+    "height": 288
+   },
+   "path": "public/research/william-kast-meta-flywheel/winning-ad-verdicts-kpis.webp",
+   "width": 623,
+   "height": 288,
+   "savedSha256": "e6fc839cd84ab95f66973aacd308add0d87a0c4fa399aeeeb370012530a0259a",
+   "decodedPixelsSha256": "0da4b865057028dc376d70ede12ce4e4c363da662730526a863e5f67ab38b2c5",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 08 'The Winning Performance KPIs': verdict table (Banger, Spend Winner, KPI Winner, Loser) and the hit-rate line '10-20% ... 1-2 per 10 concepts'. 'with Claude' callout below left out.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-iteration-verdict-matrix",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 6,
+   "uploadedFile": "IMG_7079.jpeg",
+   "originalSha256": "efbc47fc1a4ba156afebd901e357a64442168bdf12f35c783faf2a1919c5af32",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 60,
+    "width": 623,
+    "height": 505
+   },
+   "path": "public/research/william-kast-meta-flywheel/iteration-playbook-verdict-matrix.webp",
+   "width": 623,
+   "height": 505,
+   "savedSha256": "e69fdd028bfa5a1f78fc2e38f8c00fb457e066fc63b086dbdd25234d20d615fc",
+   "decodedPixelsSha256": "097618ca1625ce084ca1d07f872261d017c91416e4dc72aa1e04db4bd4604613",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 09 'Iteration Playbook': intro and the 2x2 matrix with both axes (ad spend high/low, better/worse CPA/ROAS) and the four next moves. The 'Turning a Banger into 5-10+ new winners' table below is in the note text, not saved.",
+   "reviewed": "2026-12-06"
+  },
+  {
+   "visualId": "william-kast-90-day-flywheel-roadmap",
+   "sourcePost": "https://x.com/williamkast_/status/2124167990484807723",
+   "sourceSlide": 7,
+   "uploadedFile": "IMG_7080.jpeg",
+   "originalSha256": "46554821cbf80dedb576837d5664d84c15f46216759cd6a64e74ad976461b85c",
+   "originalWidth": 683,
+   "originalHeight": 1075,
+   "crop": {
+    "left": 30,
+    "top": 55,
+    "width": 623,
+    "height": 310
+   },
+   "path": "public/research/william-kast-meta-flywheel/ninety-day-flywheel-roadmap.webp",
+   "width": 623,
+   "height": 310,
+   "savedSha256": "6a826e8cff4fa4da266b5d1db59714cef41db43fc17d5c43de9aeb2834e22b94",
+   "decodedPixelsSha256": "51061cdc08a0ce2e43c670a2d28003d4e22804b41465219ec0742b41af846977",
+   "originalLanguage": "English",
+   "transformation": "Cropped to one self-contained section of the slide (slide header and footer bands left out; their credits are in the note and caption), then losslessly encoded to WebP with sharp; decoded pixels verified identical to the decoded crop of the supplied JPEG. No AI cleanup, no upscaling.",
+   "visualReview": "Section 10 roadmap: Week 1 Mapping Gaps, Month 1 Early Wins, Month 2 New Angles, Month 3 Expansion, and the loop line. The 'Brand Brain' cards and closing claim are in the note text, not saved.",
+   "reviewed": "2026-12-06"
+  }
+ ]
+}

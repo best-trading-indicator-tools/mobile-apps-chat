@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-05",
-  "count": 400,
+  "reviewedAt": "2026-12-06",
+  "count": 408,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -19193,6 +19193,340 @@
           "kind": "framework",
           "sourceUrl": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
           "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "william-kast-meta-flywheel-stagnation-gap-map-2026-11-21",
+      "title": "William Kast: stagnating Meta accounts repeat one winning angle — map research demand against ad spend and brief the biggest gap",
+      "author": "William Kast (@williamkast_), founder of the Meta ads agency Aether Ads; claims $70M+ in Meta sales for 53+ advertisers (self-reported)",
+      "url": "https://x.com/williamkast_/status/2124167990484807723",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-12-06",
+      "coverage": "All 7 slides of his Nov 21, 2026 X post, sent by Dave as images and read in full; post text not reached, not quoted. This note: slides 1-2.",
+      "topics": [
+        "meta ads",
+        "creative strategy",
+        "angles",
+        "gap map",
+        "creative stagnation",
+        "customer research",
+        "personas",
+        "dtc"
+      ],
+      "activationTopics": [
+        "stagnation",
+        "stagnating",
+        "stagnant",
+        "gap map",
+        "leverage gap",
+        "angle",
+        "angles"
+      ],
+      "activationPhrases": [
+        "gap map",
+        "share of spend",
+        "share of mentions",
+        "one winning angle",
+        "same winning angle",
+        "same angle",
+        "next angle",
+        "new angles",
+        "stuck on one angle"
+      ],
+      "summary": "William Kast (Nov 21, 2026 slides) says accounts stall from ad strategy, not ad volume: one winning angle repeated, winners dying faster than new ones arrive, the same audience again, no iteration system, a founder approving every ad. Brands spending $1M+ a month, he says, run 10-20+ winners across angles and formats for 3-5+ personas, with angles from a gap map, not 'what works in the account'. 1) Research reviews (own, competitors', Amazon), Meta ad comments, Reddit, YouTube and long-running competitor ads, counting every want. 2) Have AI tag every ad that spent by desire, persona, angle and awareness level. 3) Compare each angle's share of mentions with its share of spend. His sleep-supplement example: 'sleep all night' is 24% of mentions but 4% of spend (+20), so the next round leads with it. Order: obvious gaps (a proven message in new formats), then aware personas not yet targeted, then problem-aware and unaware buyers.",
+      "application": "For apps: tag live ads by the promise they lead with, count the same promises in store reviews, Reddit and competitor ads, brief the most-mentioned, least-funded promise first.",
+      "limits": "DTC on Meta, not apps; the example is illustrative; his figures are self-reported and the slides promote his agency. Complements Denis Kim's opportunity map and Johnny Kam's copy-proven-spend rule. No conflict found in the material checked. Test: top gap angle vs an iteration of the top spender, equal spend, 7 days; compare spend share at target CPA.",
+      "visuals": [
+        {
+          "id": "william-kast-gap-map-sleep-supplement",
+          "title": "Gap map: share of mentions vs share of ad spend per angle (sleep supplement example)",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/gap-map-sleep-supplement-example.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 2,
+          "basis": "illustrative",
+          "topics": [
+            "gap map",
+            "angles",
+            "customer research"
+          ],
+          "caption": "William Kast's slide 2 example: 'sleep all night' is 24% of mentions but 4% of spend, the biggest gap (+20). Illustrative, not account data.",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "chart",
+          "metrics": [
+            "share of mentions",
+            "share of ad spend"
+          ],
+          "decision": "Pick the angle the market asks for most and the account funds least."
+        },
+        {
+          "id": "william-kast-stagnating-vs-scaling",
+          "title": "Stagnating vs scaling Meta advertisers spending $1M+ a month",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/stagnating-vs-scaling-advertisers.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 1,
+          "basis": "conceptual",
+          "topics": [
+            "creative stagnation",
+            "personas"
+          ],
+          "caption": "William Kast's slide 1 comparison (his observation, self-reported).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "strategy",
+          "kind": "comparison",
+          "metrics": [],
+          "decision": "Diagnose why an account stopped scaling."
+        }
+      ]
+    },
+    {
+      "id": "william-kast-meta-flywheel-awareness-hook-script-2026-11-21",
+      "title": "William Kast: write each ad for the buyer's awareness level — the hook does three jobs from frame 1, and the script starts lower the more aware the buyer",
+      "author": "William Kast (@williamkast_), founder of the Meta ads agency Aether Ads; claims $70M+ in Meta sales for 53+ advertisers (self-reported)",
+      "url": "https://x.com/williamkast_/status/2124167990484807723",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-12-06",
+      "coverage": "All 7 slides of his Nov 21, 2026 X post, sent by Dave as images and read in full; post text not reached, not quoted. This note: slides 3-4.",
+      "topics": [
+        "meta ads",
+        "awareness levels",
+        "hooks",
+        "ad scripts",
+        "ad formats",
+        "funnel stage",
+        "dtc"
+      ],
+      "activationTopics": [
+        "unaware",
+        "aware",
+        "awareness"
+      ],
+      "activationPhrases": [
+        "awareness level",
+        "problem aware",
+        "solution aware",
+        "product aware",
+        "ad script",
+        "script structure",
+        "ad format by age"
+      ],
+      "summary": "William Kast (Nov 21, 2026 slides): awareness sets the opening. Unaware: hook the right audience, educate. Problem aware: lead with the problem, show the solution. Solution aware: why you beat other solutions. Product aware: why you beat rival products. Most aware: deals, urgency, scarcity. More aware means an easier sale but a smaller audience. Funnel stage sets the job: top entertains and educates (AI animation or songs, interviews, founder, native, meme ads), middle builds trust (real UGC, testimonials, demos, comment replies), bottom closes (offer statics, bundles). By age: 55+ native statics and AI songs; 25-44 demos, founder stories, UGC; 18-24 raw talking, trend and text-wall ads. A hook stops the scroll, names the right person ('If you wake up at 3am every night...') and opens a loop ('...it's probably not stress'), from frame 1. His 12-step script: unaware hook, education, problem, agitation, failed solutions, solution, failed products, product, benefits and proof, objections, vision, CTA with risk reversal; problem aware skips 1-2, solution aware 1-4, product aware 1-6.",
+      "application": "For an app: write one promise for two awareness levels, and start the product-aware version at 'apps you already tried'.",
+      "limits": "DTC on Meta, not apps; the age table and script are his practice, not measured; self-reported, promotes his agency. Complements Johnny Kam's awareness matrix. No conflict found in the material checked. Test: one promise as a problem-aware and a product-aware script, equal spend; compare cost per trial.",
+      "visuals": [
+        {
+          "id": "william-kast-awareness-levels-hooks",
+          "title": "Awareness levels: ad focus and an example hook for each",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/awareness-levels-hook-examples.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 3,
+          "basis": "conceptual",
+          "topics": [
+            "awareness levels",
+            "hooks"
+          ],
+          "caption": "William Kast's slide 3 table of five awareness levels with example hooks for a sleep supplement (his framework).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Choose how the ad opens."
+        },
+        {
+          "id": "william-kast-script-by-awareness",
+          "title": "12-step ad script: the more aware the audience, the lower you start",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/script-framework-by-awareness.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 4,
+          "basis": "conceptual",
+          "topics": [
+            "ad scripts",
+            "awareness levels"
+          ],
+          "caption": "William Kast's slide 4 script framework: problem aware skips steps 1-2, solution aware 1-4, product aware 1-6 (his practice).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Decide where the script starts."
+        }
+      ]
+    },
+    {
+      "id": "william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21",
+      "title": "William Kast: how long to run a Meta creative test and how to judge which ads won — one Main CBO, hands off for 7 days, then four verdicts by share of spend",
+      "author": "William Kast (@williamkast_), founder of the Meta ads agency Aether Ads; claims $70M+ in Meta sales for 53+ advertisers (self-reported)",
+      "url": "https://x.com/williamkast_/status/2124167990484807723",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-12-06",
+      "coverage": "All 7 slides of his Nov 21, 2026 X post, sent by Dave as images and read in full; post text not reached, not quoted. This note: slides 5.",
+      "topics": [
+        "meta ads",
+        "creative testing",
+        "creative test",
+        "test duration",
+        "judging ads",
+        "cbo",
+        "cost cap",
+        "hit rate",
+        "dtc"
+      ],
+      "activationTopics": [
+        "cbo",
+        "banger",
+        "bangers",
+        "verdict"
+      ],
+      "activationPhrases": [
+        "testing campaign",
+        "test and scale",
+        "cost cap",
+        "hands off",
+        "7 days",
+        "hit rate",
+        "spend winner",
+        "kpi winner",
+        "how long to test"
+      ],
+      "activationScope": "meta-ads",
+      "summary": "William Kast (Nov 21, 2026 slides) runs three Meta campaigns: Main CBO tests and scales, each concept its own ad set, the best ads take the budget; Winners Cost Cap holds all winners in one ad set for extra volume on good days; Promo holds promo and winning ads in one warm and one broad ad set. Split-test personas, angles and desires, not wording: one statics ad set with 3 headlines for 3 personas (new mom took 62% of spend), one video ad set with 3 hooks on one body (91% to one). Hands off 7 days, no edits or budget pushes (14 days in an ABO). Then high-CPA winners move to Cost Cap; winners also join Promo. Verdicts: Banger hits target CPA or ROAS, takes 10-30%+ of campaign spend and lets the budget scale week over week; Spend Winner takes 10-30%+ at target but can't scale; KPI Winner takes under 10% with better CPA or ROAS than the campaign; Loser takes under 10% and misses target. Banger hit rate = Bangers ÷ concepts launched; he aims for 10-20%, 1-2 per 10 concepts.",
+      "application": "For an app on Meta: one concept per ad set in a CBO on trials or purchases, no edits for 7 days, then sort ads by spend share at target cost per payer.",
+      "limits": "DTC on Meta, not apps; example spend shares illustrative; thresholds self-reported, promotes his agency. Context-dependent with Gessica Bicego's three-day tests and Hamza Alsamraee's winner definition; complements Manson Chen's cost caps. No conflict found in the material checked. Test: judge one batch at day 3, the next at day 7, equal spend; count day-3 losers that became Bangers.",
+      "visuals": [
+        {
+          "id": "william-kast-main-cbo-testing-setup",
+          "title": "Main CBO, Winners Cost Cap and Promo: each concept its own ad set, Meta decides the spend for 7 days",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/main-cbo-testing-setup.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 5,
+          "basis": "illustrative",
+          "topics": [
+            "cbo",
+            "creative testing",
+            "cost cap"
+          ],
+          "caption": "William Kast's slide 5 testing setup; the ad set spend shares are an illustrative example.",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "flow",
+          "metrics": [
+            "share of ad set spend"
+          ],
+          "decision": "Structure campaigns to test and scale."
+        },
+        {
+          "id": "william-kast-winning-ad-verdicts",
+          "title": "Four verdicts after 7 days by share of spend and CPA/ROAS, and the Banger hit rate",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/winning-ad-verdicts-kpis.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 5,
+          "basis": "conceptual",
+          "topics": [
+            "hit rate",
+            "creative testing"
+          ],
+          "caption": "William Kast's slide 5 verdicts by share of campaign spend and target CPA/ROAS; 10-20% Banger hit rate target (self-reported).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [
+            "share of campaign spend",
+            "CPA",
+            "ROAS"
+          ],
+          "decision": "Classify tested ads."
+        }
+      ]
+    },
+    {
+      "id": "william-kast-meta-flywheel-iteration-roadmap-2026-11-21",
+      "title": "William Kast: turn one winning ad into 5-10+ more winning ads — decode why it won and repackage it across formats; fix a Spend Winner, broaden a KPI Winner",
+      "author": "William Kast (@williamkast_), founder of the Meta ads agency Aether Ads; claims $70M+ in Meta sales for 53+ advertisers (self-reported)",
+      "url": "https://x.com/williamkast_/status/2124167990484807723",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-11-21",
+      "checkedAt": "2026-12-06",
+      "coverage": "All 7 slides of his Nov 21, 2026 X post, sent by Dave as images and read in full; post text not reached, not quoted. This note: slides 6-7.",
+      "topics": [
+        "meta ads",
+        "creative iteration",
+        "winning ads",
+        "winning ad",
+        "iterate winners",
+        "ad formats",
+        "dtc"
+      ],
+      "activationTopics": [
+        "banger",
+        "bangers",
+        "repackage",
+        "decode"
+      ],
+      "activationPhrases": [
+        "iterate a winning ad",
+        "winning ad",
+        "winning ads",
+        "repackage",
+        "new formats",
+        "spend winner",
+        "kpi winner"
+      ],
+      "activationScope": "meta-ads",
+      "summary": "William Kast (Nov 21, 2026 slides): each verdict sets the next move. Banger: decode it, then repackage it into new formats and creators. Spend Winner: find the bottleneck (hook, hold, CTR), compare with Bangers, fix it, retest. KPI Winner: broaden with hooks for a bigger audience or a lower awareness level. Loser: check the market-message match, start fresh. From one new-mom static: decode the combination (desire sleep through the night, persona new mom, angle melatonin failed, emotion relief, narrative); write by hand why it won; then remake that combination as a UGC mom testimonial, an AI song for moms and a listicle video. Each format reaches its own sub-audience, so one message yields several winners. His 90-day roadmap goes from gap map to format iterations, new angles, then less aware audiences, each round feeding the gap map.",
+      "application": "For an app: name the winner's promise, user type, failed alternative and emotion, then remake it as a testimonial, a screen demo and a slideshow.",
+      "limits": "DTC on Meta, not apps; '5-10+ winners' and the roadmap are his claims, self-reported; promotes his agency. Complements Johnny Kam and Alex (@heyitsalexP) on iteration; no conflict found. Test: 3 new formats keeping the combination vs 3 hook swaps, equal spend; winners per $1,000.",
+      "visuals": [
+        {
+          "id": "william-kast-iteration-verdict-matrix",
+          "title": "Iteration playbook: the next move for a Banger, Spend Winner, KPI Winner or Loser",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/iteration-playbook-verdict-matrix.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 6,
+          "basis": "conceptual",
+          "topics": [
+            "creative iteration",
+            "winning ads"
+          ],
+          "caption": "William Kast's slide 6 matrix of ad spend against CPA/ROAS with the next move for each verdict (his practice).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Choose the next creative move."
+        },
+        {
+          "id": "william-kast-90-day-flywheel-roadmap",
+          "title": "The 90-day Meta ads flywheel roadmap",
+          "url": "https://gimmethesauce.com/research/william-kast-meta-flywheel/ninety-day-flywheel-roadmap.webp",
+          "sourceUrl": "https://x.com/williamkast_/status/2124167990484807723",
+          "sourceSlide": 7,
+          "basis": "conceptual",
+          "topics": [
+            "creative iteration",
+            "gap map"
+          ],
+          "caption": "William Kast's slide 7 roadmap: map gaps, early wins, new angles, expansion; each round feeds the gap map (his plan).",
+          "publisher": "William Kast (@williamkast_)",
+          "speaker": "William Kast",
+          "stage": "strategy",
+          "kind": "flow",
+          "metrics": [],
+          "decision": "Plan the first 90 days."
         }
       ]
     },
