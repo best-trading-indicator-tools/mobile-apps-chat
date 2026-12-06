@@ -19,6 +19,7 @@ const TERM_PATTERNS: Record<string, RegExp> = {
   arr: /\bARR\b|annual recurring revenue/g,
   'churn-rate': /\bchurn(?:ed|s|ing)?\b/gi,
   'net-revenue-retention': /net (?:revenue|dollar) retention|\bN[RD]R\b/g,
+  'retention-rate': /(?:customer |subscriber |logo )?retention rates?/gi,
   ltv: /\bLTV\b|lifetime value/gi,
   arpu: /\bARPP?U\b|average revenue per (?:paying )?user/gi,
   cac: /\bCAC\b|customer acquisition cost|cost per (?:paying )?customer/gi,

@@ -30,7 +30,7 @@
     "why": "Churn sets how long revenue from each customer lasts, which drives lifetime value and how much you can spend to acquire a customer.",
     "pitfall": "A cancellation request is not churn yet: the subscriber usually keeps access until the period ends. Separate voluntary cancellations from failed payments, which you can often recover.",
     "source": { "title": "RevenueCat’s churn chart definition", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts/churn-chart" },
-    "tools": ["churn-to-lifetime", "ltv"], "playbooks": ["subscriptions"], "related": ["involuntary-churn", "ltv", "retention-curve", "net-revenue-retention"], "guides": ["scheduled-cancellations-vs-churn"]
+    "tools": ["churn-to-lifetime", "ltv"], "playbooks": ["subscriptions"], "related": ["involuntary-churn", "ltv", "retention-curve", "net-revenue-retention", "retention-rate"], "guides": ["scheduled-cancellations-vs-churn"]
   },
   {
     "slug": "net-revenue-retention", "term": "Net revenue retention (NRR)",
@@ -41,7 +41,18 @@
     "why": "Above 100%, existing customers grow revenue on their own, so each new customer adds to a base that is already growing. It is the clearest sign that a per-seat or usage price grows with the value customers get.",
     "pitfall": "Revenue from customers who joined during the period must stay out, or NRR is inflated. Gross revenue retention leaves expansion out and can never exceed 100%; report both, because a few large upgrades can hide heavy churn.",
     "source": { "title": "ChartMogul’s net revenue retention definition", "url": "https://chartmogul.com/saas-metrics/nrr/" },
-    "tools": [], "playbooks": ["subscriptions", "bootstrapping"], "related": ["churn-rate", "mrr", "arr"], "guides": []
+    "tools": [], "playbooks": ["subscriptions", "bootstrapping"], "related": ["churn-rate", "mrr", "arr", "retention-rate"], "guides": []
+  },
+  {
+    "slug": "retention-rate", "term": "Retention rate",
+    "seoTitle": "Retention Rate Formula: How to Calculate It, With an Example", "heading": "What is retention rate, and how do you calculate it?",
+    "short": "Retention rate is the share of the customers you had at the start of a period who are still paying customers at the end of it. New customers who joined during the period are left out.",
+    "formula": "Retention rate = customers at the end of the period who were already customers at the start ÷ customers at the start of the period; without a customer list: (customers at the end − new customers during the period) ÷ customers at the start",
+    "example": "On January 1 you have 500 paying customers. On December 31 you have 560, of whom 180 signed up during the year. Retention rate = (560 − 180) ÷ 500 = 380 ÷ 500 = 76%, so 24% of the starting customers churned.",
+    "why": "Retention tells you whether growth builds on a base that stays. With the same signups, a business that keeps 76% of its customers each year grows far faster than one that keeps 50%, and every point of retention raises lifetime value.",
+    "pitfall": "Dividing the end count by the start count (560 ÷ 500 = 112%) mixes in new customers and hides churn. Retention rate counts customers and can never exceed 100%; net revenue retention counts revenue and can. For apps, keep paying-subscriber retention apart from the share of users still active, which a retention curve shows.",
+    "source": { "title": "ChartMogul’s customer retention rate definition", "url": "https://chartmogul.com/saas-metrics/customer-retention/" },
+    "tools": ["churn-to-lifetime"], "playbooks": ["subscriptions", "onboarding"], "related": ["churn-rate", "retention-curve", "net-revenue-retention", "ltv"], "guides": []
   },
   {
     "slug": "ltv", "term": "LTV (customer lifetime value)",
@@ -255,7 +266,7 @@
     "example": "Of 1,000 users who joined in March, 40% are active in week 1, 25% in week 4 and 22% in week 8. The curve is flattening around 22%.",
     "why": "A curve that flattens means a group of users found lasting value; a curve that keeps falling to zero means the product has not kept anyone yet.",
     "pitfall": "Compare cohorts that started under similar conditions. A launch spike or a paid campaign can bring users who behave very differently.",
-    "tools": ["churn-to-lifetime"], "playbooks": ["onboarding", "subscriptions"], "related": ["churn-rate", "activation-rate"], "guides": []
+    "tools": ["churn-to-lifetime"], "playbooks": ["onboarding", "subscriptions"], "related": ["churn-rate", "activation-rate", "retention-rate"], "guides": []
   },
   {
     "slug": "virality-coefficient", "term": "Virality coefficient (K-factor)",

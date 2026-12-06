@@ -49,7 +49,7 @@ Suppose a hypothetical scanner app's Apple Ads ad group had 20,000 impressions, 
 
 Sixty-four downloads is the size of the prize, not a promise. Before you design a test, check what the people who tap actually see: whether the first screenshot matches the keyword, and whether search visitors [stop at the result or on your page](/blog/app-store-impressions-vs-product-page-views). For organic traffic, Apple's [product page optimization](/glossary/product-page-optimization) tests give you a baseline, an estimated lift and a confidence level for one changed element. [Apple's product page optimization guide](https://developer.apple.com/app-store/product-page-optimization/)
 
-If you run Apple Ads, bring the ad group's taps, downloads and keywords to [Thomas Petit's AI mentor to judge the conversion gap](/chat/thomas-petit) before you change the page. The [Apple Ads chapter of the course](/course/paid/apple-ads) covers the keyword side, and [the page that converts](/course/app-store/page-that-converts) covers the store side.
+If you run Apple Ads, bring the ad group's taps, downloads and keywords to [Thomas Petit's AI mentor to judge the conversion gap](/chat/thomas-petit) before you change the page. The [Apple Ads chapter of the course](/course/paid/apple-ads) covers the keyword side, and [the page that converts](/course/app-store/page-that-converts) covers the store side. If you have not run Apple Ads yet, start with [what a tap is worth and how to structure a first campaign](/blog/apple-search-ads-first-campaign).
 
 ## Decide what to do with your percentile
 

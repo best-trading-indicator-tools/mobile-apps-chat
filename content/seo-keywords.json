@@ -5,8 +5,8 @@
   "minVolume": 50,
   "maxDifficulty": 30,
   "keywords": [
-    {"keyword": "apple search ads", "volume": 2900, "difficulty": 10, "google": "1K-10K", "measured": "2026-12-04", "kind": "article", "status": "open", "note": "Apple's own pages lead this result: write the guide for a new app, not a definition."},
-    {"keyword": "retention rate formula", "volume": 1600, "difficulty": 28, "google": "1K-10K", "measured": "2026-12-04", "kind": "glossary", "status": "open", "note": "New glossary term, next to the existing retention curve."},
+    {"keyword": "apple search ads", "volume": 2900, "difficulty": 10, "google": "1K-10K", "measured": "2026-12-04", "kind": "article", "status": "live", "target": "/blog/apple-search-ads-first-campaign", "note": "Apple's own pages lead this result: write the guide for a new app, not a definition."},
+    {"keyword": "retention rate formula", "volume": 1600, "difficulty": 28, "google": "1K-10K", "measured": "2026-12-04", "kind": "glossary", "target": "/glossary/retention-rate", "status": "live", "note": "New glossary term, next to the existing retention curve."},
     {"keyword": "stripe fees calculator", "volume": 1600, "difficulty": 22, "google": "1K-10K", "measured": "2026-12-04", "kind": "tool", "status": "open"},
     {"keyword": "roas calculator", "volume": 1300, "difficulty": 7, "google": "1K-10K", "measured": "2026-12-04", "kind": "tool", "target": "/tools/roas-calculator", "status": "live", "note": "One calculator page answers five searches: roas calculator, calculate roas (2400), break even roas calculator (590), break even roas (170) and return on ad spend calculator (140)."},
     {"keyword": "ugc ads", "volume": 1300, "difficulty": 11, "google": "1K-10K", "measured": "2026-12-04", "kind": "article", "status": "open", "note": "Use both wordings: ugc ads and user generated content ads (Google range 1K-10K)."},
