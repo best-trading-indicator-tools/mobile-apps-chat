@@ -4594,6 +4594,38 @@
         "question": "One of our Meta ads is a clear winner. How do we turn it into more winning ads instead of just swapping hooks?",
         "guidance": "Cite William Kast: decode the winning combination (desire, persona, angle, emotion, narrative) and write by hand why it won, then repackage the same combination into other formats (UGC testimonial, AI song, listicle video), since each format reaches its own sub-audience; a Spend Winner gets its bottleneck fixed and a KPI Winner a broader hook. Compare with Johnny Kam's iteration framework.",
         "answerBoundary": "'5-10+ winners per angle' is his self-reported claim from DTC on Meta."
+      },
+      {
+        "sourceId": "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05",
+        "sourceUrl": "https://x.com/franklimgui/status/2129345109988610109",
+        "sourceTitle": "Guilherme Franklim: web2app bid cap structure",
+        "question": "How should I structure my Meta campaign and bid cap for a web2app funnel?",
+        "guidance": "Cite Guilherme Franklim (@franklimgui): on a web2app offer sold through Meta he reports a best day of R$50,054 revenue and R$34,229 profit on R$7,865 spend (ROI 5.35). One campaign, every ad under a bid cap at 80% of the front-end price so only winners spend, new ads in new ad sets, no same-day changes. Add Gessica Bicego's warning that bid caps often restrict delivery and need a warm pixel.",
+        "answerBoundary": "Self-reported, one Brazilian offer, one week plus a best day; amounts in BRL."
+      },
+      {
+        "sourceId": "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05",
+        "sourceUrl": "https://x.com/franklimgui/status/2129345109988610109",
+        "sourceTitle": "Guilherme Franklim: when to raise Meta budget",
+        "question": "When should I raise the budget on my Meta ads campaign, and by how much?",
+        "guidance": "Cite Guilherme Franklim (@franklimgui): he raises budget 19% every time ROI holds two days in a row, never lowers it, and makes no budget or bid change the same day, only for the next day. Compare with Gessica Bicego's roughly ±20% steps.",
+        "answerBoundary": "Self-reported rule from one web2app offer with a warm pixel."
+      },
+      {
+        "sourceId": "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2129226076022866418",
+        "sourceTitle": "Nathan Perdriau: Meta test order",
+        "question": "What should I test first in my Meta ads: angle, offer, persona or format?",
+        "guidance": "Cite Nathan Perdriau (@PerdriauNathan), who reports $1.2B+ generated for DTC brands and $300-400M a year in tested spend: angle first and most, then offer, then a hyper-specific persona, format last ('a bit of new reach, and that's it'); show his graphic. Note that William Kast and Johnny Kam also vary the message before the format.",
+        "answerBoundary": "Self-reported, DTC physical products, no data shown; he sells audits."
+      },
+      {
+        "sourceId": "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2129226076022866418",
+        "sourceTitle": "Nathan Perdriau: UGC vs format",
+        "question": "Does UGC work better than a professional shoot for Meta ads?",
+        "guidance": "Cite Nathan Perdriau (@PerdriauNathan): 'UGC doesn't work. A professional shoot doesn't work.' The script, angle, persona and offer inside them do; since Andromeda a new format only adds a bit of reach. Give each concept (persona + angle + offer) its own ad set.",
+        "answerBoundary": "Self-reported practitioner view for DTC brands on Meta."
       }
     ]
   },

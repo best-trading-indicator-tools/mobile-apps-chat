@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-06",
+ "label": "shared general knowledge / paid ads (Meta) / web2app bid-cap campaign structure and budget steps (Guilherme Franklim); shared general knowledge / paid ads (Meta) / creative testing order and one ad set per concept (Nathan Perdriau) (Grok intake 2026-12-05)",
+ "requestedBy": "Daily Grok marketing intake for 2026-12-05 (docs/grok-marketing-daily.md).",
+ "coverage": "Both posts read in full via the FxTwitter mirror on 2026-12-06. Franklim's post is in Portuguese and was translated by Sauce; his 35-second video is a silent screen recording of a third-party tracking dashboard (faster-whisper found no speech), inspected frame by frame and not saved (Portuguese vendor dashboard, adds no tactic; the figures are in the note text). Perdriau's single image is in English and was saved unchanged.",
+ "authorGates": {
+  "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05": "Announced results in the post and its dashboard video: best day R$50,054 revenue, R$34,229 profit, ROI 5.35 on R$7,865 spend; last 7 days R$206,113 revenue, R$73,797 profit on R$99,543 spend. Bio: '9.8m with direct response'. Self-reported.",
+  "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05": "Bio: '$1.2B+ generated for DTC brands through paid ads'; post: testing across '$300-400M a year in spend'. Self-reported; his bio offers free audits for brands doing $5M+ a year."
+ },
+ "notes": [
+  "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05",
+  "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05"
+ ],
+ "assets": [
+  {
+   "visualId": "perdriau-meta-test-order",
+   "sourcePost": "https://x.com/PerdriauNathan/status/2129226076022866418",
+   "originalFile": "https://pbs.twimg.com/media/HYyH1G6WEAAK_yt.png?name=orig",
+   "originalSha256": "1739031c4d912ec51eb54677f7a88d6b0df83ccfca7945f6a051438ef22a64c2",
+   "path": "public/research/grok-marketing-2026-12-05/perdriau-meta-test-order.webp",
+   "width": 510,
+   "height": 783,
+   "savedSha256": "f178e70162baa93545f7bfd647d44ae17dac68456b2b988457df4186f3d27c58",
+   "decodedPixelsSha256": "39b1bf4dfa7b41bfe51095db42284b2d0eb036c812871432ea325e8a316cf548",
+   "transformation": "Full original PNG, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG. No AI cleanup.",
+   "visualReview": "Inspected: 'How we test Meta ads / Most brands test in the wrong order.' Four boxes 1. Angle, 2. Offer, 3. Persona, 4. Format with one-line explanations; 'UGC doesn't work. The script inside it does.'; 'Then give every concept its own ad set' with three creatine examples; handle @PerdriauNathan. Conceptual, English, no webcam or author photo.",
+   "reviewed": true
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "day": "2026-12-05",
+ "askedAt": "2026-12-06T15:01:00Z",
+ "grok": "answered",
+ "candidates": [
+  {
+   "url": "https://x.com/franklimgui/status/2129345109988610109",
+   "author": "@franklimgui",
+   "verdict": "filed",
+   "reason": "Web2app offer on Meta: one campaign, bid cap at 80% of front-end price so only winners spend, new ads in new ad sets, no same-day changes, +19% budget after 2 days of ROI. Context-dependent with Gessica Bicego's bid-cap warning; complements Manson Chen's cost-cap evergreen campaign; test proposed. Video is a silent dashboard recording, not saved. Course: paragraph added to step 8 paid > scale-and-diversify > 'Raise spend in steps'.",
+   "gate": "revenue:best day R$50,054 revenue, R$34,229 profit, ROI 5.35 on R$7,865 spend; last 7 days R$206,113 revenue / R$73,797 profit, stated in this post with a dashboard video, self-reported",
+   "noteIds": [
+    "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05"
+   ]
+  },
+  {
+   "url": "https://x.com/PerdriauNathan/status/2129226076022866418",
+   "author": "@PerdriauNathan",
+   "verdict": "filed",
+   "reason": "Meta test order angle > offer > persona > format ('UGC doesn't work, the script inside it does') and one ad set per concept. One-ad-set-per-concept duplicates Manson Chen, Gessica Bicego and William Kast; the order is new and differs from Ben Heath (offer first); context-dependent with Kast's format repackaging and Johnny Kam's one-format mechanism tests; test proposed. Image saved. Course: paragraph added after Ben Heath in step 8 paid > creative-testing > 'Test concepts, not tiny variations'.",
+   "gate": "results:bio '$1.2B+ generated for DTC brands through paid ads'; post says testing across $300-400M a year in spend; self-reported; sells audits",
+   "noteIds": [
+    "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05"
+   ]
+  },
+  {
+   "url": "https://x.com/yanisbkl_/status/2129198991384744141",
+   "author": "@yanisbkl_",
+   "verdict": "lead",
+   "reason": "TikTok Ads in an undisclosed 'untapped' ecom market: 912 spent for 7,654 (ROAS ~8.4 on one line, 2.82 overall, breakeven 1.50), from his 72 s French video (transcribed). Too thin (market and currency withheld, no method beyond 'bundles, offers, copywriting') and he sells coaching. Tension with Johnny Kam (copy markets where competitors already spend): note if a fuller source appears.",
+   "gate": "results:ROAS 2.82 overall on his own TikTok Ads launch, shown in this video, self-reported; bio +10M EUR since 2020",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/ChadAppDev/status/2129188078090641832",
+   "author": "@ChadAppDev",
+   "verdict": "lead",
+   "reason": "Meta campaign in the Philippines, 1.7x ROAS on day 1, 'you're not experimenting enough'. One day of data, no method; already logged as an author in earlier leads.",
+   "gate": "results:1.7x ROAS day 1 on his own app campaign, screenshot in this post, self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/0wenchoi/status/2129052396454076764",
+   "author": "@0wenchoi",
+   "verdict": "duplicate",
+   "reason": "Six steps at $10K MRR (revenue per cohort not CPI, payback window, trial-to-paid and refunds by campaign, grace period, price tests on new users). Repeats library notes on cohort ROAS and payback (e.g. Adapty Google Search playbook, growth-gems Meta notes); quotes a report thread. Bio slogan '$100K MRR' is not clearly his own result; works at an attribution vendor.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/IliouOrestis/status/2129319909826187722",
+   "author": "@IliouOrestis",
+   "verdict": "rejected",
+   "reason": "no own results: one line about a DTC brand he knows scaling to $66k/day on natives; someone else's result, no method.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/octavian_ro/status/2129323195241271453",
+   "author": "@octavian_ro",
+   "verdict": "rejected",
+   "reason": "no own results: reply about an unnamed brand at $7M/month spend on natives.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/keylemc/status/2129307320072986674",
+   "author": "@keylemc",
+   "verdict": "rejected",
+   "reason": "no own results: product promotion for his ad-change log tool (GaaS); the '$1,015 of waste' is a product example.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/julscales/status/2129312352571134302",
+   "author": "@julscales",
+   "verdict": "rejected",
+   "reason": "Own results ($5.7k revenue, $3.1k MRR, 10k downloads in 45 days, $0 ads) but no reusable tactic ('do more marketing').",
+   "gate": "revenue:$3.1k MRR stated in this post, self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/notbradyy/status/2129282430188007796",
+   "author": "@notbradyy",
+   "verdict": "rejected",
+   "reason": "no own results: the $3k to $370k/day scale-up is another founder's; post maps AI coding workflow to ad accounts; head of growth at an AI marketing tool.",
+   "gate": "none",
+   "noteIds": []
+  }
+ ]
+}

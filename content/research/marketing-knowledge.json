@@ -35586,5 +35586,122 @@
         "decision": "Plan the first 90 days."
       }
     ]
+  },
+  {
+    "id": "guilherme-franklim-web2app-meta-bid-cap-one-campaign-2026-12-05",
+    "title": "Guilherme Franklim: web2app on Meta with one campaign under a bid cap at 80% of the front-end price, new ads in new ad sets, +19% budget after two profitable days (self-reported R$50K revenue day)",
+    "author": "Guilherme Franklim (@franklimgui), Brazilian direct-response operator selling a web2app offer through Meta ads; his bio says he made 9.8M with direct response and sells no course (self-reported)",
+    "url": "https://x.com/franklimgui/status/2129345109988610109",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
+    "coverage": "Full Portuguese post read via FxTwitter on 2026-12-06 and translated by Sauce; its 35-second video is a silent screen recording of his tracking dashboard (no speech, checked with faster-whisper), inspected frame by frame. Video not saved: a third-party dashboard in Portuguese with no tactic. Campaign settings not audited.",
+    "topics": [
+      "meta ads",
+      "bid cap",
+      "campaign structure",
+      "scaling budget",
+      "web2app",
+      "web to app",
+      "direct response",
+      "pixel",
+      "ad set structure",
+      "franklimgui"
+    ],
+    "activationTopics": [
+      "bid",
+      "franklimgui",
+      "web2app"
+    ],
+    "activationPhrases": [
+      "bid cap",
+      "bid caps",
+      "bidcap",
+      "cost cap",
+      "one campaign",
+      "new ad set for each new ad",
+      "raise budget",
+      "scale budget",
+      "increase budget",
+      "web2app",
+      "web to app",
+      "when should i raise my budget",
+      "ads not spending"
+    ],
+    "activationScope": "meta-ads",
+    "summary": "Self-reported (X post in Portuguese, 5 Dec 2026, dashboard screen recording): best single day on one web2app offer sold 100% through Meta: R$50,054 revenue, R$34,229 profit, ROI 5.35 on R$7,865 ad spend; last 7 days R$206,113 revenue, R$73,797 profit, ROI 1.74 on R$99,543 spend. He once spent almost R$30K in a day and earned far less. His setup: one campaign; every ad under a bid cap at 80% of the front-end ticket price, so Meta only enters auctions it can win at that bid and spends little against the budget, almost only on winners. New ads go into a new ad set; the top spenders carry results while new ads test 'for free' and replace a top spender if better. No day-trading: no switching ad sets on and off, no budget or bid changes the same day, only next-day optimisation. Budget +19% every time ROI holds two days in a row, never lowered. Needs a pixel with many sales; if an ad does not spend, the account, pixel or offer is new or the creative and offer cannot convert at that bid.",
+    "application": "Sauce synthesis: for a web2app funnel with a warm pixel and many purchases, try one campaign with a bid cap set from your front-end price, new ads in new ad sets, changes only the next day, and step budget up about 20% after two profitable days. Proposal; not for new pixels or app-event campaigns.",
+    "limits": "Self-reported, one Brazilian web2app offer, amounts in BRL; a best day plus one week, not a long record; the 80% and 19% are his rules. Conflict of interest: none sold (bio says no course). Context-dependent with Gessica Bicego, who warns bid caps often restrict delivery and uses them cautiously on proven winners (https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026); complements Manson Chen's evergreen cost-cap campaign (https://www.youtube.com/watch?v=_48xHTUsHuo&t=1775s) and Bicego's ±20% budget steps. Proposed test: same offer, bid cap at 80% of front-end price vs lowest cost, equal budget for 14 days; metric profit per day, guardrail share of budget spent.",
+    "visuals": []
+  },
+  {
+    "id": "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05",
+    "title": "Nathan Perdriau: test Meta ads angle first, then offer, persona and format last, and give every concept (persona + angle + offer) its own ad set",
+    "author": "Nathan Perdriau (@PerdriauNathan), DTC paid ads agency operator; his bio says $1.2B+ generated for DTC brands through paid ads, and the post says his team tests across $300-400M a year in spend (self-reported)",
+    "url": "https://x.com/PerdriauNathan/status/2129226076022866418",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
+    "coverage": "Full post and its framework image read via FxTwitter on 2026-12-06; image saved. No account data shown.",
+    "topics": [
+      "meta ads",
+      "creative testing",
+      "testing order",
+      "angles",
+      "offers",
+      "personas",
+      "ad formats",
+      "ugc",
+      "ad set structure",
+      "andromeda",
+      "dtc"
+    ],
+    "activationTopics": [
+      "perdriau",
+      "angle",
+      "angles",
+      "persona"
+    ],
+    "activationPhrases": [
+      "what should i test first",
+      "test order",
+      "testing order",
+      "angle offer persona format",
+      "angle vs format",
+      "which creative variable to test",
+      "one concept per ad set",
+      "ad set per concept",
+      "does ugc work",
+      "ugc doesn't work",
+      "new formats",
+      "rotating formats"
+    ],
+    "activationScope": "meta-ads",
+    "summary": "Self-reported (X post, 5 Dec 2026): most brands test Meta ads format first, then persona, offer and angle last; his team, across $300-400M a year in spend, does the reverse. 1) Angle, the argument for why they buy: test it most; if a persona that bought before stops buying, the angle or offer is the problem, usually bad messaging and scripting. 2) Offer: king, but bundles, gifts, tiered discounts or subscription soon hit a wall, and deep discounting eats margin. 3) Persona: once the offer is locked, it gives breadth and volume; go hyper-specific, someone who has bought before, not 'women 25 to 45'. 4) Format: matters only since Andromeda serves formats to different people; a new format with the same persona, angle and offer reaches mostly the same people, 'a bit of new reach, and that's it'. 'UGC doesn't work. A professional shoot doesn't work.' The script, angle, persona and offer inside them do. Structure: each concept (persona + angle + offer) gets its own ad set with as much creative as you can make, because targeting is learned at ad set level; a mixed ad set gets mixed signals and its ROAS cannot be credited to a concept.",
+    "application": "Sauce synthesis: for an app, test the reason to download (angle) before the screen recording vs UGC question; then the trial or price offer, then a precise user type; put each user type + angle + offer in its own ad set. Proposal.",
+    "limits": "Self-reported; DTC physical products on Meta, not apps (app offers are mostly trial and price); no data shown. Conflict of interest: his bio sells free audits for his agency. Duplicate on one concept per ad set (Manson Chen and Desmond Ho, https://www.youtube.com/watch?v=_48xHTUsHuo&t=1775s; Gessica Bicego; William Kast, https://x.com/williamkast_/status/2124167990484807723). Context-dependent with William Kast, who repackages a winning combination into new formats to reach sub-audiences, and Johnny Kam, who holds one winning format and varies the mechanism (https://x.com/johnnykam20/status/2129168372915204096): both agree format is not the first variable. Proposed test: 4 new angles in your best format vs your best angle in 4 new formats, equal spend for 7 days; metric new winners per $1,000, guardrail cost per trial or purchase.",
+    "visuals": [
+      {
+        "id": "perdriau-meta-test-order",
+        "title": "Test Meta ads in this order: angle, offer, persona, format; then one ad set per concept",
+        "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-05/perdriau-meta-test-order.webp",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2129226076022866418",
+        "basis": "conceptual",
+        "topics": [
+          "creative testing",
+          "testing order",
+          "ad set structure"
+        ],
+        "caption": "Nathan Perdriau's graphic: test angle most, then offer, persona and format least ('UGC doesn't work. The script inside it does.'); each concept, such as 'Hates creatine powder', gets its own ad set.",
+        "publisher": "Nathan Perdriau (@PerdriauNathan)",
+        "speaker": "Nathan Perdriau",
+        "stage": "acquisition",
+        "kind": "framework",
+        "metrics": [],
+        "decision": "Which creative variable to test first on Meta."
+      }
+    ]
   }
 ]

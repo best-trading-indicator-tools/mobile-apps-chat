@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-06",
-  "count": 408,
+  "count": 409,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -19527,6 +19527,75 @@
           "kind": "flow",
           "metrics": [],
           "decision": "Plan the first 90 days."
+        }
+      ]
+    },
+    {
+      "id": "nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05",
+      "title": "Nathan Perdriau: test Meta ads angle first, then offer, persona and format last, and give every concept (persona + angle + offer) its own ad set",
+      "author": "Nathan Perdriau (@PerdriauNathan), DTC paid ads agency operator; his bio says $1.2B+ generated for DTC brands through paid ads, and the post says his team tests across $300-400M a year in spend (self-reported)",
+      "url": "https://x.com/PerdriauNathan/status/2129226076022866418",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
+      "coverage": "Full post and its framework image read via FxTwitter on 2026-12-06; image saved. No account data shown.",
+      "topics": [
+        "meta ads",
+        "creative testing",
+        "testing order",
+        "angles",
+        "offers",
+        "personas",
+        "ad formats",
+        "ugc",
+        "ad set structure",
+        "andromeda",
+        "dtc"
+      ],
+      "activationTopics": [
+        "perdriau",
+        "angle",
+        "angles",
+        "persona"
+      ],
+      "activationPhrases": [
+        "what should i test first",
+        "test order",
+        "testing order",
+        "angle offer persona format",
+        "angle vs format",
+        "which creative variable to test",
+        "one concept per ad set",
+        "ad set per concept",
+        "does ugc work",
+        "ugc doesn't work",
+        "new formats",
+        "rotating formats"
+      ],
+      "activationScope": "meta-ads",
+      "summary": "Self-reported (X post, 5 Dec 2026): most brands test Meta ads format first, then persona, offer and angle last; his team, across $300-400M a year in spend, does the reverse. 1) Angle, the argument for why they buy: test it most; if a persona that bought before stops buying, the angle or offer is the problem, usually bad messaging and scripting. 2) Offer: king, but bundles, gifts, tiered discounts or subscription soon hit a wall, and deep discounting eats margin. 3) Persona: once the offer is locked, it gives breadth and volume; go hyper-specific, someone who has bought before, not 'women 25 to 45'. 4) Format: matters only since Andromeda serves formats to different people; a new format with the same persona, angle and offer reaches mostly the same people, 'a bit of new reach, and that's it'. 'UGC doesn't work. A professional shoot doesn't work.' The script, angle, persona and offer inside them do. Structure: each concept (persona + angle + offer) gets its own ad set with as much creative as you can make, because targeting is learned at ad set level; a mixed ad set gets mixed signals and its ROAS cannot be credited to a concept.",
+      "application": "Sauce synthesis: for an app, test the reason to download (angle) before the screen recording vs UGC question; then the trial or price offer, then a precise user type; put each user type + angle + offer in its own ad set. Proposal.",
+      "limits": "Self-reported; DTC physical products on Meta, not apps (app offers are mostly trial and price); no data shown. Conflict of interest: his bio sells free audits for his agency. Duplicate on one concept per ad set (Manson Chen and Desmond Ho, https://www.youtube.com/watch?v=_48xHTUsHuo&t=1775s; Gessica Bicego; William Kast, https://x.com/williamkast_/status/2124167990484807723). Context-dependent with William Kast, who repackages a winning combination into new formats to reach sub-audiences, and Johnny Kam, who holds one winning format and varies the mechanism (https://x.com/johnnykam20/status/2129168372915204096): both agree format is not the first variable. Proposed test: 4 new angles in your best format vs your best angle in 4 new formats, equal spend for 7 days; metric new winners per $1,000, guardrail cost per trial or purchase.",
+      "visuals": [
+        {
+          "id": "perdriau-meta-test-order",
+          "title": "Test Meta ads in this order: angle, offer, persona, format; then one ad set per concept",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-05/perdriau-meta-test-order.webp",
+          "sourceUrl": "https://x.com/PerdriauNathan/status/2129226076022866418",
+          "basis": "conceptual",
+          "topics": [
+            "creative testing",
+            "testing order",
+            "ad set structure"
+          ],
+          "caption": "Nathan Perdriau's graphic: test angle most, then offer, persona and format least ('UGC doesn't work. The script inside it does.'); each concept, such as 'Hates creatine powder', gets its own ad set.",
+          "publisher": "Nathan Perdriau (@PerdriauNathan)",
+          "speaker": "Nathan Perdriau",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Which creative variable to test first on Meta."
         }
       ]
     },
