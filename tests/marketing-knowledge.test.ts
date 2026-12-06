@@ -2278,7 +2278,7 @@ test('Shaun Eng creative-engines note answers its scenarios, stays credited and 
   assert.equal(note.visuals.length, 0);
 });
 
-test('Johnny Kam\'s DTC scaling notes answer their scenarios, stay labelled DTC and self-reported, keep the three redrawn slides intact and create no persona', async () => {
+test('Johnny Kam\'s DTC scaling notes answer their scenarios, stay labelled DTC and self-reported, keep the four redrawn slides intact and create no persona', async () => {
   const ids: string[] = johnnyKamProvenance.notes;
   assert.equal(ids.length, 3);
   const notes = ids.map(id => sources.find(n => n.id === id)!);
@@ -2298,7 +2298,7 @@ test('Johnny Kam\'s DTC scaling notes answer their scenarios, stay labelled DTC 
     assert.ok(JSON.stringify(found).length <= 8000);
   }
   const visuals = notes.flatMap(n => n.visuals);
-  assert.equal(johnnyKamProvenance.assets.length, 3);
+  assert.equal(johnnyKamProvenance.assets.length, 4);
   for (const asset of johnnyKamProvenance.assets) {
     const visual = visuals.find(v => v.id === asset.visualId)!;
     assert.equal(visual.basis, 'conceptual');

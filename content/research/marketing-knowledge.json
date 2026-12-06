@@ -35109,8 +35109,26 @@
     ],
     "summary": "Johnny Kam (Dec 5, 2026 video) says he took a DTC client from $5.5k to $49.5k a day of Meta spend in about 90 days. Most accounts he audits at about $5k a day run the giants' most unaware formats (drama, song ads); the giants educated the market, so a small brand should convert that traffic, not copy them. His awareness matrix gives each stage the daily spend he says it can hold: unaware $30K-$100K, symptom aware $10K-$30K, cause aware $10K-$20K, alternative aware $5K-$10K, mechanism aware $3K-$5K, product aware $500-$3K, then brand aware. More aware means easier to crack but less spend. Max out the aware buckets first and move up one stage at a time: at $3-5K a day, ranking and timeline ads before drama ads; that got this account to about $10-20K a day, where drama ads then worked.",
     "application": "For apps: spend first where intent is highest (people comparing apps, competitor users), then the problem, then broad entertainment formats once spend plateaus; record what each stage absorbs at target cost per trial.",
-    "limits": "DTC physical products on Meta, not apps; results self-reported, no account data, and the video promotes his services. Spend ranges are his rule of thumb. Complements Denis Kim's new-visitor share (reads funnel position from data). Context-dependent vs Jamil Rashid's drama-ads scaling: Johnny agrees drama works at $10-20K+ a day, not as a $3-5K account's first format. Test: under $5K a day, one ranking concept vs one drama concept for two weeks, compare spend reached at target CPA.",
+    "limits": "DTC physical products on Meta, not apps; results self-reported, no account data; the video sells his services. Spend ranges are his estimates. Complements Denis Kim's new-visitor share. Context-dependent vs Jamil Rashid's drama-ads scaling: Johnny agrees drama works at $10-20K+ a day, not as a $3-5K account's first format. Test: under $5K a day, one ranking vs one drama concept for two weeks; compare spend reached at target CPA.",
     "visuals": [
+      {
+        "id": "johnny-kam-giants-funnel",
+        "title": "Giants built the top of the funnel; small brands convert it",
+        "url": "https://gimmethesauce.com/research/johnny-kam-dtc-scaling/giants-funnel.webp",
+        "timestampSeconds": 140,
+        "basis": "conceptual",
+        "topics": [
+          "top of funnel",
+          "small brand strategy"
+        ],
+        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): the giants built and educated the top of the funnel; the small brand sits below.",
+        "publisher": "Johnny Kam (@johnnykam20)",
+        "speaker": "Johnny Kam",
+        "stage": "strategy",
+        "kind": "framework",
+        "sourceUrl": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+        "metrics": []
+      },
       {
         "id": "johnny-kam-awareness-matrix-spend-buckets",
         "title": "The awareness matrix: seven awareness stages with the daily spend each can hold",
@@ -35122,7 +35140,7 @@
           "spend buckets",
           "scaling ad spend"
         ],
-        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): unaware $30K-$100K, symptom aware $10K-$30K, cause aware $10K-$20K, alternative aware $5K-$10K, mechanism aware $3K-$5K, product aware $500-$3K per day, brand aware; harder to crack and more spend toward the unaware end. His estimates, not measured caps.",
+        "caption": "Sauce's English redraw of Johnny Kam's Miro slide (webcam removed): seven awareness stages, each with the daily spend he says it can hold, from unaware ($30K-$100K) to product aware ($500-$3K); harder to crack toward the unaware end. His estimates.",
         "publisher": "Johnny Kam (@johnnykam20)",
         "speaker": "Johnny Kam",
         "stage": "strategy",

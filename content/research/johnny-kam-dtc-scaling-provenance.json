@@ -18,7 +18,7 @@
       "what": "YouTube video 'Full Playbook: Scale a 4 Figure Day DTC Brand To Multiple 5 Figure Day In Adspend In 90 Days', 1070 s"
     }
   ],
-  "coverage": "Post and replies read through the FxTwitter mirror on 2026-12-05. The YouTube video's English captions (automatic) were read in full; brand names in them are garbled ('Lymphoria', 'Brazilia'), so only the slide wording is quoted. 16 frames inspected on a contact sheet and 10 at full resolution. The opening funnel slide ('The giants already built the top-of-funnel market for you') is described in text, not saved.",
+  "coverage": "Post and replies read through the FxTwitter mirror on 2026-12-05. The YouTube video's English captions (automatic) were read in full; brand names in them are garbled ('Lymphoria', 'Brazilia'), so only the slide wording is quoted. 16 frames inspected on a contact sheet and 10 at full resolution. The opening funnel slide ('The giants already built the top-of-funnel market for you') was added on 2026-12-06 at David's request.",
   "notes": [
     "johnny-kam-awareness-matrix-spend-buckets-2026-12-05",
     "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05",
@@ -26,6 +26,23 @@
   ],
   "persona": "None created: filed as shared knowledge credited to Johnny Kam.",
   "assets": [
+    {
+      "visualId": "johnny-kam-giants-funnel",
+      "sourcePost": "https://x.com/johnnykam20/status/2129168372915204096",
+      "sourceVideo": "https://www.youtube.com/watch?v=sFx_fMtbaB0",
+      "timestampSeconds": 140,
+      "sourceFrame": "1920x1080 frame decoded with ffmpeg at that timestamp from the YouTube video",
+      "sourceFrameSha256": "242bdd52bd8a28d0db02c1517eb88786818b25af4a32613a8f9ed2e1778e9b13",
+      "path": "public/research/johnny-kam-dtc-scaling/giants-funnel.webp",
+      "width": 1600,
+      "height": 900,
+      "savedSha256": "0a1ba80302e9c373a9d6e07726692595063f04484404df77e642283279f1af68",
+      "decodedPixelsSha256": "99d4e762242c85ec7e25c5a5274e6f09a43b2f4c849feb978f76b0a344c27f63",
+      "originalLanguage": "English",
+      "transformation": "Deterministic HTML redraw rendered with headless Chrome and saved as lossless WebP, because the presenter's webcam bubble overlaps the slide's lower-left corner and the Miro frame is low resolution at that zoom. Same wording, layout, order and colours as the 'Giants Funnel' Miro slide (read at 2:10-2:50); nothing added; Miro toolbar, cursor and webcam left out.",
+      "visualReview": "Compared side by side with the 2:20 source frame: every label, the yellow highlight on 'for you.' and the button text match; no webcam, no Miro chrome.",
+      "reviewed": "2026-12-06"
+    },
     {
       "visualId": "johnny-kam-awareness-matrix-spend-buckets",
       "sourcePost": "https://x.com/johnnykam20/status/2129168372915204096",
