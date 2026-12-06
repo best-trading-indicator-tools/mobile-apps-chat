@@ -707,3 +707,15 @@ Comparison: no direct conflict found in the material checked. Near-duplicate tea
 
 Images: eight slides saved losslessly under `public/research/denis-kim-creative-system/`, webcam excluded. Course: two paragraphs in the paid step (`creative-testing`), on concentration by angle and format with ascension rate, and on the two kinds of diversity with the gap grid; the team note stays out of the course (an org chart for large teams). Five shared quality scenarios and a regression test. No live check was run.
 
+
+## Doomers AI: launch-day distribution on X (6 December 2026)
+
+Filed as “shared general knowledge / product launch / launch-day distribution on X” in `content/research/marketing-knowledge.json`, under IDs beginning `doomers-` (five `verified` notes). Dave shared the pages as launch-strategy knowledge for GimmeTheSauce; no persona was created. Sources: Doomers AI's [Product Launch Strategy guide](https://doomers.ai/guides/product-launch-strategy), [/playbook](https://doomers.ai/playbook), [/thesis](https://doomers.ai/thesis), the [guides](https://doomers.ai/guides) and [breakdowns](https://doomers.ai/breakdowns) indexes, and four breakdowns (Pine Computer, Skyfall SKY-001, Mubit, Grok Bot changelog), read in full as text on 6 December 2026. No page shows an author or publication date.
+
+- Launch-day timeline: founder posts first, 50–100 people engage in 10 minutes, carriers at 15 minutes, founder answers every comment for an hour, second wave at 4 hours, follow-up at 24 hours, DMs at 48 hours.
+- Carriers: pick by median views, not followers; a different angle per account; warm-up at T-2; competitor exclusivity; paid-partnership label.
+- Positioning: one sentence with the job, the buyer and a measured edge, arguable enough to start replies; map the buyer's ~200 trusted accounts.
+- Cadence and measurement: impressions peak within 48 hours; ship on a cadence (Higgsfield, six releases in four months); measure qualified inbound per carrier, credible reposts, median views, reply quality.
+- Small founder accounts (340–1,200 followers) reaching 3–24M views by leading with an argument or benchmark.
+
+Evidence limits: Doomers AI sells paid creator distribution on X; figures are its own, unaudited, with no method or failed launches published; X-only. Early engagement must stay genuine (X forbids coordinated inauthentic engagement). No image saved: the pages read are text and tables. Comparison: no direct conflict; complementary with Ayman's top-100 launch videos, Matt Epstein, Andrey Chernyshuk, Touch Grass, Mubbu and An Nayal; context-dependent with Ayman's like-rate check on bought reach (a paid-versus-unpaid first-wave test is proposed) and with Rhys Kentish on posting time. Details in `content/research/doomers-launch-strategy-provenance.json`. Three shared scenarios check retrieval. Course: one paragraph added to “Launch posts on X” (organic step); the carrier, positioning and measurement notes stay out of the course because they assume a paid creator network or B2B buyers.

@@ -4650,6 +4650,30 @@
         "question": "How many new ads should I launch each week on TikTok with a small budget, and what do I do with the winners?",
         "guidance": "Cite wari (@roaswari): €52K spent, 3,474 orders; he launches 10 ads a week, keeps the 2 that win, remakes them and tests again; his table shows the top ad took about 10% of spend. Show his spend table and compare with Hamza Alsamraee's NewForm hit rates (8-9% of tested ads win).",
         "answerBoundary": "Self-reported small ecom account; the 2-in-10 rate is a rule of thumb and the screenshot doesn't show the platform."
+      },
+      {
+        "sourceId": "doomers-launch-day-first-hour-timeline-2026-12-06",
+        "sourceUrl": "https://doomers.ai/guides/product-launch-strategy",
+        "sourceTitle": "Doomers AI launch-day timeline on X: founder posts first, 50-100 people engage in 10 minutes, waves at 15 minutes and 4 hours, follow-up at 24 hours",
+        "question": "We launch our app on X next Tuesday. What should happen in the first hour and the day after?",
+        "guidance": "Cite Doomers AI's timeline: founder posts first from a personal account, 50-100 invited people engage in the first 10 minutes, carriers at 15 minutes, the founder answers every comment for the first hour, a second wave at 4 hours, a follow-up post at 24 hours and DMs routed at 48 hours.",
+        "answerBoundary": "An agency that sells paid X distribution; ranker timings are its reading, not X documentation; early engagement must be genuine, not coordinated."
+      },
+      {
+        "sourceId": "doomers-launch-carriers-median-briefs-exclusivity-2026-12-06",
+        "sourceUrl": "https://doomers.ai/playbook",
+        "sourceTitle": "Doomers AI: pick launch creators by median views, not followers; brief each one a different angle; warm them up; lock competitor exclusivity",
+        "question": "How do I choose which creators or accounts should post about my launch on X, and what do I send them?",
+        "guidance": "Cite Doomers AI: choose by median post views and audience fit, not followers (40K followers with a 60K median beats 400K with an 8K median); give each one a different angle and let them write; no identical copy; paid-partnership label on paid posts.",
+        "answerBoundary": "Agency's own rules of thumb with no published data behind the example."
+      },
+      {
+        "sourceId": "doomers-launch-cadence-and-measurement-2026-12-06",
+        "sourceUrl": "https://doomers.ai/thesis",
+        "sourceTitle": "Doomers AI: launch on a cadence (Higgsfield, six releases in four months) and measure qualified inbound per carrier, not impressions",
+        "question": "Our launch got lots of views. What should we measure, and when should we launch again?",
+        "guidance": "Cite Doomers AI's order: qualified inbound per carrier first, then credible reposts, median views per post, reply quality, follower change; impressions peak within 48 hours, so plan the next release (Higgsfield shipped six in four months). Compare with Ayman's like-rate check on bought reach.",
+        "answerBoundary": "Self-reported agency figures and client cases."
       }
     ]
   },

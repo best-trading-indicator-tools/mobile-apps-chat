@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-06",
+  "label": "shared general knowledge / product launch / launch-day distribution on X",
+  "publisher": "Doomers AI (doomers.ai), paid X launch-distribution agency",
+  "sharedBy": "David Attias, 6 Dec 2026 ('très bonne sauce pour GimmeTheSauce et la stratégie de lancement')",
+  "sources": {
+    "productLaunchStrategy": "https://doomers.ai/guides/product-launch-strategy",
+    "playbook": "https://doomers.ai/playbook",
+    "thesis": "https://doomers.ai/thesis",
+    "guidesIndex": "https://doomers.ai/guides",
+    "breakdownsIndex": "https://doomers.ai/breakdowns",
+    "breakdownsRead": [
+      "https://doomers.ai/breakdowns/pine-computer",
+      "https://doomers.ai/breakdowns/skyfall-sky-001",
+      "https://doomers.ai/breakdowns/mubit-launch",
+      "https://doomers.ai/breakdowns/grok-bot-october-changelog"
+    ]
+  },
+  "publishedAt": "Not shown on any page (footer © 2026); notes carry no publishedAt.",
+  "coverage": "The three main pages and four breakdowns read in full as text on 6 Dec 2026. Index pages listed; about 211 guides exist and most were not read (only their titles). Notes are paraphrased; no text copied beyond short figures.",
+  "notReviewed": [
+    "Individual guides other than product-launch-strategy (how-the-x-algorithm-works, product-launch-checklist, how-to-launch-a-saas-product, k-factor guides, best-time-to-post, etc.)",
+    "Case-study pages under /work",
+    "Breakdowns of Meta Muse, Mistral Large 4, Claude Opus 5.5 and the OpenAI items",
+    "Launch videos themselves"
+  ],
+  "visuals": "None saved: the pages read are text and tables; breakdown charts were not inspected and the hero images are promotional.",
+  "notes": [
+    "doomers-launch-day-first-hour-timeline-2026-12-06",
+    "doomers-launch-carriers-median-briefs-exclusivity-2026-12-06",
+    "doomers-launch-positioning-one-sentence-buyer-map-2026-12-06",
+    "doomers-launch-cadence-and-measurement-2026-12-06",
+    "doomers-small-founder-account-launch-breakdowns-2026-12-06"
+  ],
+  "comparison": {
+    "complementary": [
+      "Ayman's top-100 X launch videos (x-launch-top100-2026-post-copy-patterns, -credential-contrarian-openers): a one-line claim, numbers and a quotable line match Doomers' arguable positioning and the Pine and Skyfall breakdowns.",
+      "Matt Epstein and Andrey Chernyshuk: lead a launch with a true, arguable claim and its proof early.",
+      "Rhys Kentish / Touch Grass (subscription-playbook-touch-grass-launch): a screen recording from a small account travelled; Doomers says screen recordings beat polished films for technical products.",
+      "Mubbu and Rob Hallam: founder accounts and reading bookmarks; Doomers ranks bookmarks and reply quality above views.",
+      "An Nayal: start weeks before launch day; Doomers warms carrier accounts at T-2 and plans cadence."
+    ],
+    "contextDependent": [
+      "Paid reach vs organic signal: Ayman's like-rate analysis reads many top launch view counts as bought reach and tells small accounts to judge by likes, reposts and bookmarks per view. Doomers is a seller of that paid reach, yet its own measurement order also puts qualified inbound, reposts and reply quality above impressions. Both agree impressions alone mislead; they differ on whether paid carriers are worth it for a small app. Proposed test: run one launch with only unpaid peers and customers as the first wave and the next with 3-5 paid carriers picked by median views, each with its own link; compare signups and paying users per 1,000 views, guardrail: like rate under 0.015% means the reach did not land.",
+      "Best time: Doomers says Tuesday or Wednesday 10am-noon Eastern for B2B; Rhys Kentish posts in the European morning so the US wakes up to it. Different audiences (B2B buyers vs consumer app users)."
+    ],
+    "directConflict": "No direct conflict found in the material checked."
+  },
+  "cautions": [
+    "Coordinated engagement: recruiting 50-100 people to engage in the first 10 minutes must stay genuine interest; X rules prohibit coordinated inauthentic engagement and paid posts need the paid-partnership label."
+  ]
+}
