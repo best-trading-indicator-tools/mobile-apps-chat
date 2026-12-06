@@ -7,6 +7,13 @@
       "summary": "Three moves out of the $0 bucket: Marc Lou's tiny paid launch, Pieter Levels' $300-a-month stack and Jason Fried's five-minute decisions.",
       "mentors": ["marc-louvion", "pieter-levels", "jason-fried"],
       "sentAt": "2026-11-27T14:00:00Z"
+    },
+    {
+      "number": 2,
+      "subject": "find 5 reddit threads asking for your app",
+      "summary": "Find the people who already want your app: Tibo Maker's daily Reddit routine, Sarah Perl's video-before-polish test and Matt Moss' six months of real use before Locket's launch.",
+      "mentors": ["tibo-maker", "sarah-perl", "matt-moss"],
+      "sentAt": "2026-12-08T14:00:00Z"
     }
   ]
 }
