@@ -22,6 +22,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0"
     }
   },
+  "tai-lopez": {
+    "audio": "/voices/tai-lopez.wav",
+    "source": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=2675",
+    "title": "Tai Lopez \u00b7 what makes a personal brand work",
+    "interval": "44:35.50\u201344:56.00",
+    "transcript": "But at the end of the day, a personal brand is actually, it's not a do one thing. It's more like making good soup. If you're making, what makes good soup different from, let's say chicken noodle soup. What makes good chicken noodle soup better than average chicken noodle soup? It's not one thing.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-12-06",
+      "audioSha256": "3999c3d5b8903431f2d5b33d6f296e25cc76f2809d0e125b13bb2aa3d5bd6295"
+    }
+  },
   "wyatt-feaster": {
     "audio": "/voices/wyatt-feaster.wav",
     "source": "https://www.youtube.com/watch?v=yW8JLZSWPvQ&t=196",

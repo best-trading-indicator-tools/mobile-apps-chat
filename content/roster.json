@@ -934,5 +934,18 @@
     "accent": "#d9480f",
     "avatar": "/avatars/wyatt-feaster.jpg",
     "addedAt": "2026-12-04T16:43:25Z"
+  },
+  {
+    "slug": "tai-lopez",
+    "kind": "expert",
+    "name": "Tai Lopez",
+    "profile": {
+      "label": "The Tai Lopez Show podcast",
+      "url": "https://podcasts.apple.com/podcast/id877968260"
+    },
+    "headline": "Marketing & persuasion · personal brand, affiliates & AI",
+    "accent": "#b8860b",
+    "avatar": "/avatars/tai-lopez.jpg",
+    "addedAt": "2026-12-06T15:30:00Z"
   }
 ]

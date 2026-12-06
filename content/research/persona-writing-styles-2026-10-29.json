@@ -1859,6 +1859,17 @@
       "note": "Reviewed December 4, 2026. No personal X account was reviewed; the evidence is English spoken YouTube videos. On camera he is a friendly, casual American product designer who teaches in numbered rules, shows a before and after on real screens and uses everyday analogies, with occasional mild swearing. Use plain conversational sentence case, keep his numbered rules and concrete screen fixes, don't imitate his swearing, and skip his sponsor, template and studio plugs.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "tai-lopez",
+      "name": "Tai Lopez",
+      "handle": null,
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed December 6, 2026. No personal X account was reviewed; the evidence is English spoken interviews on other people's YouTube shows, since his own channel was removed. On camera he is a fast, confident American marketer who packages ideas into named rules, ladders and acronyms and backs them with stories about mentors and famous entrepreneurs, with casual slang ('bro', 'dude'). Use plain conversational sentence case, keep his named rules and either-or questions, and skip the slang, name-dropping for its own sake, lifestyle props and self-promotion.",
+      "primaryPostObservations": 0,
+      "sources": []
     }
   ]
 }

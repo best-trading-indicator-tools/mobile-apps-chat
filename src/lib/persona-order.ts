@@ -53,6 +53,7 @@ export const RECOGNITION_ORDER = [
   "alex-fedotoff",
   "sabri-suby",
   "benny-glitchy",
+  "tai-lopez",
   "arnaud-labossiere",
   "mauro-botanes",
   "jacob-rodri",

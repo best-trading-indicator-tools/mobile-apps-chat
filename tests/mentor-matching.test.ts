@@ -384,3 +384,9 @@ test('AI-made screens, design QA, trust and cancel-flow design questions route t
   for (const problem of ['My onboarding screen looks generic and the button is unclear.', 'Review my landing page design.'])
     assert.equal(recommendMentors({ problem, topicId: 'product-design', product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'tim-gabe', problem);
 });
+
+test('Persuasion, buying psychology, too many gurus and haters route to Tai Lopez first; sales calls keep Alex Hormozi first', () => {
+  for (const [problem, topicId] of [['People like my app but do not buy. What persuasion triggers am I missing?', 'sales'], ['I follow too many gurus with opposite advice and cannot pick a marketing plan.', 'personal-brand'], ['How do I deal with haters on my founder videos?', 'personal-brand'], ['What is the psychology behind why people buy a premium product?', 'copywriting']] as const)
+    assert.equal(recommendMentors({ problem, topicId, product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'tai-lopez', problem);
+  assert.equal(recommendMentors({ problem: 'My sales calls do not close and prospects say they will think about it.', topicId: 'sales', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'alex-hormozi');
+});

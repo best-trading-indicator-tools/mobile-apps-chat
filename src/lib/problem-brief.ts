@@ -167,6 +167,11 @@ export function recommendMentors(brief: ProblemBrief, roster: Pick<Founder, 'slu
     const at = candidates.findIndex(m => m.slug === 'rob-hoffman');
     if (at > 0) candidates.unshift(...candidates.splice(at, 1));
   }
+  if (['sales', 'copywriting', 'personal-brand', 'info-business', 'acquisition'].includes(topic.id) && /\bpersua\w*|(?:buying|purchase|consumer|sales) psychology|psychology (?:of|behind) (?:selling|buying|a purchase)|why (?:people|users|customers) (?:buy|don.?t buy)|triggers? (?:to|that make people) buy|too many (?:gurus|mentors)|(?:opposite|conflicting) advice|verbal fluency|\bhaters?\b|shares? (?:not|over|vs\.?|versus) views|tai lopez/i.test(brief.problem) && roster.some(m => m.slug === 'tai-lopez')) {
+    const at = candidates.findIndex(m => m.slug === 'tai-lopez');
+    if (at >= 0) candidates.splice(at, 1);
+    candidates.unshift({ slug: 'tai-lopez', reason: 'Work on the persuasion behind the sale: the reasons people buy, a simple honest line, a brand people share and one playbook at a time.' });
+  }
   if (topic.id === 'product-design' && /\b(?:claude|cursor|mobbin|lovable|v0|vibe.?cod\w*|ai.?(?:generated|designed|made)|(?:ai|llm) (?:designs?|screens?|ui|slop)|design(?:s|ing)? with ai|figma (?:to code|mismatch|handoff)|(?:doesn.?t|does not) match (?:the )?figma|design qa|visual bugs?|trust(?:worthy)?|sketchy|scammy|cancel(?:lation)? (?:flow|screen|page)s?)\b/i.test(brief.problem)) {
     const at = candidates.findIndex(m => m.slug === 'wyatt-feaster');
     if (at > 0) candidates.unshift(...candidates.splice(at, 1));
