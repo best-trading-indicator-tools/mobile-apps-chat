@@ -4730,6 +4730,38 @@
         "question": "My AI agent forgets everything between sessions. How do I give it memory?",
         "guidance": "Cite Greg Isenberg: a folder of one-page plain files the agent reads first (AGENTS.md or CLAUDE.md rules, me, voice, facts, decisions, people, projects), filled by a short interview, updated at the end of every task, plus a handoff.md to start fresh sessions.",
         "answerBoundary": "His practice, no data on time saved; keep secrets and customer data out of the folder."
+      },
+      {
+        "sourceId": "idan-frenkel-ad-research-doc-from-winning-ads-2026-12-05",
+        "sourceUrl": "https://x.com/Idan_Frenkel8/status/2129284048635998702",
+        "sourceTitle": "Idan Frenkel: build the ad research doc from the brand's own recent winners, in the customers' words, one angle at a time",
+        "question": "I want to write a new ad for my app but I don't know where to start the research. What should my research doc contain?",
+        "guidance": "Cite Idan Frenkel: fill fixed headings (avatar, angle, mechanism, features and benefits, proof, offer, failed alternatives, symptoms, transformation moments) from your own newest winning ads and reviews in users' exact words, and keep one angle per research file.",
+        "answerBoundary": "His live method on one supplement brand; no results for the ad he wrote."
+      },
+      {
+        "sourceId": "idan-frenkel-mechanism-sophistication-oracle-2026-12-05",
+        "sourceUrl": "https://x.com/Idan_Frenkel8/status/2129284048635998702",
+        "sourceTitle": "Idan Frenkel: testimonial ads rarely carry the mechanism; find it in the 'oracle' drama ad, then match it to market sophistication",
+        "question": "My winning ads are all UGC testimonials. Where do I find the unique mechanism to explain why my app works?",
+        "guidance": "Idan Frenkel says testimonial ads often carry no mechanism; look in drama-style ads where an 'oracle' character explains why past fixes failed (the UMP) and what fixed it (the UMS), keep one mechanism per angle and check it is true.",
+        "answerBoundary": "Observed in one DTC supplement brand's ads; his market-sophistication calls are opinion."
+      },
+      {
+        "sourceId": "idan-frenkel-goal-gradient-third-person-script-2026-12-05",
+        "sourceUrl": "https://x.com/Idan_Frenkel8/status/2129284048635998702",
+        "sourceTitle": "Idan Frenkel: when the winning format can't be animated, adapt a proven third-person 'tried it for 30 days' goal-gradient script",
+        "question": "How do I write an AI-animated ad script when my best ads are personal-story UGC that won't work as animation?",
+        "guidance": "Idan Frenkel adapts a proven third-person script: 'A woman who [problem] agreed to try [product] for 30 days. Here's what happened', with day 1, 7, 15 and 30 milestones in customer words, the main objection answered on day 1, a belief flip, then proof and offer; cut claims that are implausible or break Meta policy.",
+        "answerBoundary": "One unmeasured script for a supplement; app claims must be things the app delivers."
+      },
+      {
+        "sourceId": "idan-frenkel-hooks-character-choice-2026-12-05",
+        "sourceUrl": "https://x.com/Idan_Frenkel8/status/2129284048635998702",
+        "sourceTitle": "Idan Frenkel: hook variants around one core message, a hook that hides the product, and choosing a 'purple cow' character without a stigma",
+        "question": "Should my animated ad use a seasonal character like Mrs Claus or a normal person, and how many hook versions should I write?",
+        "guidance": "Idan Frenkel keeps the core facts (who, problem, product, timeframe) fixed across hook variants, adds one that hides the product name, prefers an unusual 'purple cow' character but drops ones carrying a stereotype and keeps a plain character as the control.",
+        "answerBoundary": "His werewolf example is self-reported with no figures."
       }
     ]
   },

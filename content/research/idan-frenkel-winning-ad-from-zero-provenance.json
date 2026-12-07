@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-07",
+  "label": "shared general knowledge / paid ads / creative strategy: ad research doc, mechanism and market sophistication, goal-gradient script for AI-animated ads, hooks and character choice (attributed, no persona)",
+  "requestedBy": "Dave, Dec 7 2026, shared the X post (\"toute cette vidéo il y a de la sauce, gimme the sauce\") and asked to ingest it.",
+  "author": {
+    "name": "Idan Frenkel",
+    "handle": "@Idan_Frenkel8",
+    "profile": "https://x.com/Idan_Frenkel8",
+    "description": "Self-described owner of Scale Team Six, a young creative agency whose main product is AI-animated ads; names Hume Health among its clients and says it is 'trusted by multiple 9 figure brands'. All self-reported."
+  },
+  "sources": [
+    {
+      "url": "https://x.com/Idan_Frenkel8/status/2129284048635998702",
+      "publishedAt": "2026-12-05",
+      "title": "A Creative Strategist's 2h 51m live breakdown of how to build a winning ad from 0 (Trusted by multiple 9 figure brands)",
+      "coverage": "Post opened in Dave's Chrome on Dec 7, 2026 (about 152.6K views). The native video (2:50:56) was downloaded with yt-dlp; its audio was split into nine parts of at most 1,180 s and transcribed with ElevenLabs Scribe v2 on fal (the model caps input at 1,200 s; the first whole-file attempt was rejected unbilled). The full transcript (16,409 words) was read; the 720p picture was sampled. Ad audio played during the screen recording is mixed into the transcript."
+    }
+  ],
+  "scope": "DTC ecommerce supplements (Primal Queen) on Meta, recorded as an unsolicited agency pitch. Transfers to apps as a creative-research and scripting method; not as evidence that the script performs.",
+  "notes": [
+    "idan-frenkel-ad-research-doc-from-winning-ads-2026-12-05",
+    "idan-frenkel-mechanism-sophistication-oracle-2026-12-05",
+    "idan-frenkel-goal-gradient-third-person-script-2026-12-05",
+    "idan-frenkel-hooks-character-choice-2026-12-05"
+  ],
+  "assets": [],
+  "imagesNotSaved": "A contact sheet sampled every 10 minutes of the 720p picture shows an ad-spy tool playing the brand's ads (third-party creative and creators, not saved), Gemini and Claude chat windows, his Google Doc research file (headings Problem, Symptoms, Transformation Moments, Belief, Failed Alternative Solutions, UMS, Features Benefits, Proof, Offer, all read into the notes) and a Milanote brief board (script, reference ad, sizes, 3 hooks x 1 body = 3 ads). His webcam covers part of every frame and the document text is small; no chart or framework slide answers a question better than the notes, so nothing was saved.",
+  "excluded": "The opening pitch to Primal Queen and the promise of a finished animation from his editors; personal asides and profanity; the brand's health claims (hormones, ferritin, iron, weight loss) except as the examples his method worked on; the full verbatim script (summarised, with its structure and two short lines).",
+  "comparison": {
+    "verdict": "Not imported before: no 'Frenkel', 'Scale Team Six', 'Primal Queen' or the status id on main 9ac4256. No direct conflict found in the material checked. Complementary on research, mechanism and format; context-dependent on how much to invent.",
+    "duplicate": [],
+    "complementary": [
+      "Marcus Burke (marcus-meta-workflows-2026-audience-research): the same research categories (pains, objections, failed alternatives, emotional language) from six written pools; Idan adds the brand's own winning ads as the first pool and the one-angle-per-file rule.",
+      "Jamil Rashid (jamil-rashid-hero-unique-mechanism-angles-2026-11-22): one mechanism unlocks many angles. Idan observes the opposite in Primal Queen's account (a mechanism per angle) and copes by researching one angle at a time, which is consistent with Jamil's advice to keep each angle tied to its mechanism.",
+      "Derick Carneiro (derick-carneiro-cold-ads-mechanism-ladder): problem and solution mechanisms built from what the viewer already suspects and has tried; Idan's oracle ad is a worked example of that ladder.",
+      "TJ 'Pounds' (pounds-ai-animated-ads-camouflage-proven-format-2026-11-25) and Denis Kim (denis-kim-ascension-rate-creative-intelligence-2026-11-30): start from a proven script or format and change a little; Idan does exactly this with his agency's own winner."
+    ],
+    "contextDependent": [
+      "Hook that hides the product: Idan adds a variant naming the ingredient, not the brand, so it does not read as an ad, in line with Pounds' camouflage; Kyler and App Mafia (organic app videos) differ on whether viewers must identify the app. Proposed test below."
+    ],
+    "proposedTest": "For an app running paid video: two hooks with the same story and milestones, one naming the app in the first line, one naming only the problem and the user's situation; equal budget on Meta, decision metric cost per paying user over 7 days, guardrail refund or early-cancel rate. If the hidden-name hook wins on cost per payer without a higher cancel rate, keep the app name out of the first line."
+  },
+  "course": {
+    "idan-frenkel-ad-research-doc-from-winning-ads-2026-12-05": "Added one paragraph to step 8 paid, creative-testing, 'Find angles cheaply and keep the promise' (exact customer words, one angle per research file).",
+    "idan-frenkel-mechanism-sophistication-oracle-2026-12-05": "Left out: the course already teaches the mechanism through Jamil Rashid and Derick Carneiro; the oracle pattern is one practitioner's observation on one brand.",
+    "idan-frenkel-goal-gradient-third-person-script-2026-12-05": "Left out: one unmeasured supplement script; the organic step already teaches character story videos with beats.",
+    "idan-frenkel-hooks-character-choice-2026-12-05": "Left out: hook variation and concept testing are already taught; the character advice is anecdotal."
+  },
+  "appApplicability": "Research doc, customer-language mining, one angle per file, mechanism via an explaining character, goal-gradient story and hook variants all transfer to app ads. Supplement-specific mechanisms, offers (365-day guarantee, gifts) and health claims do not."
+}

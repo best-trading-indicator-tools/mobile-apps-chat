@@ -77,6 +77,7 @@ import sparkAdsXProvenance from '../content/research/spark-ads-x-2026-11-21-prov
 import adaptyAppleAdsProvenance from '../content/research/adapty-apple-ads-2026-provenance.json';
 import adaptyGoogleSearchProvenance from '../content/research/adapty-google-search-2026-provenance.json';
 import jamilRashidProvenance from '../content/research/jamil-rashid-creative-system-provenance.json';
+import idanFrenkelProvenance from '../content/research/idan-frenkel-winning-ad-from-zero-provenance.json';
 import miniDramaProvenance from '../content/research/mini-drama-director-provenance.json';
 import gumpViralFormatsProvenance from '../content/research/gump-viral-formats-provenance.json';
 import parkPlaybookProvenance from '../content/research/david-park-creator-playbook-provenance.json';
@@ -1893,6 +1894,22 @@ test('Adapty Google Search playbook notes answer their scenarios, stay behind Go
     const metadata = await sharp(bytes).metadata();
     assert.deepEqual([metadata.width, metadata.height, metadata.format], [asset.width, asset.height, 'webp']);
     assert.equal(createHash('sha256').update(await sharp(bytes).removeAlpha().raw().toBuffer()).digest('hex'), asset.decodedPixelsSha256);
+  }
+});
+
+test('Idan Frenkel winning-ad-from-zero notes answer their scenarios and stay attributed without a persona', () => {
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => idanFrenkelProvenance.notes.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) assert.ok(retrieveMarketingKnowledge(scenario.question).some(n => n.id === scenario.sourceId), scenario.question);
+  for (const question of ['How should I price my subscription app?', 'What cost per tap should I expect on Apple Search Ads?']) {
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith('idan-frenkel-')), question);
+  }
+  for (const id of idanFrenkelProvenance.notes) {
+    const note = sources.find(n => n.id === id)!;
+    assert.match(note.author, /^Idan Frenkel \(@Idan_Frenkel8\)/);
+    assert.match(note.application, /^Sauce synthesis for apps/);
+    assert.match(note.limits, /^Source context: DTC ecommerce/);
+    assert.equal(note.visuals.length, 0);
   }
 });
 
