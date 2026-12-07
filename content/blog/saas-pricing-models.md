@@ -2,6 +2,7 @@
 title: "SaaS Pricing Models: Which One Fits Your Product"
 summary: "The five SaaS pricing models are flat rate, per seat, tiered, usage-based and hybrid; pick the one whose unit grows with the value each customer gets, because on the same 40 customers they can raise about the same $2,000 a month while charging the largest account anywhere from $49 to $249."
 date: '2026-12-06'
+updated: '2026-12-07'
 keyword: saas pricing models
 audience: SaaS makers
 topic: Choosing a pricing model
@@ -89,6 +90,6 @@ The model also shapes [lifetime value](/glossary/ltv): with per seat or usage, a
 
 ## Changing model later
 
-You can change, but existing customers notice every change. On Stripe, a new model means new Prices; keep current subscribers on the old ones until you decide what you promised them. [Raising the price for new customers only](/blog/stripe-new-price-existing-subscribers) walks through both paths. The [pricing steps in the course](/course/price) and its [plan mix chapter](/course/price/plan-mix) cover how to test a price once the model is set, and the [subscriptions questions](/questions/topic/subscriptions) and [bootstrapping questions](/questions/topic/bootstrapping) collect what other makers asked.
+You can change, but existing customers notice every change. On Stripe, a new model means new Prices; keep current subscribers on the old ones until you decide what you promised them. [Raising the price for new customers only](/blog/stripe-new-price-existing-subscribers) walks through both paths. The [pricing steps in the course](/course/price) and its [plan mix chapter](/course/price/plan-mix) cover how to test a price once the model is set, and the [subscriptions questions](/questions/topic/subscriptions) and [bootstrapping questions](/questions/topic/bootstrapping) collect what other makers asked. Whichever model you pick, the payment provider takes its fee out of every price, and a flat 30¢ to 50¢ weighs most on plans under $10: [compare what Stripe and its alternatives charge](/blog/stripe-alternatives-saas-fees) on your own volume.
 
 Bring your customer list to the chat: the mentor below built Basecamp on pricing with no per-user fees, and will push you on whether your customers really differ enough to need anything else.
