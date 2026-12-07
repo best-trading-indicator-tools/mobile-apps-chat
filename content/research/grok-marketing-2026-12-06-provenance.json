@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-07",
+ "label": "shared general knowledge / paid ads (Meta) / creative strategy: finding new angles from customer research and TAM Stacking (Sean Scogin); shared general knowledge / organic TikTok / app-promotion slideshow formats (Vu) (Grok intake 2026-12-06)",
+ "requestedBy": "Daily Grok marketing intake for 2026-12-06 (docs/grok-marketing-daily.md).",
+ "coverage": "Both X articles read in full via the FxTwitter mirror on 2026-12-07. Scogin's article has five English diagrams (two saved: six places, top 20 ads vs calls; the others, TAM Stacking, same-vs-different reasons grid and seed ladder, repeat text already in the notes). Vu's article has four collage images of real TikTok posts (two saved: the ranking and teach-then-answer examples; the cover and folder examples are described in text). No videos.",
+ "authorGates": {
+  "sean-scogin-six-places-new-angles-customer-calls-2026-12-06": "Article: joined Vari at $160K/month, CMO then CRO as it grew past $300M a year; CRO at OP2 Labs as it went from $14M to $31M a year in about 18 months. Self-reported; he sells the playbook through BrightCircle.",
+  "sean-scogin-tam-stacking-top-20-ads-vs-calls-2026-12-06": "Same article and gate as the six-places note.",
+  "vu-64-viral-app-slideshows-rank-own-app-last-2026-12-06": "Bio: guitar SaaS with 85K+ users; same author already filed on 2026-12-04. Self-reported; sells Reelazy."
+ },
+ "notes": [
+  "sean-scogin-six-places-new-angles-customer-calls-2026-12-06",
+  "sean-scogin-tam-stacking-top-20-ads-vs-calls-2026-12-06",
+  "vu-64-viral-app-slideshows-rank-own-app-last-2026-12-06"
+ ],
+ "assets": [
+  {
+   "visualId": "scogin-six-places-new-angles",
+   "sourcePost": "https://x.com/seanscogin/status/2129659530342523383",
+   "originalFile": "https://pbs.twimg.com/media/HY4MZDEWQAAoZRe.png?name=orig",
+   "originalSha256": "1ff66d175ce13c22e5490397a85f5bc4e5f94218350335541f59f793caa2a04c",
+   "path": "public/research/grok-marketing-2026-12-06/scogin-six-places-new-angles.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "77d6d0936882a0a3d61ee51c10b45cb792c23f9e28a36da42a5a7f775968ebb1",
+   "decodedPixelsSha256": "6603841eb23124649e4f44bf41b96c6514e68518e1540808e4dd79dd3cf3c737",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: black-and-white diagram 'Six places to find new angles', six numbered boxes (1 Read your reviews ... 6 Map your competitors' arguments, the last one filled black), footer 'Competitors come last.' Conceptual, English, no webcam, author photo or logo.",
+   "reviewed": true
+  },
+  {
+   "visualId": "scogin-top-20-ads-vs-customer-calls",
+   "sourcePost": "https://x.com/seanscogin/status/2129659530342523383",
+   "originalFile": "https://pbs.twimg.com/media/HY4MiBBW4AAK4Qt.png?name=orig",
+   "originalSha256": "0b22ca1af85ecf9b584257240443fbfa5a6f963f9b13e94836bc5c8178dcc183",
+   "path": "public/research/grok-marketing-2026-12-06/scogin-top-20-ads-vs-customer-calls.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "6acdb3b10fda5ece3e571739bf39f0e475ff2a26d98e4381cbaf1d1908641469",
+   "decodedPixelsSha256": "de242dd4b180d442b3da394c807675d35fe3de40de29c73fc9f65302426c8add",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: two boxes 'Your top 20 Meta ads / The reason somebody would buy from each one' + 'Your last customer calls / Call notes or survey answers', banner 'Look for a reason that came up with buyers and barely shows up in the ads.', footer 'Write that reason into the next brief.' Conceptual, English, placeholder lines only.",
+   "reviewed": true
+  },
+  {
+   "visualId": "vu-slideshow-rank-own-app-last",
+   "sourcePost": "https://x.com/TeeDevh/status/2129600384582991980",
+   "originalFile": "https://pbs.twimg.com/media/HY3b2rYbgAAQoLq.jpg?name=orig",
+   "originalSha256": "78a74a48fc47bf98d95db20244f9fd077bd8c12bb00d3f56df6d267e660e69bb",
+   "path": "public/research/grok-marketing-2026-12-06/vu-slideshow-rank-own-app-last.webp",
+   "width": 1036,
+   "height": 812,
+   "savedSha256": "7c462947c1370f5543ab9e05fb3f21d2f9b773ecfbda999c86da3f8ad512018c",
+   "decodedPixelsSha256": "b3f5dafc31781267b2629c610450a0bf0dffaa46fcb92ae063b2ce924d5c2255",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: two TikTok slides from @davefromladder ('I tried the top 3 ranked fitness apps of 2026... So you don't have to' and '#1 (best overall) Ladder' with pros and cons), label '@davefromladder · 6.7k followers · 1.4M views. #1 is their own app'. Real post screenshots kept unchanged, English; shirtless creator in a gym is the post's own cover, not a webcam.",
+   "reviewed": true
+  },
+  {
+   "visualId": "vu-slideshow-teach-then-app-answers",
+   "sourcePost": "https://x.com/TeeDevh/status/2129600384582991980",
+   "originalFile": "https://pbs.twimg.com/media/HY3b7pCaMAAHwZb.jpg?name=orig",
+   "originalSha256": "3236fe3bbc708f82351b567f5b10e05f4d31ac62202dbfb52cceaa3be81fd1bb",
+   "path": "public/research/grok-marketing-2026-12-06/vu-slideshow-teach-then-app-answers.webp",
+   "width": 1036,
+   "height": 760,
+   "savedSha256": "5b14c0783dab3aba9abac93ea1f8714aeb203a2b2ce2d4d58d99712bc8170014",
+   "decodedPixelsSha256": "fc8cfd717fd53cebe29665fdea7d98b8e6090715503d512702b32f13ee1b9747",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: two slides from @glowup.coach16 (eye shapes A almond, B round, C downturned with 'not sure? GLOWD reads your eye shape from 1 selfie'; a text-message thread 'ok how did u find ur eyeliner shape??' answered 'glowd' with the App Store card), label '@glowup.coach16 · 3.6k followers · 6.4M views'. Real post screenshots kept unchanged, English.",
+   "reviewed": true
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "day": "2026-12-06",
+ "askedAt": "2026-12-07T06:12:00Z",
+ "grok": "answered",
+ "candidates": [
+  {
+   "url": "https://x.com/seanscogin/status/2129659530342523383",
+   "author": "@seanscogin",
+   "verdict": "filed",
+   "reason": "X article: six places to find a new reason to buy (reviews, ad comments, surveys, calls with 50/20/10 per 100 respondents, product to people who said no, competitors last) and TAM Stacking with the top-20-ads vs call-notes exercise. Split into two notes. Complementary with William Kast's gap map, Denis Kim's opportunity map and Hannah Parvaz's customer conversations; context-dependent with Tom Gorecki and Johnny Kam (competitor ads as a main source); test proposed. Two diagrams saved. Course: paragraph added to step 8 paid > creative-testing > 'Find angles cheaply and keep the promise'.",
+   "gate": "revenue:article states he joined Vari at $160K/month and was CMO/CRO as it grew past $300M a year, and CRO at OP2 Labs from $14M to $31M a year in ~18 months; self-reported",
+   "noteIds": [
+    "sean-scogin-six-places-new-angles-customer-calls-2026-12-06",
+    "sean-scogin-tam-stacking-top-20-ads-vs-calls-2026-12-06"
+   ]
+  },
+  {
+   "url": "https://x.com/TeeDevh/status/2129600384582991980",
+   "author": "@TeeDevh",
+   "verdict": "filed",
+   "reason": "X article: 64 viral TikTok app slideshows (63M views): one app per slide, group by job (median 846k), rank with own app last (Ladder 1.4M from 6.7k followers), teach-then-answer (6.4M), views vs saves trade-off. New relative to his Dec 4 multi-account note; complements Short Form Savages' app-in-a-list example; no conflict found; test proposed. Two collage screenshots saved. Course: paragraph added to step 4 organic > formats-that-work > 'Slideshows and carousels'.",
+   "gate": "results:bio 'guitar saas 85K+ users'; self-reported; sells Reelazy",
+   "noteIds": [
+    "vu-64-viral-app-slideshows-rank-own-app-last-2026-12-06"
+   ]
+  },
+  {
+   "url": "https://x.com/businessmind103/status/2129665333883490380",
+   "author": "@businessmind103",
+   "verdict": "lead",
+   "reason": "AppLovin for ecom: volume of short videos (hook, product, offer), 'beating Facebook' across their brands. No numbers for the AppLovin results, ecom-only; the library already has AppLovin data for games (AppsFlyer, Thomas Petit). Revisit if he posts CPA/ROAS figures.",
+   "gate": "results:bio 'scaled brands on $10M+ in ads'; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/growthnoir/status/2129688339397980483",
+   "author": "@growthnoir",
+   "verdict": "lead",
+   "reason": "Supplement brand to a $33k peak Meta spend day in 70 days with 'winning creatives, multiple CBOs, intraday budget adjustments'. One line of method and a sales pitch; nothing new versus existing scaling notes (Gessica Bicego, Franklim).",
+   "gate": "results:$33k peak day Meta spend for a client in 70 days, stated in this post; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/danielxkwon/status/2129696806925701236",
+   "author": "@danielxkwon",
+   "verdict": "lead",
+   "reason": "Kori (Korean language app) to $500K ARR in 6 weeks with AI + human UGC creators; the thread is a two-post hiring story with no creator-program method. Strong app result: worth filing if he publishes the playbook.",
+   "gate": "revenue:$500K ARR in 6 weeks for Kori, stated in this thread; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/sagiegr/status/2129605900671279258",
+   "author": "@sagiegr",
+   "verdict": "lead",
+   "reason": "Solo founder at $10,691/mo: doubling Meta budget in November cannibalized organic, international customers cost more than they pay. Honest but one month of anecdote, no test design or numbers per channel.",
+   "gate": "revenue:$242 to $10,691/mo in 7 months, stated in this post with a dashboard image; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/Jinlikethedrink/status/2129709472348066257",
+   "author": "@Jinlikethedrink",
+   "verdict": "lead",
+   "reason": "ASO teardown of 359 App Store pages (top vs bottom: rating 4.8 vs 4.5, 27,500 vs <750 ratings, 8 vs 6 screenshots, 29 vs 13 name characters). Useful data, but the author states no result of his own (bio 'Apple ads + ASO can get you $30k MRR' is a generic claim; he works at an attribution vendor). File if he shows his own app's figures or the method.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/julscales/status/2129629275557081368",
+   "author": "@julscales",
+   "verdict": "lead",
+   "reason": "First app: 9,925 downloads, EUR 5,316 revenue, 124 active subscriptions in 2 months from organic TikTok; method is only 'cloud phones and their MCP' (a tool mention). Thin; library already covers multi-account organic (yanme, Vu, Gobbi).",
+   "gate": "results:9,925 downloads, EUR 5,316 revenue, 124 subscriptions, stated in this post; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/julscales/status/2129581351363809544",
+   "author": "@julscales",
+   "verdict": "rejected",
+   "reason": "Introduction post, same figures as his detailed post, no tactic.",
+   "gate": "results:same as his detailed post",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/isaaccabreraa/status/2129710046976299388",
+   "author": "@isaaccabreraa",
+   "verdict": "rejected",
+   "reason": "Hiring post for a creative strategist; describes the job, not a tactic with results.",
+   "gate": "results:spends $30-40k a month on Meta, stated in this post",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/BrunoF566/status/2129699175889596481",
+   "author": "@BrunoF566",
+   "verdict": "rejected",
+   "reason": "no own results: 'I run ads for a living', a Claude + ad-spy prompt workflow with no figures of his own; also promotes the tool.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/ErnestoSOFTWARE/status/2129695010304176305",
+   "author": "@ErnestoSOFTWARE",
+   "verdict": "lead",
+   "reason": "Roster mentor (ernesto-lopez), so it would go to his library. Self-reported: $120,000 from Instagram reaction UGC, 10 reactions a day, 5M views and 10,000 followers on his account, a UGC team at 15M views. Method is one line (reactions + a good hook) and the post sells VolumeReel; the reaction format is already covered by Daniel Hangan's silent-UGC note (https://x.com/danielhangan_/status/2125129041372135747) and his library mentions reaction videos. File to his library if he posts the reaction scripts or per-video numbers.",
+   "gate": "mentor:ernesto-lopez",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/AIAdsApps/status/2129577393513803853",
+   "author": "@AIAdsApps",
+   "verdict": "rejected",
+   "reason": "no own results: an estimated $2M/month for someone else's Bible app; promotes a Skool community.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/starter_story/status/2129649068016374102",
+   "author": "@starter_story",
+   "verdict": "rejected",
+   "reason": "no own results: interview summary of Filip's results.",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/leonsasson1/status/2129560397346672686",
+   "author": "@leonsasson1",
+   "verdict": "rejected",
+   "reason": "no own results: reverse-engineers TxtCart's public numbers (another founder's results).",
+   "gate": "none",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/paolo_scales/status/2129528427908612147",
+   "author": "@paolo_scales",
+   "verdict": "lead",
+   "reason": "LinkedIn lead-magnet funnel that he says collected $400k cash in 5 months for a UGC agency client (free 336-video swipe file, comment-to-DM, email list). B2B services funnel, not app or SaaS growth; keep as a lead for B2B SaaS LinkedIn questions.",
+   "gate": "results:$400k cash in 5 months for a client from LinkedIn, stated in this post; self-reported",
+   "noteIds": []
+  },
+  {
+   "url": "https://x.com/serhandesign/status/2129585454945091968",
+   "author": "@serhandesign",
+   "verdict": "rejected",
+   "reason": "no own results: comments on another app's 5-plan paywall ($9K/month app, not his).",
+   "gate": "none",
+   "noteIds": []
+  }
+ ]
+}

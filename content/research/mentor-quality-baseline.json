@@ -4674,6 +4674,38 @@
         "question": "Our launch got lots of views. What should we measure, and when should we launch again?",
         "guidance": "Cite Doomers AI's order: qualified inbound per carrier first, then credible reposts, median views per post, reply quality, follower change; impressions peak within 48 hours, so plan the next release (Higgsfield shipped six in four months). Compare with Ayman's like-rate check on bought reach.",
         "answerBoundary": "Self-reported agency figures and client cases."
+      },
+      {
+        "sourceId": "sean-scogin-six-places-new-angles-customer-calls-2026-12-06",
+        "sourceUrl": "https://x.com/seanscogin/status/2129659530342523383",
+        "sourceTitle": "Sean Scogin: six places to find new angles",
+        "question": "Where do I find new ad angles for my Meta ads besides copying competitors?",
+        "guidance": "Cite Sean Scogin (@seanscogin), who reports taking Vari from $160K a month past $300M a year as CMO/CRO: an angle is a different reason to buy; look in reviews, ad comments, a survey, customer calls, product sent to people who said no, and competitors' arguments last; show his six-places diagram.",
+        "answerBoundary": "Self-reported, DTC physical products on Meta; he sells this research."
+      },
+      {
+        "sourceId": "sean-scogin-six-places-new-angles-customer-calls-2026-12-06",
+        "sourceUrl": "https://x.com/seanscogin/status/2129659530342523383",
+        "sourceTitle": "Sean Scogin: customer calls for ad angles",
+        "question": "How do I get customers to do calls with me so I can find new angles for my Meta ad creatives?",
+        "guidance": "Cite Sean Scogin (@seanscogin): make the survey's last question an offer of free product for a 15-minute call; per 100 respondents about 50 say yes, 20 book and 10 show; run 10-20 calls per segment, taken by someone who knows what the ads already say, and ask what was going on when they started looking and what almost stopped them.",
+        "answerBoundary": "His own rates, self-reported, DTC brands."
+      },
+      {
+        "sourceId": "sean-scogin-tam-stacking-top-20-ads-vs-calls-2026-12-06",
+        "sourceUrl": "https://x.com/seanscogin/status/2129659530342523383",
+        "sourceTitle": "Sean Scogin: TAM Stacking",
+        "question": "All my top Meta ads basically say the same thing and growth is stalling. How do I reach new buyers?",
+        "guidance": "Cite Sean Scogin (@seanscogin): top 20 ads usually give one reason to buy with new hooks on top; write each ad's reason beside your last call notes and brief the reason buyers gave that the ads barely say ('TAM Stacking': Vari sold its back-pain desk to runners and salespeople, Frog Fuel found longevity buyers).",
+        "answerBoundary": "Self-reported DTC examples; the CAC claim has no number."
+      },
+      {
+        "sourceId": "vu-64-viral-app-slideshows-rank-own-app-last-2026-12-06",
+        "sourceUrl": "https://x.com/TeeDevh/status/2129600384582991980",
+        "sourceTitle": "Vu: 64 viral app slideshows",
+        "question": "How should I structure a TikTok slideshow that promotes my app without it looking like an ad?",
+        "guidance": "Cite Vu (@TeeDevh), whose study of 64 app slideshows (63M views) found one promise on the cover then one app per slide, 5-8 slides; grouping by job (median 846k) and ranking with your own app #1 on the last slide (Ladder: 1.4M views from 6.7k followers), or teaching something the app answers (6.4M from 3.6k followers); disclose your app in the caption.",
+        "answerBoundary": "Self-reported study of winners only, views and saves, no installs; he sells Reelazy."
       }
     ]
   },

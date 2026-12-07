@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-06",
-  "count": 411,
+  "reviewedAt": "2026-12-07",
+  "count": 415,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -19691,6 +19691,224 @@
             "CTR"
           ],
           "decision": "How many ads to launch and keep each week."
+        }
+      ]
+    },
+    {
+      "id": "sean-scogin-six-places-new-angles-customer-calls-2026-12-06",
+      "title": "Sean Scogin (ex-CRO Vari, OP2 Labs): six places to find a new reason to buy for your ads — reviews, ad comments, surveys, customer calls, people who said no, competitors last",
+      "author": "Sean Scogin (@seanscogin), founder of BrightCircle; says he was CMO then CRO at Vari from $160K a month to past $300M a year, and CRO at OP2 Labs (Frog Fuel) from $14M to $31M a year in about 18 months (self-reported)",
+      "url": "https://x.com/seanscogin/status/2129659530342523383",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "coverage": "Full X article ('How to Reach the Customers Your Meta Ads Are Missing (6 Ways to Find New Angles)') read via FxTwitter on 2026-12-07 with its five diagrams; two saved, one per note.",
+      "activationScope": "meta-ads",
+      "topics": [
+        "meta ads",
+        "creative strategy",
+        "new angles",
+        "customer research",
+        "customer calls",
+        "customer surveys",
+        "reviews",
+        "ad comments",
+        "jobs to be done",
+        "competitor research",
+        "dtc"
+      ],
+      "activationTopics": [
+        "scogin",
+        "angle",
+        "angles",
+        "customer calls"
+      ],
+      "activationPhrases": [
+        "find new angles",
+        "new ad angles",
+        "call my customers",
+        "customer interviews for ads",
+        "survey my customers",
+        "where do ad angles come from",
+        "read ad comments",
+        "competitor ads for angles"
+      ],
+      "summary": "Self-reported (X article, 6 Dec 2026): an angle is a different reason to buy. Start from a seed: one real reason someone bought, in their words. Look in six places, competitors last. 1) Reviews: hunt 'I bought this for my ___' and keep the wording; describe the buyer so a creator could film it (moms keeping breast milk cold in a lake-day cooler). 2) Ad comments show why people won't buy; Frog Fuel's '15 g of protein is not enough' became strong angles. Ten mentions across reviews and comments is enough to test. 3) Survey: open question first, then 'which comes closest' reasons, to size each one. 4) Calls: the survey's last question offers free product for a 15-minute call; per 100 respondents about 50 say yes, 20 book, 10 show; 10-20 calls per segment, taken by someone who knows what the ads say; ask what was going on when they started looking and what almost stopped them. 5) Send product to people who were negative in comments and ask what kept them from buying. 6) Map competitors' arguments: he sorted about 1,200 competitor ads by theme to see crowded and empty ones; he has never seen a swiped ad become a top seller. Swap test: if a competitor's product fits the ad, it is a category truism.",
+      "application": "Sauce synthesis: for an app, use store reviews, the onboarding 'why are you here' answer and cancellation surveys as seeds; offer a free month for a 15-minute call. Proposal.",
+      "limits": "Self-reported; call rates and examples are his, from DTC physical products on Meta, not apps. Conflict of interest: he sells this research (BrightCircle). Complementary, no conflict found: William Kast's gap map (https://x.com/williamkast_/status/2124167990484807723), Hannah Parvaz's customer conversations (https://www.youtube.com/watch?v=k5vhD6_PRqc&t=1756s). Context-dependent with Tom Gorecki and Johnny Kam, who lean on competitor ads (https://x.com/tomgorecki08/status/2129638472595931138, https://x.com/johnnykam20/status/2129168372915204096). Proposed test: 3 angles from 10 calls vs 3 swiped from competitors, equal spend, 7 days; metric new-buyer share and CPA.",
+      "visuals": [
+        {
+          "id": "scogin-six-places-new-angles",
+          "title": "Six places to find new angles, competitors last",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-06/scogin-six-places-new-angles.webp",
+          "sourceUrl": "https://x.com/seanscogin/status/2129659530342523383",
+          "basis": "conceptual",
+          "topics": [
+            "new angles",
+            "customer research",
+            "reason to buy"
+          ],
+          "caption": "Sean Scogin's diagram: reviews, ad comments, a customer survey, customer calls, product sent to people who said no, then competitors' arguments. 'Competitors come last.'",
+          "publisher": "Sean Scogin (@seanscogin)",
+          "speaker": "Sean Scogin",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Where to look for a new reason to buy before briefing new ads."
+        }
+      ]
+    },
+    {
+      "id": "sean-scogin-tam-stacking-top-20-ads-vs-calls-2026-12-06",
+      "title": "Sean Scogin: 'TAM Stacking' — your top 20 ads give one reason to buy; sell the same product to new groups in their words, found by lining ads up against customer calls",
+      "author": "Sean Scogin (@seanscogin), founder of BrightCircle; says he was CMO then CRO at Vari from $160K a month to past $300M a year, and CRO at OP2 Labs (Frog Fuel) from $14M to $31M a year in about 18 months (self-reported)",
+      "url": "https://x.com/seanscogin/status/2129659530342523383",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "coverage": "Full X article ('How to Reach the Customers Your Meta Ads Are Missing (6 Ways to Find New Angles)') read via FxTwitter on 2026-12-07 with its five diagrams; two saved, one per note.",
+      "activationScope": "meta-ads",
+      "topics": [
+        "meta ads",
+        "creative strategy",
+        "reason to buy",
+        "tam stacking",
+        "new audiences",
+        "creative fatigue",
+        "founder voice",
+        "trybe",
+        "creator volume",
+        "brand consistency",
+        "dtc"
+      ],
+      "activationTopics": [
+        "scogin",
+        "tam stacking",
+        "reason to buy"
+      ],
+      "activationPhrases": [
+        "all my ads say the same thing",
+        "reason to buy",
+        "tam stacking",
+        "new audience for my product",
+        "ads stopped scaling",
+        "sell to a new segment",
+        "which ad angle next month"
+      ],
+      "summary": "Self-reported (X article, 6 Dec 2026): line up most brands' top 20 Meta ads and they give the same customer the same reason to buy, with a new creator and hook on top. The founder's own problem ('the founder's voice') usually carries a brand to its first couple million; past that, sell the same product to a different group in its words: 'TAM Stacking'. Vari's back-pain desk also sold to salespeople standing on calls, runners who sat all day and business travelers; for runners the ad said 'keeps you active' and ran in runners' magazines. OP2's Frog Fuel, launched as portable gym protein, found on calls mid-40s buyers taking it for longevity; 'Strong muscles don't matter if your connective tissue is weak' gave the most efficient CAC he had seen, with the old ads left running. Before next month: write the reason to buy of each top-20 ad beside your last call notes, brief the reason buyers gave that the ads barely say, label it so the buyer can see whether it brings new customers. Volume is cheap now: in one Trybe creator program about 500 videos came in, 5 took almost 75% of spend, all from 3 creators. Change the reason to buy, not the brand look.",
+      "application": "Sauce synthesis: for an app past its first audience, list the reason each top ad gives, compare it with onboarding answers, and give one new user group its own ad and store screenshot set. Proposal.",
+      "limits": "Self-reported; the CAC claim has no number; DTC physical products, not apps. Conflict of interest: he sells this playbook (BrightCircle). Complementary, no conflict found: Denis Kim's opportunity map (https://x.com/_deniskim/status/2128577885900353799), Nathan Perdriau's angle-first order (https://x.com/PerdriauNathan/status/2129226076022866418). Proposed test: one new-group angle vs an iteration of the top ad, equal spend for 7 days; metric new-visitor share and CPA.",
+      "visuals": [
+        {
+          "id": "scogin-top-20-ads-vs-customer-calls",
+          "title": "Your top 20 Meta ads beside your last customer calls",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-06/scogin-top-20-ads-vs-customer-calls.webp",
+          "sourceUrl": "https://x.com/seanscogin/status/2129659530342523383",
+          "basis": "conceptual",
+          "topics": [
+            "creative strategy",
+            "customer calls",
+            "angle gaps"
+          ],
+          "caption": "Sean Scogin's exercise: write the reason to buy of each of your top 20 Meta ads beside your last call notes or survey answers, and brief the reason buyers gave that the ads barely say.",
+          "publisher": "Sean Scogin (@seanscogin)",
+          "speaker": "Sean Scogin",
+          "stage": "acquisition",
+          "kind": "framework",
+          "metrics": [],
+          "decision": "Which new angle to brief next month."
+        }
+      ]
+    },
+    {
+      "id": "vu-64-viral-app-slideshows-rank-own-app-last-2026-12-06",
+      "title": "Vu (@TeeDevh): 64 viral TikTok app slideshows (63M views) — one app per slide, group by job, rank with your own app last, or teach and make the app the answer",
+      "author": "Vu (@TeeDevh), solo maker of a guitar app; bio says 85K+ users (self-reported)",
+      "url": "https://x.com/TeeDevh/status/2129600384582991980",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
+      "coverage": "Full X article read via FxTwitter on 2026-12-07 with its four collage images; two saved.",
+      "topics": [
+        "tiktok",
+        "slideshows",
+        "carousels",
+        "app lists",
+        "organic",
+        "app promotion",
+        "ranking format",
+        "listicle",
+        "saves",
+        "small accounts",
+        "hooks"
+      ],
+      "activationTopics": [
+        "teedevh",
+        "listicle",
+        "app list"
+      ],
+      "activationPhrases": [
+        "app list slideshow",
+        "rank apps slideshow",
+        "put my app in a list",
+        "tiktok slideshow for my app",
+        "slideshow without followers",
+        "top 3 apps format",
+        "how many slides",
+        "slideshow that promotes my app",
+        "structure a tiktok slideshow",
+        "slideshow without looking like an ad"
+      ],
+      "summary": "Self-reported study (X article, 6 Dec 2026): 64 TikTok app slideshows over 100k views each, 63M in all, from TikTok search. 38 accounts had under 10k followers; median post 91x the account's followers; 52 had 5 to 8 slides. Slide 1 is one short promise, then one app per slide: icon, name, one line. Group apps by job (an iPhone folder 'Finance apps'): median 846k views vs 514k for all. Rank them, best last: median 814k; @davefromladder put its own Ladder #1 on the last slide, 1.4M views from 6.7k followers. Hide your app among trusted ones and say it's yours in the caption. Strongest: teach, raise a question, make the app the answer (an eyeliner guide, 'GLOWD reads your eye shape from 1 selfie', 6.4M views from 3.6k followers). Posts pushing one app got more views but 1.7% saves vs 4% overall; neutral student lists 6.3%. An end slide asking to save or follow went with fewer views.",
+      "application": "Sauce synthesis: alternate neutral 'apps for a job' lists for saves with ranked lists where your app is #1 on the last slide, always disclosed in the caption, and test a teach-then-answer post where the app solves the question the slides raise. Proposal.",
+      "limits": "Self-reported; 64 winners from search, no losers, so it shows what winners share, not causes; views and saves only, no installs. Conflict of interest: he sells Reelazy. Complements his multi-account note (https://x.com/TeeDevh/status/2128778381923959156) and Short Form Savages' app-in-a-tool-list (https://x.com/shortformsavage/status/2115093411300548766); no conflict found. Keep the caption disclosure. Proposed test: 10 ranked lists with your app last vs 10 teach-then-answer posts over 2 weeks; metric installs per 1,000 views.",
+      "visuals": [
+        {
+          "id": "vu-slideshow-rank-own-app-last",
+          "title": "Ranked app slideshow with the account's own app #1 on the last slide",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-06/vu-slideshow-rank-own-app-last.webp",
+          "sourceUrl": "https://x.com/TeeDevh/status/2129600384582991980",
+          "basis": "product-example",
+          "topics": [
+            "slideshows",
+            "ranking format",
+            "app promotion"
+          ],
+          "caption": "Collected by Vu (@TeeDevh): @davefromladder ranks 3 fitness apps, its own Ladder '#1 (best overall)' on the last slide; 6.7k followers, 1.4M views as reported.",
+          "publisher": "Vu (@TeeDevh)",
+          "speaker": "Vu",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "views",
+            "followers"
+          ],
+          "decision": "How to put your own app in an app-list slideshow."
+        },
+        {
+          "id": "vu-slideshow-teach-then-app-answers",
+          "title": "Teach-then-answer slideshow: the app answers the question the post raises",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-06/vu-slideshow-teach-then-app-answers.webp",
+          "sourceUrl": "https://x.com/TeeDevh/status/2129600384582991980",
+          "basis": "product-example",
+          "topics": [
+            "slideshows",
+            "app promotion",
+            "hooks"
+          ],
+          "caption": "Collected by Vu (@TeeDevh): @glowup.coach16's eyeliner guide, 'GLOWD reads your eye shape from 1 selfie', then a text-message slide whose reply is the app; 3.6k followers, 6.4M views as reported.",
+          "publisher": "Vu (@TeeDevh)",
+          "speaker": "Vu",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "views",
+            "followers"
+          ],
+          "decision": "How to promote an app in a slideshow without it reading as an ad."
         }
       ]
     },
