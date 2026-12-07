@@ -136,3 +136,11 @@ On his own simple.ai newsletter, HubSpot co-founder Dharmesh Shah argues the sof
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Summary relies only on extracted page text; no audio, video or linked deep-dive post was reviewed. No quantitative or comparative test results are given for the same model under different harnesses. The 300,000+ figure refers to CRM customers, not revenue, and is not used as a revenue metric. YouSpot is work in progress; described architecture is not evidence of performance. Dharmesh's quotes of his earlier X post are not verified against the original platform. Breeze and Agentic Growth are described as current direction, not demonstrated outcomes.
 
 Source: https://simple.ai/p/same-models-different-results-the-harness-is-the-difference
+
+
+### Checked source follow-up (2026-12-07)
+
+Dharmesh Shah shared a post on X stating that he wrote about HubSpot's transition from fully remote to hybrid work. The post contains only that framing sentence plus a link; no rationale, policy details, timeline, results, failures or tradeoffs are included in the visible text. The linked article or thread was not read, so the substance of the transition and any lessons from it remain unknown. The only supported takeaway is the existence of a founder-authored account of a remote-to-hybrid shift at HubSpot; the actual tactics and boundaries cannot be extracted from this source alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked article was not read. The post text appears truncated by a shortened link and gives no details on the remote-to-hybrid transition. No reasons, metrics, rollout steps, failed experiments or tradeoffs are stated in the visible text. No revenue figures are mentioned, so no revenue evidence is extracted.
+
+Source: https://x.com/dharmesh/status/2129339890928418949

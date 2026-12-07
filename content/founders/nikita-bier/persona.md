@@ -356,3 +356,11 @@ In a short post on his own X account, Nikita Bier says a Claude-built smart dog 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a brief status update with no technical detail on how the dog door works. No cost, timeline, revenue or measurement figures are given. Only the public embedded post text was available; linked media, threads and replies were not read. The post does not state what role Claude played in the build beyond the door being called a Claude smart dog door.
 
 Source: https://x.com/nikitabier/status/2126848644020318491
+
+
+### Checked source follow-up (2026-12-07)
+
+In an X post dated December 3, 2026, Nikita Bier said that recent disclosures about potential vulnerabilities in cryptography mean time is running short to migrate to quantum-resistant security. He disclosed that he joined Starknet as an advisor to prepare consumers for the transition to a post-quantum world. The embedded text is truncated after that point; no specific migration steps, timelines, products, metrics or outcomes are given in the visible portion. The takeaway is a disclosed advisory role framed around cryptographic risk and consumer readiness, not a product or revenue claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated and threaded replies, links and media were not read. No primary evidence on tbh, Gas, X product work or revenue appears in this post. No specific technical migration steps, timelines or outcomes are stated in the visible text. Starknet is named as an advisory affiliation only; this is not evidence of a full-time role or equity.
+
+Source: https://x.com/nikitabier/status/2128539378649641145

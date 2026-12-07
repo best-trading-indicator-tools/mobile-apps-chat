@@ -406,3 +406,51 @@ Posted by George Lampropoulos, this 36.6-second clip has no transcribed speech, 
 Coverage: No audio track available; 12 frames sampled at 0s, 3.3s, 6.6s, 9.8s, 13.1s, 16.4s, 19.7s, 23s, 26.2s, 29.5s, 32.8s, 36.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; content is inferred from OCR text on 12 sampled frames only. OCR is noisy and fragmentary; several captions are partially garbled or unreadable. The two-column ad examples are labeled only "THEIRS" and "MINE"; speaker attribution of each creative's origin is unclear. The example TikTok ad is credited on-screen to @santeluca, not to the founder. The cited CPA of $20 is a headline benchmark in the creative, not a measured result. No method details, client identities, or outcomes are stated; the caption only offers a service and mentions client capacity. Frames were sampled, not continuously watched; a full visual review was not performed.
 
 Source: https://x.com/GeorgeLampro20/status/2126051364102926682
+
+
+### Checked source follow-up (2026-12-07)
+
+George Lampropoulos writes that he feels he has figured out building apps from zero to $50k per month and says that, right now, basically all three of his apps are at $50k a month. He asks what the next steps should be and names systemizing, building a brand and having a great product. In the visible excerpt he begins breaking out the first app, labeling a current state of $33k, with $10k of that in the past week, and noting the app has one employee and is generating a lot of something the truncated text does not show. The post is embedded-text only: the per-app breakdown, the remaining apps, the meaning of the $50k claim (likely monthly but stated as monthly) and any method behind it were cut off, so no tactic, framework or failed experiment can be attributed from this source.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated; per-app details, other apps and thread replies were not read. No linked article, video or transcript was reviewed. The $50k figure is the founder's self-reported claim with no third-party verification. The post does not name the three apps; mapping to Wrestle AI, Brawler and Fight AI comes from identity data, not the source. The partial app-1 figure ($33k, $10k this week) cannot be reconciled with the combined figure from visible text alone. No specific tactics, tools or failed experiments are visible in the supplied excerpt.
+
+Source: https://x.com/GeorgeLampro20/status/2127533804206113038
+
+
+### Checked source follow-up (2026-12-07)
+
+George Lampropoulos posted a short promotional claim on X: he declares that making TikTok slideshows by hand is obsolete, and says he will explain how he would market his app with a zero-dollar budget, pointing to a linked resource. The post gives no steps, tactics, tools, examples, results or failure cases, so the promised method cannot be evaluated from the text alone. The only actionable content is a pointer to the attached link, which was not read. Treat the claim as an unfalsified assertion rather than demonstrated evidence, and note the irony that the post promises a $0 marketing playbook without disclosing any of it in the post itself.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked resource and any media were not accessed. The post contains no concrete method, numbers or examples; the promised $0 marketing approach is unavailable. Post may be truncated and threads/replies were not read. Date shown is from the embedded post text; no separate verification.
+
+Source: https://x.com/GeorgeLampro20/status/2127395094579790247
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, George Lampropoulos argues that operators of consumer product businesses are effectively running media businesses, with monetization happening through the product. He says the hard part is not acquiring customers but acquiring and managing sales talent, which he equates with creators. The stated practical move is to treat creator recruitment and management as the core go-to-market activity while the product carries monetization; the post gives no specific sourcing steps, creator economics, numbers or evidence that this approach worked for him.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. The post is a brief assertion with no data, examples or follow-up detail. No revenue, customer or creator-management figures are stated. The post does not name which app or company the claim refers to.
+
+Source: https://x.com/GeorgeLampro20/status/2127855284571849062
+
+
+### Checked source follow-up (2026-12-07)
+
+George Lampropoulos says 16,000 people are actively paying him, and describes his perceived problem as a focus on user acquisition. He asks why he could not get 16,000 paying customers to promote his product if he paid them, suggesting the ROI on that would be higher. He openly doubts whether he is overthinking the idea. The post is a short, tentative reflection rather than a tested plan: no product is named, no payment amount or currency is stated, and no promotion tactic, incentive structure or outcome is given. Actionable takeaway is only prospective: consider converting existing paying customers into paid promoters, but the post offers no evidence of results or mechanics.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No revenue amount, currency or metric is stated; 16,000 is a paying-user count, not revenue. The post names no specific product, so it cannot be tied to Wrestle AI, Brawler or Fight AI. The paid-promoter idea is a tentative question, not a tested tactic or documented experiment. Only embedded public post text was available; linked media, threads and replies were not read.
+
+Source: https://x.com/GeorgeLampro20/status/2127856118361948514
+
+
+### Checked source follow-up (2026-12-07)
+
+In a December 1, 2026 post, George Lampropoulos states that all of his businesses together produced $157,602 in November. The largest component is his app studio at $143,726, broken out as App 1 at $32,376, App 2 at $47,987, App 3 at $62,503, and Other at $806. He also lists a “secret business” at $10k and X sponsorships plus payouts at $2,850. The visible post ends mid-list at “Consulting:…”, so the remaining line items and whether the parts sum to the stated total cannot be checked. Apps are unnamed in the text, so the figures cannot be tied specifically to Wrestle AI, Brawler or Fight AI. Only the embedded public post text was available; the image card and replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image card, thread and replies were not read. The post text is truncated at “Consulting:…”, so the full breakdown is unknown. App names are not stated, so amounts cannot be attributed to specific products. Revenue is self-reported and unaudited; gross vs net is not clarified. Whether the listed components sum to $157,602 cannot be verified from visible text.
+
+Source: https://x.com/GeorgeLampro20/status/2127659933428588992
+
+
+### Checked source follow-up (2026-12-07)
+
+George Lampropoulos, founder of combat-sports AI apps, published a short post saying users kept asking, so he would share total ad spend versus revenue for the last 30 days. The actual comparison appears only in an attached image, which was not read and may be unavailable or truncated. The visible text states a 30-day measurement window but gives no numeric spend or revenue, no currency, no product attribution to Wrestle AI, Brawler or Fight AI, and no explanation of the result. The post therefore documents only the founder's decision to disclose the ad-spend-to-revenue ratio and the timeframe; it does not support any claim about the apps' performance, profitability or growth tactics. Any specific amount would require reading the image itself, and even then the currency and metric would need confirmation.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded post text was truncated; the ad-spend and revenue figures exist only in an image that was not read. No numeric amount, currency, metric or company-level scope is stated in the visible text. No product among Wrestle AI, Brawler or Fight AI is named as the revenue source. The post provides no explanation of performance or tactics beyond the disclosure itself. Linked media, replies and threads were not accessed.
+
+Source: https://x.com/GeorgeLampro20/status/2128758447344652542

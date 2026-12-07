@@ -307,6 +307,21 @@
         "Kling",
         "Kie"
       ]
+    },
+    {
+      "id": "dbb9dd29be77bfd0",
+      "url": "https://x.com/davidim/status/2128550691727909135",
+      "title": "David Im on X: \"Sume will give you a 5000x return\"",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Im posted a short promotional claim on X saying Sume will give a 5000x return. The embedded post text contains no explanation of what the return refers to, no time frame, no evidence, and no product details. It should be treated as a marketing assertion, not a factual or verified performance claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was provided; linked articles, media, threads and replies were not read. The post does not explain what the \"5000x return\" measures, over what period, or on what basis. No revenue, pricing, user or financial figures are stated. The claim is promotional and unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Sume",
+        "marketing claim",
+        "X post"
+      ]
     }
   ]
 }

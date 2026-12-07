@@ -203,3 +203,27 @@ Lucas posted that people skilled at scraping at scale should consider launching 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is available; it is truncated mid-list. Linked articles, media, threads and replies were not read. No product, customer, pricing or traction details are provided. The opportunity is the poster's opinion, not an evidenced case study.
 
 Source: https://x.com/lukecarry_/status/2125665939144491284
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short public X post, Lucas (handle lukecarry_) states that a product or service called "lightreel" has been working well for the poster's team. The post contains no product description, metrics, pricing, or explanation of what lightreel does or how it is used, and it names no specific workflow or outcome. It functions only as a positive endorsement with no stated evidence, timeframe, or decision behind it. No revenue, customer, or growth figures appear, and the author does not frame the remark as advice or a framework. The only reported fact is the endorsement itself; the amount and nature of the benefit remain unspecified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is one sentence; no details on what lightreel is or how it is used. No metrics, revenue, timeframe, or outcomes stated. Only the public embedded post text was available; linked media, articles and replies were not read. No stated decision, framework, or failed experiment to extract. Date is the post's stated date, not independently verified.
+
+Source: https://x.com/lukecarry_/status/2129797753886957624
+
+
+### Checked source follow-up (2026-12-07)
+
+Lucas states in this post that a large UGC agency copied, one-to-one, a content format he developed a few weeks earlier. He also says he feels sorry for someone who paid $30k per month for a strategy Lucas says he developed while scrolling about five minutes a day. The post offers no details on what the format or strategy is, the agency's name, the client, or any results. The $30k figure describes what a client reportedly paid for the strategy, not Lucas's or any company's revenue. The post is short and promotional in tone; nothing here documents a specific tactic, process, failed experiment or measurable outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is very short and provides no details on the format or strategy referenced. The $30k/month figure is a client's reported spend on a strategy, not company revenue; it lacks product scope and evidence. No names of the agency or client are given. No results, tactics or measurable outcomes are described. Only the embedded post text was available; linked media, threads and replies were not read.
+
+Source: https://x.com/lukecarry_/status/2128827156138451054
+
+
+### Checked source follow-up (2026-12-07)
+
+Lucas advises against generating AI images through a ChatGPT subscription because, in his account, flat-subscription users don't get access to the highest quality settings. He says the API Playground offers full control over the settings, and claims the difference is roughly a 5–10% quality increase, though he acknowledges "it might not look like much." He also mentions being able to adjust aspect ratios to avoid an unwanted square crop. The post relies on his own assertion rather than benchmark data, and the quality figure is an approximate personal estimate, not a measured result. Practical takeaway: when image output quality matters, try the API Playground where settings like quality and aspect ratio are exposed—but treat the stated percentage gain as his informal observation, and note the post is truncated, so the full walkthrough was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; post appears truncated mid-sentence. No benchmark or measured methodology for the ~5-10% quality claim. The post is dated December 1, 2026, which is later than the identity record's addedAt date; date taken verbatim from the page. Linked media (image) and any thread/replies were not read. Only aggregate quote length limited; single short excerpt used.
+
+Source: https://x.com/lukecarry_/status/2127754060069851147

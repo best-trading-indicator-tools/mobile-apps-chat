@@ -192,3 +192,35 @@ Guillermo Rauch posted a short branded card video (about 15.5 seconds, no intell
 Coverage: No audio track available; 8 frames sampled at 0s, 2.1s, 4.3s, 6.4s, 8.6s, 10.7s, 12.8s, 15s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; statements come only from the post description and OCR wording. Only 8 frames sampled from a ~15.5s video; not a complete visual review. Linked site contents were not fetched, so program details are unknown. Evidence does not show results, pricing, cohort size or selection criteria. Speaker attribution rests on the @rauchg uploader account, not an independently verified identity.
 
 Source: https://x.com/rauchg/status/2125282923213733941
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Guillermo Rauch says an open-weights model was trained and served to high standards and that he does not expect the future to be dominated by a single intelligence. He states that he is excited to serve this model on Vercel's AI Gateway. The post does not name the model provider, describe its capabilities or benchmarks, give pricing or availability, or explain how the Gateway integration works. It is a product announcement rather than a lesson from a failed experiment, and it contains no stated tactics, revenue figures or decisions beyond offering the model through the Gateway. Source coverage is the embedded post text only; linked media and threads were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was provided; linked media, articles and replies were not read. The post does not identify the model or its publisher by name. No benchmarks, capabilities, pricing or availability details are given. No revenue, user or adoption figures appear. The post is promotional and lacks stated tactics or experimental results.
+
+Source: https://x.com/rauchg/status/2127848599102857551
+
+
+### Checked source follow-up (2026-12-07)
+
+Guillermo Rauch, posting from his own X account as Vercel's founder, says Vercel CDN is testing rollout of P-384 certificates. He reports that a linked site (presumably his own domain) now scores 96/100 on a linked SSL/post-quantum testing tool, describing it as the most post-quantum-ready achievable today. He defines P-384 as a stronger 384-bit elliptic curve, up from P-256 and RSA-2048, aligning with some standard he begins to explain. Practical takeaway: a certification/lint score can be used as a concrete target while incrementally rolling out stronger curves; the post is only a short announcement, so the rollout's results, the quote continues past where the post was truncated, and no measured performance or security outcome is stated.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, thread replies and truncated trailing text were not read. The P-384 explanation is cut off mid-sentence, so the standards alignment claim is incomplete. The linked site and scoring tool are anonymized as t.co links; the exact site and tool are not identifiable from the text. No technical metrics (latency, error rates, adoption) or rollout completion status are stated. Date is taken from the post display (December 3, 2026).
+
+Source: https://x.com/rauchg/status/2128619417483592118
+
+
+### Checked source follow-up (2026-12-07)
+
+In this post on his own account, Guillermo Rauch says Vercel is accelerating rollout of P-384 cryptography on its CDN in response to Google's new timelines. He states that in 100 days websites without post-quantum certificates will show a red warning screen in Google Chrome, and he points to a compatibility assessment based on existing and (text truncated) environments. The practical takeaway is that sites should plan for post-quantum certificates before Chrome's deadline; the post is truncated, so the assessment's results and any remediation steps are not available and the Chrome behavior is his characterization, not verified browser documentation.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; the post is visibly truncated mid-sentence. The linked article, images and replies were not read. The '100 days' and Chrome red-screen claim are the author's characterization, not verified against Google's documentation. No compatibility assessment results or migration steps are included in the visible text. No revenue or business metrics are given.
+
+Source: https://x.com/rauchg/status/2128958956806803699
+
+
+### Checked source follow-up (2026-12-07)
+
+Guillermo Rauch says he wrote a field guide about surviving the coming cryptographic disruption he calls an apocalypse, organizing the practical effects across four areas: the web, data, authentication and cryptocurrencies. He also states that he built and open-source released a tool, linked in the post, for checking post-quantum readiness of a website. The practical action he offers is to run that readiness check on one's own web properties; the post text only announces the guide and tool and does not describe how the checker works, what it reports, or any results from testing it. The substantial technical content, including any migration steps or tradeoffs, is in the unread linked guide.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked field guide and its technical details were not read. The linked readiness-checker repository page was not accessible, so its features and output were not verified. The post contains no concrete results, numbers, or outcomes from using the tool. Post may be truncated; replies and any thread context were not read. The date is the post's displayed date; no separate timestamp was confirmed.
+
+Source: https://x.com/rauchg/status/2128588951602811012

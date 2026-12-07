@@ -239,3 +239,19 @@ In a first-person post attributed to Blake Anderson, he says Eco has started acq
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; may be truncated and linked media/threads were not read. No purchase costs, performance benchmarks or measured savings are provided. The dependency-removal target is a stated goal for 2027, not a reported outcome.
 
 Source: https://x.com/blakeandersonw/status/2127224217511051706
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post dated December 1, 2026, Blake Anderson states that by the end of the year he will have reached one million trees planted and have $15 million of his own money invested. He says more updates are coming in the following weeks. The post gives no product names, revenue, dates for the spending, or explanation of how either figure was measured, and the embedded link was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked content, thread and replies were not read. $15m is stated as the author's own capital invested, not company or product revenue, so no revenue figure can be extracted. The number of trees planted is a forward-looking year-end claim with no stated source or verification. No product among Umax, RizzGPT, Cal AI or 10x is named in the post.
+
+Source: https://x.com/blakeandersonw/status/2127801148367085588
+
+
+### Checked source follow-up (2026-12-07)
+
+Blake Anderson responds on X to Sigil Wen, describing Wen as a Thiel Fellow with $25m in a16z backing who, in Anderson's account, presents himself as a model researcher. Anderson says Wen calls himself non-confrontational yet started a fight with Anderson's bootstrapped company unprompted, and that Wen did not refute the claim. The post trails off mid-sentence about charging money, and the linked article, image and replies were not read, so the substance of the underlying dispute, Anderson's products and any operating tactics are not established here. The only source-backed takeaway is Anderson's stated position that an external critic attacked his bootstrapped company without provocation and left one characterization unanswered; nothing in the visible text documents a decision, experiment, framework or revenue figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text is visible; the linked article, attached image, thread and replies were not read. The post is truncated mid-sentence, so the charge-for-money argument is incomplete. No product names, tactics, decisions, experiments or metrics appear in the visible text. The criticism of Sigil Wen is Anderson's characterization, not independently verified.
+
+Source: https://x.com/blakeandersonw/status/2128144820652671276

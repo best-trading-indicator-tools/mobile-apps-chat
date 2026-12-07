@@ -111,3 +111,91 @@ In this short post Alex Hormozi argues that learning to love whatever you do mat
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; linked media, threads and replies were not read. The post is a short philosophical statement with no examples, data or company-specific application. No criteria are given for when to decline work rather than learn to love it. Nothing in the post supports any revenue, growth or performance claim.
 
 Source: https://x.com/AlexHormozi/status/2124542701848998228
+
+
+### Checked source follow-up (2026-12-07)
+
+In this Acquisition.com video, Hormozi reframes fear of success as fear of an undefined or unplanned goal, arguing that people need a concrete outcome, a reverse-engineered plan, and clear stakes rather than more activity. He uses a goal-setting example and a story of a friend targeting a $55 million net worth without a plan. His second framework, drawn from the Sisyphus myth, treats daily effort rather than milestones as the reward; he says this made it easier to keep working, though he acknowledges a tradeoff: major milestones like ringing the NASDAQ bell or a first sale motivated him less, while ordinary days became more satisfying. He closes by describing a five-part 'MONEY' wealth roadmap (margin, optionality, net assets, equity, your terms) that he says came from studying 34 wealthy people, and offers it free through a personalized questionnaire. Action: define the target then work backward to tomorrow's inputs; limit: the video offers no measurement or proof that this improves outcomes, and milestone excerpts are his anecdotes.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 9-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is uploader or automatic captions, not distinguished; speakers unlabeled and names/numbers may be misheard. No audio or frames inspected; only the supplied transcript panel text was reviewed. Frameworks are stated opinions/anecdotes without outcome data or measurement. Anecdotes about a friend and personal milestones cannot be independently verified from the supplied text. Revenue: the $55 million figure is a friend's net-worth goal, not company revenue, so no revenue figure is recorded here.
+
+Source: https://youtube.com/watch?v=ZVmO-DcMhDQ
+
+
+### Checked source follow-up (2026-12-07)
+
+On Acquisition.com's channel, Hormozi argues that founders stuck near $1M–$10M often mistake a saturated acquisition channel for a saturated market. He gives three ways to enlarge total addressable market (TAM): sell up-market to associations, franchisors or licensors of your current customers; go adjacent to closely related verticals where existing best practices transfer; or go down-market to the tier below, noting prices run roughly 5–10x higher up-market and divided 5–10x down-market. Before moving, he says fix the artificial bottleneck by adding a channel or raising lifetime gross profit per customer. He frames shifting from an improvement offer to a business-opportunity offer, and vertical integration across the supply chain, as further TAM levers, while warning each change brings operational complexity. His own failed experiment: going down-market and cutting price but keeping service levels the same made it unviable because low-paying clients consumed too much effort.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 10-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed with speakers unlabeled; captions may mishear names and numbers, so quotations are attributed on the assumption that the presenter on this Acquisition.com upload is Alex Hormozi. No audio or frames inspected; only the YouTube transcript panel text was supplied. Reference to a '$60 billion space' and '$4 million a year' is a hypothetical illustration, not a reported company figure, so no revenue was extracted. Video description links and the trailing SOP segment are promotional or unrelated and were not used for evidence.
+
+Source: https://youtube.com/watch?v=WKRbbvKMP9A
+
+
+### Checked source follow-up (2026-12-07)
+
+Hormozi argues that the CEO's core job is ensuring the business model produces free cash flow now or later, since company value tracks discounted future cash flow. He contends growth requires cash, so rather than minimizing customer acquisition cost, owners should map lifetime profit and be willing to outspend competitors on acquisition. He cites Dan Kennedy's claim that the highest spender wins, then explains that tech firms now raise money for media and sales-led growth rather than only product, because product-led growth can take years. Cash also lowers stress and enables investment, while lacking it can make more ideas and coaching add pressure instead of relief. He closes by promoting a free wealth roadmap and a Las Vegas workshop, the latter gated to owners above $3 million a year. Limits: captions are unlabeled, may mishear, and his Goldman Sachs and investment-history remarks are uncorroborated here.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 7-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Speaker labels absent from captions; attribution to Hormozi inferred from uploader channel and first-person voice. Captions are automatic or uploader-provided and may mishear names and numbers; no audio reviewed. No frames were inspected; on-screen roadmap visuals only partially described. Goldman Sachs background, 130+ investments and '$2 billion companies' claim uncorroborated. Revenue discussion is conceptual; no CAC or LTV figures supplied. No explicit customer-acquisition metric or formula shown in the transcript.
+
+Source: https://youtube.com/watch?v=ALiTMc3D2_0
+
+
+### Checked source follow-up (2026-12-07)
+
+In this uploader-published video on Acquisition.com's channel, the account is given as Leila Hormozi's own story, though captions do not label speakers. She recounts an early Acquisition.com deal that met the team's targets but that a colleague objected to because the counterparty stood to make far more; they demanded different terms and the deal collapsed, after which she watched the company multiply in value and concluded walking away was the wrong decision. Her proposed rule: judge a deal by whether it works for you rather than by how much the other side gains. A second example is a prospective partnership call years earlier where a man addressed her as a secretary; she identified herself as CEO and left without arguing or waiting for an apology. She advises letting actions rather than argument signal a boundary, while warning that a silent or open-ended exit meant to punish someone is escalation, not a power move. She says structured breaks, with a stated return time, preserve room for repair.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 5-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are untimed and not labeled by speaker; the narrative is in Leila Hormozi's voice, and Alex Hormozi's own views are not separately evidenced. No frames or audio were inspected, so emphasis, setting and on-screen text are unverified. The $500 million is a hypothetical counterparty exit payout in a deal that did not happen, not company revenue. The company that '10x'd' is unnamed and no numbers are given. The description and closing lines promote a free SOP download owned by Leila; its contents are not described and were not verified. Captions may mishear names and figures, and the video is only about five minutes long.
+
+Source: https://youtube.com/watch?v=3NWT7VZB3ek
+
+
+### Checked source follow-up (2026-12-07)
+
+Hormozi compresses 15 business lessons from his experience. He argues teams improve mainly by removing the weakest performer rather than adding talent, since the worst member sets the team's minimum standard, and he recommends hiring on expected return (learning rate, work ethic, training strength) rather than experience or likeability. On AI, he advises tying every automated activity to either more customers or higher customer value; rising token spend without revenue growth signals a strategy problem. He suggests cutting several B players to fund one A player, who costs 25–50% more but produces several times the output. His scaling example: he says media returns concentrate on YouTube and Instagram, so the rest is left to repurposed automation; brick-and-mortar owners often open a second location before the first runs without them, thinning margins, the fix being to nail economics and have surplus talent before expanding.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 45-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel coverage only (auto or uploader captions, not distinguished); no frames or audio inspected, so visual examples cannot be verified. Speakers are not labeled in captions; assuming the single presenter is Hormozi based on uploader and description. Names and numbers may be misheard (e.g., company names, tool names, and the $250M figure). The revenue figure is an aggregate portfolio claim with no stated calendar year; treated as a lower bound, not an audited number. The $10M-to-$400M insurance referral story is an anecdote about an acquaintance, not a documented result. Acknowledged method limits: Hormozi says he only uses flat structures and smart-person-over-process in high-competence settings, not fast food. This is a general advice compilation, not a single documented decision or failed experiment; lessons are his stated opinions.
+
+Source: https://youtube.com/watch?v=Lrew77330hc
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Alex Hormozi argues that growth cycles between expansion and contraction. He treats unchecked expansion as a sign of low standards, saying no one gets every hire, product or initiative right. His practical point is that if a business never cuts anything, underperforming hires, products or initiatives keep drawing resources unnoticed. The post gives no concrete criteria, cadence or process for deciding what to cut, so the takeaway is a decision principle rather than a method: audit what you have added and remove weak elements, while expecting imperfect bets.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked articles, media, threads and replies were not read. The post is a short opinion statement with no numbers, examples, dates of experiments or outcomes. No revenue or business metrics are stated.
+
+Source: https://x.com/AlexHormozi/status/2129799059611512978
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Alex Hormozi argues that people are judged more by how right they are on their good calls than by how wrong they are on the bad calls they make. To illustrate, he contrasts Meta's reported $30B metaverse spending with the claim that "Muse worked," then concludes "who cares." The post is a brief opinion statement rather than a described decision or tested method; it names no specific action, process or framework. Its practical takeaway is a stated view that poor bets should be weighed against the successes rather than treated as disqualifying. The post offers no evidence or detail about the Meta or Muse examples, and its meaning is limited without the underlying context.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was available; linked articles, media, threads and replies were not read and may be truncated. The $30B metaverse figure is Hormozi's characterization of Meta spending, not a revenue figure for Hormozi's own businesses, and is not independently verified here. 'Muse worked' is asserted without explanation or evidence. The post is a short opinion statement with no described decision process, tactic, steps or failed experiment.
+
+Source: https://x.com/AlexHormozi/status/2129723058705576447
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Alex Hormozi argues that the difficulty in a hard conversation is initiating it rather than conducting it. His stated view is that once the truth has been stated plainly, the rest of the exchange tends to follow naturally; the practical instruction is to disclose the truth sooner rather than delay. The post gives no example, process, script or evidence for the claim, so it offers a mindset cue rather than a tested method, and it does not address cases where the other party reacts poorly after the initial disclosure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. The post is very short and contains no examples, steps or supporting data. No revenue or business metrics are stated, so no revenue figure can be extracted. The claim that the rest comes naturally is the author's assertion, not a demonstrated result.
+
+Source: https://x.com/AlexHormozi/status/2129263201397448718
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Alex Hormozi argues that in any industry a business is not intolerant of mediocrity enough to be strong. The post offers no tactic, example, metric or decision, so the only supported takeaway is his stated stance that leaders should treat ordinary-quality output as unacceptable; it does not say how to detect or correct mediocrity. The supplied text is the public embedded post alone and may be truncated, and linked media or replies were not reviewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short motivational post with no framework, steps or examples. Embedded post text may be truncated; linked media and replies not read. No product, company or metric named, so no actionable tactic or revenue figure is supported.
+
+Source: https://x.com/AlexHormozi/status/2128977457743360024
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own verified X account, Alex Hormozi proposes an onboarding practice for AI skills: every new hire should arrive with a set of AI skills drawn from their department, and should also bring a set of AI skills they can contribute back. His stated rationale is reciprocal output: each person raises the team's output, and the team in turn raises each person's output. The post is a principle rather than a procedure — it names no particular tools, no method for evaluating which skills are worth loading, no cadence for updating them, and no evidence from a company where this was tried. The practical takeaway is to treat AI-skill transfer as a two-way onboarding exchange between the individual and the department, not a one-directional download; the limits are that the post gives no implementation steps and no reported results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post may be truncated. No implementation details, tools or outcomes are given, so no decision framework beyond the stated principle can be attributed. The date rests on the timestamp shown in the embedded post text.
+
+Source: https://x.com/AlexHormozi/status/2128866858472505834
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his verified X account, Alex Hormozi states that regardless of the business, it does not have enough young hungry people. The text gives no explanation, evidence, hiring method, numbers or named example to support the claim. It therefore records a general opinion about staffing rather than a tested tactic, and the post has no actionable details such as where to find such people or how to judge them. The supplied coverage is the embedded post text and may be truncated, so any context in replies or linked material was not available. Practical takeaway: treat this as a brief asserted view on talent rather than a framework; no hiring step or boundary beyond the statement itself is supported.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was provided and may be truncated. No data, example, method or evidence is given for the staffing claim. Replies, threads, media and linked material were not read. The post date is explicit in the supplied text but reflects the future-dated X page as provided.
+
+Source: https://x.com/AlexHormozi/status/2128504449450778886

@@ -104,3 +104,35 @@ In a short post on his own X account, Tobi Lütke states that people from 150 co
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded post text was available; the linked URL and any media were not read. The post does not name the game, the period, or how players/countries were counted. No video metadata was accessible, so no spoken content can be attributed. A single short post; no tactics, decisions or failed experiments are described. The 150-country figure is an unaudited self-reported claim by the author.
 
 Source: https://x.com/tobi/status/2126679143970648476
+
+
+### Checked source follow-up (2026-12-07)
+
+In his own X post, Shopify co-founder Tobi Lütke recapped the Black Friday/Cyber Monday period for the company's merchants. He reported $18.1B in merchant sales, up 24% from the prior year, and said 94M shoppers bought from Shopify stores. He also cited that 46% of orders used Shop Pay, 25,500 entrepreneurs made their first sale, and orders from AI channels rose 6.6x year over year. The post began a "nerd stats" section (for example, 3.6 trillion of something handled by Shopify's edge) that was truncated in the supplied text. The figures are platform-wide aggregate metrics Lütke reported for merchants; the post gives no per-store results, methodology, or breakdowns by merchant size or category, and does not explain what drove the AI-channel growth. Treat the numbers as the founder's headline claims rather than audited data, and note the cutoff hides the remaining technical stats.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied text is an embedded X post that is truncated mid-sentence ('3.6T…'); the full thread and remaining stats were not read. The $18.1B is platform-wide merchant sales (a GMV-like aggregate), not Shopify company revenue, so no revenue figure is extracted. No methodology, measurement dates within the BFCM window, or breakdowns are given. The 6.6x AI-channel growth is reported without definition of 'AI channels' or a baseline. Linked media and replies were not read. Date comes from the post's displayed timestamp (December 1, 2026); time zone unspecified.
+
+Source: https://x.com/tobi/status/2127751738358939773
+
+
+### Checked source follow-up (2026-12-07)
+
+Tobi Lütke says he used an unnamed tool (likely Burn, based on the truncated link) and Neon to build a pure-Rust inference server for his DGX Station. He reports Deepseek 4.1-flash reaching 425 TPS, and 90 TPS above an Nvidia-optimized vLLM setup. The post gives no steps, configuration details, hardware specs beyond the DGX Station, or benchmark methodology, so the throughput claim cannot be reproduced from it. Practical takeaway, taken only from what he states: he favored a Rust-based inference stack over the vLLM baseline and reports faster throughput as a result; treat the numbers as self-reported and unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; the linked page/attachment and any thread or replies were not read. The first tool's name is truncated to a t.co link; 'used this and neon' does not identify it in the visible text. No benchmark methodology, hardware configuration, batch sizes or model settings are stated. Throughput figures are self-reported and cannot be independently verified from the post. The phrase '90 TPS up from Nvidia optimized vllm setup' is ambiguous as written (could mean +90 TPS); the interpretation was not confirmed. No revenue information is present.
+
+Source: https://x.com/tobi/status/2127474727698448777
+
+
+### Checked source follow-up (2026-12-07)
+
+Tobi Lütke shares a from-scratch coding/AI project, stating the code was written by "neon and autoresearch" for about $500 of tokens and is linked in the post. He reports the result runs roughly 50% or more faster than an expert-tuned vLLM setup, starts up 50x faster, and produces 500 output tokens per second, closing with a joke about "just add hardware." No architecture, benchmark methodology, hardware configuration, baseline details or actual revenue details are given in the visible post text. The linked code, media and any thread were not read, and the performance figures are the author's unverified claims rather than reproduced measurements.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked code, media and replies were not accessed. Performance figures (50%+ faster, 50x startup, 500 tok/s) are unverified author claims with no benchmark methodology or hardware specified. The $500 token cost is an experimental build cost, not company revenue, so no revenue figure is extracted. Identity of 'neon' and 'autoresearch' collaborators is not clarified in the post.
+
+Source: https://x.com/tobi/status/2127894467030253948
+
+
+### Checked source follow-up (2026-12-07)
+
+Lütke's X post contrasts model server startup times on identical hardware: he states vLLM needs 14 minutes to boot, versus 45 minutes with autotune, and credits mmap. The caption says 'mmap is a wonderful thing.' The 13-second screen recording shows a terminal command (ds serve -p 8002) launching a server labeled DeepSeek-V4.1-Flash-1017 on GB300 hardware, with a staged progress display (Init, Weights, Memory, Warmup) reaching 'Server Ready' with an endpoint and live stats. Sampled frames show stage timers under about eight seconds; the full run was not observed, so no speed claim is drawn from the video. No revenue or company metric is stated.
+Coverage: No audio track available; 7 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s, 12.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; the claims rest on the post description. Only seven frames were sampled from a 13.2-second video; the full server boot was not observed. OCR may err, and some labels (e.g., model name, shard sizes) were not independently verified. The 14- and 45-minute figures come from the caption and are not shown being measured. No date is shown in the frames; the 2026-11-30 date comes from the supplied page metadata. The video is described as a screen recording; uploader identity does not prove who operated the terminal beyond the handle.
+
+Source: https://x.com/tobi/status/2127495063802368194

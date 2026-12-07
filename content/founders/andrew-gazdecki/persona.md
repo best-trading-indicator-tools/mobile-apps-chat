@@ -196,3 +196,59 @@ In this X post, Andrew Gazdecki makes the case that an acquisition can be worth 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the post is truncated mid-sentence. Linked articles, media, thread replies and video content were not read or watched. The $300K annual profit is a hypothetical example company, not a claim about Gazdecki's business or any actual deal. No methodology, valuation multiple, transaction terms or decision framework is stated in the available text. No independent confirmation of the post's date or full content beyond the supplied page.
 
 Source: https://x.com/agazdecki/status/2125580730621440352
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party X post, Andrew Gazdecki markets an AI SaaS business listed on his marketplace. He states it is generating $336K in trailing annual profit with an asking price of $480K, and that operating it requires roughly 14 hours per week. He describes the product as a platform helping small businesses automate social media marketing without hiring a full staff, but the post is truncated, so those are the only specifics visible. The post is a listing teaser rather than a technical breakdown; it does not specify the product's name, customers, growth, churn or cost structure, and it offers no operating playbook. Take it as evidence of how Gazdecki frames a small, cash-generative SaaS acquisition listing—profit, asking price and weekly time commitment—not as proof of the business's results or of a repeatable method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was supplied; it is truncated ('…') and linked media, article and replies were not read. The business is unnamed and third-party; figures are seller/listing claims as relayed by Gazdecki, not audited results. The $336K figure is profit, not revenue or ARR; revenue and cost basis are not stated. The operating-time claim (14 hours per week) is unverified and has no methodology. No decision, tactic or failed experiment is described, so no actionable framework can be captured. No video was watched; only embedded post text was available.
+
+Source: https://x.com/agazdecki/status/2129695039404269787
+
+
+### Checked source follow-up (2026-12-07)
+
+Gazdecki frames a listing on his marketplace as a hypothetical: a digital marketing agency launched in 2005, grown mainly by referrals for roughly two decades, now offered for sale at a $3.4M asking price. He says the founders build websites, improve Google rankings and manage online (jobs, per the truncated post). The post functions as a pitch for the business rather than an owner's account: it names no financials, no client counts and no terms, and the attached media and linked listing were not read. The $3.4M is an asking price, not revenue, profit or a completed sale, and the 2005 start and referral-led growth are Gazdecki's characterisation of someone else's business.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached media, linked listing and any thread or replies were not read. The post is truncated on the phrase about managing online, so the business description is incomplete. The $3.4M is a stated asking price, not revenue, profit, GMV or a completed transaction, so no revenue figure was extracted. The 2005 founding, 20-year referral-led growth and retirement intent describe an unidentified third-party business, not an outcome Gazdecki verified in the text. No financial metrics, buyer counts or deal terms are given. Embedded X posts can be edited or deleted, and no independent corroboration of the listing exists in the supplied material.
+
+Source: https://x.com/agazdecki/status/2129261549370085498
+
+
+### Checked source follow-up (2026-12-07)
+
+In an X post dated December 5, 2026, Andrew Gazdecki says confidence gained from a first startup exit is underdiscussed. He states he bootstrapped Bizness Apps to an "8-figure acquisition" at age 29 and that beyond the financial impact, the experience gave him proof he could build something. The visible text is truncated mid-sentence, so the full argument is unavailable. The post gives no exact price, currency, buyer, timeline, revenue figure or process detail, and does not prescribe a repeatable method; the only substantive claim is the personal outcome of the Bizness Apps sale.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No exact acquisition price or currency is given; "8-figure" is only a size band, not revenue. Post text appears truncated, cutting off the closing argument. No linked articles, media or replies were read. No repeatable tactic or decision framework is stated. Video/media metadata was not accessible; only post text was read. Age and acquisition figure are self-reported and unverified elsewhere in this evidence.
+
+Source: https://x.com/agazdecki/status/2129222243079381400
+
+
+### Checked source follow-up (2026-12-07)
+
+In this embedded X post, Andrew Gazdecki tells the story of Joshua Tiernann, who sold his first online business for $1,500 despite not knowing how to code. Gazdecki says that small exit motivated Tiernann to launch a Slack community for entrepreneurs building businesses without code. The visible post is truncated mid-sentence ("Fast forward a few…"), so the community's later outcome, size or any further decisions are not established here. The post offers no tactical steps, framework or failure; it is a narrative anecdote about a modest no-code exit leading to community building. Treat the $1,500 as a business sale price reported by Gazdecki, not as Acquire.com revenue or MRR.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Visible post text is truncated after "Fast forward a few…"; the rest, media and thread were not read. The $1,500 is a reported sale price for Joshua Tiernann's business, not Andrew Gazdecki's or Acquire.com's revenue, so no revenue entry is made. No explicit framework, tactic, failed experiment or tradeoff is stated in the visible excerpt. The story concerns Joshua Tiernann; it is Gazdecki's retelling, not a first-person account of the founder's own experience.
+
+Source: https://x.com/agazdecki/status/2128474048820891668
+
+
+### Checked source follow-up (2026-12-07)
+
+In an X post, Andrew Gazdecki says one of his favorite aspects of bootstrapping is the freedom to choose what to do next. He cites Aaron Morris and Zara Anita Paull, who built Choppity, described as an AI video editing SaaS that converts long-form videos into short clips. Gazdecki begins to explain how they got their first paying customer, but the embedded post text is truncated before the method appears, so no specific acquisition tactic can be extracted. No revenue figures, pricing, growth metrics or technical architecture details are stated in the visible text. The post is attributed to his verified handle and dated November 30, 2026.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is cut off at 'through a…' before the first-customer method is revealed. Linked article, media, thread and replies were not read, so any numbers or tactics there are unverified. No revenue, pricing or measurement period is stated, so revenue is null. The Choppity founders' own account was not accessed; details are secondhand via Gazdecki's post. Story appears to be about Choppity's founders, not a demonstrated result of Gazdecki's own products.
+
+Source: https://x.com/agazdecki/status/2127406387676471297
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short public X post, Andrew Gazdecki argues that selling a business is an underrated growth strategy. He gives two scenarios: a founder may have built a strong product but struggle with distribution, or may see many revenue-growth opportunities yet lack the capacity to pursue them. In such cases, he suggests finding a new owner can be the better growth path rather than continuing to operate. The post is truncated in the available text, so any further explanation of the framework or its limits is not available. It is a stated opinion with illustrative examples, not a reported experiment or measured result; no revenue, pricing or outcome figures are provided.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; it is truncated and linked articles, media, threads and replies were not reviewed. No original video or full transcript was accessed, so any spoken content is unavailable. No quantitative evidence, case study or outcome is provided for the selling-as-growth claim. The date comes from the supplied post text; no other publication metadata was verified.
+
+Source: https://x.com/agazdecki/status/2128116225280721161
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on his own X account, Andrew Gazdecki argues that selling a startup can be the most profitable choice a CEO ever makes, while noting it is likely the business decision they have the least experience with. He contrasts years spent learning to acquire customers, improve margins and hire well with the lack of comparable practice in selling a company. The available text is truncated after this setup, so any specific process, valuation guidance, examples or outcomes he goes on to describe are not visible. The practical point supported here is narrow: founders should recognize the inexperience gap around selling as a distinct skill area, not assume customer or hiring expertise transfers. No numbers, timeline or step-by-step method is available to reproduce.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded public post text was available; it is truncated after the ellipsis. Linked articles, media, threads and replies were not read. No video was accessible; only post text was reviewed. No revenue, figures, dates or steps beyond the publication date appear in the visible text. The claim that selling can be most profitable is the author's assertion, not supported with data here.
+
+Source: https://x.com/agazdecki/status/2127754612841292163

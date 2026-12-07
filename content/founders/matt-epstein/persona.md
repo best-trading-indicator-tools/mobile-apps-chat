@@ -197,3 +197,43 @@ Matt Epstein describes, as a scenario rather than a proven result, a founder-led
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; it is truncated mid-thread and media/links were not read. The timings (48 hours, 12 minutes) are part of a hypothetical scenario, not measured data. No case study, metrics or outcomes are provided.
 
 Source: https://x.com/mattepstein/status/2127073751540040038
+
+
+### Checked source follow-up (2026-12-07)
+
+Matt Epstein, posting from his own X account about running and working at Shown Media, says the most striking aspect of the business is the proximity it creates: through clients he is one degree of separation from nearly every billionaire, head of state and top power broker globally, and his team shares that access. He begins an example of a 20-year-old who previously had not done something, but the supplied text is truncated there, so the outcome of that example is unknown. The post is a short observation rather than a stated tactic; it implies that agency work can convert client relationships into network access, but it gives no process, no client names and no results, so there is no verified method to copy. No revenue, pricing or speed claim appears in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the post is truncated mid-sentence. Linked articles, media, threads and replies were not read. Original video metadata was inaccessible or unsupported, so no video or transcript was reviewed. No revenue, pricing, client names or performance metrics are stated in the supplied text. The truncated 20-year-old example cannot be attributed an outcome.
+
+Source: https://x.com/mattepstein/status/2128647898707501376
+
+
+### Checked source follow-up (2026-12-07)
+
+Matt Epstein posted a short question asking for advice rather than offering a framework. He says he currently has an office in New York City and that most of his clients are in San Francisco. He asks at what point it makes sense to open an SF office and hire there in order to be more closely connected to those clients. The post contains no stated answer, threshold, criteria, cost analysis or decision he has made, so it does not establish a practical office-expansion tactic; the only supported takeaway is that he sees client proximity as the open question in this choice.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a request for advice with no answer, threshold or criteria stated. Only the embedded post text was available; replies, threads and linked media were not read. Post references an existing NYC office but gives no costs, client counts, revenue or timeline. No evidence about Shown Media or other products appears in the post.
+
+Source: https://x.com/mattepstein/status/2128546847111434390
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short reply on X, Matt Epstein states he would not relocate to a location full time; instead, that location would serve as a second office. The post offers no explanation of the location, business rationale, timeline, costs or verification of the implied commitment, so it is a stated stance rather than a documented decision with tactics or results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; replies, linked media and threads were not read. The location and context of the discussion are not stated in the supplied text. No revenue, product or tactical launch information appears in the post.
+
+Source: https://x.com/mattepstein/status/2128561750140424224
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Matt Epstein reports that 97 calls were booked in a recent month and states that his operation runs no paid marketing, attributing the bookings to two people's X accounts. He calls X an underrated and underused marketing channel. The post gives no details on what is sold, how calls are qualified, what the two accounts post, or over what stretch of engagement the bookings accrued, and it does not name Shown Media or any other product. The practical claim is narrow: before buying ads, consider whether a small number of active personal X accounts can drive booked calls, but this is a single unaudited self-report with no baseline or comparison to other channels.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. The 97-call figure is a self-reported, unaudited number with no baseline or comparison. The post does not identify the product or offering behind the booked calls. No causal attribution is given: the role of the two X accounts versus other factors is unverified. The specific month and time period behind the engagement are not fully specified. Annual revenue or MRR cannot be derived from booked calls.
+
+Source: https://x.com/mattepstein/status/2127622443703427096
+
+
+### Checked source follow-up (2026-12-07)
+
+Matt Epstein argues that publishing company metrics publicly carries more downside than upside. In his own post he says he recommends sharing growth as a percentage and headcount. He is uncertain about revenue, admitting he goes “back and forth,” and says founders definitely should not show profit, especially while the business is growing rapidly. The post is a brief opinion with no supporting data, so it does not establish which metrics he would share in practice or any outcomes from his own company, Shown Media.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public X post text was available; the linked article and replies were not read. The post gives no figures, case studies or outcomes to support its recommendations. There is no evidence this guidance was actually applied at Shown Media or any other product. The post's reasoning is not explained beyond his doubt about revenue disclosure.
+
+Source: https://x.com/mattepstein/status/2127651690832646149

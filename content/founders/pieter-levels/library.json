@@ -696,6 +696,60 @@
         "SaaS",
         "bootstrapping"
       ]
+    },
+    {
+      "id": "12afe05ac501265d",
+      "url": "https://x.com/levelsio/status/2128004805549535407",
+      "title": "Pieter Levels: 200+ RSVPs for Bangkok coworking, only 4 approved so far",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Pieter Levels reports that a 9 December coworking event in Bangkok passed 200 RSVPs while he had approved only four of them so far. He says he plans to feed the sign-up information into Claude to speed up approving the remaining guests, which indicates a manual vetting bottleneck rather than a fully automated process. Practical takeaway: if you run an invite/approval-based event, the RSVP count is not the approved-list count, so track approvals separately and consider using an AI assistant to process the queue. Limits: the post does not say whether the Claude-assisted approval ran, how many guests were ultimately approved, the event capacity, or any results; the linked registration page and image were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post text was available; linked registration page, thread and image were not read. No evidence the planned Claude-based approval actually happened or how many guests were approved. Event capacity and final attendance are unspecified. The post date is December 2, 2026, but no revenue or metric data is provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "events",
+        "RSVP management",
+        "approval workflow",
+        "AI tooling",
+        "Claude",
+        "Bangkok"
+      ]
+    },
+    {
+      "id": "b7eb17afc5a80297",
+      "url": "https://x.com/levelsio/status/2129121693528625612",
+      "title": "Pieter Levels says his Hotelist robot detects hotels frequently changing their brand and name",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels describes a real observation from running Hotelist: an automated robot that sends him daily messages reporting that hotels have changed their brand and name. He says this happens often, and that it shifted his view of hotels — rather than being a stable brand with consistent quality, a hotel is, in his truncated words, just a real physical property underneath. The post is cut off mid-sentence, so the full argument is unavailable. No revenue, growth numbers, technical architecture or operational tactics are disclosed. The actionable signal is limited to validation of a monitoring approach: automated daily change detection surfaced brand/name instability in the hotel market that he had not expected.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is truncated mid-sentence, so the full point is not visible. No revenue, pricing or user metrics appear in the post. No detail on how the robot detects name or brand changes, its data sources, or accuracy. Linked article and attached image were not read. Replies and thread context were not included.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Hotelist",
+        "hotel branding",
+        "automated monitoring",
+        "change detection",
+        "bootstrapped products"
+      ]
+    },
+    {
+      "id": "9e65c29bbecd20f5",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "title": "@levelsio — review of Dubai: convenience, infrastructure, costs and living there with a business",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-person X video, Pieter Levels gives a mostly positive review of Dubai after a week there, weighing convenience against complaints like lack of nature. He says Ubers arrive fast and clean and deliveries come quickly, while noting it is largely a car city with limited sidewalks between areas and heavy traffic and honking. He reports hotels feeling new and relatively cheap, citing roughly $400 a night for a suite, while saying some things are expensive and taxes lower. His practical suggestion for people wanting to live there: have a business that earns enough to support life there, since local jobs may not pay well. He argues much criticism of new, popular destinations echoes historical reactions to places like the Netherlands and Singapore and should be read in context.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 51.8s, 103.6s, 155.3s, 207.1s, 258.9s, 310.7s, 362.5s, 414.3s, 466s, 517.8s, 569.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized and identity rests on the uploader account. Only 12 frames were sampled, so the video was not fully visually reviewed. Hotel price of about $400 a night is an anecdote, not a measured cost-of-living figure. No revenue, product-building or business-metric evidence appears in this location review. His history comparisons and opinions are personal impressions, not established facts.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Dubai",
+        "cost of living",
+        "location independence",
+        "entrepreneurship",
+        "convenience",
+        "infrastructure",
+        "travel review"
+      ]
     }
   ]
 }

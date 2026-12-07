@@ -87,3 +87,51 @@ Ben Heath, a Meta ads practitioner whose agency is Heath Media, posted a short q
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X public embedded post text was read; it may be truncated. Linked articles, media, threads and replies were not read. The post is a question, not advice, so no tactic, framework or decision is available. Any replies expressing opinions cannot be attributed to Ben Heath without separate verification. Video metadata was unavailable or unsupported, so no video content was reviewed.
 
 Source: https://x.com/BHeathMarketing/status/2126284063938154636
+
+
+### Checked source follow-up (2026-12-07)
+
+Ben Heath walks through a new Meta ad-set option, 'choose an audience for each ad creative,' available under 'further limit the reach of your ads,' and explains that the age/gender selection is made per ad creative at the ad level and acts as a suggestion rather than a hard constraint; the only hard constraint is a minimum age (up to 25). He argues this supports consolidation into one ad set with many ads, each tailored to personas, instead of separate ad sets per persona, since more data per ad set improves learning. He recommends testing it especially for newer accounts or when segmenting existing creative by audience, and notes Meta may override the suggestion. Captions only; no frames or audio reviewed.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript only; no frames, audio or human review, and captions may mishear names/numbers. Speakers not labeled; assumed Heath given uploader identity and first-person framing. The feature was described as rolling out; availability varies by ad account. Claims about consolidation improving results are anecdotal, not measured data. Video includes a sponsored Google Ads segment not central to the topic. Description's $300M+ spend and $1.2B+ revenue are firm-level marketing claims without measurement period or metric definition.
+
+Source: https://youtube.com/watch?v=ajaR78bFvSs
+
+
+### Checked source follow-up (2026-12-07)
+
+Ben Heath explains in this short first-party video that large day-to-day swings in Meta ad performance are a normal feature of low conversion volume: with only a few conversions a day on average, some days bring more, some less, some none, while accounts generating dozens or hundreds of daily conversions see much less volatility. Rather than raising budget just to escape the swings, he advises increasing spend only when results are strong enough to justify it, and instead judging performance over a longer window such as a week, which he says typically looks more consistent and can guide decisions. He also warns against tying emotional well-being to today's or yesterday's ad account numbers, calling that a way to get in your own way and hurt long-run results.
+Coverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 1-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's transcript panel (uploader or automatic captions, not distinguished) was reviewed; no audio or frames were inspected. Transcript is untimed and unlabeled by speaker, so attribution to Ben Heath rests on the uploader/title context, not explicit labels. Captions can mishear words and numbers; no human review or OCR confirmation was done. The video is only about one minute long; it is a brief explanation, not a detailed framework. Channel description claims ($300M+ spend, $1.2B+ revenue) are marketing claims in the description, not spoken content, and were not used as revenue evidence.
+
+Source: https://youtube.com/watch?v=GX75-ezXnbE
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Ben Heath advises marketers not to let Meta's ad optimization preferences dictate strategy. He argues that what the business needs should take priority over what suits Meta's system, implying that campaign choices should be judged by business outcomes rather than platform-favored setups. The post states a principle only; it gives no specific tactic, example, metric or failed experiment, and no detail about how to resolve a conflict between business goals and Meta's recommendations. The practical takeaway is to evaluate Meta's suggested structures and optimizations against the advertiser's own objectives before adopting them.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. The post is a brief principle with no supporting tactics, data or examples. No revenue, metrics or dates beyond the stated post date are provided.
+
+Source: https://x.com/BHeathMarketing/status/2128433430459560235
+
+
+### Checked source follow-up (2026-12-07)
+
+In this first-party X post, Ben Heath cautions against blanket Meta ads rules, arguing that advice becomes popular because it is simple to state and understand, not because it is universally correct. He gives the example of waiting seven days before evaluating ad performance, saying it fits some advertisers but implying it does not fit all. The supplied post is truncated, so the reasoning for who the seven-day rule suits and his alternative approach are not available; the practical takeaway is to treat such timing rules as conditional and match spend and assessment windows to the specific account rather than adopting a default.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated at the transition after the seven-day example. No specific budget, spend threshold or evaluation window is given beyond the example. No data, experiment results or account examples support the claim. Only the embedded post text was provided; linked material, media and replies were not read.
+
+Source: https://x.com/BHeathMarketing/status/2128076027171582170
+
+
+### Checked source follow-up (2026-12-07)
+
+On his own X account, Ben Heath posted a one-line observation: Meta's ad system will try to deliver whatever you explicitly ask it to, which is not necessarily the outcome you actually desire. The post is a short aphoristic statement rather than an explained tactic or case example. It implies advertisers should check that what they literally ask the system for (the optimization target or event) matches their true desired outcome; the post does not detail how to do this, name any campaign setting, or report results. Taken as marketing commentary, the practical takeaway is limited to verifying that the requested optimization goal equals the business outcome you want, with no stated evidence of impact.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public X post text was available; no linked article, media, thread or replies were read. The post is a single sentence with no supporting example, data or explanation. No revenue or performance figures appear in the post. The claim is general commentary on Meta's behavior, not a documented account of a specific campaign or result. Post date is December 1, 2026 as shown on the page; no time zone or edit history was available.
+
+Source: https://x.com/BHeathMarketing/status/2127706235021467825
+
+
+### Checked source follow-up (2026-12-07)
+
+Ben Heath posted today that a Meta advertiser's ad budget does not have to restrict the number of creatives they run; the post as supplied ends with an ellipsis, suggesting the statement continues in a longer post or thread. The supplied text explains no mechanics, thresholds, testing workflow, scaling method, results or limits, so the practical takeaway is only that he questions treating budget size as a cap on creative volume. The rest of the post's advice, and any on-platform evidence for it, was not supplied, so how many creatives to run, at what budget level, or under what conditions cannot be taken from this page.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was supplied; the post appears truncated with an ellipsis. Linked articles, media, threads and replies were not read, so any supporting detail is unavailable. The post contains no revenue or business figures, so revenue is null. No mechanics for how to run many creatives without budget constraint are stated in the supplied text.
+
+Source: https://x.com/BHeathMarketing/status/2127400533300539483

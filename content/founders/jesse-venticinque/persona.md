@@ -58,3 +58,11 @@ Official Fitbod account post sharing aggregate patterns from 14,000 Fitbod lifte
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded post text only; linked media, threads and replies not read. Speaker is the Fitbod company account; no evidence Jesse Venticinque authored or said this. Percentages are unverified beyond the post; methodology and denominator per lift are not disclosed. Dumbbell bench figures reference an unlabeled switch between variants. Published date is unusually future-dated; treated as stated on page.
 
 Source: https://x.com/FitbodApp/status/2124234410614513879
+
+
+### Checked source follow-up (2026-12-07)
+
+Fitbod's official account announced a beta feature, Injuries / Limitations, that adjusts a user's workout plan around reported problems such as an aching elbow or a shoulder that cannot lift. The post is directed at end users, telling them to simply tell the app what is bothering them. Fitbod says the beta is being rolled out gradually and that it is collecting feedback during the rollout. The company explicitly disclaims that the feature is not a substitute for medical advice. The post gives no detail on how adjustments are computed, which exercises or muscle groups are affected, expected impact on retention, or timeline beyond gradual rollout; the linked media and thread were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X post text may be truncated; linked article, media, thread and replies were not read. No details on how plan adjustments are computed or which exercises are affected. No revenue, retention or growth figures are given. No person is individually named; post is from the company account, so it is not attributed to Jesse Venticinque personally. Gradual rollout and feedback collection are stated, but no dates or scope are provided.
+
+Source: https://x.com/FitbodApp/status/2129625682950955026

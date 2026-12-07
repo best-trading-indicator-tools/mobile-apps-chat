@@ -640,6 +640,58 @@
         "close variants",
         "ASO/ASA metrics"
       ]
+    },
+    {
+      "id": "f2eaffc1c5fabc35",
+      "url": "https://x.com/Thomasbcn/status/2128908442270380539",
+      "title": "X post noting a new Apple Ads feature update (details not visible)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit's own X post says there is another useful feature update in Apple Ads. The embedded post text is truncated and carries the substance in an attached image, so the specific feature, what changed, how to use it, and any limits are not visible in the supplied coverage. No revenue, framework, experiment or recommendation can be attributed from this text alone. The only supported takeaway is that Petit flagged an Apple Ads feature update as useful; the actionable detail requires the unread image or linked material.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the truncated public post text was provided; the attached image and any links were not read. The specific Apple Ads feature and its mechanics are not stated in the visible text. No date is explicit in the page body beyond the rendered post timestamp; treated as stated publication date. No revenue, framework, experiment or recommendation appears in the coverage.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Apple Ads",
+        "product update",
+        "mobile advertising"
+      ]
+    },
+    {
+      "id": "527aff6615c3bfe2",
+      "url": "https://x.com/Thomasbcn/status/2129682540898226626",
+      "title": "Thomas Petit: Apple to let advertisers query more long-tail search terms (LVST), unlike Google",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Thomas Petit relays (crediting @gabetimes) that Apple will allow advertisers to query more long-tail search terms, which he calls \"LVST.\" He frames this as the reverse of Google's direction, which he says is increasingly obfuscating search terms. He states he has seven-figure ad spend on those long-tail terms and calls the change great news for him. The post is an opinion plus a claim about an upcoming platform policy change; it includes no methodology, figures by product, or confirmed rollout details, and the linked article and media were not read. Practical takeaway: if Apple Ads begins exposing more granular search-term data, advertisers with meaningful long-tail spend could gain visibility into terms previously hidden — but the post alone does not confirm timing, availability or exact reporting mechanics, so treat it as an early signal to verify against official Apple documentation before changing bidding or structure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Short X post; linked article, media, thread and replies were not read. Post relays a secondhand claim credited to @gabetimes; no official Apple source quoted. Ad spend described only as '7 digits' with no currency, metric, product breakdown or period. No methodology, rollout date or reporting mechanics provided. 'LVST' used without expansion; acronym meaning not defined in the page.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Apple Ads",
+        "long-tail search terms",
+        "LVST",
+        "search term visibility",
+        "Google Ads",
+        "ad spend",
+        "platform policy change"
+      ]
+    },
+    {
+      "id": "86c9df5573e0f64b",
+      "url": "https://x.com/Thomasbcn/status/2128424418716049691",
+      "title": "Thomas Petit on Apple removing 19 fake Meta Ads Manager apps: review enforcement should be stricter at entry",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an original X post, Thomas Petit relays a claim from another account that 19 fake Meta Ads Manager apps passed App Store review within 12 days, and says Apple removed all 19 the following day. He treats the episode as evidence for a review-policy opinion: enforcement should be stricter at the entry point rather than only fixing scams after the fact. The post is short social commentary, not a guide or a verified technical investigation; the facts about the apps rest on his summary of a third-party claim and the linked material was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Coverage limited to the public embedded post text; links, media and replies were not read, and the post may be truncated. The 19-app claim is attributed to another account (@itsHusseinSaleh) rather than independently verified by Petit. The post gives no details on how the apps passed review or what Apple changed, if anything. No revenue, pricing, growth or product metrics are present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "App Store review",
+        "fraudulent apps",
+        "platform enforcement",
+        "Apple",
+        "Meta Ads Manager impersonation",
+        "app security"
+      ]
     }
   ]
 }

@@ -151,6 +151,26 @@
       "title": "Build from -1: inaugural member cohort",
       "url": "https://x.com/rauchg/status/2125282923213733941",
       "type": "x"
+    },
+    {
+      "title": "Rauch announces an open-weights model served via Vercel AI Gateway",
+      "url": "https://x.com/rauchg/status/2127848599102857551",
+      "type": "x"
+    },
+    {
+      "title": "Guillermo Rauch: testing P-384 post-quantum-ready certificates on Vercel CDN",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "type": "x"
+    },
+    {
+      "title": "Rauch: Vercel accelerating P-384 post-quantum certificate rollout on CDN per Google timelines",
+      "url": "https://x.com/rauchg/status/2128958956806803699",
+      "type": "x"
+    },
+    {
+      "title": "Field guide on post-quantum cryptography and an open-sourced readiness checker",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "type": "x"
     }
   ]
 }

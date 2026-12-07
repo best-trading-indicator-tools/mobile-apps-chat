@@ -837,6 +837,99 @@
         "Instagram growth",
         "YouTube strategy"
       ]
+    },
+    {
+      "id": "bf42b84a08c3daa5",
+      "url": "https://youtube.com/watch?v=MNiJKC05rsQ",
+      "title": "How to Win in the NEW Era of Social Media",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Sam Gaudet, identifying himself as creative director behind Dan Martell's content, argues social media has moved from friend-based feeds to algorithm-driven interest media and now toward \"personality media.\" He offers six principles: concentrate effort on topic choice rather than gear, using a demand/fit/interest overlap and pre-validating ideas via search and community data; build real-world credibility before optimizing posts; voice contrarian opinions backed by experience; build a personal rather than company brand; frame content around a mission; and publish strong work free, treating implementation as the paid layer. He presents others' examples: Martell's AI-agent topics, a creator's six-hour course reported to have generated 30,000 leads, and follower counts. Gaudet says he launched Topic Finder only after audience requests and reports roughly 80,000 rather than a 100,000-follower goal. Captions are unlabeled and may mishear names and figures.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 12-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's untimed transcript was provided; no frames, audio, or human review, so visual examples and exact wording are unverified. Speakers are not labeled in captions; unattributed quotes were treated as Gaudet's own narration but this is not confirmed. Automatic captions may mishear names, follower counts and numbers (e.g., the channel name/spelling and 80,000 vs. 100,000). No revenue figure is stated for Gaudet's own business; the 30,000-lead claim concerns another creator and is unverified and not revenue. Follower counts for named creators are spoken approximations, not checked against platform data. The description's Instagram/TopicFinder GPT offer is not evidence of the tool's effectiveness.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "content strategy",
+        "topic selection",
+        "personal branding",
+        "creator credibility",
+        "free content and lead generation",
+        "interest media",
+        "mission-driven marketing",
+        "Topic Finder launch"
+      ]
+    },
+    {
+      "id": "857fc44cedf10ecb",
+      "url": "https://instagram.com/sam.gaudet/reel/DgklN2Cy71l",
+      "title": "10/10 Viral Thumbnail Formats",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his own Instagram reel, Sam Gaudet lists thumbnail formats he calls viral and shows third-party example thumbnails on screen, such as a minimal face-plus-time stamp, a whiteboard sketch, a numbered 'levels' row and a split-screen before/after. His stated tactic is to combine several of these formats in a single thumbnail rather than using one alone. The 12-second clip gives only the format labels, not the reasoning, testing data or performance evidence behind them, and the example thumbnails belong to other creators, not to Gaudet's own results. Treat the list as a starting palette for thumbnail ideation, then test combinations against your own audience; the post offers no proof that combining formats increases clickthrough.\nCoverage: Full audio automatically transcribed; 7 frames sampled at 0s, 1.9s, 3.8s, 5.8s, 7.7s, 9.6s, 11.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a short 12-second clip; some spoken words may be mis-transcribed. Seven frames sampled; not a complete visual review of the reel. On-screen example thumbnails are from other creators, not proof of Gaudet's own results. No testing data, clickthrough rates or performance evidence provided. Speaker attributed via uploader identity and delivery; no diarization of audio. No revenue information in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "thumbnails",
+        "YouTube packaging",
+        "content strategy",
+        "format combinations"
+      ]
+    },
+    {
+      "id": "1bc953f8ff739c6a",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgh8xJMye1P",
+      "title": "How to Find Viral Content Ideas (without copying your competitors)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet presents four tactics for finding content ideas without copying competitors. First, mine your own comment sections for repeated questions and answer them on camera. Second, look at adjacent niches for topics, angles and formats that work, and port the format into your niche; he names Topic Finder's format filter as the tool he uses for this. Third, pull demand signals from Reddit, Quora and Google search trends, treating active discussion and search as evidence people care. Fourth, recycle your own best-performing takes, since much of the audience may not have seen them or prefers a reminder. He also offers a personal credibility claim about helping grow Dan Martell's brand across platforms; this is his own assertion, not independently verified, and no measured results or tests are provided for the tactics. The sampler also shows a screen filled with short-form video thumbnails from other creators as an example of formats, not his own results.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.8s, 17.5s, 26.3s, 35.1s, 43.9s, 52.6s, 61.4s, 70.2s, 78.9s, 87.7s, 96.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors; speakers are not diarized. Only 12 frames were sampled; no full visual review or human verification of the video. The 100K-to-13M follower growth claim is self-reported and unverified. No quantitative tests, failures or tradeoffs for the four tactics are given. Tool behavior (Topic Finder format filter) is only described verbally, not demonstrated in detail. The thumbnail grid in one frame shows other creators' videos as examples, not proven outcomes.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "content ideation",
+        "audience comments",
+        "adjacent niches",
+        "format research",
+        "Reddit and search demand",
+        "repurposing your own content",
+        "personal branding"
+      ]
+    },
+    {
+      "id": "7053c3ab89812141",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgfh-ygyO6O",
+      "title": "Sam Gaudet on \"self-articulation\": using words people actually use in content",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a 47.9-second reel posted on his own Instagram account, Sam Gaudet names \"self-articulation\" as the most important content-creation concept he has learned. He defines it as asking whether you use concepts, words and language that your audience actually uses and wants. His concrete example for business owners who help others grow: swap \"get more revenue\" for \"make more money.\" He adds a second rule: if you do introduce a term most people wouldn't understand (including his own term \"self-articulation\"), define it immediately rather than glossing over it, and pair this with speaking in seventh-grade-or-lower English. He claims that combination will make all your content perform better than creators who overcomplicate theirs.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.6s, 12.9s, 17.2s, 21.6s, 25.9s, 30.2s, 34.5s, 38.8s, 43.1s, 47.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a 47.9-second reel; wording may contain errors and frames were only sampled at 12 timestamps. No revenue or pricing figures appear in the transcript; revenue is null. The performance claim is an untested assertion, not measured evidence. Speaker is inferred from the uploader account and single-speaker delivery; no diarization was performed. Sample frames were blurry and OCR unreliable; only clearly legible captions were used. Not a complete human review of the video.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "content strategy",
+        "audience language",
+        "copywriting",
+        "jargon definition",
+        "seventh-grade reading level",
+        "business content"
+      ]
+    },
+    {
+      "id": "3a76152345c457a5",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgc47nzy0Um",
+      "title": "Sam Gaudet: $100M Content Strategy — the 5M method",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this Instagram reel, Sam Gaudet lays out a five-step content process he calls the 5M method, aimed at people who find content creation slow, awkward or unproductive. First, map a small set of content buckets so each idea starts from a defined theme rather than a blank slate. Second, model high-performing topics, angles and formats from outside your niche and adapt them. Third, make content inside a 'container' — for Dan Martell he says a director sits with him in the studio and interviews him, drawing material out. Fourth, multiply: post across Instagram, Facebook, YouTube and TikTok, testing each video as a trial reel before the main feed. Fifth, measure — he argues views per post is the leading indicator and followers per post the lagging indicator of resonance. He attributes growth of Martell's brand from under 100K to over 13 million followers across platforms to this approach; that figure is his own claim, and the video gives no data, timeline or test detail.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.3s, 16.7s, 25s, 33.3s, 41.7s, 50s, 58.3s, 66.6s, 75s, 83.3s, 91.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; speakers not diarized, though uploader identity and continuous first-person delivery support attribution to Gaudet. Only 12 frames sampled, not a full visual review; OCR text is fragmentary and partly garbled. The under-100K to 13M follower growth is a self-reported claim with no timeline, baseline date or verification. No revenue or financial figures given; the '$100M Content Strategy' on-screen label is a title, not a reported figure. No data, failed experiments or limitations of the method are discussed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "content strategy",
+        "content buckets",
+        "competitor modeling",
+        "repurposing",
+        "distribution",
+        "trial reels",
+        "content metrics",
+        "creator workflow"
+      ]
     }
   ]
 }

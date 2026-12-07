@@ -88,3 +88,27 @@ In this short post, Brian Chesky argues that housing demand should be measured b
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; linked articles, media, threads and replies were not read. The percentages and household-size figures are stated without cited sources or methodology. The post does not link the argument to Airbnb, product strategy or any founder decision.
 
 Source: https://x.com/bchesky/status/2127097810977976798
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Brian Chesky says he wants a meeting with a New York official to discuss designing a new law. He proposes a three-part policy outcome: preserve affordable housing, let ordinary New Yorkers earn money, and reduce the cost of visiting the city. His stated mechanism is limiting Airbnb to people renting their primary homes — the residences they actually live in — though the supplied text is truncated at that point, so any further conditions of his proposal are unknown. The post is a policy position and a request for a meeting, not a report of an enacted rule or a measured result; no evidence is provided that such a law exists or that its effects were tested.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the excerpt is truncated mid-sentence. Linked articles, media, threads and replies were not read. No evidence that the proposed law exists, was adopted or was evaluated. No revenue, pricing or usage figures appear in the supplied text.
+
+Source: https://x.com/bchesky/status/2127515397712924802
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Airbnb co-founder Brian Chesky publicly thanks New York City Council Member Kevin C. Riley for backing homeowners. Chesky says the bill would let New York City families earn a little extra income and remain in the city they love, which he calls real relief and the right direction. The post is a short statement of political support rather than a product, pricing or customer-experience discussion; it gives no details of the bill's terms, no data on earnings, and no account of Airbnb's role or any decision-making behind it. It also does not say whether Chesky or Airbnb advocated for the bill beyond this public thanks, so it should be treated as an expression of support, not evidence of an operating tactic or a measured outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; no linked article, bill text, thread or replies were read. Post is a brief statement of political support with no product, tactic or framework detail. No specifics on the bill's provisions, eligibility, or the size of permitted earnings. No evidence that Chesky or Airbnb took other advocacy action beyond this public thanks.
+
+Source: https://x.com/bchesky/status/2128561411089637476
+
+
+### Checked source follow-up (2026-12-07)
+
+Brian Chesky, posting on his own X account, says he flew to Omaha in 2014 for lunch with Warren Buffett and was excited enough afterward to write a long email to his team. He says he had never shared that email publicly and chose this day to do so, framing it as a June 27, 2014 note that opens with his expectation of a one-hour lunch. The post is introduced only by this framing text; the email's substance, the lessons drawn, and any outcome are not visible in the supplied page, so no tactics, decisions, or results should be attributed to Chesky here. The date of publication shown in the supplied text is the December 2026 post date, not the date of the 2014 lunch itself; the linked email content and media were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied page is only the embedded post text and is explicitly marked as possibly truncated. The linked email content, thread, and media were not read, so the substance of the Buffett conversation is unavailable. No revenue, product, or business metrics appear in the supplied text. No explicit tactics, failed experiments, or frameworks are stated in the visible framing text. Published date reflects the December 2, 2026 post, not the June 27, 2014 email date quoted within it.
+
+Source: https://x.com/bchesky/status/2127956794337366041

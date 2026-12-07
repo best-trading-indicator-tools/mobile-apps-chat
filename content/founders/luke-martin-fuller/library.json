@@ -21,12 +21,20 @@
     },
     {
       "id": "05297b45921b05d4",
-      "url": "https://www.makevisible.com/about",
-      "title": "Visible — product and team",
+      "url": "https://makevisible.com/about",
+      "title": "Visible company mission page on making invisible illness visible",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "This is Visible's own mission page describing the company's stated approach to invisible illness. It states three goals: visibility to the user for self-management, to clinicians for support of care, and to researchers to advance treatments and cures. It describes a patient-centric, science-led approach covering pacing, mental health, recovery and progress, and nervous system regulation. On pacing, the page defines it as balancing physical, cognitive, social and emotional exertion with rest, and notes people cannot always pace as far as their health requires. On mental health, it says support should complement, not replace, medical care, and warns against attributing physical symptoms to psychological causes. On recovery, it frames progress broadly, including fewer flare-ups and greater stability, not only full recovery. On nervous system regulation, it names paced breathing, mindfulness and relaxation as techniques with early evidence, while stating they are not a cure. The team section credits co-founder Harry Leeming; Luke Martin-Fuller is not mentioned on this page.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Luke Martin-Fuller is not named or quoted on this page; the only founder credited is Harry Leeming. Page text is untrusted source material; no audio or video was watched. No publication or last-updated date is shown, so publishedAt is null. No revenue, user numbers or outcome metrics are provided. Claims about pacing and nervous system regulation are the company's own descriptions, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "chronic illness",
+        "pacing",
+        "mental health",
+        "nervous system regulation",
+        "patient-centric product",
+        "research collaboration"
+      ]
     },
     {
       "id": "69bf72c1300e593f",

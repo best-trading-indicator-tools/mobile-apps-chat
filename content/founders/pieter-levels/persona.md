@@ -320,3 +320,27 @@ Pieter Levels argues that many founders and CEOs must confront whether their bus
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the public page text was supplied; no audio, video, scripts or navigation were reviewed. Revenue figure concerns Replit, not Pieter Levels' products, and is a projection attributed without a cited source. No financial or operational details are given about Levels' own apps (Nomads.com, Remote OK, Photo AI, etc.). The post is short opinion commentary; no tactics, steps, metrics or failed experiments are documented. Backlash around the Replit pivot is described only in general terms. The December 2026 period for the ARR figure is inferred from 'end of this year,' not stated as a month.
 
 Source: https://levels.io/replit-pivot-post-agi-era
+
+
+### Checked source follow-up (2026-12-07)
+
+In this first-party X post, Pieter Levels reports that a 9 December coworking event in Bangkok passed 200 RSVPs while he had approved only four of them so far. He says he plans to feed the sign-up information into Claude to speed up approving the remaining guests, which indicates a manual vetting bottleneck rather than a fully automated process. Practical takeaway: if you run an invite/approval-based event, the RSVP count is not the approved-list count, so track approvals separately and consider using an AI assistant to process the queue. Limits: the post does not say whether the Claude-assisted approval ran, how many guests were ultimately approved, the event capacity, or any results; the linked registration page and image were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post text was available; linked registration page, thread and image were not read. No evidence the planned Claude-based approval actually happened or how many guests were approved. Event capacity and final attendance are unspecified. The post date is December 2, 2026, but no revenue or metric data is provided.
+
+Source: https://x.com/levelsio/status/2128004805549535407
+
+
+### Checked source follow-up (2026-12-07)
+
+Pieter Levels describes a real observation from running Hotelist: an automated robot that sends him daily messages reporting that hotels have changed their brand and name. He says this happens often, and that it shifted his view of hotels — rather than being a stable brand with consistent quality, a hotel is, in his truncated words, just a real physical property underneath. The post is cut off mid-sentence, so the full argument is unavailable. No revenue, growth numbers, technical architecture or operational tactics are disclosed. The actionable signal is limited to validation of a monitoring approach: automated daily change detection surfaced brand/name instability in the hotel market that he had not expected.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is truncated mid-sentence, so the full point is not visible. No revenue, pricing or user metrics appear in the post. No detail on how the robot detects name or brand changes, its data sources, or accuracy. Linked article and attached image were not read. Replies and thread context were not included.
+
+Source: https://x.com/levelsio/status/2129121693528625612
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-person X video, Pieter Levels gives a mostly positive review of Dubai after a week there, weighing convenience against complaints like lack of nature. He says Ubers arrive fast and clean and deliveries come quickly, while noting it is largely a car city with limited sidewalks between areas and heavy traffic and honking. He reports hotels feeling new and relatively cheap, citing roughly $400 a night for a suite, while saying some things are expensive and taxes lower. His practical suggestion for people wanting to live there: have a business that earns enough to support life there, since local jobs may not pay well. He argues much criticism of new, popular destinations echoes historical reactions to places like the Netherlands and Singapore and should be read in context.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 51.8s, 103.6s, 155.3s, 207.1s, 258.9s, 310.7s, 362.5s, 414.3s, 466s, 517.8s, 569.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized and identity rests on the uploader account. Only 12 frames were sampled, so the video was not fully visually reviewed. Hotel price of about $400 a night is an anecdote, not a measured cost-of-living figure. No revenue, product-building or business-metric evidence appears in this location review. His history comparisons and opinions are personal impressions, not established facts.
+
+Source: https://x.com/levelsio/status/2129489619582640559

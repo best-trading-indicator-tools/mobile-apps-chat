@@ -68,6 +68,26 @@
         "motivation and gamification",
         "model selection advice"
       ]
+    },
+    {
+      "id": "31939b4456d2ddb5",
+      "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-reports-third-quarter-2026-results",
+      "title": "Duolingo Reports Third Quarter 2026 Results (press release, von Ahn quotes)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Duolingo's own investor press release, dated Nov. 3, 2026, carries attributed quotes from Luis von Ahn, Co-Founder and CEO. He reports Q3 2026 daily active user growth accelerating to 29% year over year and says all key financial metrics came in ahead of expectations. He states that this year the company is prioritizing teaching better and user growth, and that this strategy is paying off; he points to user growth in every region and every subject taught as evidence of remaining opportunity. Going forward, he says the company will keep making Duolingo more fun and effective while gradually putting more focus on growing bookings in ways that preserve the quality of the free experience, in service of reaching a goal of one billion learners. Von Ahn and CFO Gillian Munson were slated to answer analyst questions on the webcast. The release contains no numerical revenue figures; detailed results are in a separate shareholder letter not included here, so no tactics, failed experiments or measurement methods are described.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Press release contains no revenue figures; quarterly financials are in a separate shareholder letter not provided. Only quotes attributed to von Ahn are usable; the rest is corporate/legal boilerplate. The 29% DAU growth figure is reported by the company but not independently verified in this text. Strategy statements are forward-looking and may not reflect actual future outcomes. No tactics, failed experiments or measurement methods are described. Webcast and Q&A content were not watched or transcribed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-03",
+      "topics": [
+        "Duolingo Q3 2026",
+        "DAU growth",
+        "teaching quality",
+        "user growth strategy",
+        "bookings growth",
+        "free experience",
+        "one billion learners",
+        "forward-looking statements"
+      ]
     }
   ]
 }

@@ -124,3 +124,19 @@ Josh Mohrer published a short post reacting to a claim that combining a tool cal
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied content is only the embedded post text; the attached image and any linked material were not read. The post states a TOS concern as a question and gives no explanation of what herdr or agy are or which terms apply. No product, revenue, framework or concrete workflow is described, so no actionable building tactic can be extracted. Truncation is possible because only official X embedded text was available.
 
 Source: https://x.com/joshmohrer/status/2127070383996109094
+
+
+### Checked source follow-up (2026-12-07)
+
+Josh Mohrer posted a short announcement on X that he is releasing a new feature for Wave AI the following day. He states the feature was built entirely by "neon," which he tags as an account. The post is only an announcement: it names no specific feature, gives no technical detail about neon or how the build was done, and provides no measured outcomes, metrics or revenue. It does show a stated choice to attribute the build entirely to neon rather than to himself, but the post does not explain that decision, the workflow behind it, or any limitation. No follow-up results, launch confirmation or usage data were included in the embedded text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. Post is a one-line preview; the feature is unnamed and no technical process for using neon is described. No confirmation the feature shipped on the stated date. No revenue, usage or performance figures are provided.
+
+Source: https://x.com/joshmohrer/status/2129764913392628001
+
+
+### Checked source follow-up (2026-12-07)
+
+Josh Mohrer argues that when trying agy (Antigravity CLI) alongside Claude Code, agy initially feels far behind not because of the underlying model but because Claude Code benefits from months of accumulated context stored locally on the user's machine that agy cannot see. He locates Claude's memory in two places, beginning with ~/.claude/CLAUDE.md, though the embedded post text is truncated after that point, so the second location and any further advice are not evidenced here. The supported takeaway is a framing rather than a tested tactic: when comparing coding CLIs, part of the perceived gap may come from prior context files rather than model quality; the post does not show how to migrate or replicate that memory, nor report results from doing so.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text is truncated, so only the first memory location is visible. No methodology, screenshots, benchmarks or transfer steps are included. The claim is a comparative impression, not a measured result. No revenue or usage figures appear. Threads, replies and linked media were not read.
+
+Source: https://x.com/joshmohrer/status/2128183878913253413

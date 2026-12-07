@@ -386,6 +386,21 @@
         "fear of visibility",
         "daily posting"
       ]
+    },
+    {
+      "id": "386894764be4b7b9",
+      "url": "https://x.com/jayvraavi/status/2129004709570634134",
+      "title": "Jay Raavi X post: “there in 3 weeks”",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "This is the full visible text of an X post by Jay Raavi (@jayvraavi): “there in 3 weeks 🫡”. The post references a milestone the author expects in three weeks, but the supplied page does not say what that event or milestone is, nor does it connect the claim to NomadTable. No product tactic, decision, experiment, framework, limitation or revenue figure appears in the visible text. The only sourced practical fact is the stated three-week timeframe, whose subject remains unclear; treat it as an unexplained teaser rather than evidence of progress or results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media, articles, threads and replies were not read. The post does not identify the milestone, event or product it refers to. No link to NomadTable or explanation of relevance is stated in the text. No revenue, pricing, user or growth figures are present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "unexplained milestone",
+        "three-week timeframe",
+        "X post"
+      ]
     }
   ]
 }

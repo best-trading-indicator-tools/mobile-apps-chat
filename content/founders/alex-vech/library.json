@@ -543,6 +543,54 @@
         "user motivation",
         "product design"
       ]
+    },
+    {
+      "id": "5cb31c4803560286",
+      "url": "https://x.com/VechAlex/status/2128920377489256854",
+      "title": "Alex Vech announces 'App Wrapped 2026' library year-in-review post",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Alex Vech announced an 'App Wrapped 2026' post described as his library's version of a year in review. He lists the themes it covers: new launches, developer portfolios, breakout niches, onboarding albums and app twins. The post only announces the roundup and attaches an image; it does not relay findings, tactics, numbers or lessons. No product action, failure or tradeoff is stated, and no information links the roundup to Boost App Social or ScreensDesign specifically.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text and one attached image were available; the image, any linked article and thread replies were not read. The post is announcement-only and contains no tactics, metrics or stated reasoning. No explicit connection is drawn between the roundup and Boost App Social or ScreensDesign.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "app launches",
+        "developer portfolios",
+        "breakout niches",
+        "onboarding",
+        "app twins",
+        "year in review"
+      ]
+    },
+    {
+      "id": "ae15d4ddb7700dfb",
+      "url": "https://x.com/VechAlex/status/2128204118254645302",
+      "title": "Post on habit tracker apps with animal-themed revenue estimates",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short post, Alex Vech urges builders to examine ten existing habit tracker apps before creating another plain one. He notes that the bird, fox and raccoon apps among them include revenue estimates. The post does not identify the apps, give any revenue figures, state the currency or period, or offer a framework for acting on the list. The practical takeaway is only his suggestion to study these listed examples first; the embedded image and any linked material were not read, so the specific apps and the revenue estimates they contain are unsupported here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded image, which presumably shows the ten apps and the revenue estimates, was not read. No app names, revenue amounts, currency or measurement period are stated in the post text. The tweet is short and may be truncated; threads and replies were not read. The post asserts revenue estimates exist but does not substantiate them.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "habit tracker apps",
+        "market research",
+        "app revenue estimates",
+        "competitor analysis"
+      ]
+    },
+    {
+      "id": "ed66ef1a863ffc69",
+      "url": "https://x.com/VechAlex/status/2128530223364976880",
+      "title": "Alex Vech X post from December 3, 2026 (text only; link target unread)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The supplied page contains only the author attribution, a shortened link and a date; no substantive post text, product claim, tactic or revenue figure is visible. The linked destination and any media or thread were not read. Nothing concrete about Boost App Social or ScreensDesign can be attributed beyond the author's identity on this post.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text was supplied; it shows just a t.co link, author and date. Linked article, media, thread and replies were not read. No product, tactic, decision or revenue is stated in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "X post",
+        "unverified content"
+      ]
     }
   ]
 }

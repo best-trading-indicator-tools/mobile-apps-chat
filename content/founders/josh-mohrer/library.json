@@ -414,6 +414,41 @@
         "agy",
         "community question"
       ]
+    },
+    {
+      "id": "6629273f1bcce1a8",
+      "url": "https://x.com/joshmohrer/status/2129764913392628001",
+      "title": "Josh Mohrer: new @waveappai feature built entirely by neon",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Josh Mohrer posted a short announcement on X that he is releasing a new feature for Wave AI the following day. He states the feature was built entirely by \"neon,\" which he tags as an account. The post is only an announcement: it names no specific feature, gives no technical detail about neon or how the build was done, and provides no measured outcomes, metrics or revenue. It does show a stated choice to attribute the build entirely to neon rather than to himself, but the post does not explain that decision, the workflow behind it, or any limitation. No follow-up results, launch confirmation or usage data were included in the embedded text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. Post is a one-line preview; the feature is unnamed and no technical process for using neon is described. No confirmation the feature shipped on the stated date. No revenue, usage or performance figures are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "Wave AI",
+        "AI-assisted building",
+        "neon",
+        "product launch"
+      ]
+    },
+    {
+      "id": "d6199a5d72a434a4",
+      "url": "https://x.com/joshmohrer/status/2128183878913253413",
+      "title": "X post: agy feels behind Claude Code due to missing accumulated machine-local memory",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Josh Mohrer argues that when trying agy (Antigravity CLI) alongside Claude Code, agy initially feels far behind not because of the underlying model but because Claude Code benefits from months of accumulated context stored locally on the user's machine that agy cannot see. He locates Claude's memory in two places, beginning with ~/.claude/CLAUDE.md, though the embedded post text is truncated after that point, so the second location and any further advice are not evidenced here. The supported takeaway is a framing rather than a tested tactic: when comparing coding CLIs, part of the perceived gap may come from prior context files rather than model quality; the post does not show how to migrate or replicate that memory, nor report results from doing so.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text is truncated, so only the first memory location is visible. No methodology, screenshots, benchmarks or transfer steps are included. The claim is a comparative impression, not a measured result. No revenue or usage figures appear. Threads, replies and linked media were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Claude Code",
+        "Antigravity CLI",
+        "agy",
+        "AI coding tools",
+        "local memory",
+        "CLAUDE.md",
+        "tool comparison"
+      ]
     }
   ]
 }

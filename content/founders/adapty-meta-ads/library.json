@@ -958,6 +958,26 @@
         "qualified trials",
         "ROAS"
       ]
+    },
+    {
+      "id": "ace0e19b4502dca8",
+      "url": "https://adapty.io/blog/google-ads-subscription-apps",
+      "title": "Google Ads for Subscription Apps: Installs from Search | Adapty",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty-published guide by Samet Durgun and Burak Arslan on whether and how subscription apps should buy Google Search. The central decision is App campaign versus a standard Search campaign pointed at the store or at a website. They argue the choice turns on control: an App campaign lets Google split budget across Search, YouTube, Display and Play and hides search terms, while a standard Search campaign lets advertisers pick keywords, keep spend on Search by switching off partners and Display, and stop clicks at a store page or a pre-download web page. In one test the authors describe, an iOS App campaign spent 37% on YouTube, 34% on Display and only 29% on Search, which they say was not their choice. Before spending, they advise estimating cost per payer from click cost, click-to-open and open-to-payer rates. They also warn that an install visible in an MMP does not prove Google's bidding received it, so teams should trace click, attribution, import, bidding and business steps with real events.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Read as static page text only; no audio, video or interactive elements were reviewed. The 37/34/29 network split is an anecdote the authors attribute to one iOS App campaign test without stated dates or spend figures. Napkin-math example numbers were explicitly described as made up for illustration and are not reproduced as benchmarks. The claim that excluding brand terms changed neither ROAS nor impressions lacks disclosed app, dates and measurement detail. Authors are outside contributors, not Adapty executives; the page is published on Adapty's blog and has a promotional section for Adapty Attribution. Channel-prioritization details reflect Google announcements as of late 2026 and may change as features roll out.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Google Ads",
+        "App campaigns",
+        "Search ads",
+        "subscription apps",
+        "MMP attribution",
+        "conversion imports",
+        "iOS tracking",
+        "brand terms"
+      ]
     }
   ]
 }

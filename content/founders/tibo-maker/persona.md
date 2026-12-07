@@ -250,3 +250,43 @@ In a short post on his own X account, Tibo says he runs an AI video company and 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; media, linked articles, threads and replies were not read. The post is truncated, so the full thread and dataset details are unavailable. No methodology, classifier accuracy, per-year sample sizes or human verification are shown. The 2026 period is open-ended (posted to the date of the post), not a full calendar year. Shares are self-reported by a founder of an AI video company, a potentially interested party. The post states no revenue, ARR or MRR figure. The AI cat cartoon is described only as the most viewed; no metrics are given.
 
 Source: https://x.com/tibo_maker/status/2125537520079241321
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on his own X account, Tibo Maker stated that Bazzly stopped accepting new customers 12 days before December 1, 2026. He said monthly recurring revenue continued to increase despite no new signups, attributing the movement to existing customers using the product more each day, and wrote that he hoped to reopen signups the following week. The post gives no MRR figure, so no revenue amount, currency or measurement period can be extracted; the embedded image was not read and may contain numbers not visible in the supplied text. The practical claim is only that existing-customer usage can lift MRR during a signup freeze; this is his stated observation about one product, not a verified causal finding or a benchmark.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; the attached image and any numbers in it were not read. No MRR amount, currency or measurement month is stated, so revenue is null. The rise in MRR is self-reported and its cause (existing-user usage) is the author's own explanation, not verified data. The signup pause duration is stated as 12 days as of the post date; reopening was only a hope. Linked articles, threads, replies and any other posts were not read.
+
+Source: https://x.com/tibo_maker/status/2127711826783658288
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Tibo Maker argues that Bazzly is valuable because Reddit is difficult to work with. He says Bazzly handles that complexity, and more, on the user's behalf, with the stated aim of yielding more traffic and AI visibility. The post gives no technical detail on how Bazzly manages Reddit, no steps or examples, and no measurement of traffic or visibility results; the linked content was not read. The only practical claim supported here is that Reddit work is being positioned as complex enough to warrant a tool, with the traffic and AI-visibility benefit framed as an expectation rather than a demonstrated outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text is available; the linked article/media and thread were not read. No method, steps, examples or measurements of Reddit difficulty or results are provided. Traffic and AI-visibility gains are asserted, not demonstrated, in the supplied text. The post is promotional for the author's own product, Bazzly.
+
+Source: https://x.com/tibo_maker/status/2129584723324498241
+
+
+### Checked source follow-up (2026-12-07)
+
+Founder Tibo Maker describes how 13 AI-driven automations grew Revid's traffic from AI assistants from 1,716 monthly visitors in June to 9,841 in November, per an on-screen chart. He argues these assistants answer by reading a few cited pages, and on-screen text attributes a study to Outrank claiming 30% of AI citations are listicles. Named automations: Bazzly locates Reddit threads requesting a tool and has high-karma accounts reply, then gets that reply upvoted to the top of threads ranking on Google; Outrank places Revid on best-tool lists on sites he says are rated DR 41 to 75; Squad negotiates outreach prices and escalates to him only above his limit; a daily high-authority backlink; and Search Console surfacing 644 queries just off page one, which get fixed first. Other listed items include competitor watch, AI visibility checks, trend pages, free tools and a video per feature and article. No conversion or cost data given.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.6s, 9.2s, 13.9s, 18.5s, 23.1s, 27.7s, 32.4s, 37s, 41.6s, 46.2s, 50.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and sampled OCR; speakers not diarized, though uploader presents in first person. Only 12 frames sampled; not a full visual review of the video. Traffic figures come from a self-reported on-screen chart, not an audited analytics export. The 30% listicle statistic is an on-screen claim about an Outrank study of 2,671 sources, not independently verified. No revenue, cost, churn or conversion figures are provided; growth from AI traffic is not revenue. Several automations mentioned by voice are shown only via labels, without implementation detail.
+
+Source: https://x.com/tibo_maker/status/2128467828709666960
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Tibo reports that, after re-checking the numbers, 74% of the sites connected to Outrank got more traffic following the last Google core updates. In the visible portion of his explanation, he argues that with vastly more content being published, backlinks matter more than ever as a signal for search engines to judge what is valuable. The post is truncated in the source coverage, so his remaining reasons are not captured here. No sample size, measurement window, baseline period, or methodology for the 74% figure is given in the visible text, and it is a traffic outcome, not a revenue figure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; the thread and replies were not read and the post is truncated mid-thought. The 74% figure has no stated sample size, time window, baseline or measurement method. Traffic-change percentage is not a revenue metric; no revenue data appears. No linked articles or media were reviewed.
+
+Source: https://x.com/tibo_maker/status/2127390951232467236
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-person post on his own site, Tibo Maker lists what he stopped doing in 2026 and why. He says an agent reads his email and pings Slack with an approve button; he describes reviewing Claude Code output instead of coding himself, with screenshots requested for easier review. He reports agents triaging support and flagging bugs, and Claude writing and running prompts from a stated goal—advice he also applies to Squad, which prompts itself on recurring tasks. He is experimenting with letting his agent make payments through Squad, ramp-up limits, with PayPal unsupported. He says he no longer feels the need to hire for most roles except sales, and suggests testing whether an agent can do the work before hiring. He has stopped pursuing acquisition and intends to keep bootstrapping growing products.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-authored newsletter post; workflow details are personal claims without metrics or verification. No revenue, customer or performance figures are given. The email, support and Claude Code workflows are described only in general terms, without tool setup or failure rates. Agent payments are described as still imperfect; PayPal is unsupported. No audio or video was watched; the embedded a16z and Aaron Levie items were not evaluated. The hiring and acquisition-stance statements are opinions, not measured outcomes.
+
+Source: https://tmaker.io/blog/okay-i-ll-stop

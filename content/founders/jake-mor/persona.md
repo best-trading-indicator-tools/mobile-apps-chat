@@ -500,3 +500,43 @@ In an embedded X post dated November 27, 2026, Jake Mor listed what shipped in p
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was covered; it appears truncated mid-sentence. The snippet does not name which product or app this version belongs to. No dates beyond the post date; version release dates are not stated. No metrics, outcomes, revenue or rationale are given. Linked media, threads and replies were not read, so linked context is unavailable.
 
 Source: https://x.com/jakemor/status/2126131762363330598
+
+
+### Checked source follow-up (2026-12-07)
+
+In an official post on his own X account, Jake Mor announced the release of Function Keyboard 1.4.0 and listed new features: music automatically resumes after dictation, the screen stays awake while recording, and there is split and one-handed mode. He states that Function's dictation is officially ranked first on Voice Arena, with about 17% fewer edits after dictating compared with Wispr Flow. The post includes links to the app and an image; neither the linked page nor the media was read, and it provides no method or evidence for the Voice Arena ranking or the comparison. The post contains no revenue information, and the Voice Arena claim is presented as a result without supporting details, so it should be treated as the founder's stated claim rather than verified data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was read at https://x.com/jakemor/status/2127449191123132896; it may be truncated. Linked URLs and media were not opened or read, so no details of Function Keyboard 1.4.0 beyond the post were verified. The Voice Arena #1 ranking and the ~17% fewer edits comparison with Wispr Flow are the founder's unverified claims; no methodology or data is given. No revenue figure appears in the post, so no revenue was extracted. The post contains no method, tactic, or decision framework beyond the feature list and rankings claim. Thread replies were not read. The @jakemor account is identified as Jake Mor by the post author line; no separate verification was done.
+
+Source: https://x.com/jakemor/status/2127449191123132896
+
+
+### Checked source follow-up (2026-12-07)
+
+The App Store listing for Function Keyboard, sold by developer Jake Mor, describes a third-party iOS keyboard that converts speech into cleaned-up text with fillers and restarts removed, learns the spelling of contacts' names and the user's own words, and works in any app. Typing features include on-device autocorrect, glide typing, a colon-triggered emoji shortcut and an @ shortcut for contact details. A lightning-bolt menu groups Rewrite, Translate and Search tools, and users choose whether to share typed or spoken content to improve the app. Function Pro is a monthly subscription for unlimited Voice at $9.99 per month in the US, with country variation; a $59.99 yearly option is also listed. The page is marketing copy and user reviews, not founder commentary, and no revenue figure is stated.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: App Store listing text, not founder writing or a transcript; no direct quotes from Jake Mor beyond developer attribution. No revenue, ARR or subscriber figures appear on the page. User reviews are third-party opinions, not founder claims. Page has no explicit publication date; version dates only indicate update timing. No information on decisions, failed experiments or strategy behind the product.
+
+Source: https://apps.apple.com/us/app/function-keyboard/id6830250521
+
+
+### Checked source follow-up (2026-12-07)
+
+In this X post Jake Mor responds to a question about paste detection, saying he believes it should work but admits he does not use the approach and forgot to test it. He describes the mechanism as monitoring the clipboard change count each time the keyboard opens and reading the clipboard if it changed. He notes it requires the user to allow "paste without asking" in settings. The excerpt provided is truncated mid-sentence, so the full argument and any caveats beyond permissions are not available. No revenue, product metrics or business decisions are stated; the only concrete technical points are the change-count tracking, the check-on-keyboard-open trigger, and the iOS permission requirement.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed only; post text is truncated mid-sentence. Linked media, threads and replies were not read. No revenue, growth or company metrics appear in the excerpt. No testing evidence or results are provided; Mor says he did not test it. Auto-embed text may omit context from preceding replies.
+
+Source: https://x.com/jakemor/status/2129767304900604259
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Jake Mor, CEO of Superwall, states that roughly 30 apps per week are migrating to Superwall using the company's import tool, and encourages developers to use it. The post gives no breakdown by platform or plan, no timeframe beyond a weekly rate, no conversion or retention outcome, and no revenue figure. It is a promotional adoption claim from the company's founder rather than an independently verified count. The only practical action stated is using the import tool to move an app's paywall setup to Superwall; the post does not describe how the import works or what it covers.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media and articles were not read. The ~30 apps/week figure is an unaudited founder claim with no platform or plan breakdown. No revenue, ARR or pricing information appears in the post. No detail on how the import tool works or what it migrates.
+
+Source: https://x.com/jakemor/status/2128313260210524503
+
+
+### Checked source follow-up (2026-12-07)
+
+This is a short promotional post from Superwall's company X account, not a statement attributable to CEO Jake Mor; the embedded page text carries no named individual author. It describes a migration path for apps moving from RevenueCat to Superwall: users open Integrations, choose "Move from RevenueCat," and paste a RevenueCat secret API key. Superwall then imports subscribers into the project in the background, so the team can keep working while the import runs. The post contains no stated results, numbers, timing, failure modes or caveats about the import. Coverage is limited to the embedded public post text, which appears truncated by a media link; linked articles, media, the thread and replies were not read, and no product philosophy or revenue claim is supported.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Company account post, not attributed to Jake Mor. Embedded post text appears truncated by a media link; media, thread and replies were not read. No numbers, results or caveats about the import are stated. No revenue figure appears; the $9M ARR note is profile metadata, not this page. Publication date comes from the page text, not an independently verified timestamp.
+
+Source: https://x.com/Superwall/status/2128152972920238382

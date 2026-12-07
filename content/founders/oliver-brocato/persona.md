@@ -276,3 +276,19 @@ In this short X post, Oliver Brocato lists team-bonding activities he values: fi
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. No data, mechanism or product context supports the revenue and profit claim; it is an unsupported assertion. The evidence quote is a contiguous 9-word excerpt; total quoted words across summary and evidence remain within 25. The post does not connect the activities to Bustem specifically, so relevance to the founder's product work is loose.
 
 Source: https://x.com/oliverbrocato/status/2127205218928689492
+
+
+### Checked source follow-up (2026-12-07)
+
+Oliver Brocato writes that he attended Alex Hormozi's two-day workshop in Las Vegas, then paid $30k on the spot for a day with Hormozi's team, spending 12 hours with them in a boardroom. His only specific claim about the outcome is that they tweaked his pricing model and that he credits this with an extra $1m in revenue in 2026. No products, prices, mechanics or evidence are supplied, and the extra-revenue figure is self-reported with no baseline or attribution method, so it cannot be treated as verified pricing advice. The supported takeaway is narrow: the founder attributes a revenue gain to a paid pricing-model revision by Hormozi's team, but the post gives no steps to reuse and no way to separate that change from other 2026 factors.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was provided; media, replies, linked threads and any linked articles were not read. The $1m is characterized as extra revenue attributed to the pricing tweak, with no baseline, measurement method or product named. The pricing changes themselves, the workshop content and Hormozi's advice are not described. The post date (December 2026) leaves little of 2026 elapsed, and no method is given for attributing the gain.
+
+Source: https://x.com/oliverbrocato/status/2128596134038052911
+
+
+### Checked source follow-up (2026-12-07)
+
+Oliver Brocato's X account posted a recurring weekly hiring call, saying he is actively looking for sharp talent and inviting readers not to scroll past. The stated criteria are that candidates must be super hard working, be 'cracked' (self-assess; if unsure, keep scrolling), and be based in NYC. The post directs interested people to email him, but the visible text is truncated at that point. It contains no product, revenue, growth or Bustem-specific claims, so it offers a hiring-filter signal (intensity, self-confidence, NYC location) rather than a documented tactic or outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it appears truncated after the email line. No linked articles, media, threads or replies were read. The post contains no product, revenue or growth evidence. No outcomes or results of the hiring call are stated.
+
+Source: https://x.com/oliverbrocato/status/2129319651868070116

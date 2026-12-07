@@ -119,6 +119,43 @@
         "messaging",
         "personal productivity"
       ]
+    },
+    {
+      "id": "ef06f9129a0698f2",
+      "url": "https://x.com/rahulvohra/status/2127809794891481281",
+      "title": "Rahul Vohra announces Superhuman is acquiring Hoop, an AI-native task manager",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post from his own X account, Rahul Vohra announces that Superhuman is acquiring Hoop, which he describes as an AI-native task manager. He links to further reading and a waitlist for people who want to join. The post does not explain the acquisition terms, the reasoning behind the deal, how Hoop's technology will be integrated into Superhuman, or what happens to existing Hoop users; those details, if any, are presumably behind the linked post, which was not read. It also contains no product-market fit or product-delight advice, despite his usual focus on those topics. Practical takeaway: this is a signal that an AI-native to-do tool may be folded into an email product, with a waitlist offered — but nothing here verifies what the combined product will do, so treat the waitlist only as a place to learn more rather than as evidence of shipped features.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the linked announcement, waitlist page, media and thread replies were not read. No acquisition price, terms, deal rationale or integration plan is stated in the post text. No revenue, user or growth figures are given. The post contains no product-market fit or product-delight guidance. Post text may be truncated by X embedding.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "acquisitions",
+        "Superhuman",
+        "Hoop",
+        "AI task management",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "dd5c588a6820812c",
+      "url": "https://blog.superhuman.com/superhuman-acquires-hoop",
+      "title": "Superhuman Acquires Hoop, the AI-Native Task Manager from the Makers of Trello",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Rahul Vohra, writing on Superhuman's blog, announces that Superhuman is acquiring Hoop, described as an AI-native task manager built by the team behind Trello. He frames the problem Hoop addresses: commitments are scattered across email, Slack, meeting notes, texts, document comments and systems of record, and task apps still require manual upkeep. His stated product direction is a task list that stays current automatically, prioritizes itself from explicit deadlines or implied dependencies, and eventually does the work through agents. He says he and Superhuman's chief business officer were Hoop users, and that Superhuman will fold tasks into its suite, giving examples such as emails in Superhuman Mail, Fathom meeting notes and assigned comments in Superhuman Docs, with Go able to act on them. He cites the Hoop team's 12 years on tasks, notes Superhuman's own 12 years on email and calendar, and links the acquisition to the stated 40M-user base. The post includes testimonials from named customers and promotion of a Superhuman Tasks waitlist; it provides no pricing, revenue or measured adoption data.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; only extracted public page text was available. Revenue, pricing and adoption figures are not disclosed; the 40M figure refers to users, not revenue. The post is a company announcement, so claims about Hoop's capabilities are promotional rather than independently verified. Customer testimonials are included but were not independently verified. The '12 years' references are the author's framing, not an audited history.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "acquisition",
+        "Hoop",
+        "Superhuman Tasks",
+        "AI agents",
+        "task management",
+        "product suite",
+        "Trello",
+        "waitlist"
+      ]
     }
   ]
 }

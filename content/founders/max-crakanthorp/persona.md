@@ -160,3 +160,59 @@ In this first-party X post, Max Crakanthorp argues that cutting low-leverage wor
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it is truncated mid-sentence. No links, media, thread replies or linked articles were read. The claim of enormous ROI is qualitative; no amount, metric or measurement period is stated. No specific automation tools, delegation targets or time-blocking method are named. Published date is taken from the page (November 27, 2026); no separate timestamp verified.
 
 Source: https://x.com/lifemaximised/status/2126417130358710537
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party X post, Max Crakanthorp of Kraken Digital claims Google Merchant Centre is a '7 FIGURE goldmine' and that he has never seen a single founder get it right without experts. He announces he is giving away the process his team uses to fix it on every ecommerce account. He illustrates with the search query 'best hiking shoes for men' and begins to describe how Google reads every store's data, but the visible post text is truncated at that point. The linked process, media, thread and replies were not read, so the specific steps and their limits are not evidenced here. The figure claim is qualitative and not a disclosed revenue metric.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X public embedded post text was read; it is truncated mid-sentence. Linked article, media, thread and replies were not read. The '7 FIGURE goldmine' phrase is a qualitative claim without explicit currency, metric, period or measurement month. Video/media metadata was inaccessible or over the 30-minute limit. No specific steps, examples with results, failed experiments or tradeoffs are visible in the supplied text. Practical takeaway limited to the announced intent to share a Merchant Center fix process.
+
+Source: https://x.com/lifemaximised/status/2129663593205416042
+
+
+### Checked source follow-up (2026-12-07)
+
+In this X post, Max Crakanthorp describes a Google Ads tactic: take your best-performing Meta ads and place them in a Demand Gen campaign. He suggests running one or two creatives per campaign and sending them to a landing page that matches the ad. To keep the campaign focused on cold traffic, he advises excluding past purchasers, site visitors and your email list. Then test, cut and iterate. The post is a short tactical outline and gives no results, budgets, timeframes or caveats, so it is not evidence that the approach works or how it performs.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. No performance data, budgets, timeframes or caveats are provided. The post gives no evidence that reusing Meta ads in Demand Gen works or improves outcomes. The X post text may be truncated.
+
+Source: https://x.com/lifemaximised/status/2129313710980075897
+
+
+### Checked source follow-up (2026-12-07)
+
+Max Crakanthorp's own X account posted a single-line teaser reading “How to actually make money with Google Ads…”, accompanied by an image whose content was not read. The visible text contains no steps, tactics, numbers, case examples, tradeoffs or stated conclusions, so no actionable method can be attributed from this post alone. A concrete takeaway is not supported: the claim implies a forthcoming explanation of how Google Ads can generate revenue, but the post as captured does not deliver or bound that explanation. Any framework, decision or tactic would have to come from the unread image, linked material or thread, none of which is evidence here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was captured; the attached image was not read. Linked articles, media, threads and replies were not read. The post is a one-line teaser with no steps, examples, numbers or conclusions. No revenue or performance figures are stated, so no revenue metric can be extracted. Post may be truncated, so surrounding or follow-up content could be missing.
+
+Source: https://x.com/lifemaximised/status/2128304195124039838
+
+
+### Checked source follow-up (2026-12-07)
+
+Max Crakanthorp posted a two-part joke contrasting a founder's bold offer with their reaction to the agency's bill. In the setup, the founder promises to pay 10% of anything if the arrangement is profitable and invites unlimited scaling. In the punchline, the same founder receives a $20k invoice against $200k of ad spend at 10x ROAS, although the founder's break-even ROAS is 2x. The post implies that founders who express confidence in profit-share or performance-based pricing may still balk at fees even when the campaign far exceeds break-even. The numbers ($20k fee, $200k spend, 10x ROAS, 2x break-even, 10% rate) appear only as a hypothetical example in the post, not as reported results for a client. Practical takeaway: clarify fee structure and expectations before work begins rather than relying on open-ended profit-share promises; this is inferred from the post, since no explicit recommendation is stated. The post text was read; attached media, replies, threads and video were not.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; attached media, thread replies and video were not read. The post is satirical and the figures are a hypothetical example, not reported agency or client results. No explicit framework, steps or recommendation is stated; the takeaway is inferred. Post may be truncated by the embed. No revenue data for Kraken Digital is provided.
+
+Source: https://x.com/lifemaximised/status/2128575115235336214
+
+
+### Checked source follow-up (2026-12-07)
+
+In an X post, Max | Google Ads (@lifemaximised) contrasts a simplified view of Google Ads with what he frames as a more realistic operating order for ecom owners. The simplified version, as he presents it, is switching on Performance Max, using AI-automated setup, and raising budgets. His alternative begins with proper conversion tracking, then excluding brand traffic from PMax because he asserts Google will always favor brand, and then starting with bestsellers. The embedded text is truncated at that third point, so any remaining steps are unknown. His practical takeaway is to fix tracking and brand handling before scaling budget, but the post offers no data, test results, or evidence for the brand-bias assertion at this excerpt length.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated mid-list, so later steps are missing. No linked articles, media, threads, or replies were read. The post contains no figures, tests, or case data to substantiate the brand-bias claim. The advice is a general ecom framing, not tied to a specific client account or outcome.
+
+Source: https://x.com/lifemaximised/status/2128220247983309030
+
+
+### Checked source follow-up (2026-12-07)
+
+Max Crakanthorp argues that shoppers who viewed a product on Friday and almost bought it can be lost to competing sales pitches. His stated approach is to pull those near-buyers out of the customer list and push them to convert, and after BFCM to build an audience from everyone who visited during the sale. The visible post is truncated at that point, so the zero-cost build mechanism and any psychological-tactics details are not shown. Practical takeaway: segment warm sale-period visitors for reactivation rather than treating them as cold traffic; the method's execution steps and results are unverified here. No revenue or performance figures appear.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated mid-sentence and linked media, threads and replies were not read. No specific tactics, platform settings, metrics or outcomes are stated. No revenue or performance figures are present. The quoted phrase 'psychological warfare' is rhetorical and should not be read as a documented method.
+
+Source: https://x.com/lifemaximised/status/2127380001196572832
+
+
+### Checked source follow-up (2026-12-07)
+
+In this X post Max Crakanthorp describes his own working day at a Google Ads agency he calls 7-figure, splitting it into fixed blocks. He starts with cardio, then spends an hour clearing overnight US communications and Slack. Two deep-work blocks (roughly 7:00–11:00 and 4:00–6:00) frame a midday strength session, team and sales calls from noon to 4:00, and evening decompression. The post presents a personal time-blocking routine rather than a general framework or measured result; it gives no evidence that the schedule causes performance, and its revenue adjective is unsized. Practical takeaway: reserve uninterrupted deep-work windows on both sides of the day and batch overnight client comms early, but readers should treat the 7-figure label as unverified and adapt the exact hours to their own timezone and client mix.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded post text only; may be truncated at the end of the schedule. No explicit revenue amount, currency, metric or measurement month, so revenue cannot be extracted. Linked media, threads and replies were not read. The '7 figure' label is an unsized adjective, not verifiable revenue evidence. Schedule hours appear to reflect the author's timezone, which is not stated.
+
+Source: https://x.com/lifemaximised/status/2128943185732751547

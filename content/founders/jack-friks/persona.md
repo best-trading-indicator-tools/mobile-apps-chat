@@ -374,3 +374,19 @@ Jack Friks posted on his own X account that he is taking a break from Twitter an
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, articles, threads and replies were not examined. No products, revenue, tactics, failed experiments or outcomes were described. No reason was given for the posting pause and no resume date was set. The statement is about Twitter/build-in-public posting, not a product or business decision.
 
 Source: https://x.com/jackfriks/status/2125706019867386334
+
+
+### Checked source follow-up (2026-12-07)
+
+Jack Friks posts that he was offline for three days to get married and returned to find what he calls the "100k hackathon" going strongly. He credits or tags @marclou and @higgsfield and jokingly asks what they fed the participants. The post reports his reaction to participant activity; it states no figures, tactics, product changes, experiments or business outcomes for Post Bridge, Lovelee or Curiosity Quench. It is relevant only as a personal update and a mention of an event involving the tagged accounts, not as evidence about his apps or revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is short and may be truncated; media, links and replies were not reviewed. No revenue, pricing, growth or product metrics are stated, so no revenue figure can be extracted. The post names a "100k hackathon" but does not specify the prize, organizer relationship or his role. No discussion of Post Bridge, Lovelee or Curiosity Quench appears in the supplied text. Date is the displayed post date on the embedded text, not independently verified.
+
+Source: https://x.com/jackfriks/status/2128882910036148653
+
+
+### Checked source follow-up (2026-12-07)
+
+Jack Friks posted on X in December 2026 that his couples app had been switched into a Christmas mode, with a video attached. The post does not name the app, so it is not tied explicitly to Lovelee, and the video, linked media, replies and any thread were not read. That leaves only one factual detail: a seasonal or themed mode was added to a couples product. No revenue, pricing, user numbers, technical implementation, launch timeline, results or reasoning are stated, so nothing can be said about whether the feature worked, what it changed in the product, or how it was built. The post functions only as a product-status update and cannot support claims about Friks's tactics, frameworks or business performance.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded post text only; attached video and any linked media were not viewed. Post does not name the app, so association with Lovelee is inferred and unconfirmed. Replies, quote posts and thread context were not read. No revenue, user or performance figures appear in the text. No implementation detail, timeline or outcome is given for the Christmas mode. Single short promotional post; no framework or decision is articulated.
+
+Source: https://x.com/jackfriks/status/2128141968471449787

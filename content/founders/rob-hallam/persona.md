@@ -220,3 +220,51 @@ Rob Hallam announces a casual Chiang Mai meetup for creators, builders, founders
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.7s, 21.5s, 32.2s, 42.9s, 53.7s, 64.4s, 75.1s, 85.9s, 96.6s, 107.3s, 118.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The video is an invitation recorded before the event; no turnout or follow-up results are reported. The post description's claim of 20 attendees conflicts with the video's pre-event framing and is not verified in the audio. The $100,000/month figure is a personal goal, not company or product revenue, so no revenue entry is made. Automatic transcript and OCR may contain errors; speakers were not diarized. Only 12 frames were sampled; the video was not fully viewed. The title's publish date (2026-11-29) appears inconsistent with the stated meetup date (22 November).
 
 Source: https://x.com/robj3d3/status/2127049840907673935
+
+
+### Checked source follow-up (2026-12-07)
+
+Rob Hallam pitches Frontshelf, an AI-search visibility service he built with Meraj. His stated mechanism: when a buyer asks ChatGPT, Gemini or Claude what to buy, the model runs a search, looks at ranking pages and constructs an answer from them, so a brand absent from those pages does not appear. The offer begins with a week-one audit (described as more than 364 data points, plus Search Console access), a competitor map of who AI picks, and a 90-day plan; monthly deliverables are AI-slop-free articles, comparison pages, free tools, listings on directories AI reads, and fixes to site issues. He cites Meraj's claimed results for clients (clicks multiplied 4x in six weeks and 24x for another) as partner credentials, not Frontshelf outcomes. Pricing on screen shows $1,000 a month with three months up front, five spots and a refund promise. The post separately claims Frontshelf's first client signed four hours after launch after months of stealth work, including Fanout.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.3s, 20.6s, 30.9s, 41.2s, 51.5s, 61.8s, 72.1s, 82.4s, 92.7s, 103s, 113.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers not diarized. $1,000/month figure is Frontshelf pricing shown on screen, not reported company revenue. Meraj's click-multiplier claims are partner credentials, not independently verified. Domain Rating claim in the post is truncated by a link. Fanout result details are not given in the supplied text. OCR of frames is noisy and only 12 frames were sampled.
+
+Source: https://x.com/robj3d3/status/2127839312259801236
+
+
+### Checked source follow-up (2026-12-07)
+
+Rob Hallam announces Frontshelf, a service he runs with @medhansh that aims to get a brand recommended by ChatGPT. He describes a done-for-you workflow: the team audits the client's site, builds the pages and fixes, and ships them after client approval. He says launch spots are on hold but requests are still being accepted via a link. The post is promotional: it gives no pricing, results, metrics or supporting data, so the effectiveness of the approach is unverified. Coverage is the public post text only; the linked page and any media were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Public embedded post text only; linked page, media, threads and replies not read. No revenue, pricing or performance figures stated. Video was inaccessible, so only post text was available. No independent evidence that Frontshelf produces ChatGPT recommendations.
+
+Source: https://x.com/robj3d3/status/2127717481284509933
+
+
+### Checked source follow-up (2026-12-07)
+
+In a Q&A-style post, Rob Hallam answers subscriber questions about how his service is priced and promised. He opens with a correction: the offer does not sell an outcome, because nobody controls what ChatGPT or Google says, so the promise is the work itself rather than a ranking. On duration, he states a three-month minimum followed by month-to-month terms; the first month covers the audit and first pages, with results building afterward. The post is truncated at the point where he begins explaining what happens if a customer stops, so the remaining terms are not covered by this evidence. The practical takeaway he shares is to frame AI-answer visibility work as deliverables plus a minimum runway, while explicitly disclaiming control over third-party rankings; the limits of that framing (e.g. cancellation terms) are not visible here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text is truncated; linked articles, media, threads and replies were not read. Post begins mid-answer to an unnamed prior question, so full context is missing. No price, client count or revenue figure appears in the visible text. Published date comes from the embedded post metadata (November 30, 2026); no verification against X itself beyond that. Cancellation and refund terms were cut off, so the decision boundary is incomplete.
+
+Source: https://x.com/robj3d3/status/2127488617849466934
+
+
+### Checked source follow-up (2026-12-07)
+
+Rob Hallam posted a progress update on his stated goal of growing to $100k in monthly recurring revenue. He reports being at $36k MRR, which he places at 36% of the target, on day 537 of the effort. He says a linked post describes "the bet" he expects to carry him to $100k per month, but the link's content was not read. The post provides only the current MRR, the percentage progress and the day count; it does not state the product or products the revenue covers, the measurement method, or the tactics behind the growth. The only practical takeaway supported here is the reporting pattern: tracking a long growth effort by cumulative day count and percent of a revenue goal. No validated tactic or failed experiment is described in the available text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked article, image and thread were not opened. The product or products behind the $36k MRR are not identified. No tactics, failed experiments or detailed framework appear in the available text. The percentage (36%) is the poster's own framing of progress toward $100k. The revenue figure is self-reported and unaudited.
+
+Source: https://x.com/robj3d3/status/2127729897573671194
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on his own X account, Rob Hallam reports $41,794.82 in total revenue for November 2026, describing it as month one and setting a new goal of $100k/month within six months. The breakdown he states: SuperX $18,515.82; CanIVibecodeIt/sponsors $15,120.00; TAP $3,292.18; Frontshelf $3,000.00; X $1,839.05; YouTube $27.77. He notes Frontshelf only launched on the 30th, which limits how much that line reflects a full month. The post does not explain methods, funnel mechanics or what drove each line, and the embedded image and linked article were not read, so per-product context beyond the stated figures is unavailable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked article, media and threads were not read. Revenue is self-reported and unverified; no methodology or recurring vs one-off split is provided. Frontshelf's $3,000 came from a launch on the 30th, so it is not a full-month figure. Total is a sum across distinct products and channels, not a single product's MRR or ARR. No tactics, frameworks or failed experiments are described. Embedded image contents were not examined.
+
+Source: https://x.com/robj3d3/status/2128222209764397537
+
+
+### Checked source follow-up (2026-12-07)
+
+Rob Hallam shares context on margins across his projects: SuperX around 35%, Frontshelf on a 50% split, and everything else roughly 95%. He says SuperX therefore accounts for 44% of revenue but only about 23% of profit, and that sponsors earned more than twice what the software did. He notes Frontshelf launched that week. The post gives no absolute revenue figures, measurement period or explanation for the margin differences; only the embedded post text was read, and any linked article, media or thread was not reviewed. Practical takeaway he implies: low-margin products can dominate revenue yet contribute a much smaller profit share, so revenue share alone misleads when comparing lines of business. His own case is the example, not a general framework he spelled out.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, threads and replies were not reviewed. Video metadata was inaccessible, so no video content was assessed. No absolute revenue or profit amounts are given, so no revenue figure can be extracted. No measurement period or currency is stated. Margin definitions and how revenue/profit shares were calculated are not explained. The sponsor-versus-software comparison cites no figures. Figures are self-reported by the founder and unverified.
+
+Source: https://x.com/robj3d3/status/2128222872384765955

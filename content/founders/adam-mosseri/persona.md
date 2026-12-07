@@ -110,3 +110,11 @@ In this spoken reel from his own account, Adam Mosseri announces a tool he calls
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.5s, 9s, 13.5s, 18.1s, 22.6s, 27.1s, 31.6s, 36.1s, 40.6s, 45.2s, 49.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; not a human-verified transcript and speakers are not diarized, though the account and visuals indicate Mosseri speaking. On-screen OCR is largely garbled; only a few labels and an example effect screen were legible. Only 12 sampled frames; not a complete visual review of the video. Example effect usage figure on screen belongs to another creator's effect, not a Mosseri result. No technical limits, failure modes, pricing or availability timeline given. Tool referred to as 'Effects Builder' in audio and 'Effect Builder' in the post description.
 
 Source: https://instagram.com/mosseri/reel/DfhtfpMh2Hw
+
+
+### Checked source follow-up (2026-12-07)
+
+Mosseri answers a viewer's request for an export view so creators can send their insights to brands or partners. He says the capability already exists: users open Edits, go to insights, and choose a share/export option that produces a clean, professional-looking PDF they can pass along to anyone. His practical takeaway is to check that export flow before requesting a new feature; he does not describe pricing, a rollout date, or the exact metrics included in the PDF, and the video is a short reply clip rather than a documented product walkthrough.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2s, 4.1s, 6.1s, 8.2s, 10.2s, 12.2s, 14.3s, 16.3s, 18.4s, 20.4s, 22.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker identity is inferred from the uploader account and post context; audio is not diarized. Automatic transcript may contain errors; an apparent 'clean-looking' phrasing appears as 'clean' in the sampled captions. Only 12 frames were sampled; not a complete visual review. No details on metrics included, availability by region, or rollout date are given. No revenue or financial figures are stated.
+
+Source: https://instagram.com/mosseri/reel/DgaCbWaBn5s

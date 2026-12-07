@@ -130,3 +130,27 @@ Jon Yongfook posted that he reached $100K MRR in 30 days and said his top learni
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached image containing the claimed learnings was not read. The product or company behind the $100K MRR figure is not named. No explicit measurement month is given, only a relative '30 days'. Links, thread replies and media were not read. The screenshot reference (pic.twitter.com) is available only as an unread link.
 
 Source: https://x.com/yongfook/status/2125041660363161794
+
+
+### Checked source follow-up (2026-12-07)
+
+Jon Yongfook observes that many indie SaaS founders have recently been launching free or one-time-payment products, which he calls a troubling trend while saying he understands the motivation. He does not elaborate on the reasons. Instead he states his own decision: rather than adopt that approach, he plans to launch two new SaaS products the following week that charge a monthly subscription. The post commits to two specific launches on a subscription pricing model and rejects free or one-time pricing for his own products; it is a statement of intent rather than a report on results, and no product names or performance figures are given. The embedded post is the whole available source, so the products, pricing levels and launch outcomes are unknown, and it is not evidence that the launches occurred or succeeded.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. No product names, prices, dates beyond the post date, or results are stated. The post is a plan, not proof that the two launches happened. Yongfook says he understands why founders launch free or one-time products but does not explain it. No revenue or growth figures are given.
+
+Source: https://x.com/yongfook/status/2127332425881866344
+
+
+### Checked source follow-up (2026-12-07)
+
+Jon Yongfook posted that he is working on two new projects and that, during the same week, he noticed newly launched startups raising millions of dollars to build essentially the same thing. He said he could not judge their execution because they are a "book a demo" type company, and he ended by joking that everyone may be working on the same eight ideas. The post is a short observation about idea overlap and funded competition; it names no product, investor, amount raised by a specific company, or execution outcome. It offers no verifiable tactic, framework or result from Bannerbear or his other products, so the practical takeaway is limited to his stated uncertainty about competitors whose products are not publicly visible.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked media, threads and replies were not read. No specific company, investor or funding amount is named, so the "millions" reference cannot be verified or attributed to a particular startup. No product names for the two projects are given, and no execution results, metrics or decisions are disclosed. The comparison to competitors is explicitly hedged because their products require a demo. No revenue or business figures are stated for Bannerbear or any of the author's products.
+
+Source: https://x.com/yongfook/status/2128337388338602175
+
+
+### Checked source follow-up (2026-12-07)
+
+In a single short post on his own X account, Jon Yongfook wrote that he was stepping away briefly to start his own "SEOAEOGEO agency" at $5,999 per month, with an attached image that was not read. The post is framed as a joke ("brb"), not a reported business launch; no clients, services, delivery, results or rationale are described. It treats the mashup of SEO, AEO and GEO service categories as its punchline. The only concrete figure is the stated monthly price. Nothing indicates revenue was earned, and the amount should not be read as Bannerbear revenue, ARR or a validated agency price point. Practical takeaway: treat this as commentary on agency pricing and SEO/AEO/GEO positioning, not a verified pricing tactic to copy.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image, linked content, threads and replies were not read. No measurement month or yearly equivalent is stated, so the $5,999 figure cannot be treated as earned revenue. The post is a joke ("brb"); it does not describe a real agency, its service scope or outcomes. No technical facts, tactics or customer results are provided.
+
+Source: https://x.com/yongfook/status/2128648307887223187

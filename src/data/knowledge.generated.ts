@@ -1724,6 +1724,38 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Cloudflare",
         "infrastructure dependency"
       ]
+    },
+    {
+      "id": "bb0736523f1810dc",
+      "url": "https://x.com/blakeandersonw/status/2127801148367085588",
+      "title": "Blake Anderson: 1M trees and $15M of his own money invested by year end",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post dated December 1, 2026, Blake Anderson states that by the end of the year he will have reached one million trees planted and have $15 million of his own money invested. He says more updates are coming in the following weeks. The post gives no product names, revenue, dates for the spending, or explanation of how either figure was measured, and the embedded link was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked content, thread and replies were not read. $15m is stated as the author's own capital invested, not company or product revenue, so no revenue figure can be extracted. The number of trees planted is a forward-looking year-end claim with no stated source or verification. No product among Umax, RizzGPT, Cal AI or 10x is named in the post.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "personal investing",
+        "tree planting",
+        "year-end update"
+      ]
+    },
+    {
+      "id": "ea378b122b85ff82",
+      "url": "https://x.com/blakeandersonw/status/2128144820652671276",
+      "title": "Blake Anderson post disputing Sigil Wen's claims about his bootstrapped company",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Blake Anderson responds on X to Sigil Wen, describing Wen as a Thiel Fellow with $25m in a16z backing who, in Anderson's account, presents himself as a model researcher. Anderson says Wen calls himself non-confrontational yet started a fight with Anderson's bootstrapped company unprompted, and that Wen did not refute the claim. The post trails off mid-sentence about charging money, and the linked article, image and replies were not read, so the substance of the underlying dispute, Anderson's products and any operating tactics are not established here. The only source-backed takeaway is Anderson's stated position that an external critic attacked his bootstrapped company without provocation and left one characterization unanswered; nothing in the visible text documents a decision, experiment, framework or revenue figure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text is visible; the linked article, attached image, thread and replies were not read. The post is truncated mid-sentence, so the charge-for-money argument is incomplete. No product names, tactics, decisions, experiments or metrics appear in the visible text. The criticism of Sigil Wen is Anderson's characterization, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "bootstrapping",
+        "public dispute",
+        "X post",
+        "a16z",
+        "Thiel Fellowship"
+      ]
     }
   ],
   "matt-moss": [
@@ -1892,6 +1924,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "filters"
       ],
       "publishedAt": "2026-07-15"
+    },
+    {
+      "id": "7b192830320994de",
+      "url": "https://x.com/thefuturematt/status/2128539881735700671",
+      "title": "Matt Moss announces Locket's Parent Center and shares US Gen Alpha teen usage figures",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Moss, founder of Locket, announced a new Parent Center in the app. In the same post he reported audience figures: Locket is reportedly used by nearly 10% of Gen Alpha teens in the US, and he says 60% of those users do not use Snap or Instagram. He frames this as the next generation wanting something better from social media. The post contains no revenue figures, no explanation of how Parent Center works or was built, and no described experiments, tactics or tradeoffs. The only actionable content is the announcement itself; the audience statistics are founder-stated and not independently verified here. Neither the linked page nor the accompanying media was read, so any details about Parent Center features or the basis for the percentages are unavailable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked article, media, threads and replies were not. The post reports no revenue, pricing or monetization figures, so revenue is null. Audience statistics (nearly 10% of US Gen Alpha teens; 60% not using Snap or IG) are founder-stated and unverified. No description of Parent Center features, design decisions, experiments or tradeoffs appears in the post. No technical or tactical guidance beyond the announcement. The post may be truncated by the embedding platform. Any accompanying video or image content was inaccessible or over the limit; no frames were examined.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Locket",
+        "Parent Center",
+        "Gen Alpha",
+        "US teen usage",
+        "Snapchat and Instagram comparison",
+        "social media positioning"
+      ]
+    },
+    {
+      "id": "d34d0964b30ddd13",
+      "url": "https://x.com/thefuturematt/status/2128670094666686954",
+      "title": "Matt Moss on X: \"Dune in Locket!\"",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Moss announced on X that Dune, an app, has been added to Locket. The post consists only of the announcement and a shortened link, with no description of how Dune works inside Locket, no revenue, user or engagement figures, and no stated rationale or tradeoff behind the integration. The embedded text is potentially truncated, and the linked content, any media and replies were not read, so nothing can be concluded about the feature's design or results from this post alone.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the linked URL, media and replies were not read. The post is a bare announcement of roughly two words plus a link, with no technical details, metrics or rationale. No revenue, user or engagement figures appear in the post, so the Locket ARR and DAU notes are unsupported here. The text may be truncated (noted in coverage), so additional context could exist that was not seen. No date-stamped measurement month or scope is given for any metric; the December 4, 2026 date is the post date only.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Locket",
+        "Dune integration",
+        "product announcement",
+        "X post"
+      ]
+    },
+    {
+      "id": "7f083d09032fee9a",
+      "url": "https://open.spotify.com/episode/0IGJfUKF5H4AH7e26glDCv",
+      "title": "Locket Founder: I built this app for my girlfriend and it took off! | Matt Moss | EP 363",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Podcast episode description from Vietnam Innovators (host Hao Tran) featuring Matt Moss, founder of Locket Widget. The page frames the episode around Locket letting users send photos straight to friends' home screens, and says the app began as a small project created as a gift for the founder's girlfriend before reaching millions of users. It also poses the show's theme—building technology around human emotion and how young creators are reshaping tech's relationship to feeling. The page is episode promotion only: it contains no specific tactics, steps, failed experiments, revenue figures or Moss's own words. Treat the 'built for my girlfriend' origin and 'millions of users' scale as the show's framing, not verified founder claims, since no transcript or audio was reviewed.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the Spotify episode description and related-episode list were available; no audio or full transcript was reviewed. No revenue, ARR, DAU or user figures with attribution appear; 'millions of users' is the promoter's framing. No specific tactics, failed experiments or tradeoffs are described in the page text. The origin story and framing come from the show's promotional description, not a verified verbatim statement by Moss. Published date is the page's listed episode date (Oct 28, 2025).",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-10-28",
+      "topics": [
+        "Locket",
+        "consumer social",
+        "product origin story",
+        "photo sharing",
+        "Vietnam Innovators podcast"
+      ]
     }
   ],
   "jake-mor": [
@@ -2652,6 +2735,93 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "localization",
         "keyboard recording",
         "iOS"
+      ]
+    },
+    {
+      "id": "be5376ad073763f5",
+      "url": "https://x.com/jakemor/status/2127449191123132896",
+      "title": "Jake Mor announces Function Keyboard 1.4.0 and claims its dictation ranks #1 on Voice Arena",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an official post on his own X account, Jake Mor announced the release of Function Keyboard 1.4.0 and listed new features: music automatically resumes after dictation, the screen stays awake while recording, and there is split and one-handed mode. He states that Function's dictation is officially ranked first on Voice Arena, with about 17% fewer edits after dictating compared with Wispr Flow. The post includes links to the app and an image; neither the linked page nor the media was read, and it provides no method or evidence for the Voice Arena ranking or the comparison. The post contains no revenue information, and the Voice Arena claim is presented as a result without supporting details, so it should be treated as the founder's stated claim rather than verified data.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X post text was read at https://x.com/jakemor/status/2127449191123132896; it may be truncated. Linked URLs and media were not opened or read, so no details of Function Keyboard 1.4.0 beyond the post were verified. The Voice Arena #1 ranking and the ~17% fewer edits comparison with Wispr Flow are the founder's unverified claims; no methodology or data is given. No revenue figure appears in the post, so no revenue was extracted. The post contains no method, tactic, or decision framework beyond the feature list and rankings claim. Thread replies were not read. The @jakemor account is identified as Jake Mor by the post author line; no separate verification was done.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Function Keyboard",
+        "dictation",
+        "Voice Arena ranking",
+        "Wispr Flow comparison",
+        "product release",
+        "one-handed mode"
+      ]
+    },
+    {
+      "id": "ad3fe6943f177417",
+      "url": "https://apps.apple.com/us/app/function-keyboard/id6830250521",
+      "title": "Function Keyboard on the App Store: AI voice typing, on-device autocorrect and Function Pro pricing",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "The App Store listing for Function Keyboard, sold by developer Jake Mor, describes a third-party iOS keyboard that converts speech into cleaned-up text with fillers and restarts removed, learns the spelling of contacts' names and the user's own words, and works in any app. Typing features include on-device autocorrect, glide typing, a colon-triggered emoji shortcut and an @ shortcut for contact details. A lightning-bolt menu groups Rewrite, Translate and Search tools, and users choose whether to share typed or spoken content to improve the app. Function Pro is a monthly subscription for unlimited Voice at $9.99 per month in the US, with country variation; a $59.99 yearly option is also listed. The page is marketing copy and user reviews, not founder commentary, and no revenue figure is stated.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: App Store listing text, not founder writing or a transcript; no direct quotes from Jake Mor beyond developer attribution. No revenue, ARR or subscriber figures appear on the page. User reviews are third-party opinions, not founder claims. Page has no explicit publication date; version dates only indicate update timing. No information on decisions, failed experiments or strategy behind the product.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "voice dictation",
+        "keyboard",
+        "subscription pricing",
+        "on-device autocorrect",
+        "privacy",
+        "app store listing"
+      ]
+    },
+    {
+      "id": "168f1295ac9c82df",
+      "url": "https://x.com/jakemor/status/2129767304900604259",
+      "title": "X post on detecting clipboard changes to check paste behavior",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post Jake Mor responds to a question about paste detection, saying he believes it should work but admits he does not use the approach and forgot to test it. He describes the mechanism as monitoring the clipboard change count each time the keyboard opens and reading the clipboard if it changed. He notes it requires the user to allow \"paste without asking\" in settings. The excerpt provided is truncated mid-sentence, so the full argument and any caveats beyond permissions are not available. No revenue, product metrics or business decisions are stated; the only concrete technical points are the change-count tracking, the check-on-keyboard-open trigger, and the iOS permission requirement.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embed only; post text is truncated mid-sentence. Linked media, threads and replies were not read. No revenue, growth or company metrics appear in the excerpt. No testing evidence or results are provided; Mor says he did not test it. Auto-embed text may omit context from preceding replies.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "clipboard detection",
+        "keyboard",
+        "iOS permissions",
+        "paste without asking",
+        "product testing"
+      ]
+    },
+    {
+      "id": "cf141e51e8d88788",
+      "url": "https://x.com/jakemor/status/2128313260210524503",
+      "title": "Jake Mor: ~30 apps per week moving to Superwall via import tool",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Jake Mor, CEO of Superwall, states that roughly 30 apps per week are migrating to Superwall using the company's import tool, and encourages developers to use it. The post gives no breakdown by platform or plan, no timeframe beyond a weekly rate, no conversion or retention outcome, and no revenue figure. It is a promotional adoption claim from the company's founder rather than an independently verified count. The only practical action stated is using the import tool to move an app's paywall setup to Superwall; the post does not describe how the import works or what it covers.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media and articles were not read. The ~30 apps/week figure is an unaudited founder claim with no platform or plan breakdown. No revenue, ARR or pricing information appears in the post. No detail on how the import tool works or what it migrates.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Superwall",
+        "customer migration",
+        "import tool",
+        "paywall infrastructure",
+        "adoption metrics"
+      ]
+    },
+    {
+      "id": "0826e731470a94ed",
+      "url": "https://x.com/Superwall/status/2128152972920238382",
+      "title": "Superwall post: import RevenueCat subscribers via a secret API key in Integrations",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "This is a short promotional post from Superwall's company X account, not a statement attributable to CEO Jake Mor; the embedded page text carries no named individual author. It describes a migration path for apps moving from RevenueCat to Superwall: users open Integrations, choose \"Move from RevenueCat,\" and paste a RevenueCat secret API key. Superwall then imports subscribers into the project in the background, so the team can keep working while the import runs. The post contains no stated results, numbers, timing, failure modes or caveats about the import. Coverage is limited to the embedded public post text, which appears truncated by a media link; linked articles, media, the thread and replies were not read, and no product philosophy or revenue claim is supported.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Company account post, not attributed to Jake Mor. Embedded post text appears truncated by a media link; media, thread and replies were not read. No numbers, results or caveats about the import are stated. No revenue figure appears; the $9M ARR note is profile metadata, not this page. Publication date comes from the page text, not an independently verified timestamp.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Superwall",
+        "RevenueCat migration",
+        "subscriber import",
+        "API key integration",
+        "paywalls",
+        "product update"
       ]
     }
   ],
@@ -7066,6 +7236,54 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "startup timing",
         "commoditization"
       ]
+    },
+    {
+      "id": "24d9ef9ec18f92f2",
+      "url": "https://x.com/lukecarry_/status/2129797753886957624",
+      "title": "X post: lightreel \"working well for us\"",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short public X post, Lucas (handle lukecarry_) states that a product or service called \"lightreel\" has been working well for the poster's team. The post contains no product description, metrics, pricing, or explanation of what lightreel does or how it is used, and it names no specific workflow or outcome. It functions only as a positive endorsement with no stated evidence, timeframe, or decision behind it. No revenue, customer, or growth figures appear, and the author does not frame the remark as advice or a framework. The only reported fact is the endorsement itself; the amount and nature of the benefit remain unspecified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is one sentence; no details on what lightreel is or how it is used. No metrics, revenue, timeframe, or outcomes stated. Only the public embedded post text was available; linked media, articles and replies were not read. No stated decision, framework, or failed experiment to extract. Date is the post's stated date, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "lightreel",
+        "endorsement",
+        "consumer apps"
+      ]
+    },
+    {
+      "id": "8088b8bd1f6d1417",
+      "url": "https://x.com/lukecarry_/status/2128827156138451054",
+      "title": "Lucas claims a UGC agency copied a format he created and that a client spent $30k/month on his strategy",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lucas states in this post that a large UGC agency copied, one-to-one, a content format he developed a few weeks earlier. He also says he feels sorry for someone who paid $30k per month for a strategy Lucas says he developed while scrolling about five minutes a day. The post offers no details on what the format or strategy is, the agency's name, the client, or any results. The $30k figure describes what a client reportedly paid for the strategy, not Lucas's or any company's revenue. The post is short and promotional in tone; nothing here documents a specific tactic, process, failed experiment or measurable outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is very short and provides no details on the format or strategy referenced. The $30k/month figure is a client's reported spend on a strategy, not company revenue; it lacks product scope and evidence. No names of the agency or client are given. No results, tactics or measurable outcomes are described. Only the embedded post text was available; linked media, threads and replies were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "content strategy",
+        "UGC agency",
+        "format copying",
+        "client pricing"
+      ]
+    },
+    {
+      "id": "f5906c267e4f448c",
+      "url": "https://x.com/lukecarry_/status/2127754060069851147",
+      "title": "Lucas: avoid ChatGPT subscription for AI images, use API Playground for full quality settings",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lucas advises against generating AI images through a ChatGPT subscription because, in his account, flat-subscription users don't get access to the highest quality settings. He says the API Playground offers full control over the settings, and claims the difference is roughly a 5–10% quality increase, though he acknowledges \"it might not look like much.\" He also mentions being able to adjust aspect ratios to avoid an unwanted square crop. The post relies on his own assertion rather than benchmark data, and the quality figure is an approximate personal estimate, not a measured result. Practical takeaway: when image output quality matters, try the API Playground where settings like quality and aspect ratio are exposed—but treat the stated percentage gain as his informal observation, and note the post is truncated, so the full walkthrough was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; post appears truncated mid-sentence. No benchmark or measured methodology for the ~5-10% quality claim. The post is dated December 1, 2026, which is later than the identity record's addedAt date; date taken verbatim from the page. Linked media (image) and any thread/replies were not read. Only aggregate quote length limited; single short excerpt used.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "AI image generation",
+        "ChatGPT vs API",
+        "aspect ratio",
+        "quality settings",
+        "personal workflow"
+      ]
     }
   ],
   "aaron-paul": [
@@ -8016,6 +8234,74 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Apple ban",
         "self-reported revenue"
       ]
+    },
+    {
+      "id": "295a4521cb444344",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2129269279069462906",
+      "title": "Ernesto Lopez teases the story of Prayer Lock, a $150,000/mo app he says Apple banned",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on his own X account, Ernesto Lopez says it is time to share the \"real story\" of Prayer Lock, which he describes as a $150,000/mo app that Apple banned. He recalls that three months earlier Prayer Lock was banned and the situation led to coverage, with people laughing at the team and the app's name being criticized publicly. He states that behind the scenes things were worse than what was visible. The post is a teaser for a fuller account: it does not name a decision, tactic, failed experiment, recovery step, or the mechanics behind the revenue figure. No subscription metric, measurement month, or technical details are given. Treat the revenue as a self-reported claim pending the follow-up account; the post text was the only content covered, and any attached media or thread was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; attached media, linked thread and replies were not read. The revenue figure is self-reported with no measurement month or metric definition (e.g., gross revenue vs. net or subscription). The post is a teaser; no specific decisions, tactics, failed experiments or recovery actions are stated. The date \"December 5, 2026\" comes from the post metadata; the \"3 months ago\" ban timing is relative and not an exact date. No technical facts about the app or the ban's cause are given in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Prayer Lock",
+        "App Store ban",
+        "self-reported revenue",
+        "founder storytelling",
+        "B2C apps"
+      ]
+    },
+    {
+      "id": "61b5cbaebe75c24e",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2129428601724359058",
+      "title": "X post claiming a $150,000/mo app was banned from the App Store, with an external link",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Ernesto Lopez says an app that had been making $150,000 per month was banned from the App Store and links to an external post for details. The supplied page contains only that teaser text, so the app's identity, the reason for the ban, when the revenue was measured, and whether the ban was permanent or appealed are not established here. Because the linked article, thread and any media were not read, no tactic, recovery step or causal explanation can be attributed to him from this source. The practical takeaway supported by the page is only that a high-revenue app can face a platform ban; acting on this requires reading the linked account before drawing conclusions.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Video frame inspection failed; no complete media note created; only the post text was read. Limits: Only the embedded X post text was available; the linked post, thread and media were not read. Video frames could not be inspected, so the attached media is unverified. The app's name and the revenue measurement month are not stated. The reason for and duration of the App Store ban are unknown. The figure is a self-reported teaser with no supporting data shown.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "App Store ban",
+        "app revenue",
+        "platform risk",
+        "B2C apps"
+      ]
+    },
+    {
+      "id": "87cda65e5636655e",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2128984261697110201",
+      "title": "Post announcing V2 of a UGC product: $29,700 sold since V1 launch and 13 trials from videos used for two days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ernesto Lopez, posting from his own X account, announced V2 of a link-shortened product he calls UGC, replacing V1. He states that since V1 launched he has sold $29,700 and generated 30,300 views. He says that using the videos himself over two days led to 13 trials started on a new app and 94 new users, and that because it worked he is doubling down. The post only reports these figures; it does not specify the measurement period, the product or product line the $29,700 covers, what was sold, or how sales, views, trials and users were tracked. The links, thread continuation and attached image were not read, and the quoted text is flagged as potentially truncated, so V2 details and any further steps are unavailable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked articles, media, the thread continuation and replies were not read. The text may be truncated at 'here...' and V2 details are unknown. The $29,700 has no explicit measurement period and is not labeled MRR or ARR. The product behind the shortened link cannot be verified from the post text. No methodology is given for the 30,300 views, 13 trials or 94 users. The 13 trials and 94 users are tied to a separate new app, not the V1 product.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "UGC videos",
+        "V1 to V2 iteration",
+        "sales figure",
+        "views",
+        "trials and signups",
+        "doubling down"
+      ]
+    },
+    {
+      "id": "6c835e5e3df0746d",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2129657023457325069",
+      "title": "X post: four posting formats claimed to bring 40,000 views and 178 users in 4 days for a new app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ernesto Lopez claims that after posting for his new app for four days, he generated 40,000 views and gained 178 new users by using only four content formats he says can be replicated. He says the formats can be copied using an unspecified UGC resource whose description is cut off in the embedded post text, and he links a further post or image. The post gives no breakdown of the four formats, no per-format results, no starting baseline, no attribution between views and installs, and no definition of “spamming.” It therefore documents a claimed short experiment and a promise of replicable tactics, not verified outcomes or a detailed method; the linked material and media were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; linked posts, articles, images and replies were not opened. The four formats and the 2,600 UGC reference are truncated or undefined in the available text. View and user counts are self-reported and lack baseline, measurement method or per-format data. No monetization or revenue figures are stated; the figures are views and users only. Original video metadata and media were inaccessible, so any video content is unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "app marketing",
+        "short-form content",
+        "user acquisition",
+        "X posting",
+        "growth experiment"
+      ]
     }
   ],
   "jay-raavi": [
@@ -8405,6 +8691,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "personal branding",
         "fear of visibility",
         "daily posting"
+      ]
+    },
+    {
+      "id": "386894764be4b7b9",
+      "url": "https://x.com/jayvraavi/status/2129004709570634134",
+      "title": "Jay Raavi X post: “there in 3 weeks”",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "This is the full visible text of an X post by Jay Raavi (@jayvraavi): “there in 3 weeks 🫡”. The post references a milestone the author expects in three weeks, but the supplied page does not say what that event or milestone is, nor does it connect the claim to NomadTable. No product tactic, decision, experiment, framework, limitation or revenue figure appears in the visible text. The only sourced practical fact is the stated three-week timeframe, whose subject remains unclear; treat it as an unexplained teaser rather than evidence of progress or results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media, articles, threads and replies were not read. The post does not identify the milestone, event or product it refers to. No link to NomadTable or explanation of relevance is stated in the text. No revenue, pricing, user or growth figures are present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "unexplained milestone",
+        "three-week timeframe",
+        "X post"
       ]
     }
   ],
@@ -9603,6 +9904,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Claude",
         "build in public"
       ]
+    },
+    {
+      "id": "4facf43a8b496ca6",
+      "url": "https://x.com/nikitabier/status/2128539378649641145",
+      "title": "Nikita Bier: joining Starknet as advisor on post-quantum security transition",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post dated December 3, 2026, Nikita Bier said that recent disclosures about potential vulnerabilities in cryptography mean time is running short to migrate to quantum-resistant security. He disclosed that he joined Starknet as an advisor to prepare consumers for the transition to a post-quantum world. The embedded text is truncated after that point; no specific migration steps, timelines, products, metrics or outcomes are given in the visible portion. The takeaway is a disclosed advisory role framed around cryptographic risk and consumer readiness, not a product or revenue claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; it is truncated and threaded replies, links and media were not read. No primary evidence on tbh, Gas, X product work or revenue appears in this post. No specific technical migration steps, timelines or outcomes are stated in the visible text. Starknet is named as an advisory affiliation only; this is not evidence of a full-time role or equity.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Starknet advisory",
+        "post-quantum security",
+        "cryptography risk",
+        "consumer readiness",
+        "disclosure"
+      ]
     }
   ],
   "jack-friks": [
@@ -10403,6 +10721,37 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pricing",
         "AI agent integrations",
         "project ledger"
+      ]
+    },
+    {
+      "id": "1ced5b83228ce879",
+      "url": "https://x.com/jackfriks/status/2128882910036148653",
+      "title": "Post about a hackathon going viral while he was away getting married",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack Friks posts that he was offline for three days to get married and returned to find what he calls the \"100k hackathon\" going strongly. He credits or tags @marclou and @higgsfield and jokingly asks what they fed the participants. The post reports his reaction to participant activity; it states no figures, tactics, product changes, experiments or business outcomes for Post Bridge, Lovelee or Curiosity Quench. It is relevant only as a personal update and a mention of an event involving the tagged accounts, not as evidence about his apps or revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is short and may be truncated; media, links and replies were not reviewed. No revenue, pricing, growth or product metrics are stated, so no revenue figure can be extracted. The post names a \"100k hackathon\" but does not specify the prize, organizer relationship or his role. No discussion of Post Bridge, Lovelee or Curiosity Quench appears in the supplied text. Date is the displayed post date on the embedded text, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "hackathon",
+        "personal update",
+        "X post"
+      ]
+    },
+    {
+      "id": "199a8c4dea4a0d49",
+      "url": "https://x.com/jackfriks/status/2128141968471449787",
+      "title": "Jack Friks post announcing a Christmas mode for his couples app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jack Friks posted on X in December 2026 that his couples app had been switched into a Christmas mode, with a video attached. The post does not name the app, so it is not tied explicitly to Lovelee, and the video, linked media, replies and any thread were not read. That leaves only one factual detail: a seasonal or themed mode was added to a couples product. No revenue, pricing, user numbers, technical implementation, launch timeline, results or reasoning are stated, so nothing can be said about whether the feature worked, what it changed in the product, or how it was built. The post functions only as a product-status update and cannot support claims about Friks's tactics, frameworks or business performance.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded post text only; attached video and any linked media were not viewed. Post does not name the app, so association with Lovelee is inferred and unconfirmed. Replies, quote posts and thread context were not read. No revenue, user or performance figures appear in the text. No implementation detail, timeline or outcome is given for the Christmas mode. Single short promotional post; no framework or decision is articulated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "couples app",
+        "seasonal feature",
+        "product update",
+        "indie apps"
       ]
     }
   ],
@@ -11955,6 +12304,110 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "social proof",
         "fitness app marketing",
         "hook testing"
+      ]
+    },
+    {
+      "id": "d356c9aee4dd889c",
+      "url": "https://x.com/GeorgeLampro20/status/2127533804206113038",
+      "title": "George Lampropoulos: three apps reportedly at about $50k/month combined, next steps systemizing and brand",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos writes that he feels he has figured out building apps from zero to $50k per month and says that, right now, basically all three of his apps are at $50k a month. He asks what the next steps should be and names systemizing, building a brand and having a great product. In the visible excerpt he begins breaking out the first app, labeling a current state of $33k, with $10k of that in the past week, and noting the app has one employee and is generating a lot of something the truncated text does not show. The post is embedded-text only: the per-app breakdown, the remaining apps, the meaning of the $50k claim (likely monthly but stated as monthly) and any method behind it were cut off, so no tactic, framework or failed experiment can be attributed from this source.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated; per-app details, other apps and thread replies were not read. No linked article, video or transcript was reviewed. The $50k figure is the founder's self-reported claim with no third-party verification. The post does not name the three apps; mapping to Wrestle AI, Brawler and Fight AI comes from identity data, not the source. The partial app-1 figure ($33k, $10k this week) cannot be reconciled with the combined figure from visible text alone. No specific tactics, tools or failed experiments are visible in the supplied excerpt.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "three apps",
+        "monthly revenue claims",
+        "scaling past $50k/month",
+        "systemizing operations",
+        "brand building",
+        "product quality",
+        "team size"
+      ]
+    },
+    {
+      "id": "75747371e4184526",
+      "url": "https://x.com/GeorgeLampro20/status/2127395094579790247",
+      "title": "X post: claims manual TikTok slideshow creation is obsolete and teases a $0 marketing approach for his app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos posted a short promotional claim on X: he declares that making TikTok slideshows by hand is obsolete, and says he will explain how he would market his app with a zero-dollar budget, pointing to a linked resource. The post gives no steps, tactics, tools, examples, results or failure cases, so the promised method cannot be evaluated from the text alone. The only actionable content is a pointer to the attached link, which was not read. Treat the claim as an unfalsified assertion rather than demonstrated evidence, and note the irony that the post promises a $0 marketing playbook without disclosing any of it in the post itself.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked resource and any media were not accessed. The post contains no concrete method, numbers or examples; the promised $0 marketing approach is unavailable. Post may be truncated and threads/replies were not read. Date shown is from the embedded post text; no separate verification.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "TikTok slideshows",
+        "zero-budget marketing",
+        "app marketing",
+        "promotional teaser"
+      ]
+    },
+    {
+      "id": "420869e2093e39bd",
+      "url": "https://x.com/GeorgeLampro20/status/2127855284571849062",
+      "title": "Consumer products framed as a media business: creators as the constrained sales channel",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, George Lampropoulos argues that operators of consumer product businesses are effectively running media businesses, with monetization happening through the product. He says the hard part is not acquiring customers but acquiring and managing sales talent, which he equates with creators. The stated practical move is to treat creator recruitment and management as the core go-to-market activity while the product carries monetization; the post gives no specific sourcing steps, creator economics, numbers or evidence that this approach worked for him.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. The post is a brief assertion with no data, examples or follow-up detail. No revenue, customer or creator-management figures are stated. The post does not name which app or company the claim refers to.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "consumer products",
+        "media business model",
+        "creator-led distribution",
+        "sales talent",
+        "go-to-market"
+      ]
+    },
+    {
+      "id": "119fa679c308d039",
+      "url": "https://x.com/GeorgeLampro20/status/2127856118361948514",
+      "title": "X post: 16k paying users and rethinking focus from user acquisition to paying users to promote",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos says 16,000 people are actively paying him, and describes his perceived problem as a focus on user acquisition. He asks why he could not get 16,000 paying customers to promote his product if he paid them, suggesting the ROI on that would be higher. He openly doubts whether he is overthinking the idea. The post is a short, tentative reflection rather than a tested plan: no product is named, no payment amount or currency is stated, and no promotion tactic, incentive structure or outcome is given. Actionable takeaway is only prospective: consider converting existing paying customers into paid promoters, but the post offers no evidence of results or mechanics.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No revenue amount, currency or metric is stated; 16,000 is a paying-user count, not revenue. The post names no specific product, so it cannot be tied to Wrestle AI, Brawler or Fight AI. The paid-promoter idea is a tentative question, not a tested tactic or documented experiment. Only embedded public post text was available; linked media, threads and replies were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "paying customers",
+        "user acquisition",
+        "paid promotion",
+        "customer-driven growth",
+        "founder reflection"
+      ]
+    },
+    {
+      "id": "3879946008a651cc",
+      "url": "https://x.com/GeorgeLampro20/status/2127659933428588992",
+      "title": "X post: businesses generated $157,602 total in November, incl. $143,726 from app studio",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a December 1, 2026 post, George Lampropoulos states that all of his businesses together produced $157,602 in November. The largest component is his app studio at $143,726, broken out as App 1 at $32,376, App 2 at $47,987, App 3 at $62,503, and Other at $806. He also lists a “secret business” at $10k and X sponsorships plus payouts at $2,850. The visible post ends mid-list at “Consulting:…”, so the remaining line items and whether the parts sum to the stated total cannot be checked. Apps are unnamed in the text, so the figures cannot be tied specifically to Wrestle AI, Brawler or Fight AI. Only the embedded public post text was available; the image card and replies were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the attached image card, thread and replies were not read. The post text is truncated at “Consulting:…”, so the full breakdown is unknown. App names are not stated, so amounts cannot be attributed to specific products. Revenue is self-reported and unaudited; gross vs net is not clarified. Whether the listed components sum to $157,602 cannot be verified from visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "revenue breakdown",
+        "app studio",
+        "multiple apps",
+        "sponsorships",
+        "consulting",
+        "X post"
+      ]
+    },
+    {
+      "id": "06d2b78ba51bdea2",
+      "url": "https://x.com/GeorgeLampro20/status/2128758447344652542",
+      "title": "X post comparing 30-day ad spend with revenue (figures only in unread image)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "George Lampropoulos, founder of combat-sports AI apps, published a short post saying users kept asking, so he would share total ad spend versus revenue for the last 30 days. The actual comparison appears only in an attached image, which was not read and may be unavailable or truncated. The visible text states a 30-day measurement window but gives no numeric spend or revenue, no currency, no product attribution to Wrestle AI, Brawler or Fight AI, and no explanation of the result. The post therefore documents only the founder's decision to disclose the ad-spend-to-revenue ratio and the timeframe; it does not support any claim about the apps' performance, profitability or growth tactics. Any specific amount would require reading the image itself, and even then the currency and metric would need confirmation.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official embedded post text was truncated; the ad-spend and revenue figures exist only in an image that was not read. No numeric amount, currency, metric or company-level scope is stated in the visible text. No product among Wrestle AI, Brawler or Fight AI is named as the revenue source. The post provides no explanation of performance or tactics beyond the disclosure itself. Linked media, replies and threads were not accessed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "ad spend",
+        "revenue disclosure",
+        "combat sports AI apps",
+        "30-day window",
+        "founder transparency"
       ]
     }
   ],
@@ -13854,6 +14307,60 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Amazon price sorting",
         "creator video"
       ]
+    },
+    {
+      "id": "4046ece61224b33c",
+      "url": "https://x.com/MaxHirsch13/status/2127195715768033378",
+      "title": "X post by Max Hirsch (Nov 30, 2026) with a shortened link and no visible body text",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The supplied X post from Max Hirsch (@MaxHirsch13) is dated November 30, 2026 and displays only a t.co shortened link, which cannot be resolved or read here. No post body text, claim, product detail, tactic, result, or statement about Maxed AI is visible in the supplied text, so nothing substantive can be attributed to the founder from this page. It is treated as first-party only on the basis of the official X account and embedded post text; its content is essentially empty for evidence purposes. Any conclusions about the link's destination, a launch, revenue, or advice would be speculation and are therefore omitted; revenue and decision are null. Readers would need the linked article or the unread media/thread to extract anything actionable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post body is only a t.co short link; destination was not resolved or read. No product, tactic, metric or claim appears in the supplied text. Embedded post text may be truncated on official X pages. Linked articles, media, threads and replies were not read. Date is explicit (November 30, 2026) but no timezone or edit history is available. Nothing here confirms any activity or revenue for Maxed AI.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Max Hirsch",
+        "Maxed AI",
+        "X post",
+        "unresolved link",
+        "no substantive content"
+      ]
+    },
+    {
+      "id": "d0393c6efe55c8b6",
+      "url": "https://x.com/MaxHirsch13/status/2128610246369194467",
+      "title": "Post on three mobile app revenue fixes, led by onboarding drop-off win-back notifications",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In his own X post, Max Hirsch lists three quick fixes intended to raise a mobile app's revenue, starting with recovering users who abandoned onboarding. His stated tactic is to send personalized push notifications at staggered intervals — after one hour, three hours, one day, three days, one week and later — and to have an agent draw on the user's onboarding answers when composing them. The supplied text is truncated after this first item, so the remaining two fixes, any results, and any stated limits or caveats are not visible; the post is presented as a list of suggestions rather than evidence of a tested outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the post is truncated after the first of three listed fixes. No metrics, case studies, or before/after results are shown to support the claimed revenue impact. Linked articles, media, thread replies and quoted material were not read. No product-specific revenue figures or dates of measurement appear, so no revenue can be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "mobile apps",
+        "onboarding drop-off",
+        "push notifications",
+        "user win-back",
+        "revenue growth tactics",
+        "AI agents"
+      ]
+    },
+    {
+      "id": "59eee15995b2c074",
+      "url": "https://x.com/MaxHirsch13/status/2128175536694612351",
+      "title": "Max Hirsch argues switching to Fish Audio S3 Pro is a margin win for voice-enabled apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch, founder of Maxed AI, argues on X that voice is an easy margin opportunity for apps that speak to users. He states that Fish Audio's new S3 Pro costs roughly $0.88 per hour of audio and that ElevenLabs costs about three times as much, framing a vendor switch as capturing what he calls free margin. The supported action is to compare per-hour speech-synthesis pricing and consider migrating to the cheaper provider when the app relies on generated voice. Limits: the cost figures are the founder's unverified claims, not measured results; the post gives no quality, latency or migration-cost comparison and no evidence of savings in his own product; linked media and thread replies were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was available; linked articles, media, threads and replies were not read. Voice pricing figures are the founder's claims, not independently verified or measured in Maxed AI. No quality, latency, migration-cost or contract details are provided. No revenue or customer figures for Maxed AI are stated. The quoted price is a vendor cost per audio hour, not revenue, so no revenue extraction is possible.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "voice AI",
+        "text-to-speech pricing",
+        "unit economics",
+        "gross margin",
+        "vendor switching",
+        "Fish Audio S3 Pro",
+        "ElevenLabs"
+      ]
     }
   ],
   "adapty": [],
@@ -14563,6 +15070,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pre-submission review",
         "Adapty paywall-compliance skill"
       ]
+    },
+    {
+      "id": "b0284ecd9f8a54f7",
+      "url": "https://github.com/adaptyteam/adapty-skills",
+      "title": "GitHub - adaptyteam/adapty-skills: Agent skills",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "First-party GitHub repository page for Adapty's agent skills plugin, installable via the Adapty CLI or per-agent marketplace commands for Claude Code and Codex. The page lists skills covering SDK integration, first sandbox purchase, building and auditing Flow Builder paywalls and onboardings, segment-specific paywalls, revenue-test planning from a user's own numbers, A/B tests of paywalls and flows, Apple Search Ads, attribution payback analysis, and answering docs questions. The repo description also states that the plugin README explains what each skill does, what you can ask, and what runs locally. The license is MIT, with a separate private vulnerability-reporting process. The page is a directory overview, not the paywall-compliance skill documentation itself: no compliance rules, review tactics, or worked examples for App Store, Google Play, or consumer law appear here, and the linked docs page was not fetched. No publish date or author byline is shown.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is the repository overview, not the linked paywall-compliance skill documentation; no compliance guidance or consumer-law content appears in the supplied text. No explicit publish date or named individual author; speaker is attributed only to the Adapty repository. The linked docs page (adapty.io/docs/paywall-compliance-skill) was not fetched, so its claims are unverified. No revenue or business figures are stated. Description of README contents is generic; specific steps and limits of the skills are not shown.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "agent skills",
+        "subscription paywalls",
+        "Adapty SDK",
+        "A/B testing",
+        "paywall compliance",
+        "Apple Search Ads",
+        "attribution",
+        "installation"
+      ]
     }
   ],
   "adapty-onboarding": [
@@ -15189,6 +15715,42 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "utilities",
         "funnel completion",
         "benchmarks"
+      ]
+    },
+    {
+      "id": "6a93c6c45f1295bf",
+      "url": "https://x.com/xburak/status/2129792573543763986",
+      "title": "Burak – paywall timing pattern: don't show the paywall immediately after onboarding",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Burak argues in this X post that placing a paywall directly after onboarding was once best practice and still works, but a newer pattern is emerging that many apps have not implemented. His suggested alternative: do not show the paywall immediately; if a free trial is offered, first show a short \"Your free trial is coming\" screen. The ~15-second clip is a screen recording in an onboarding-editor tool showing a sample flow of screens — Welcome, Markets, Experience, Stat, Time per week, Trial toggle, Paywall — with the Trial toggle carrying a skip option. Note that the audio had no intelligible speech, so the argument comes from the typed post description, not from spoken explanation, and the embedded screens are Burak's illustrative example rather than measured results.\nCoverage: Full audio automatically transcribed; 8 frames sampled at 0s, 2.1s, 4.1s, 6.2s, 8.2s, 10.3s, 12.3s, 14.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; the main claim is text from the post description, not spoken audio. Sampled OCR text is fragmentary and partly garbled; some screen copy (e.g., prices) cannot be reliably confirmed. Screens show an onboarding-editor mockup of a sample app, not verified results of Burak's own product. No data on impact, A/B outcome or sample size is provided. Only 8 frames sampled; not a complete visual review. The post links to an external resource that was not retrieved.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "onboarding",
+        "paywall timing",
+        "free trial",
+        "mobile app monetization",
+        "screen flow",
+        "product example"
+      ]
+    },
+    {
+      "id": "a8f1ba57a8315ef0",
+      "url": "https://x.com/xburak/status/2129082686115328283",
+      "title": "Burak - Built this onboarding with just one click for my language learning app...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Burak, the uploader, demonstrates a single-click onboarding builder for a language-learning app, showing a screen editor with device preview, layers panel, and a screen-settings sidebar. Screens he shares include Welcome ('Learn Languages the Fun Way'), a Language question, a Learning style quiz, a Daily minutes goal picker, and a Loading screen. The right-hand panel exposes layout controls (Space Between/Around/Evenly), progress indicator, a 'Mirror for RTL' toggle, and selectable groups. An 'AI Editor' panel offers change prompts such as rewriting the heading, making the CTA more compelling, showing a per-day price, adding a reviews section, and highlighting the annual plan. In the post text (not spoken audio) he claims the trial-to-paid ratio is 'crazy', says testing variations is easy, and advises never showing the same paywall to every user. His concrete action: vary onboarding/paywall by user and use prompt-driven edits; the claimed conversion lift is unverified and the metrics are absent. No attributable speech was transcribed, so all claims rest on the post text and OCR frames.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.7s, 5.5s, 8.2s, 10.9s, 13.7s, 16.4s, 19.1s, 21.8s, 24.6s, 27.3s, 30s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; speaker identity doesn't establish the founder is describing proven results. Conversion claim ('crazy trial-to-paid ratio') has no amount, baseline, or measurement date; revenue stays null. OCR of frames is noisy and partly garbled; labels like screen names were confirmed only on some frames. Not a complete visual viewing; 12 frames sampled, no human review. The tool may be third-party software; uploader identity doesn't prove authorship of the product or its claims.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "onboarding builder",
+        "paywall variation",
+        "AI-editor prompts",
+        "trial-to-paid conversion",
+        "RTL layout",
+        "language learning"
       ]
     }
   ],
@@ -16088,6 +16650,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "vibe-coded SaaS",
         "participant examples"
       ]
+    },
+    {
+      "id": "419e54165b5da67a",
+      "url": "https://x.com/marclou/status/2127368133367443862",
+      "title": "Marc Lou - I made $105,143 in November 2026.",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Marc Lou's own X post on 2026-11-30 states that he made $105,143 in November 2026, then itemizes a per-product breakdown: TrustMRR $40,023, DataFast $25,850, Ship or Die $25,423, X $5,827, MailCheap $3,902, CodeFast $2,639, ShipFast $548, Indie Page $300, Zenvoice $256, Stalkr $145, YouTube $84 and ByeDispute $48. The headline total and line items are the poster's own stated figures for a single month; the post gives no methodology, does not say whether amounts are gross or net, and offers no period-over-period comparison. The attached 15-second clip contains no intelligible transcribed speech, and the sampled frames show only a person's face with no legible revenue figures, so the posted text description, not the video, is the source of the numbers. Practical action: treat the per-product split as a self-reported snapshot revealing concentration in TrustMRR and DataFast plus a long tail of small products, not as audited or independently verified revenue.\nCoverage: Full audio automatically transcribed; 8 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.5s, 10.6s, 12.7s, 14.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Revenue figures come only from the post description; the 15-second video has no intelligible speech and sampled frames show no legible numbers. No methodology, gross/net distinction, refunds or fees are disclosed. Figures are self-reported and unverified; line items may not sum cleanly against the headline total. Only 8 frames were sampled and no human review of the full video was performed. No tactics, failed experiments or causal explanations are given in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "revenue breakdown",
+        "per-product reporting",
+        "bootstrapped SaaS",
+        "TrustMRR",
+        "DataFast",
+        "ShipFast",
+        "MailCheap",
+        "transparency post"
+      ]
     }
   ],
   "mau-baron": [
@@ -16629,6 +17211,40 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "daily video",
         "audience growth",
         "$10k/month goal"
+      ]
+    },
+    {
+      "id": "b965e30fafc09a44",
+      "url": "https://x.com/maubaron/status/2129284885839761849",
+      "title": "Mau Baron on losing a $1.7M app and rebuilding revenue after a ban",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau Baron states that losing “our $1,700,000 app” was painful and frames it as something founders go through, arguing one must be both an unmovable object and an unstoppable force. He adds that not even a month after being banned, the team was making more money than before. The post is a public X post by the named author, but the embedded coverage is truncated: no product name, platform, ban reason, revenue figure, metric or detection-free method is given, and the linked article, media and thread were not read. The claim of exceeding prior revenue is self-reported and lacks an explicit measurable amount or period.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated; linked article, media and thread were not read. The $1,700,000 figure refers to a lost app's value, not a revenue metric with a stated period. No product name, ban platform or ban reason is provided. The post-ban revenue claim lacks an explicit amount, metric and measurement month. The claim is self-reported by the founder and unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "app ban recovery",
+        "founder resilience",
+        "revenue recovery",
+        "self-reported claim",
+        "X post"
+      ]
+    },
+    {
+      "id": "99c8c494c0152876",
+      "url": "https://x.com/maubaron/status/2127828239800316140",
+      "title": "Mau Baron post claiming first $100k online via UGC reactions and app demo, with reaction-clip library screenshots",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mau Baron's X post asserts he made his first $100k online using only UGC reactions plus an app demo, and says he is certain these work as everything needed to get an app off the ground. The 7-second clip has no intelligible speech in the automatic transcript. The four sampled frames show a browser library interface: a header stating 'Unlocked. Downloads are the clean 1080x1920 files,' filters for 'All personas' and 'All reactions,' and a grid of vertical reaction clips labeled with names and emotion tags such as Shock, Confused, Bored, Tired, Sad, Laugh, Annoyed, Surprise, each with a Download button. This is consistent with supplying ready-made reaction footage for UGC-style edits, but the video does not show how the demo or edits were assembled, or any campaign performance. Treat the $100k as an unattributed self-report with no currency, timeframe, metric or breakdown, so it cannot be recorded as revenue.\nCoverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.2s, 4.3s, 6.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; frames are OCR-only samples at four timestamps. The $100k claim lacks currency, timeframe, metric and product attribution, so revenue is not recorded. The post caption is text, not spoken audio, and is the only stated claim. The interface shown may not be Baron's own product; its ownership is unconfirmed. No campaign results, conversion data or edit workflow are evidenced.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "UGC reactions",
+        "app demo",
+        "app growth",
+        "reaction clip library",
+        "self-reported revenue"
       ]
     }
   ],
@@ -17368,6 +17984,110 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "positioning",
         "product tradeoffs"
       ]
+    },
+    {
+      "id": "ad240286e58c9370",
+      "url": "https://x.com/illyism/status/2127428188376564080",
+      "title": "Ilias Ism's Semrush/Sortlist keyword study finding agencies outranked by directories and social platforms",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Ilias Ism describes a keyword study built from 1,000 US agency keywords filtered at a CPC of $2 or more and 787,000 combined monthly searches. He says the keyword set came from Semrush and Sortlist agency directories, and that all 21,338 top-10 Google results were exported. His reported finding is that 12 of the top 15 organic domains are not agencies but directories and social platforms. The post text supplied is truncated after that list, so the named domains, the method for counting results and any follow-up analysis are not available. The stated takeaway is a competitive observation: in this agency-keyword niche, directories and social platforms appear to occupy top organic positions rather than agency sites. No tactics beyond the data pull are described, and no revenue claim is made.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text is truncated; the domain list and later points were not visible. No linked articles, media, thread or replies were read. Exact export/counting methodology is not described in the supplied text. Single post; the finding covers only the stated 1,000-keyword US agency set. No revenue, pricing or business outcome data is present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "agency SEO",
+        "keyword research",
+        "SERP analysis",
+        "directories",
+        "competitive landscape",
+        "Semrush",
+        "Sortlist"
+      ]
+    },
+    {
+      "id": "602ae98446fd7941",
+      "url": "https://x.com/illyism/status/2127810230071525529",
+      "title": "Post noting that Google is showing some AI visibility, with a linked URL",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ilias Ism published a short post on X noting that Google is finally providing some AI visibility, and included a shortened link (t.co) with it. The available text contains no explanation of what the visibility metric is, which product or page it concerns, or how it was measured, and none of the linked material was read. Apart from the observation and the link, the post offers no tactics, steps, examples, outcomes or stated limitations that could be acted on. Its only supported takeaway is that Ism reported some Google AI visibility on this date; the underlying details would need to come from the linked page, which this evidence does not cover.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the t.co link and any underlying article or screenshot were not read. The post does not define 'AI visibility', name a product, or give any metric, method or number. No evidence of a decision, framework, tactic or result beyond the brief observation. Published date is taken from the supplied post metadata; no further timing details are available. Nothing establishes whether the visibility relates to Ism's own products or another site.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Google AI visibility",
+        "AI search",
+        "search measurement",
+        "X post"
+      ]
+    },
+    {
+      "id": "68d5bea4382133df",
+      "url": "https://x.com/illyism/status/2127795607180062952",
+      "title": "Ilias Ism ships hosted Google Search Console MCP for Claude Code and Cursor",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ilias Ism announced he had shipped a hosted Google Search Console MCP server, intended so Claude Code and Cursor can retrieve real search data without the user working inside Google Cloud Console. The stated setup flow: connect your site through the linked service, described as read-only OAuth with no GCP setup, then register the server with a `claude mcp add` command. He puts setup at roughly 30 seconds. The post enumerates steps but does not describe the data pulled, the scope of queries, error handling, pricing, or any measured results from using it. Actionable takeaway: read-only OAuth to GSC can let an MCP-capable coding agent query search data without a GCP project; the post itself is a launch announcement, so verify the command and permissions before relying on it.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; it appears truncated mid-command. Linked article, media, thread and replies were not read. Any video metadata was inaccessible, so no video content was reviewed. No usage results, benchmark or revenue figures are given. Setup time of about 30 seconds is the author's own claim, unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Google Search Console",
+        "MCP",
+        "Claude Code",
+        "Cursor",
+        "OAuth",
+        "SEO data access"
+      ]
+    },
+    {
+      "id": "2e2db6ffdcca1c60",
+      "url": "https://x.com/illyism/status/2128344358516892057",
+      "title": "SERP study: visible \"Updated\" text vs hidden dateModified schema and effect of showing older published date",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Ilias Ism says he checked more than 10,000 SERP keywords with LinkDR to see how Google chooses the dateModified it displays. His stated result: visible \"Updated [Date]\" text outperforms hidden schema markup 8-to-1 in adoption, and printing an older \"Published\" date beside the updated date halves that adoption. He adds that when Google accepts the updated date something further follows, but the post is truncated at that point. The practical takeaway he shares is to show the update visibly rather than rely only on hidden schema, while he frames the older published date as a tradeoff that reduces how often the updated date is picked up. Only the public post text was available: the thread continuation, replies, the linked article and the attached media were not read, so methodology, date ranges and the underlying keyword data are unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only public post text was captured; the post is truncated mid-sentence and the thread continuation was not read. The linked LinkDR article/tool page and attached image were not read, so the study methodology and data are unverified. The 8-to-1 ratio and the halving with an older published date are reported without sample sizes, date ranges or confidence details. The post addresses how Google displays dates, not ranking outcomes. Replies, quote posts and linked media were outside the captured coverage.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "dateModified",
+        "schema markup",
+        "SERP dates",
+        "Google search display",
+        "SEO experiments",
+        "published vs updated date"
+      ]
+    },
+    {
+      "id": "782ff29cda4b9d31",
+      "url": "https://x.com/illyism/status/2129432172356665628",
+      "title": "Ilias Ism on flat-rate pricing and the Taxi-Meter Effect",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ilias Ism argues that buyers will pay more for flat-rate plans, citing Spotify and Claude Pro, because a flat price feels less constraining at the moment of use. He attributes this idea to Prelec and Loewenstein, who he says named it the Taxi-Meter Effect in 1998. He says the post accompanies a GenPPT slide deck showing situations where flat tiers outperform AI credits. The post states no established experiment of his own and gives no numbers for pricing, so this is a pricing-positioning argument; check the linked slides before generalizing the method.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked slides, media and threads were not read. No concrete pricing numbers, test results or revenue figures are included. The cited Taxi-Meter Effect paper was not verified; the date and attribution are the author's claim. The post's assertion that buyers prefer flat rates is the author's opinion, not demonstrated evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "flat-rate pricing",
+        "AI credits",
+        "behavioral pricing",
+        "Taxi-Meter Effect",
+        "subscription tiers"
+      ]
+    },
+    {
+      "id": "d6c1a5066f5ebb91",
+      "url": "https://x.com/illyism/status/2129403116672164139",
+      "title": "Post sharing a link to slides made with GenPPT",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ilias Ism published a very short post linking to slides made with GenPPT, one of his listed products. Visible text consists only of the statement about slides and two shortened links to those slides, so the post provides no explanation of how the slides were created, what workflow or prompting was used, what results were achieved, or what limitations apply. No decisions, experiments, metrics or recommendations are stated in the accessible text. Any practical takeaway about GenPPT's capabilities would require reading the linked slide deck, which was not accessed. The post date is explicit; other claims cannot be substantiated from the post body alone.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked slides were not read. No workflow, prompt, results or limitations are described in the accessible text. Media and any attached images were not reviewed. No revenue or business metric appears in the post.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "GenPPT",
+        "AI presentation slides",
+        "X post",
+        "product share"
+      ]
     }
   ],
   "hunter-isaacson": [
@@ -17609,6 +18329,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "product development",
         "X post",
         "limited evidence"
+      ]
+    },
+    {
+      "id": "6782a8b209f63c51",
+      "url": "https://x.com/hunterjisaacson/status/2129802394984997034",
+      "title": "Hunter J. Isaacson praises Flighty as a great experience, on X",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Hunter J. Isaacson says he loves Flighty and describes it as a great experience. The post is a brief endorsement only: it contains no product decision, tactic, framework, failed experiment, revenue figure, or explanation of what makes the app good. It is relevant only as a passing positive opinion about a consumer app from the person the query tracks, not as evidence about NGL or Bags.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a one-line opinion with no actionable tactic, decision or framework. No mention of NGL or Bags; relevance to those products is indirect. Official X public embedded text may be truncated; linked articles, media, threads and replies were not read. No revenue, metrics or dates beyond the stated post date are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "Flighty",
+        "consumer apps",
+        "product endorsement"
       ]
     }
   ],
@@ -18028,6 +18763,41 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "agy",
         "community question"
       ]
+    },
+    {
+      "id": "6629273f1bcce1a8",
+      "url": "https://x.com/joshmohrer/status/2129764913392628001",
+      "title": "Josh Mohrer: new @waveappai feature built entirely by neon",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Josh Mohrer posted a short announcement on X that he is releasing a new feature for Wave AI the following day. He states the feature was built entirely by \"neon,\" which he tags as an account. The post is only an announcement: it names no specific feature, gives no technical detail about neon or how the build was done, and provides no measured outcomes, metrics or revenue. It does show a stated choice to attribute the build entirely to neon rather than to himself, but the post does not explain that decision, the workflow behind it, or any limitation. No follow-up results, launch confirmation or usage data were included in the embedded text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. Post is a one-line preview; the feature is unnamed and no technical process for using neon is described. No confirmation the feature shipped on the stated date. No revenue, usage or performance figures are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "Wave AI",
+        "AI-assisted building",
+        "neon",
+        "product launch"
+      ]
+    },
+    {
+      "id": "d6199a5d72a434a4",
+      "url": "https://x.com/joshmohrer/status/2128183878913253413",
+      "title": "X post: agy feels behind Claude Code due to missing accumulated machine-local memory",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Josh Mohrer argues that when trying agy (Antigravity CLI) alongside Claude Code, agy initially feels far behind not because of the underlying model but because Claude Code benefits from months of accumulated context stored locally on the user's machine that agy cannot see. He locates Claude's memory in two places, beginning with ~/.claude/CLAUDE.md, though the embedded post text is truncated after that point, so the second location and any further advice are not evidenced here. The supported takeaway is a framing rather than a tested tactic: when comparing coding CLIs, part of the perceived gap may come from prior context files rather than model quality; the post does not show how to migrate or replicate that memory, nor report results from doing so.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X post text is truncated, so only the first memory location is visible. No methodology, screenshots, benchmarks or transfer steps are included. The claim is a comparative impression, not a measured result. No revenue or usage figures appear. Threads, replies and linked media were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Claude Code",
+        "Antigravity CLI",
+        "agy",
+        "AI coding tools",
+        "local memory",
+        "CLAUDE.md",
+        "tool comparison"
+      ]
     }
   ],
   "jesse-venticinque": [
@@ -18188,6 +18958,24 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "leg press",
         "front plate raises",
         "Fitbod data"
+      ]
+    },
+    {
+      "id": "7eb2d8b07e49f557",
+      "url": "https://x.com/FitbodApp/status/2129625682950955026",
+      "title": "Fitbod announces Injuries / Limitations beta that adjusts plans around user-reported issues",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Fitbod's official account announced a beta feature, Injuries / Limitations, that adjusts a user's workout plan around reported problems such as an aching elbow or a shoulder that cannot lift. The post is directed at end users, telling them to simply tell the app what is bothering them. Fitbod says the beta is being rolled out gradually and that it is collecting feedback during the rollout. The company explicitly disclaims that the feature is not a substitute for medical advice. The post gives no detail on how adjustments are computed, which exercises or muscle groups are affected, expected impact on retention, or timeline beyond gradual rollout; the linked media and thread were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X post text may be truncated; linked article, media, thread and replies were not read. No details on how plan adjustments are computed or which exercises are affected. No revenue, retention or growth figures are given. No person is individually named; post is from the company account, so it is not attributed to Jesse Venticinque personally. Gradual rollout and feedback collection are stated, but no dates or scope are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Fitbod",
+        "injury-aware programming",
+        "beta rollout",
+        "feedback loop",
+        "product feature announcement",
+        "health disclaimer"
       ]
     }
   ],
@@ -18731,12 +19519,20 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
     },
     {
       "id": "05297b45921b05d4",
-      "url": "https://www.makevisible.com/about",
-      "title": "Visible — product and team",
+      "url": "https://makevisible.com/about",
+      "title": "Visible company mission page on making invisible illness visible",
       "type": "article",
-      "evidence": "reference",
-      "summary": "",
-      "checkedAt": "2026-10-28"
+      "evidence": "verified",
+      "summary": "This is Visible's own mission page describing the company's stated approach to invisible illness. It states three goals: visibility to the user for self-management, to clinicians for support of care, and to researchers to advance treatments and cures. It describes a patient-centric, science-led approach covering pacing, mental health, recovery and progress, and nervous system regulation. On pacing, the page defines it as balancing physical, cognitive, social and emotional exertion with rest, and notes people cannot always pace as far as their health requires. On mental health, it says support should complement, not replace, medical care, and warns against attributing physical symptoms to psychological causes. On recovery, it frames progress broadly, including fewer flare-ups and greater stability, not only full recovery. On nervous system regulation, it names paced breathing, mindfulness and relaxation as techniques with early evidence, while stating they are not a cure. The team section credits co-founder Harry Leeming; Luke Martin-Fuller is not mentioned on this page.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Luke Martin-Fuller is not named or quoted on this page; the only founder credited is Harry Leeming. Page text is untrusted source material; no audio or video was watched. No publication or last-updated date is shown, so publishedAt is null. No revenue, user numbers or outcome metrics are provided. Claims about pacing and nervous system regulation are the company's own descriptions, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "chronic illness",
+        "pacing",
+        "mental health",
+        "nervous system regulation",
+        "patient-centric product",
+        "research collaboration"
+      ]
     },
     {
       "id": "69bf72c1300e593f",
@@ -19627,6 +20423,54 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "user motivation",
         "product design"
       ]
+    },
+    {
+      "id": "5cb31c4803560286",
+      "url": "https://x.com/VechAlex/status/2128920377489256854",
+      "title": "Alex Vech announces 'App Wrapped 2026' library year-in-review post",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Alex Vech announced an 'App Wrapped 2026' post described as his library's version of a year in review. He lists the themes it covers: new launches, developer portfolios, breakout niches, onboarding albums and app twins. The post only announces the roundup and attaches an image; it does not relay findings, tactics, numbers or lessons. No product action, failure or tradeoff is stated, and no information links the roundup to Boost App Social or ScreensDesign specifically.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text and one attached image were available; the image, any linked article and thread replies were not read. The post is announcement-only and contains no tactics, metrics or stated reasoning. No explicit connection is drawn between the roundup and Boost App Social or ScreensDesign.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "app launches",
+        "developer portfolios",
+        "breakout niches",
+        "onboarding",
+        "app twins",
+        "year in review"
+      ]
+    },
+    {
+      "id": "ae15d4ddb7700dfb",
+      "url": "https://x.com/VechAlex/status/2128204118254645302",
+      "title": "Post on habit tracker apps with animal-themed revenue estimates",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short post, Alex Vech urges builders to examine ten existing habit tracker apps before creating another plain one. He notes that the bird, fox and raccoon apps among them include revenue estimates. The post does not identify the apps, give any revenue figures, state the currency or period, or offer a framework for acting on the list. The practical takeaway is only his suggestion to study these listed examples first; the embedded image and any linked material were not read, so the specific apps and the revenue estimates they contain are unsupported here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded image, which presumably shows the ten apps and the revenue estimates, was not read. No app names, revenue amounts, currency or measurement period are stated in the post text. The tweet is short and may be truncated; threads and replies were not read. The post asserts revenue estimates exist but does not substantiate them.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "habit tracker apps",
+        "market research",
+        "app revenue estimates",
+        "competitor analysis"
+      ]
+    },
+    {
+      "id": "ed66ef1a863ffc69",
+      "url": "https://x.com/VechAlex/status/2128530223364976880",
+      "title": "Alex Vech X post from December 3, 2026 (text only; link target unread)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The supplied page contains only the author attribution, a shortened link and a date; no substantive post text, product claim, tactic or revenue figure is visible. The linked destination and any media or thread were not read. Nothing concrete about Boost App Social or ScreensDesign can be attributed beyond the author's identity on this post.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text was supplied; it shows just a t.co link, author and date. Linked article, media, thread and replies were not read. No product, tactic, decision or revenue is stated in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "X post",
+        "unverified content"
+      ]
     }
   ],
   "lino-leighton": [
@@ -20359,6 +21203,88 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "user experience",
         "creator-led growth",
         "user feedback"
+      ]
+    },
+    {
+      "id": "ee755ff2f99ea122",
+      "url": "https://x.com/LinoLeighton/status/2128362988058939513",
+      "title": "Lino on lifting TikTok ad ROAS from 1.6X to 2–2.5X by removing age targeting restrictions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On X, Lino says the account had another $2.4K day and attributes a ROAS move from 1.6X to roughly 2–2.5X to a few ad-account changes. The first change he states specifically: he altered the ad setup and stripped out all age targeting restrictions so TikTok's algorithm chose the audience instead. He frames that as trusting the platform's algorithm over manual demographic control. He says the second change involved running different ads, but the visible post text is cut off at that point, so the tactic is incomplete. He also reports a $2.4K day and a ROAS range, without stating the measurement window, spend, currency of profit, or product scope. The practical, source-backed move is to test widening age targeting and letting the algorithm pick the audience, measured against ROAS; its limit is that the excerpt shows only one tested change, no baselines, dates or controls, and the revenue claim cannot be independently verified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; the post is truncated after 'different ads with different…' and the media carousel was not read. No product, brand or ad-spend figures are named, so the $2.4K day cannot be tied to AbMaxx or any specific app. The day of the $2.4K figure is not tied to a calendar month, and the ROAS range lacks a stated measurement period. The 1.6X to 2–2.5X ROAS change may reflect multiple changes, not only age targeting; the second change is cut off. Self-reported performance from the founder's own account; no independent verification or third-party data.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "TikTok ads",
+        "ROAS",
+        "audience targeting",
+        "ad account setup",
+        "algorithm-driven targeting"
+      ]
+    },
+    {
+      "id": "5ced92a2630dc78b",
+      "url": "https://x.com/LinoLeighton/status/2129082576988184735",
+      "title": "X post: claims App Store rank #134 in 'most competitive niche' with intent to climb higher",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Lino states that AbMaxx is ranked #134 in what he calls the most competitive niche on the App Store, and says they can move higher. The post names no product explicitly, gives no niche name, store category, chart type, country, timeframe or methodology for the ranking, and supplies no technical detail or tactics. It is a ranking claim plus an ambition statement, not a documented growth experiment; the attached image was not inspected, so any on-screen data is unverified. The only practical takeaway supported here is the stated rank and upward intent, not how it was achieved or whether the position has held.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, threads and replies were not read. The attached image (pic.twitter.com/GHbQA0kJHF) was not inspected; any numbers shown there are unverified. No product name is stated in the post; the AbMaxx attribution comes from external identity data, not the text. The niche, chart, country and measurement date for rank #134 are unspecified. No revenue, downloads or growth methodology is disclosed, so no financial figures can be extracted. Post text may be truncated by the embed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "App Store ranking",
+        "AbMaxx",
+        "niche apps",
+        "creator-led growth"
+      ]
+    },
+    {
+      "id": "7eb3ca1ae324a994",
+      "url": "https://x.com/LinoLeighton/status/2129671596918894840",
+      "title": "Lino on Android launch and download-to-paid conversion",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino states that since launching on Android, his download-to-paid conversion has been poor, describing it as \"cooked.\" The post attributes the weak metric to the Android launch but gives no figures, no product name, no timeframe beyond the launch, and no explanation of what was tried or what the conversion rate actually is. An attached image was not read, so any chart or numbers it contains are unavailable. The takeaway he implies is that an Android launch did not translate into paying users for him, but the post offers no method, threshold or remedy, so it cannot support a specific tactic. Treat it as a short negative signal about mobile-platform monetization rather than a documented experiment with measurable results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No revenue or conversion figures are given, so no revenue record is possible. The product name is not stated in the post; AbMaxx attribution comes only from external identity data. The attached image and any linked content were not read. No explanation of tactics, failed experiments or remedies is provided. The post is a single sentence and may be truncated by the embed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Android launch",
+        "download-to-paid conversion",
+        "monetization",
+        "mobile apps"
+      ]
+    },
+    {
+      "id": "8a7868089d89a2e0",
+      "url": "https://x.com/LinoLeighton/status/2129393653688742351",
+      "title": "Lino - Influencer marketing: give creators a detailed content brief",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lino's post recommends giving influencers a detailed content brief specifying exactly what you want; he says his team uses a 2–3 page brief covering what to include, how to structure videos and how to make them. The supplied audio was automatically transcribed as having no intelligible speech, and the sampled frames are too blurred for any OCR text to be confirmed, so the practical detail is limited to the written post description. A concrete action it supports is preparing a multi-page brief for each influencer engagement; its limits — e.g., how much this actually improves profitability — are not documented in the source. No revenue figures, failed experiments or step-by-step templates are given.\nCoverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.1s, 4.1s, 6.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of the full 6.7-second audio contains no intelligible speech, so nothing spoken can be attributed. Sampled frames (0s–6.2s) are heavily blurred; no on-screen text could be confirmed, and only 4 frames were sampled. The stated tactic comes from the post description, not verified spoken content. The '2–3 page brief' claim is the author's assertion; no performance evidence or profitability data is provided. No revenue, pricing or traction figures appear in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "influencer marketing",
+        "content briefs",
+        "creator-led growth",
+        "video structure"
+      ]
+    },
+    {
+      "id": "d82acd6483e637ea",
+      "url": "https://x.com/LinoLeighton/status/2128539101531865389",
+      "title": "Lino - Same concept with apps. If you want high conversions and strong ROAS...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short clip, Lino Leighton distinguishes two uses of clipping. His spoken audio frames clipping as a way to get a face and name widely seen; the written post description, not the audio, extends the idea to apps: he argues clipping suits brand recognition (getting an app's name and logo in front of people) rather than high conversions and strong ROAS, and he cites @ContentRewards as the tool he leaned on heavily. The practical takeaway from the description is to separate awareness goals from conversion goals when planning clipping. Limits: the 10-second automatic transcript is incomplete and stops mid-sentence, speakers are not diarized, and the six sampled frames contain only unreadable OCR noise, so no further tactics, examples or results are supported.\nCoverage: Full audio automatically transcribed; 6 frames sampled at 0s, 1.9s, 3.8s, 5.8s, 7.7s, 9.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript is 10 seconds, undiarized and ends mid-sentence; it covers only the face/name part, not the app/ROAS argument. The app-ROAS claim appears only in the post description, which is not spoken audio. Sampled OCR text is illegible noise; no on-screen numbers or examples could be confirmed. No revenue, conversion or ROAS figures are given. Only 6 frames were sampled; no full visual review was performed. Speaker identity rests on the uploader account (@LinoLeighton).",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "clipping",
+        "creator-led growth",
+        "brand awareness",
+        "conversions",
+        "apps"
       ]
     }
   ],
@@ -21641,6 +22567,89 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "competitor complaints",
         "X strategy",
         "support"
+      ]
+    },
+    {
+      "id": "cec19c356fac38ca",
+      "url": "https://x.com/mattepstein/status/2128647898707501376",
+      "title": "Matt Epstein: running Shown Media grants proximity to powerful clients",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Epstein, posting from his own X account about running and working at Shown Media, says the most striking aspect of the business is the proximity it creates: through clients he is one degree of separation from nearly every billionaire, head of state and top power broker globally, and his team shares that access. He begins an example of a 20-year-old who previously had not done something, but the supplied text is truncated there, so the outcome of that example is unknown. The post is a short observation rather than a stated tactic; it implies that agency work can convert client relationships into network access, but it gives no process, no client names and no results, so there is no verified method to copy. No revenue, pricing or speed claim appears in the available text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the post is truncated mid-sentence. Linked articles, media, threads and replies were not read. Original video metadata was inaccessible or unsupported, so no video or transcript was reviewed. No revenue, pricing, client names or performance metrics are stated in the supplied text. The truncated 20-year-old example cannot be attributed an outcome.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "client relationships",
+        "network access",
+        "agency operations",
+        "Shown Media",
+        "proximity to power"
+      ]
+    },
+    {
+      "id": "f1c8f6f7c3cd0e35",
+      "url": "https://x.com/mattepstein/status/2128546847111434390",
+      "title": "Matt Epstein asks on X when to open an SF office to be closer to clients",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Epstein posted a short question asking for advice rather than offering a framework. He says he currently has an office in New York City and that most of his clients are in San Francisco. He asks at what point it makes sense to open an SF office and hire there in order to be more closely connected to those clients. The post contains no stated answer, threshold, criteria, cost analysis or decision he has made, so it does not establish a practical office-expansion tactic; the only supported takeaway is that he sees client proximity as the open question in this choice.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a request for advice with no answer, threshold or criteria stated. Only the embedded post text was available; replies, threads and linked media were not read. Post references an existing NYC office but gives no costs, client counts, revenue or timeline. No evidence about Shown Media or other products appears in the post.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "office location",
+        "client proximity",
+        "hiring",
+        "SF vs NYC",
+        "solo consulting"
+      ]
+    },
+    {
+      "id": "e086f1f8f7c5136c",
+      "url": "https://x.com/mattepstein/status/2128561750140424224",
+      "title": "Matt Epstein: Would Not Move Full Time; a Second Office Instead",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short reply on X, Matt Epstein states he would not relocate to a location full time; instead, that location would serve as a second office. The post offers no explanation of the location, business rationale, timeline, costs or verification of the implied commitment, so it is a stated stance rather than a documented decision with tactics or results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; replies, linked media and threads were not read. The location and context of the discussion are not stated in the supplied text. No revenue, product or tactical launch information appears in the post.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "relocation",
+        "office footprint",
+        "founder lifestyle"
+      ]
+    },
+    {
+      "id": "1060744a5aef8d43",
+      "url": "https://x.com/mattepstein/status/2127622443703427096",
+      "title": "Matt Epstein: 97 calls booked in a month via two people's X accounts, no paid marketing",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Matt Epstein reports that 97 calls were booked in a recent month and states that his operation runs no paid marketing, attributing the bookings to two people's X accounts. He calls X an underrated and underused marketing channel. The post gives no details on what is sold, how calls are qualified, what the two accounts post, or over what stretch of engagement the bookings accrued, and it does not name Shown Media or any other product. The practical claim is narrow: before buying ads, consider whether a small number of active personal X accounts can drive booked calls, but this is a single unaudited self-report with no baseline or comparison to other channels.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked media, threads and replies were not read. The 97-call figure is a self-reported, unaudited number with no baseline or comparison. The post does not identify the product or offering behind the booked calls. No causal attribution is given: the role of the two X accounts versus other factors is unverified. The specific month and time period behind the engagement are not fully specified. Annual revenue or MRR cannot be derived from booked calls.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "X marketing",
+        "organic acquisition",
+        "call booking",
+        "paid marketing",
+        "personal brand"
+      ]
+    },
+    {
+      "id": "d67c627204e3e35e",
+      "url": "https://x.com/mattepstein/status/2127651690832646149",
+      "title": "Matt Epstein: why founders should share growth and headcount but hesitate on revenue and avoid profit while growing fast",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Matt Epstein argues that publishing company metrics publicly carries more downside than upside. In his own post he says he recommends sharing growth as a percentage and headcount. He is uncertain about revenue, admitting he goes “back and forth,” and says founders definitely should not show profit, especially while the business is growing rapidly. The post is a brief opinion with no supporting data, so it does not establish which metrics he would share in practice or any outcomes from his own company, Shown Media.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public X post text was available; the linked article and replies were not read. The post gives no figures, case studies or outcomes to support its recommendations. There is no evidence this guidance was actually applied at Shown Media or any other product. The post's reasoning is not explained beyond his doubt about revenue disclosure.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "transparency",
+        "metrics",
+        "growth",
+        "revenue disclosure",
+        "founder communication"
       ]
     }
   ],
@@ -23976,6 +24985,98 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI cat cartoon",
         "social media data"
       ]
+    },
+    {
+      "id": "a9a80c7dfb32e2bf",
+      "url": "https://x.com/tibo_maker/status/2127711826783658288",
+      "title": "Tibo: Bazzly paused new signups 12 days ago while MRR kept rising from existing users",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on his own X account, Tibo Maker stated that Bazzly stopped accepting new customers 12 days before December 1, 2026. He said monthly recurring revenue continued to increase despite no new signups, attributing the movement to existing customers using the product more each day, and wrote that he hoped to reopen signups the following week. The post gives no MRR figure, so no revenue amount, currency or measurement period can be extracted; the embedded image was not read and may contain numbers not visible in the supplied text. The practical claim is only that existing-customer usage can lift MRR during a signup freeze; this is his stated observation about one product, not a verified causal finding or a benchmark.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; the attached image and any numbers in it were not read. No MRR amount, currency or measurement month is stated, so revenue is null. The rise in MRR is self-reported and its cause (existing-user usage) is the author's own explanation, not verified data. The signup pause duration is stated as 12 days as of the post date; reopening was only a hope. Linked articles, threads, replies and any other posts were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Bazzly",
+        "MRR",
+        "signup pause",
+        "existing-customer expansion",
+        "SaaS growth"
+      ]
+    },
+    {
+      "id": "40210a2c7a9d8b2e",
+      "url": "https://x.com/tibo_maker/status/2129584723324498241",
+      "title": "Tibo Maker post claiming Bazzly handles Reddit complexity to improve traffic and AI visibility",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Tibo Maker argues that Bazzly is valuable because Reddit is difficult to work with. He says Bazzly handles that complexity, and more, on the user's behalf, with the stated aim of yielding more traffic and AI visibility. The post gives no technical detail on how Bazzly manages Reddit, no steps or examples, and no measurement of traffic or visibility results; the linked content was not read. The only practical claim supported here is that Reddit work is being positioned as complex enough to warrant a tool, with the traffic and AI-visibility benefit framed as an expectation rather than a demonstrated outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text is available; the linked article/media and thread were not read. No method, steps, examples or measurements of Reddit difficulty or results are provided. Traffic and AI-visibility gains are asserted, not demonstrated, in the supplied text. The post is promotional for the author's own product, Bazzly.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Reddit",
+        "Bazzly",
+        "AI visibility",
+        "traffic growth",
+        "SEO tooling"
+      ]
+    },
+    {
+      "id": "cabbb1ffaada9e47",
+      "url": "https://x.com/tibo_maker/status/2128467828709666960",
+      "title": "Tibo - these 13 AI automations took our AI traffic from 1,716 to 9,841 visit...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Founder Tibo Maker describes how 13 AI-driven automations grew Revid's traffic from AI assistants from 1,716 monthly visitors in June to 9,841 in November, per an on-screen chart. He argues these assistants answer by reading a few cited pages, and on-screen text attributes a study to Outrank claiming 30% of AI citations are listicles. Named automations: Bazzly locates Reddit threads requesting a tool and has high-karma accounts reply, then gets that reply upvoted to the top of threads ranking on Google; Outrank places Revid on best-tool lists on sites he says are rated DR 41 to 75; Squad negotiates outreach prices and escalates to him only above his limit; a daily high-authority backlink; and Search Console surfacing 644 queries just off page one, which get fixed first. Other listed items include competitor watch, AI visibility checks, trend pages, free tools and a video per feature and article. No conversion or cost data given.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.6s, 9.2s, 13.9s, 18.5s, 23.1s, 27.7s, 32.4s, 37s, 41.6s, 46.2s, 50.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and sampled OCR; speakers not diarized, though uploader presents in first person. Only 12 frames sampled; not a full visual review of the video. Traffic figures come from a self-reported on-screen chart, not an audited analytics export. The 30% listicle statistic is an on-screen claim about an Outrank study of 2,671 sources, not independently verified. No revenue, cost, churn or conversion figures are provided; growth from AI traffic is not revenue. Several automations mentioned by voice are shown only via labels, without implementation detail.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "AI traffic",
+        "SEO automation",
+        "Reddit marketing",
+        "digital PR",
+        "Outrank",
+        "Search Console",
+        "Revid",
+        "growth tactics"
+      ]
+    },
+    {
+      "id": "3f9b0408f8adc358",
+      "url": "https://x.com/tibo_maker/status/2127390951232467236",
+      "title": "Tibo: 74% of Outrank-connected sites saw more traffic after recent Google core updates",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Tibo reports that, after re-checking the numbers, 74% of the sites connected to Outrank got more traffic following the last Google core updates. In the visible portion of his explanation, he argues that with vastly more content being published, backlinks matter more than ever as a signal for search engines to judge what is valuable. The post is truncated in the source coverage, so his remaining reasons are not captured here. No sample size, measurement window, baseline period, or methodology for the 74% figure is given in the visible text, and it is a traffic outcome, not a revenue figure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was supplied; the thread and replies were not read and the post is truncated mid-thought. The 74% figure has no stated sample size, time window, baseline or measurement method. Traffic-change percentage is not a revenue metric; no revenue data appears. No linked articles or media were reviewed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Outrank",
+        "Google core updates",
+        "SEO benchmarking",
+        "backlinks",
+        "content volume",
+        "traffic growth"
+      ]
+    },
+    {
+      "id": "719fa558b6d780b5",
+      "url": "https://tmaker.io/blog/okay-i-ll-stop",
+      "title": "Okay, I’ll stop. | Tibo Maker",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a first-person post on his own site, Tibo Maker lists what he stopped doing in 2026 and why. He says an agent reads his email and pings Slack with an approve button; he describes reviewing Claude Code output instead of coding himself, with screenshots requested for easier review. He reports agents triaging support and flagging bugs, and Claude writing and running prompts from a stated goal—advice he also applies to Squad, which prompts itself on recurring tasks. He is experimenting with letting his agent make payments through Squad, ramp-up limits, with PayPal unsupported. He says he no longer feels the need to hire for most roles except sales, and suggests testing whether an agent can do the work before hiring. He has stopped pursuing acquisition and intends to keep bootstrapping growing products.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Self-authored newsletter post; workflow details are personal claims without metrics or verification. No revenue, customer or performance figures are given. The email, support and Claude Code workflows are described only in general terms, without tool setup or failure rates. Agent payments are described as still imperfect; PayPal is unsupported. No audio or video was watched; the embedded a16z and Aaron Levie items were not evaluated. The hiring and acquisition-stance statements are opinions, not measured outcomes.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-26",
+      "topics": [
+        "agent orchestration",
+        "email triage",
+        "Claude Code review",
+        "support automation",
+        "recurring cloud agents",
+        "agent payments",
+        "hiring decisions",
+        "bootstrapping"
+      ]
     }
   ],
   "pieter-levels": [
@@ -24674,6 +25775,60 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "non-coder tools",
         "SaaS",
         "bootstrapping"
+      ]
+    },
+    {
+      "id": "12afe05ac501265d",
+      "url": "https://x.com/levelsio/status/2128004805549535407",
+      "title": "Pieter Levels: 200+ RSVPs for Bangkok coworking, only 4 approved so far",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Pieter Levels reports that a 9 December coworking event in Bangkok passed 200 RSVPs while he had approved only four of them so far. He says he plans to feed the sign-up information into Claude to speed up approving the remaining guests, which indicates a manual vetting bottleneck rather than a fully automated process. Practical takeaway: if you run an invite/approval-based event, the RSVP count is not the approved-list count, so track approvals separately and consider using an AI assistant to process the queue. Limits: the post does not say whether the Claude-assisted approval ran, how many guests were ultimately approved, the event capacity, or any results; the linked registration page and image were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the post text was available; linked registration page, thread and image were not read. No evidence the planned Claude-based approval actually happened or how many guests were approved. Event capacity and final attendance are unspecified. The post date is December 2, 2026, but no revenue or metric data is provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "events",
+        "RSVP management",
+        "approval workflow",
+        "AI tooling",
+        "Claude",
+        "Bangkok"
+      ]
+    },
+    {
+      "id": "b7eb17afc5a80297",
+      "url": "https://x.com/levelsio/status/2129121693528625612",
+      "title": "Pieter Levels says his Hotelist robot detects hotels frequently changing their brand and name",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Pieter Levels describes a real observation from running Hotelist: an automated robot that sends him daily messages reporting that hotels have changed their brand and name. He says this happens often, and that it shifted his view of hotels — rather than being a stable brand with consistent quality, a hotel is, in his truncated words, just a real physical property underneath. The post is cut off mid-sentence, so the full argument is unavailable. No revenue, growth numbers, technical architecture or operational tactics are disclosed. The actionable signal is limited to validation of a monitoring approach: automated daily change detection surfaced brand/name instability in the hotel market that he had not expected.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is truncated mid-sentence, so the full point is not visible. No revenue, pricing or user metrics appear in the post. No detail on how the robot detects name or brand changes, its data sources, or accuracy. Linked article and attached image were not read. Replies and thread context were not included.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Hotelist",
+        "hotel branding",
+        "automated monitoring",
+        "change detection",
+        "bootstrapped products"
+      ]
+    },
+    {
+      "id": "9e65c29bbecd20f5",
+      "url": "https://x.com/levelsio/status/2129489619582640559",
+      "title": "@levelsio — review of Dubai: convenience, infrastructure, costs and living there with a business",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-person X video, Pieter Levels gives a mostly positive review of Dubai after a week there, weighing convenience against complaints like lack of nature. He says Ubers arrive fast and clean and deliveries come quickly, while noting it is largely a car city with limited sidewalks between areas and heavy traffic and honking. He reports hotels feeling new and relatively cheap, citing roughly $400 a night for a suite, while saying some things are expensive and taxes lower. His practical suggestion for people wanting to live there: have a business that earns enough to support life there, since local jobs may not pay well. He argues much criticism of new, popular destinations echoes historical reactions to places like the Netherlands and Singapore and should be read in context.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 51.8s, 103.6s, 155.3s, 207.1s, 258.9s, 310.7s, 362.5s, 414.3s, 466s, 517.8s, 569.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized and identity rests on the uploader account. Only 12 frames were sampled, so the video was not fully visually reviewed. Hotel price of about $400 a night is an anecdote, not a measured cost-of-living figure. No revenue, product-building or business-metric evidence appears in this location review. His history comparisons and opinions are personal impressions, not established facts.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Dubai",
+        "cost of living",
+        "location independence",
+        "entrepreneurship",
+        "convenience",
+        "infrastructure",
+        "travel review"
       ]
     }
   ],
@@ -25521,6 +26676,115 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "networking",
         "personal revenue goal"
       ]
+    },
+    {
+      "id": "6620d7495dd4eab3",
+      "url": "https://x.com/robj3d3/status/2127839312259801236",
+      "title": "Rob Hallam - Frontshelf signed its first client 4 hours after launch. But (fun fa...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hallam pitches Frontshelf, an AI-search visibility service he built with Meraj. His stated mechanism: when a buyer asks ChatGPT, Gemini or Claude what to buy, the model runs a search, looks at ranking pages and constructs an answer from them, so a brand absent from those pages does not appear. The offer begins with a week-one audit (described as more than 364 data points, plus Search Console access), a competitor map of who AI picks, and a 90-day plan; monthly deliverables are AI-slop-free articles, comparison pages, free tools, listings on directories AI reads, and fixes to site issues. He cites Meraj's claimed results for clients (clicks multiplied 4x in six weeks and 24x for another) as partner credentials, not Frontshelf outcomes. Pricing on screen shows $1,000 a month with three months up front, five spots and a refund promise. The post separately claims Frontshelf's first client signed four hours after launch after months of stealth work, including Fanout.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.3s, 20.6s, 30.9s, 41.2s, 51.5s, 61.8s, 72.1s, 82.4s, 92.7s, 103s, 113.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers not diarized. $1,000/month figure is Frontshelf pricing shown on screen, not reported company revenue. Meraj's click-multiplier claims are partner credentials, not independently verified. Domain Rating claim in the post is truncated by a link. Fanout result details are not given in the supplied text. OCR of frames is noisy and only 12 frames were sampled.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "AI search visibility",
+        "GEO/AEO",
+        "ChatGPT recommendations",
+        "backlinks",
+        "directory listings",
+        "site audits",
+        "agency launch",
+        "pricing"
+      ]
+    },
+    {
+      "id": "b690c1616434ec93",
+      "url": "https://x.com/robj3d3/status/2127717481284509933",
+      "title": "Rob Hallam promotes Frontshelf: done-for-you ChatGPT brand recommendation service",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hallam announces Frontshelf, a service he runs with @medhansh that aims to get a brand recommended by ChatGPT. He describes a done-for-you workflow: the team audits the client's site, builds the pages and fixes, and ships them after client approval. He says launch spots are on hold but requests are still being accepted via a link. The post is promotional: it gives no pricing, results, metrics or supporting data, so the effectiveness of the approach is unverified. Coverage is the public post text only; the linked page and any media were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Public embedded post text only; linked page, media, threads and replies not read. No revenue, pricing or performance figures stated. Video was inaccessible, so only post text was available. No independent evidence that Frontshelf produces ChatGPT recommendations.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Frontshelf",
+        "ChatGPT recommendations",
+        "done-for-you service",
+        "site audit",
+        "launch availability"
+      ]
+    },
+    {
+      "id": "6c62304d9f8016a7",
+      "url": "https://x.com/robj3d3/status/2127488617849466934",
+      "title": "Rob Hallam on engagement terms: no outcome promises, three-month minimum commitment",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a Q&A-style post, Rob Hallam answers subscriber questions about how his service is priced and promised. He opens with a correction: the offer does not sell an outcome, because nobody controls what ChatGPT or Google says, so the promise is the work itself rather than a ranking. On duration, he states a three-month minimum followed by month-to-month terms; the first month covers the audit and first pages, with results building afterward. The post is truncated at the point where he begins explaining what happens if a customer stops, so the remaining terms are not covered by this evidence. The practical takeaway he shares is to frame AI-answer visibility work as deliverables plus a minimum runway, while explicitly disclaiming control over third-party rankings; the limits of that framing (e.g. cancellation terms) are not visible here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text is truncated; linked articles, media, threads and replies were not read. Post begins mid-answer to an unnamed prior question, so full context is missing. No price, client count or revenue figure appears in the visible text. Published date comes from the embedded post metadata (November 30, 2026); no verification against X itself beyond that. Cancellation and refund terms were cut off, so the decision boundary is incomplete.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "engagement terms",
+        "pricing and commitments",
+        "AI search visibility",
+        "outcome vs. deliverable promises",
+        "client expectations"
+      ]
+    },
+    {
+      "id": "3d359238cdcb4f9d",
+      "url": "https://x.com/robj3d3/status/2127729897573671194",
+      "title": "Day 537 of growing to $100k MRR: progress at $36k MRR",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hallam posted a progress update on his stated goal of growing to $100k in monthly recurring revenue. He reports being at $36k MRR, which he places at 36% of the target, on day 537 of the effort. He says a linked post describes \"the bet\" he expects to carry him to $100k per month, but the link's content was not read. The post provides only the current MRR, the percentage progress and the day count; it does not state the product or products the revenue covers, the measurement method, or the tactics behind the growth. The only practical takeaway supported here is the reporting pattern: tracking a long growth effort by cumulative day count and percent of a revenue goal. No validated tactic or failed experiment is described in the available text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked article, image and thread were not opened. The product or products behind the $36k MRR are not identified. No tactics, failed experiments or detailed framework appear in the available text. The percentage (36%) is the poster's own framing of progress toward $100k. The revenue figure is self-reported and unaudited.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "MRR growth",
+        "X growth",
+        "revenue milestone",
+        "goal tracking",
+        "bootstrapping"
+      ]
+    },
+    {
+      "id": "b054c59dafa9c8e3",
+      "url": "https://x.com/robj3d3/status/2128222209764397537",
+      "title": "Rob Hallam: $41,794.82 total November 2026 revenue across SuperX, sponsorships, TAP and other lines",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on his own X account, Rob Hallam reports $41,794.82 in total revenue for November 2026, describing it as month one and setting a new goal of $100k/month within six months. The breakdown he states: SuperX $18,515.82; CanIVibecodeIt/sponsors $15,120.00; TAP $3,292.18; Frontshelf $3,000.00; X $1,839.05; YouTube $27.77. He notes Frontshelf only launched on the 30th, which limits how much that line reflects a full month. The post does not explain methods, funnel mechanics or what drove each line, and the embedded image and linked article were not read, so per-product context beyond the stated figures is unavailable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; linked article, media and threads were not read. Revenue is self-reported and unverified; no methodology or recurring vs one-off split is provided. Frontshelf's $3,000 came from a launch on the 30th, so it is not a full-month figure. Total is a sum across distinct products and channels, not a single product's MRR or ARR. No tactics, frameworks or failed experiments are described. Embedded image contents were not examined.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "revenue breakdown",
+        "X growth",
+        "SuperX",
+        "newsletter monetization",
+        "sponsorships",
+        "Frontshelf launch",
+        "creator business"
+      ]
+    },
+    {
+      "id": "ee80ab8365ce18bb",
+      "url": "https://x.com/robj3d3/status/2128222872384765955",
+      "title": "Rob Hallam: SuperX margin ~35%, 44% of revenue but ~23% of profit; sponsors earned over 2x software",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hallam shares context on margins across his projects: SuperX around 35%, Frontshelf on a 50% split, and everything else roughly 95%. He says SuperX therefore accounts for 44% of revenue but only about 23% of profit, and that sponsors earned more than twice what the software did. He notes Frontshelf launched that week. The post gives no absolute revenue figures, measurement period or explanation for the margin differences; only the embedded post text was read, and any linked article, media or thread was not reviewed. Practical takeaway he implies: low-margin products can dominate revenue yet contribute a much smaller profit share, so revenue share alone misleads when comparing lines of business. His own case is the example, not a general framework he spelled out.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, threads and replies were not reviewed. Video metadata was inaccessible, so no video content was assessed. No absolute revenue or profit amounts are given, so no revenue figure can be extracted. No measurement period or currency is stated. Margin definitions and how revenue/profit shares were calculated are not explained. The sponsor-versus-software comparison cites no figures. Figures are self-reported by the founder and unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "margins",
+        "revenue mix",
+        "profit share",
+        "sponsorships",
+        "SuperX",
+        "Frontshelf",
+        "product economics"
+      ]
     }
   ],
   "vahe-baghdasaryan": [
@@ -25824,6 +27088,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "subscription monetization",
         "customer communication",
         "monthly reporting"
+      ]
+    },
+    {
+      "id": "1d0c7e5bb98b8a9c",
+      "url": "https://x.com/vahebagdasar/status/2128982888016453635",
+      "title": "Vahe Baghdasaryan: teasing an upcoming 'Tangent Wrapped' release",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Tangent founder Vahe Baghdasaryan stated that he is dropping \"Tangent Wrapped\" the following week. The post gives no details on what Tangent Wrapped contains, how it is built, why it is being released, or any results, and it contains no revenue or growth figures. The only usable facts are the announced product/release name and the stated timing; the linked media was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a single-sentence teaser with no substantive detail. Linked media (the attached image/video) was not read and may contain additional content. No revenue, metrics, tactics or reasoning stated. Thread and replies not read; coverage limited to the embedded post text, which may be truncated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Tangent",
+        "product release",
+        "Tangent Wrapped"
       ]
     }
   ],
@@ -26675,6 +27954,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Postiz",
         "ARR milestone"
       ]
+    },
+    {
+      "id": "fe8549c028ea3d2b",
+      "url": "https://x.com/wickedguro/status/2128780040536305743",
+      "title": "Nevo David: first section of an AI video is fully AI and viewers can't tell it from real hair",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nevo David claims that most viewers could not distinguish real hair, a wig or an AI video in the clip he shared, and says the line between real and fake is blurring. He states the entire first section is fully AI and \"quite easy to make,\" and that few people know the trick. Only the post text was available: the linked article, media and thread were not read, and the video metadata was inaccessible, so the specific technique, tooling, production steps and any evidence behind the ease claim are not established. The takeaway offered is rhetorical rather than procedural — AI-generated footage can pass viewer scrutiny — and no concrete method can be reproduced from this text alone.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only official X public embedded post text was read; it is truncated with an ellipsis. Linked article and media were not opened. Video metadata was inaccessible or over the limit; the video itself was not watched. The \"trick\" for making the AI footage is not described in the available text. No product (Postiz, Gitroom, Linvo, Nevo's Brain) is named in the post. Date shown is the post's stated date; no independent verification.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "AI video generation",
+        "synthetic media",
+        "viewer perception",
+        "content creation"
+      ]
+    },
+    {
+      "id": "9366e806274c027a",
+      "url": "https://x.com/wickedguro/status/2129840851383964084",
+      "title": "Nevo David on learning the ARR metric and a token-loading example",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Nevo David says annual run rate is a metric he encountered for the first time this year, via Polsia. He introduces a bank-deposit analogy in which someone loaded $200,000 in tokens into a bank, but the embedded post text is truncated before he states what ARR is supposed to measure or what conclusion he draws. The fragment offers no verified ARR figure, no product revenue claim and no decision or method beyond the observation that he was newly exposed to the metric. Treat it as a partial first-party note, not usable revenue evidence.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated mid-sentence; the explanation of ARR and the conclusion are missing. No explicit ARR figure for Postiz, Gitroom, Linvo or any company is given. Polsia and the $200,000 token example are referenced without confirming they are Nevo David's own figures. Linked articles, media, thread replies and quoted posts were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "ARR",
+        "revenue metrics",
+        "Polsia",
+        "truncated post"
+      ]
+    },
+    {
+      "id": "9d5bb2797136cb8f",
+      "url": "https://x.com/wickedguro/status/2127351105860592117",
+      "title": "Postiz demo: Facebook Page comment-to-Messenger automation using the guide keyword",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an uploaded demo, Nevo David, founder of Postiz, sets up a Facebook Page automation. He adds the page channel via Facebook OAuth, approves the Messenger conversations permission Meta requests, then opens Automations and starts a free-guide template running on every post. The trigger keyword is guide: the tool publicly replies under the comment and sends the commenter one Messenger private message with a link. He tests it from his personal profile; the public reply and private message appear, and the logs show one message sent. He states the built-in limits: one private reply per comment within seven days of it, and a stop opt-out on Messenger. The post description notes further Meta permissions were submitted for review, so this demonstrates the founder's own configuration flow on his page rather than verified results for other users.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.3s, 14.6s, 22s, 29.3s, 36.6s, 43.9s, 51.3s, 58.6s, 65.9s, 73.2s, 80.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized, though the uploader is the founder and the audio is first-person. Only 12 frames were sampled; not a complete visual viewing or human review of the video. OCR text from frames is garbled and was not fully confirmable; on-screen labels were not relied on for numbers. The demonstration uses the founder's own page and a single test comment; no aggregate performance or multi-user results are shown. The post description mentions further Meta permissions still in review, so this feature set may be pending approval. No revenue, pricing or usage figures appear in the supplied text, so revenue is null.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Meta permissions",
+        "Facebook Page automation",
+        "comment-to-DM",
+        "Messenger",
+        "keyword trigger",
+        "Postiz demo",
+        "compliance limits"
+      ]
     }
   ],
   "robby-frank": [
@@ -26963,6 +28293,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "organic growth",
         "growth update",
         "X post"
+      ]
+    },
+    {
+      "id": "9f645f02e607a773",
+      "url": "https://x.com/RobbyFrank/status/2128655324139704745",
+      "title": "Robby Frank: claims he built a business to almost $500K in sales in a few months with Claude",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Robby Frank says he took a new business from zero to almost $500K in sales within a few months, attributing the build to Claude. The post gives no company or product name tied to the figure, no time period in months, no unit breakdown, and no details on what Claude was used for or how sales were measured. Because only the public post text was available and any linked article, media or thread went unread, the claim cannot be verified or connected to 1Lookup, VoiceDrop, EmailChaser, Momentum Labs or Prymatica. The only actionable point supported here is to treat the number as a self-reported, unspecific sales claim, not as a documented tactic or repeatable method.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; linked article, media and thread were not read. No product or company is named for the sales claim. No measurement period, revenue type or method is specified. 'Almost $500K' is approximate and not independently verified. No tactics, steps or failed experiments are described.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "self-reported sales",
+        "AI-assisted business launch",
+        "Claude",
+        "unspecified product"
       ]
     }
   ],
@@ -27905,6 +29251,56 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "social debate club",
         "in-person social format",
         "Chicago"
+      ]
+    },
+    {
+      "id": "5afaebe675a39665",
+      "url": "https://x.com/jacobrodri_/status/2129579843599901108",
+      "title": "X post citing Anything's $2M ARR, $19M raised, $100M valuation and pivot claims",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jacob Rodri posted a brief commentary about a third-party AI app builder, Anything, citing figures he attributes to it: $2M ARR reached in two weeks, $19M raised and a $100M valuation. He states that Anything will no longer be an AI app builder and asks whether Claude Code is taking over that market. The post contains no explanation of methodology, no technical details and no decision or framework from Rodri himself beyond the question. The revenue figure describes Anything, not Rodri's own products or AppKittie, and it is presented without source or verification. It should be treated as a claim he quoted rather than as evidence of his own business performance; the post was not expanded, so its context and any linked material remain unread.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Revenue figure refers to Anything, a third party, not Jacob Rodri or AppKittie; it is not his business metric. The $2M ARR claim is unattributed to any source and unverified in the post text. No measurement month is stated for the ARR figure. Post is a short embedded X text that may be truncated; linked media and thread were not read. No technical steps, decisions or failed experiments are described by the author. Valuation and raise are not revenue and are not treated as such.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Anything ARR claim",
+        "AI app builders",
+        "Claude Code competition",
+        "funding and valuation claims",
+        "pivot commentary"
+      ]
+    },
+    {
+      "id": "88aa57383e8daa27",
+      "url": "https://x.com/jacobrodri_/status/2129631014721081842",
+      "title": "X post: F1 apps and one reportedly making $15K/month",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Jacob Rodri says he attended the Abu Dhabi Grand Prix and became curious about which Formula 1 apps were making money. He claims that among the few he found, one unnamed app is making $15K per month, and he remarks that few apps exist for such a popular sport, leaving what he calls untapped potential. The post identifies no app, developer, store listing, measurement period or method, so the figure is an unattributed claim rather than verified revenue. The only source-backed practical takeaway is his suggestion to look for popular niches with apparently few apps; the post gives no data or steps to validate that gap.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; linked media, replies and threads were not read. The app behind the $15K/month figure is unnamed and no data source is provided. No measurement month or revenue basis (gross, net, MRR) is stated. The $15K/month claim is not verified by financial statements or a store listing. Crawl coverage may truncate the post and omit attached media context.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "F1 apps",
+        "app market gaps",
+        "niche app opportunities",
+        "reported app revenue",
+        "AppKittie founder"
+      ]
+    },
+    {
+      "id": "d33cf48039178c0f",
+      "url": "https://x.com/jacobrodri_/status/2128489816727879757",
+      "title": "X post: an app's monthly revenue fell from $500,000 to $0, with a caution about choosing a cofounder",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jacob Rodri posted a short claim on X that one unnamed app went from $500,000 per month to $0, saying the app's story is \"insane\" and advising readers to choose a cofounder carefully. The app is not identified, no currency is stated, the timeframe for the decline is not given, and the post provides no explanation for why revenue collapsed, so the cofounder remark is a general warning rather than a documented failure analysis. The attached media was not viewed. The concrete takeaway is only that he treats cofounder selection as consequential for an app's outcome; the post supplies no steps, evidence or boundary for applying that view.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached media, threads and replies were not read. The app is unnamed and no timeframe for the decline is given. The post states no currency, so the $500,000/month figure cannot be treated as USD. No explanation for the revenue drop or the cofounder's role is provided. The cofounder remark is a general opinion, not a described decision or framework. No product, dates or verified sales link the claim to AppKittie or the calorie-tracker app.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "cofounder selection",
+        "revenue collapse",
+        "app business",
+        "founder warning"
       ]
     }
   ],
@@ -31555,6 +32951,260 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app growth tactics",
         "early-stage apps"
       ]
+    },
+    {
+      "id": "d2ea74b1925cd392",
+      "url": "https://x.com/david_attisaas/status/2128187447045403046",
+      "title": "David Attias on close-up filming and first-frame text in viral app videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, David Attias contrasts two videos for the same app and idea: one filmed close is claimed at 29.5m views, while one filmed from too far is claimed at 2,702. He cites a studied set of 1,633 videos, of which 24 were the most viral app videos: 14 never show a face, 16 show the app running on a real phone with a finger tapping, and 21 put a sentence on the first frame. His practical takeaway is that a maker need not appear on camera; instead, film the app close, demonstrate it on a real device with a visible tap, and open with a spoken-to-camera sentence on the first frame. The view numbers are his own illustration, not verified metrics, and he supplies no study source, methodology or effect sizes, so the counts are descriptive and do not prove that these traits caused virality.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked articles, threads, replies and media were not read. The 1,633-video study is not named or linked, so its methodology and sampling cannot be checked. The 29.5m and 2,702 view figures are Attias's illustration and were not independently verified. The post may be truncated and the counts describe the top 24 videos, not the whole sample. No revenue figures appear; view counts are not revenue.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "app marketing",
+        "short-form video",
+        "first-frame hooks",
+        "screen recording",
+        "viral content study",
+        "founder-led content"
+      ]
+    },
+    {
+      "id": "b2b890d9ead354c6",
+      "url": "https://x.com/david_attisaas/status/2127825053936967690",
+      "title": "David Attias: viewer-focused hooks in viral app videos, citing Jeremy Pitault's study",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias contrasts two videos for the same app: one framed as \"if you skip this video you're failing your finals\" with 6.8M views, and another on English being hard with 6,725 views. He attributes the gap to the first video being about the viewer. He says 15 of the 25 most viral app videos in a study by Jeremy Pitault open on the viewer's problem, wish or fear, and he mentions having made a page about this. The post is a short promotional teaser cut off before the linked page; it offers no detailed method, test results or caveats, so the comparison is his stated example rather than independently verified analytics.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the truncated official X post text was supplied; the linked page and media were not read. View counts (6.8M vs 6,725) are the author's unverified claims for an unnamed app. The Jeremy Pitault study is described secondhand; its methodology and sample were not available. Speaker identity rests on the X account and byline; no independent verification. Attias presents the finals hook as an example, not a proven recipe for every product.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "viral hooks",
+        "app marketing",
+        "viewer-focused framing",
+        "video hooks",
+        "Jeremy Pitault study"
+      ]
+    },
+    {
+      "id": "c3865b0bd822dbc5",
+      "url": "https://x.com/david_attisaas/status/2128066661827899869",
+      "title": "David Attias on a silently watchable side-by-side mistake/fix video format and placing it on a page",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias, posting on his own X account, describes a video by Instagram user pierredalati that he says drew 78.3 million views. His account of why it travels: one person at a table is filmed twice, a red cross overlays the left half and a green tick the right, so viewers perceive the error and the correction simultaneously and the clip remains comprehensible muted. He states he placed the video on a page and the post then cuts off at '70…', so his own subsequent action and any outcome are not visible. The post supplies a format observation and a named creator credit, not a measured test result; no revenue or app-specific tactic is stated in the captured text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text is truncated at '70…'; his stated action and any result are cut off. The views figure describes another creator's Instagram video, not Attias's app or business. Linked media and the video itself were not viewed; the format description is his paraphrase. No product, metric or decision specific to STOPPR, GimmeTheSauce or whatsthe.app is stated. Publication date as displayed (December 2, 2026) may be a platform rendering artifact and was not independently checked.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "short-form video format",
+        "mute-first viewing",
+        "split-screen before/after",
+        "viral content observation",
+        "creator attribution"
+      ]
+    },
+    {
+      "id": "f90f7b91e07126cf",
+      "url": "https://x.com/david_attisaas/status/2128791433251266689",
+      "title": "David Attias: three doctors' videos with nearly identical edits got 229k, 1M and 2.7M views",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, David Attias shares an example of three dermatologist videos with almost identical edits that got 229k, 1M and 2.7M views. According to his description, each used the same layout and the same idea: a doctor rating products out of 10. He concludes that the template clearly is not what decides the result and advises choosing what to rank before choosing how it looks. He says this is one of the things covered in his material on 71 viral videos, but the embedded post is truncated there, so the remaining items are not visible. The post gives no details about the specific products rated, the creators, the platforms or when views were measured, and the attached media was not reviewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the post is truncated at '71 viral…' and the linked media/thread was not read. The view counts (229k, 1M, 2.7M) are reported by the author; no platform, date or measurement window is given. The three videos' creators and the products being rated are not identified. No revenue is discussed; revenue extraction is not applicable. The causal claim about template versus topic is the author's inference from three examples, not a controlled comparison.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "short-form video",
+        "hook and topic selection",
+        "viral content",
+        "content templates",
+        "dermatology product ratings",
+        "example shared by author"
+      ]
+    },
+    {
+      "id": "01be030f60508385",
+      "url": "https://x.com/david_attisaas/status/2127855254301761885",
+      "title": "David Attias lists six new AI mentors available to chat with or call on Sauce",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias posted a short promotion announcing six new AI mentors on Sauce that users can chat with or call. He named each mentor and the topic they cover: Adam Mosseri on Instagram reach, Rob Hoffman on SEO and being recommended by ChatGPT, James Smith on converting a personal brand into leads and money, Antoine Bouganne on creator monetisation, and Mubbu on growth. The post is truncated, so the remaining names and topics are unknown. The only concrete action is visiting Sauce to try these mentors; the post gives no tactics, steps, results or evidence that the mentors' advice works, and no revenue or pricing information.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded X post text only; post is truncated mid-list, so total mentor count and remaining topics are unknown. No links, media, replies or threads were read, so the mentors' actual content and any pricing are unverified. No revenue, usage or outcome data is given; the post is promotional. No specific tactics, workflows or failed experiments are described. Date is taken from the post's displayed timestamp.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "AI mentors",
+        "Sauce",
+        "Instagram reach",
+        "SEO and ChatGPT recommendations",
+        "personal branding",
+        "creator monetisation",
+        "product promotion"
+      ]
+    },
+    {
+      "id": "b4e9d114a681d964",
+      "url": "https://x.com/david_attisaas/status/2128217639713431992",
+      "title": "Growth IQ: free paywall, trial and paid-ads quiz with public leaderboard",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias promoted a free quiz called Growth IQ covering paywalls, trials and paid ads. It has three tracks of ten questions each, and he states that every answer draws on a published app benchmark. A participant who passes a track at 70% gets their X handle placed on a public leaderboard. The post ends with an ellipsis, so details about the leaderboard are truncated and the specific benchmarks are not named. No results, outcomes or revenue figures are reported, and the post itself does not document that the quiz or leaderboard worked. Concrete action described: take the free benchmark-based quiz per track and aim for the stated 70% pass mark. Limit: the benchmarks, scoring mechanics and leaderboard status beyond the cutoff are not visible in this text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; the post is truncated at an ellipsis and linked media, articles and replies were not read. The specific published app benchmarks behind the quiz answers are not identified. No results, completion rates or outcomes from the quiz or leaderboard are reported. No revenue, pricing or business metric figures appear in the visible text. The post date (December 2, 2026) is taken from the page as shown.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Growth IQ quiz",
+        "app benchmarks",
+        "paywalls",
+        "trials",
+        "paid ads",
+        "leaderboard",
+        "X post"
+      ]
+    },
+    {
+      "id": "0899ef7b92924d40",
+      "url": "https://x.com/david_attisaas/status/2128580028568908217",
+      "title": "Free 8-step course from app idea to revenue, with 54 chapters and quizzes",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias announced a free course he made that walks founders from an app idea to revenue in eight sequenced steps: idea, pricing, app store page, reaching 100 downloads a day, onboarding, paywall, retention and paid ads. He says it contains 54 chapters, a quiz after each chapter, and that learners cannot skip ahead. The post frames the order as the sequence founders actually encounter. No specific tactics, examples, failed experiments or outcomes are described, and the linked course material and attached image were not read. The concrete stated action is following the fixed step order rather than skipping to later stages; verification of the lessons and their effectiveness would require the course itself.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded text only; post may be truncated. Linked course, media and attached image were not read. Threads and replies were not read. No tactics, metrics, examples or failed experiments are described. The step ordering is asserted, not demonstrated, in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "app idea to revenue",
+        "course structure",
+        "pricing",
+        "app store optimization",
+        "downloads",
+        "onboarding",
+        "paywall",
+        "retention"
+      ]
+    },
+    {
+      "id": "bb259dd6a1f76d0e",
+      "url": "https://x.com/david_attisaas/status/2129244406607909232",
+      "title": "David Attias: GimmeTheSauce is available as a Claude connector for asking about how founders grew",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post David Attias announces that his product gimmethesauce, described as an AI mentor directory for app makers, is now listed in Claude's connector directory. He says it can be added in one click without an account or API key. He frames the use case as asking how specific founders such as Marc Lou and Cal AI, plus more than 90 others, launched, priced or addressed churn, and states that answers come with the founders' own posts. The post is truncated, so the full explanation of sourcing and the linked articles were not read. No technical mechanics, measured results, revenue figures or limits of the answers are given in the visible text; any claim about accuracy or speed is not supported here. A reader can take away that the product is positioned as an attributed, zero-setup research tool for founder growth questions.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was supplied; it is truncated and links, media, threads and replies were not read. Video metadata was inaccessible or unsupported, so any video content was not watched or verified. No revenue, metric, currency or measurement period appears, so revenue is null. No measured results, pricing for the tool or accuracy of answers is stated in the visible text. The named founders (Marc Lou, Cal AI) are referenced as example subjects, not as confirmed users or endorsers of the product.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "GimmeTheSauce",
+        "Claude connectors",
+        "founder research",
+        "app growth",
+        "launch",
+        "pricing",
+        "churn",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "295dd27a55d743d1",
+      "url": "https://x.com/david_attisaas/status/2129244406888992971",
+      "title": "Post promoting an MCP tool for querying app-maker histories in Claude, ChatGPT and Cursor",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias shares a tool link and says it can be added inside Claude; he suggests asking it what Marc Lou did before Datafast had paying users, or comparing Pieter Levels and Marc Lou on launch decisions. He states it also works in ChatGPT, Cursor and any MCP client. The post gives no technical detail on how the tool retrieves or verifies that information, and the linked product and any demo were not read. The concrete suggested use is querying founder histories through an MCP integration, but no outcomes or accuracy claims are supported beyond the author's own suggestion to try it.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the linked tool page and demo were not accessible or reviewed. Post text may be truncated, and threads or replies were not read. No technical details, data sources or verification methods for the tool are given. No revenue, pricing or user metrics are stated. Suggested prompts about Marc Lou and Pieter Levels are examples, not documented findings.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "MCP tool",
+        "Claude integration",
+        "ChatGPT",
+        "Cursor",
+        "app-maker research",
+        "founder histories"
+      ]
+    },
+    {
+      "id": "797ba79981d21395",
+      "url": "https://x.com/david_attisaas/status/2129304810273005806",
+      "title": "David Attias announces a Sauce newsletter with twice-weekly founder moves",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, David Attias announced that Sauce now publishes a newsletter. He described its format as twice a week, with three \"moves\" per issue drawn from founders making money with apps and SaaS. Each move is framed as containing the founder's exact number or decision, the method in three to five steps, and one thing to try that week. He said the first issue begins with Marc Lou and referenced 5,845 startups, though the visible post text was truncated and that figure's context is unclear. The post is promotional: it names no concrete founder result, revenue number or worked example beyond the mention of Marc Lou, so no tactics can be verified from this page alone. The practical claim is a recurring cadence plus a repeating issue structure, not evidence that the described moves work.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the thread, replies, linked articles and attached image were not read. The post text appears truncated after '5,845 startups', so that figure's meaning and context are unknown. No founder revenue figure, MRR, ARR or concrete case result is stated in the visible text. The promotional format claims are Attias's own description of the newsletter and are not independently verified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "newsletter launch",
+        "Sauce newsletter",
+        "founder case studies",
+        "apps and SaaS revenue",
+        "content cadence",
+        "Marc Lou"
+      ]
+    },
+    {
+      "id": "d931b7e0a55cc859",
+      "url": "https://x.com/david_attisaas/status/2129606803164123200",
+      "title": "X post advising against inventing new video ideas daily, claiming to copy what works with Claude",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias posted a short first-party X note telling readers to stop inventing a brand-new video idea each morning, saying his approach is to copy what already works, done with Claude. He attached an image, but its content was not available in the supplied text. The post does not explain which formats he copies, how he briefs Claude, what prompts or steps he uses, or any results, so the actual method and its effectiveness cannot be verified. The practical takeaway supported by the text is only directional: instead of starting from scratch daily, look for already-validated video formats and reproduce them with Claude's help. No revenue, product, customer or failed-experiment details appear.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; the attached image was not read. Linked content, threads and replies were not read. No method details, prompts, examples or results are given. No revenue, product or metrics evidence appears in the text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "video content",
+        "content ideation",
+        "copying proven formats",
+        "Claude",
+        "short-form video"
+      ]
+    },
+    {
+      "id": "75b8e7dbbc17389b",
+      "url": "https://x.com/david_attisaas/status/2129584147911827636",
+      "title": "X post: 14-second onboarding window and 2026 State of Onboarding report findings",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias states that a typical onboarding takes 14 seconds and frames that as the entire window to convince a new user they chose the right app. He says his 'state of onboarding 2026' report tracked new users from first screen through first payment across five regions and seven categories. The visible post text reports one figure: the first screen loses 10.2% (sentence truncated). He does not present a causal explanation or recommendation beyond the time-pressure framing. Actionable implication limited to what is stated: treat early onboarding screens, especially the first, as decisive drop-off points to examine. The remaining bullet metrics, methodology details, sample sizes and region/category breakdowns were not visible in the truncated post, so no further tactics or failed experiments can be attributed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded X post text was available; it is truncated mid-sentence after 10.2%. Linked report, media (image card), thread replies and article were not read. No methodology, sample size or definitions for the 14-second figure or 10.2% loss were shown. No revenue figures are present; none inferred. Post date is listed as December 6, 2026, per page metadata.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "onboarding",
+        "mobile apps",
+        "first screen drop-off",
+        "user activation",
+        "benchmark report",
+        "first payment conversion"
+      ]
+    },
+    {
+      "id": "d86b3adc71836b5c",
+      "url": "https://x.com/david_attisaas/status/2129134430308753722",
+      "title": "David Attias disputes the claim that AI UGC/ads don't convert and cites an $80M run rate in 7 months",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Attias pushes back on the assertion that AI-generated UGC and ads fail to convert, telling people making that claim to keep coping. To support his point he cites an $80M run rate achieved in 7 months. The post does not say which company, product or advertiser the figure refers to, does not define whether revenue is annualized or subscription ARR, and does not separate the role of AI UGC from other growth factors. No measurement month, currency, methodology or supporting breakdown is given; the attached media and link were not read, so the number and any claimed causal link between AI creative and performance remain unverified. The only practical takeaway the text itself supports is that a claimed run-rate milestone is being used as a counterexample to the blanket 'AI UGC doesn't convert' claim, not evidence that the technique reliably converts.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked articles, media, threads and replies were not. Original video metadata was inaccessible or unsupported, so no video content was watched. The $80M run-rate figure names no company, product, currency basis, measurement month or methodology. No evidence in the text ties the run rate causally to AI UGC or ads. The quoted 'don't convert' claim is an assertion Attias responds to, not a sourced finding. Date comes from the post's displayed timestamp of December 5, 2026.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "AI UGC",
+        "ad creative",
+        "conversion claims",
+        "run rate",
+        "growth milestone",
+        "X post"
+      ]
+    },
+    {
+      "id": "7d93122bb1382f98",
+      "url": "https://x.com/david_attisaas/status/2128827407289438606",
+      "title": "David Attias - kek",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short original X video, David Attias says he records Tinder on arriving in a new city and posts it on X because he finds it funny. He reports that three such posts collectively got 9.8 million views, with Belgrade alone at 7.6 million, and shares a hypothesis: at home you have already swiped through the top of your stack, while a new city refills it. He notes Tinder does not explain the effect. His stated personal habit is opening Tinder before unpacking. The clip is anecdotal: the view counts come from his own posts, the stack explanation is explicitly labeled his read, and no tactic beyond recording and posting arrival clips is demonstrated.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.7s, 5.3s, 8s, 10.7s, 13.4s, 16s, 18.7s, 21.4s, 24.1s, 26.7s, 29.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: View counts are self-reported in the video and shown in sampled frames; not independently verified. Automatic transcript may contain errors and speakers are not diarized; attribution rests on the uploader account. Only 12 frames were sampled; not a complete visual review. The stack explanation is explicitly the speaker's own read, not a confirmed mechanism. No revenue or product-relevant business metric is given.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Tinder",
+        "new-city content",
+        "X view counts",
+        "content hypothesis",
+        "travel posting habit"
+      ]
     }
   ],
   "david-park": [
@@ -32132,6 +33782,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "commit to a channel"
       ],
       "principle": true
+    },
+    {
+      "id": "5932bf4d81a3a423",
+      "url": "https://youtube.com/watch?v=mKe3pS7odVg",
+      "title": "From Reaction Clips on His Phone to 2.5B Views | Matt Gittleson, HARDLAUNCH",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In an interview with An Nayal, Matt Gittleson recounts starting CiteSure by filming his own reaction and demo clips, then recruiting friends to film reaction footage, stitching those clips with his demos and posting heavily across accounts and phones; he says he never managed a creator for that first app. He argues it is easier to find 500 users at $20 than 5,000 at $2, and says doubling prices won an A/B test after the acquisition. He treats each TikTok as a long-term asset that can keep producing views beyond a year. On creator pay, he describes roughly $500–$1,000 per month for about 60 videos, around $1 CPM bonuses, and paying creators for viral videos across all four platforms rather than only the highest-viewed one; his agency avoids CPM-only and minimum-view retainers to protect retention. For a $5,000 first month, his plan is a low-cost CPM test plus a main campaign with a base and graduation threshold, founder-defined formats, and minimum posting/view qualifying thresholds, aiming to establish whether revenue per thousand views exceeds creator cost per thousand views before scaling.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 43-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Speakers are not labeled in the transcript; guest statements are attributed to Matt based on the host's framing and context, which can misattribute speech. Transcript is automatic or uploader captions and may mishear names (CiteSure, Jenni AI) and numbers. No frames or audio were inspected; only the transcript panel was fetched. CiteSure MRR/pricing figures in the transcript are garbled ($40 average vs $25 average RP, 8.5K vs 11K MRR) and cannot be reported reliably. Acquisition figures ($375K total, 150/100/125 split) are spoken by the host as recollection, not verified by Matt's own breakdown. HardLaunch view and client figures are self-reported claims without independent verification. Video description claims were treated as metadata, not spoken evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "UGC",
+        "creator economics",
+        "pricing",
+        "CiteSure",
+        "Jenni AI",
+        "HardLaunch",
+        "CPM campaigns",
+        "Instagram vs TikTok"
+      ]
     }
   ],
   "jake-motyl": [
@@ -32582,6 +34252,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "micro-influencers",
         "TikTok distribution",
         "product sampling"
+      ]
+    },
+    {
+      "id": "e60e87cafb06400c",
+      "url": "https://x.com/jakewilliammo/status/2128549403199754738",
+      "title": "Jake Motyl on CampusLaunch's week of brand activations and a FOX/Baywatch premiere",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake Motyl posts a short recap of a busy week for CampusLaunch. He lists travel to San Diego for an activation with a described billion-dollar beauty brand, a second activation with a described billion-dollar beverage company, a flight to South Carolina for another activation, and a return to Los Angeles for a FOX Entertainment and Baywatch premiere. The post is a promotional activity log; it states no revenue, pricing, client names, outcomes or methods. The visible text is truncated at an ellipsis, so any remaining items are unknown. The value is limited to showing the type of campus/brand activation work CampusLaunch publicly associates itself with; it does not demonstrate results, tactics or repeatable process.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated after an ellipsis; later items not visible. Companies are described only as billion-dollar brands; no names, deal sizes or outcomes given. No revenue, pricing or metrics stated, so revenue cannot be extracted. No tactics, frameworks or failed experiments described. Linked media, articles and replies were not read. No evidence that activations produced measurable results for CampusLaunch.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "campus activations",
+        "brand partnerships",
+        "CampusLaunch",
+        "event marketing",
+        "founder update"
+      ]
+    },
+    {
+      "id": "1f0e5fe53339f267",
+      "url": "https://x.com/jakewilliammo/status/2128570603733139503",
+      "title": "Jake Motyl claims his viral event company is the only one mastering both content and IRL events",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Jake Motyl asserts that most in-person event agencies get no views and that most content agencies could not stage an event. He positions his company as the only viral event company that has mastered both content and in-person execution, claiming it averages more than 2 million organic views per event. He says the company builds events with known appeal, but the embedded post is truncated there, so the rest of the method is not visible. The post supplies no specific tactics, client examples, or measurement details, and no revenue is stated; the view claim is an unaudited self-reported assertion rather than a verified metric.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official embedded X post text was available; it appears truncated at \"We build events that we know…\". Linked articles, media, threads and replies were not read. The 2M-plus organic views claim is self-reported with no methodology, timeframe or per-event breakdown. No concrete tactics, client names, failed experiments or revenue figures are given. The post does not name the company behind the claims.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "IRL events",
+        "content agencies",
+        "event marketing",
+        "organic views",
+        "virality"
+      ]
+    },
+    {
+      "id": "371eb4aa133bc355",
+      "url": "https://x.com/jakewilliammo/status/2128571258837127596",
+      "title": "Jake Motyl claims his viral event company averages over 2M organic views per event",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jake Motyl contrasts traditional in-real-life event agencies, which he says get no views, with content agencies that he says cannot run events. He positions his company as the only viral event company that has mastered both content and in-real-life execution. Motyl states that the company averages more than 2 million organic views from its events and builds events it already knows will work; the post is truncated and does not describe the method, metrics, timeframe or audience behind that average. No actionable tactic or step is provided, and the 2M figure is a view count, not revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it is truncated and the linked article, media, thread and replies were not read. No method, timeframe, platform breakdown or per-event data is given for the 2M average. Claim is self-reported and unaudited. 2M views is an engagement metric, not revenue, so no revenue figure is extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "viral events",
+        "IRL events",
+        "content marketing",
+        "view counts",
+        "positioning"
       ]
     }
   ],
@@ -33229,6 +34950,39 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "company culture",
         "revenue claim",
         "team rituals"
+      ]
+    },
+    {
+      "id": "5670113d7de69d9b",
+      "url": "https://x.com/oliverbrocato/status/2128596134038052911",
+      "title": "Oliver Brocato on paying $30k to Alex Hormozi's team for a pricing-model session",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Oliver Brocato writes that he attended Alex Hormozi's two-day workshop in Las Vegas, then paid $30k on the spot for a day with Hormozi's team, spending 12 hours with them in a boardroom. His only specific claim about the outcome is that they tweaked his pricing model and that he credits this with an extra $1m in revenue in 2026. No products, prices, mechanics or evidence are supplied, and the extra-revenue figure is self-reported with no baseline or attribution method, so it cannot be treated as verified pricing advice. The supported takeaway is narrow: the founder attributes a revenue gain to a paid pricing-model revision by Hormozi's team, but the post gives no steps to reuse and no way to separate that change from other 2026 factors.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was provided; media, replies, linked threads and any linked articles were not read. The $1m is characterized as extra revenue attributed to the pricing tweak, with no baseline, measurement method or product named. The pricing changes themselves, the workshop content and Hormozi's advice are not described. The post date (December 2026) leaves little of 2026 elapsed, and no method is given for attributing the gain.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "pricing model",
+        "paid mentorship",
+        "Alex Hormozi workshop",
+        "self-reported revenue gain"
+      ]
+    },
+    {
+      "id": "3b9d39ad3f4761f9",
+      "url": "https://x.com/oliverbrocato/status/2129319651868070116",
+      "title": "X post: weekly hiring call for hard-working, 'cracked' talent based in NYC",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Oliver Brocato's X account posted a recurring weekly hiring call, saying he is actively looking for sharp talent and inviting readers not to scroll past. The stated criteria are that candidates must be super hard working, be 'cracked' (self-assess; if unsure, keep scrolling), and be based in NYC. The post directs interested people to email him, but the visible text is truncated at that point. It contains no product, revenue, growth or Bustem-specific claims, so it offers a hiring-filter signal (intensity, self-confidence, NYC location) rather than a documented tactic or outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was available; it appears truncated after the email line. No linked articles, media, threads or replies were read. The post contains no product, revenue or growth evidence. No outcomes or results of the hiring call are stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "hiring",
+        "talent criteria",
+        "NYC",
+        "recruiting",
+        "founder behavior"
       ]
     }
   ],
@@ -33937,6 +35691,21 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Kling",
         "Kie"
       ]
+    },
+    {
+      "id": "dbb9dd29be77bfd0",
+      "url": "https://x.com/davidim/status/2128550691727909135",
+      "title": "David Im on X: \"Sume will give you a 5000x return\"",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "David Im posted a short promotional claim on X saying Sume will give a 5000x return. The embedded post text contains no explanation of what the return refers to, no time frame, no evidence, and no product details. It should be treated as a marketing assertion, not a factual or verified performance claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was provided; linked articles, media, threads and replies were not read. The post does not explain what the \"5000x return\" measures, over what period, or on what basis. No revenue, pricing, user or financial figures are stated. The claim is promotional and unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Sume",
+        "marketing claim",
+        "X post"
+      ]
     }
   ],
   "dawson-gibbs": [
@@ -34581,6 +36350,115 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "TikTok views",
         "EVO Marketing"
       ]
+    },
+    {
+      "id": "9a89f0d5ba16ec68",
+      "url": "https://x.com/evodawson/status/2129235446798405751",
+      "title": "Dawson Gibbs: founder decision to step off all sales calls after closing every deal in year one",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, EVO Marketing founder Dawson Gibbs describes a founder decision: he stepped off all of his company's sales calls. He says that during the first year he personally closed every deal, working without a sales process or pipeline — just himself on calls and sending contracts immediately after. He then says their product began slipping and he had to step into a true role (the post text is truncated at that point). The actionable claim is narrow: removing the founder from sales was a deliberate tradeoff; the post does not yet state the replacement process, metrics, outcomes or failure modes. Capture it as a reported decision and problem signal, not a validated sales framework.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; the post is truncated and continues beyond the supplied excerpt. Linked articles, media, threads and replies were not read. No sales process, successor, metrics, timeline or results are specified. No revenue figures appear, and nothing is stated about EVO Marketing financials. The date shown is December 5, 2026, from the page text; no further verification was possible.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "founder-led sales",
+        "stepping off sales",
+        "sales process",
+        "sales pipeline",
+        "product quality",
+        "EVO Marketing",
+        "startup operations"
+      ]
+    },
+    {
+      "id": "26d9c197fabd02c0",
+      "url": "https://x.com/evodawson/status/2129712616993915132",
+      "title": "Dawson Gibbs on relatable vs credible UGC hooks for a non-impulse flight app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Dawson Gibbs contrasts two hooks for the same flight app. A relatable version of a creator saying she is on a flight and saved a few hundred dollars drew many views but weak conversion, in his account. Because the app is not an impulse purchase, he says he moved to a credibility-led version, an ex-flight attendant offering tips, framing that as someone who knows the industry telling viewers to stop and listen. He presents the claim as his own read of the two creatives, not measured data. Practical takeaway: for higher-consideration purchases, test an authority or insider frame against a peer-relatability frame and judge on conversion rather than views. Fixing the hook cannot rescue an offer that depends on impulse; the clip's error-prone auto-transcript, partial frame sampling and lack of metrics limit the finding.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.4s, 8.9s, 13.3s, 17.7s, 22.2s, 26.6s, 31s, 35.5s, 39.9s, 44.3s, 48.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker identity rests on the uploader account and on-screen label, not diarized audio. Transcript is automatic and may contain errors; 12 frames were sampled, not a full visual review. The 2.1M likes shown is for the example video, not a sales or revenue figure. No conversion, sales or test-size data is provided to substantiate the performance claim. The relevant app is not named in the audio; the example POV figures ($303 refund) are creative text, not revenue. Automatic captions and OCR snippets are partial and unconfirmed against all frames.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "UGC hooks",
+        "relatable vs credible",
+        "creator advertising",
+        "conversion vs views",
+        "flight app marketing",
+        "non-impulse purchases"
+      ]
+    },
+    {
+      "id": "63517580232b8c08",
+      "url": "https://x.com/evodawson/status/2129006649838903778",
+      "title": "Dawson Gibbs - Half the audits I do come down to one thing. Get closer to the camera.",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short clip posted to his own X account, Dawson Gibbs critiques a creator's UGC visual hook during what appears to be an audit call. He tells her she is too far from the camera, with too much headroom, and uses a top creator on the brand (referenced as Karen) as a comparison: that creator fills the frame with her head near the top, does her makeup and speaks straight to camera. His advice is to copy the framing closely. His stated reason is that while viewers scroll, a distant, small-on-screen creator offers no sense of human connection, so they keep scrolling. The practical takeaway: tighten the visual hook by filling the frame and talking directly to the lens. Limits: this is one creator's framing opinion from an audit clip, not a tested result, and no metrics support the scroll claim.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.6s, 12.9s, 17.2s, 21.5s, 25.9s, 30.2s, 34.5s, 38.8s, 43.1s, 47.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript, no speaker diarization; attribution inferred from uploader identity and on-screen labels. Frames sampled only 12 points; not a full visual review; OCR text is noisy and unconfirmed for most frames. Only 12 sampled frames, so much of the recording was not visually checked. Comparison creator's handle appears on screen but is not independently verified as a top creator. No metrics, dates of tests, or client outcomes are provided in the audio. The clip may be part of a longer livestream or audit call that could not be reviewed in full.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "UGC",
+        "visual hook",
+        "creator framing",
+        "audit",
+        "scroll-stopping",
+        "EVO Marketing"
+      ]
+    },
+    {
+      "id": "4209b4b7c2c2f06b",
+      "url": "https://x.com/evodawson/status/2128685940524626065",
+      "title": "Dawson Gibbs reviews a creator's UGC video: retention check, visual hooks and cut pacing",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a livestream clip posted on his own X account, Dawson Gibbs reviews a submitted creator video alongside co-host Bradley Jay. His core test: watch your video five times; if you get bored at any point, viewers will too. To sustain attention he names the levers available to an editor — background imagery, spoken hooks, cuts and edits, captions and background music. Reviewing the sample, he likes four aesthetic images behind the on-screen creator and suggests centering her in frame rather than leaving her near the bottom corner; he notes she cuts every few seconds, likes the auto captions, and suggests swapping the upbeat background track for something like sad piano to change the mood. He claims social media attention spans are short and recommends that something change roughly every half second. He calls the recommended background-image style the strongest of the videos he watched. Note: the host's speech is not diarized, and the maker he addresses is not identified.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.8s, 13.6s, 20.3s, 27.1s, 33.9s, 40.7s, 47.5s, 54.2s, 61s, 67.8s, 74.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Dawson Gibbs is labeled on screen but speakers are not diarized in the automatic transcript, so lines shared with co-host Bradley Jay are attributed by context rather than proven individually. The clip is an excerpt of a livestream review; not all frames were visually examined and OCR of embedded example videos may err. The submitted creator video and its maker are not identified; feedback applies to one sample only. No performance data, test results or client outcomes accompany the advice. Advice is paraphrased from a 75-second clip; fuller context of the livestream is unavailable.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "UGC video",
+        "retention",
+        "visual hooks",
+        "editing pacing",
+        "captions",
+        "background music",
+        "creator feedback"
+      ]
+    },
+    {
+      "id": "50f26433c226f706",
+      "url": "https://x.com/evodawson/status/2128640616623980983",
+      "title": "Dawson Gibbs - These small details can make or break a creator video.",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X livestream, Dawson Gibbs walks through a creator's TikTok posts alongside a co-host named Bradley Jay. He frames two early posts as \"warm-up\" content their strategy gives creators before they move to middle-of-funnel content with a product call to action; he and the co-host debate whether one post with a flight-code link counts as top-of-funnel because of its format. Reviewing a creator's video gallery, he cites one video with roughly 400 views as a media outlier against much lower counts, and praises a clip for good lighting, the creator's face in the upper third and visible hand movement. He also says he would not cover the face and dislikes the bubbly text treatment. Practical takeaway: keep text off the face, front-load visible hand movement and lighting, and treat low-view posts as warm-up before product-linked content. Limits: only a sampled 12-frame set was reviewed, the automated transcript may err, and speakers are not diarized.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.4s, 12.8s, 19.2s, 25.6s, 31.9s, 38.3s, 44.7s, 51.1s, 57.5s, 63.9s, 70.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; full audio not human-verified. Speakers not diarized; some praise may come from co-host Bradley Jay. Only 12 sampled frames inspected; not a complete visual review. View counts (400, 600, 300) are paraphrased from an imperfect transcript. Product-format classification of the flight-code post is a live debate, not a settled decision. No revenue figures or measurement periods stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "UGC",
+        "creator video audit",
+        "warm-up content",
+        "top-of-funnel vs middle-of-funnel",
+        "video formatting",
+        "TikTok"
+      ]
+    },
+    {
+      "id": "8684d1d5cb1b4470",
+      "url": "https://x.com/evougc/status/2129742750752878655",
+      "title": "EVO repost: 'Your Product Is Already the Hook'",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "EVO's account posted a short clip credited on screen to Drew Mazza arguing that for physical products the item itself can serve as the visual hook, provided creators are directed to demonstrate it. The suggested demonstrations are opening and using the product, reacting to it, or showing results on camera. The clip also notes that many TikTok Shop creators lack the direction needed to make a product perform. The practical takeaway is to brief creators on showing the product in action rather than changing the product; the clip gives no data, campaign results, metrics or failed examples. It is a brief promotional post from EVO's handle, not Dawson Gibbs, and the audio is an automatically generated transcript with no speaker diarization.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.1s, 4.3s, 6.4s, 8.6s, 10.7s, 12.9s, 15s, 17.2s, 19.3s, 21.5s, 23.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Uploader is EVO's account; the featured speaker on screen is Drew Mazza, not Dawson Gibbs, so this is not evidence of Dawson's own claims. Automatic transcript without speaker diarization; OCR text is partial and may contain errors. No quantitative results, revenue, dates of campaigns or failed examples are provided. Only sampled frames and an automatic transcript were supplied; not a complete human review of the video. The post is a short promotional clip, so it cannot establish a full framework or proven method.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "UGC",
+        "creator direction",
+        "physical product demos",
+        "TikTok Shop",
+        "short-form video hooks"
+      ]
     }
   ],
   "mauro-botanes": [
@@ -35131,6 +37009,77 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "talent",
         "AI adoption",
         "team building"
+      ]
+    },
+    {
+      "id": "d6fd77fc81aca485",
+      "url": "https://x.com/Mauro_Botanes/status/2128877228461293658",
+      "title": "Mauro Botanes: running 50+ weekly A/B tests focused on activation and retention",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes says he currently runs more than 50 A/B tests on his app, with most aimed at activation and retention, and that he iterates on them weekly. He frames the work as two sequential steps: volume in marketing first, then volume in product. The post describes his testing cadence and where he concentrates experiments but gives no specific tests, results, or measured outcomes, and it does not name Symmetry explicitly. It also does not explain what changed in his process or what failed. The practical idea is to keep a large, continuously refreshed experiment backlog concentrated on activation and retention rather than one-off tests, though the post offers no data on how many tests produce wins or how results are evaluated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked articles, media, threads and replies were not read. The post does not name the app; attribution to Symmetry rests on the supplied identity context. No specific tests, results, or metrics are provided beyond the test count and focus areas. Exact test count is stated only as 'over 50'; no breakdown by activation vs retention is given. No revenue or business figures are mentioned, so no revenue data could be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "A/B testing",
+        "activation",
+        "retention",
+        "experimentation cadence",
+        "product growth",
+        "fitness app"
+      ]
+    },
+    {
+      "id": "29bfd91fde5bb11b",
+      "url": "https://x.com/Mauro_Botanes/status/2128483853652398483",
+      "title": "Mauro Botanes on staying bootstrapped versus taking the VC route",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a reply on X, Mauro Botanes tells the other person they could look at Sideshift as an option and notes they are heading for the VC route. He says his own company is fully bootstrapped and that he is happy with that. He adds that the team still wants to reach unicorn status, but he does not currently see money as the bottleneck. He frames taking VC as a one-way door and advises caution, suggesting that if someone is unsure they should not do it. The post is a short opinion, so it does not give detail on Symmetry's revenue, runway or how a bootstrapped company should evaluate a raise.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is partly truncated, so the full argument and any later replies are unknown. No financial figures, including revenue or runway, are given. The unicorn goal is stated only as an aspiration, not as an achievement. Symmetry is not named in the supplied text, so the link to the company is inferred from the person's profile. It is unclear whether the bootstrapping decision was made by Botanes or by his co-founder.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "bootstrapping",
+        "venture capital",
+        "fundraising",
+        "one-way doors",
+        "unicorn goals",
+        "Symmetry"
+      ]
+    },
+    {
+      "id": "2ee2e1434c9bbbbf",
+      "url": "https://x.com/Mauro_Botanes/status/2128484845789819320",
+      "title": "X post suggesting a 2026 Annual Wrapped feature for users",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Mauro Botanes posts that teams that haven't built a \"2026 Annual Wrapped\" for their users are missing out, calling it a fun task. The post is short promotional commentary attached to media that was not examined. It does not explain what data a Wrapped recap would use, how it would be built, or what result it produced, so no tactic, experiment or outcome can be attributed to Symmetry from it. The only supported point is that he recommends the year-end recap format as an engaging, enjoyable build for product teams. No revenue, decision framework or tested growth result is provided.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media and threads were not read. No technical steps, metrics, experiment results or revenue figures are present. Published date December 3, 2026 is taken from the post timestamp; coverage may be truncated. No connection between the suggestion and Symmetry's own results is stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "annual wrapped",
+        "year-end recap",
+        "product feature idea",
+        "user engagement",
+        "X post"
+      ]
+    },
+    {
+      "id": "b9b59421d60b3645",
+      "url": "https://x.com/Mauro_Botanes/status/2128870088224952610",
+      "title": "Mauro Botanes: onboarding-flow clip that surfaced a bug in an older version",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 13-second post, Mauro Botanes shares a screen capture of a fitness app's onboarding flow (labeled Onbo Hub on onbo-hub.com) running on a phone, with no intelligible spoken audio in the automatic transcript. The sampled frames show questionnaire screens: workout experience (from never worked out to advanced), biological gender selection, an agree/disagree prompt on feeling lost in training, motivation copy about effort without visible change, a gamified body-map screen ranking muscles, and a weekly-frequency selector with per-option labels. In the post text he states the video made him notice a bug in his onboarding, adding that it is an old version, implying the flow shown is not the current build. No cause of the bug, fix, or results are given. The clip is useful only as a look at onboarding order and question framing, not as evidence of performance.\nCoverage: Full audio automatically transcribed; 7 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s, 12.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; no spoken explanation is attributable. Only 7 frames were sampled from a 13-second clip; not a complete visual review. OCR of on-screen question text is imperfect and not fully confirmed. The post text identifies an onboarding bug but does not say where or why. Frames are labeled Onbo Hub; the link to Symmetry is not stated in the source. No dates, metrics, or user results are given in the visible content.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "onboarding flow",
+        "fitness app",
+        "questionnaire design",
+        "bug discovery",
+        "gamification",
+        "screen recording"
       ]
     }
   ],
@@ -36078,6 +38027,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "bootstrapped SaaS",
         "revenue milestone",
         "X post"
+      ]
+    },
+    {
+      "id": "3b393305d7239ce2",
+      "url": "https://x.com/yongfook/status/2127332425881866344",
+      "title": "Jon Yongfook on indie SaaS free and one-time-payment launches, opting for monthly subscriptions",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jon Yongfook observes that many indie SaaS founders have recently been launching free or one-time-payment products, which he calls a troubling trend while saying he understands the motivation. He does not elaborate on the reasons. Instead he states his own decision: rather than adopt that approach, he plans to launch two new SaaS products the following week that charge a monthly subscription. The post commits to two specific launches on a subscription pricing model and rejects free or one-time pricing for his own products; it is a statement of intent rather than a report on results, and no product names or performance figures are given. The embedded post is the whole available source, so the products, pricing levels and launch outcomes are unknown, and it is not evidence that the launches occurred or succeeded.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked articles, media, threads and replies were not read. No product names, prices, dates beyond the post date, or results are stated. The post is a plan, not proof that the two launches happened. Yongfook says he understands why founders launch free or one-time products but does not explain it. No revenue or growth figures are given.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "bootstrapped SaaS",
+        "indie SaaS pricing",
+        "subscription vs one-time payments",
+        "free product launches",
+        "product launches"
+      ]
+    },
+    {
+      "id": "db1bc183b2a36e5c",
+      "url": "https://x.com/yongfook/status/2128337388338602175",
+      "title": "Jon Yongfook on seeing funded startups building ideas similar to his two new projects",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jon Yongfook posted that he is working on two new projects and that, during the same week, he noticed newly launched startups raising millions of dollars to build essentially the same thing. He said he could not judge their execution because they are a \"book a demo\" type company, and he ended by joking that everyone may be working on the same eight ideas. The post is a short observation about idea overlap and funded competition; it names no product, investor, amount raised by a specific company, or execution outcome. It offers no verifiable tactic, framework or result from Bannerbear or his other products, so the practical takeaway is limited to his stated uncertainty about competitors whose products are not publicly visible.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked media, threads and replies were not read. No specific company, investor or funding amount is named, so the \"millions\" reference cannot be verified or attributed to a particular startup. No product names for the two projects are given, and no execution results, metrics or decisions are disclosed. The comparison to competitors is explicitly hedged because their products require a demo. No revenue or business figures are stated for Bannerbear or any of the author's products.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "founder observations",
+        "competition",
+        "funded startups",
+        "new projects",
+        "idea overlap"
+      ]
+    },
+    {
+      "id": "2ff9b59f9da0e42f",
+      "url": "https://x.com/yongfook/status/2128648307887223187",
+      "title": "Jon Yongfook joke about starting a $5,999-per-month \"SEOAEOGEO\" agency",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a single short post on his own X account, Jon Yongfook wrote that he was stepping away briefly to start his own \"SEOAEOGEO agency\" at $5,999 per month, with an attached image that was not read. The post is framed as a joke (\"brb\"), not a reported business launch; no clients, services, delivery, results or rationale are described. It treats the mashup of SEO, AEO and GEO service categories as its punchline. The only concrete figure is the stated monthly price. Nothing indicates revenue was earned, and the amount should not be read as Bannerbear revenue, ARR or a validated agency price point. Practical takeaway: treat this as commentary on agency pricing and SEO/AEO/GEO positioning, not a verified pricing tactic to copy.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached image, linked content, threads and replies were not read. No measurement month or yearly equivalent is stated, so the $5,999 figure cannot be treated as earned revenue. The post is a joke (\"brb\"); it does not describe a real agency, its service scope or outcomes. No technical facts, tactics or customer results are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "agency pricing",
+        "SEO/AEO/GEO",
+        "humor",
+        "Jon Yongfook",
+        "positioning"
       ]
     }
   ],
@@ -37405,6 +39405,58 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "satirical marketing",
         "iPhone-based account operation"
       ]
+    },
+    {
+      "id": "1294491651a0b37d",
+      "url": "https://x.com/karolzdeb/status/2101421245455872452",
+      "title": "Karol Zdebel on scaling a phone rack, delivering 40 purchased accounts within hours, and limiting accounts to two per phone",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post Karol Zdebel says the operation can support hundreds of phones and is adding dozens of devices daily, with a second rack already being set up. He states that buyers have purchased 40 accounts and received delivery within a couple of hours. He also describes an operational limit: only two accounts are placed on each phone. The post is truncated, so the stated condition governing those two accounts is not visible, and no product, pricing or outcome data is given. The practical takeaway is his stated cap of two accounts per physical phone plus same-day fulfillment, but the post offers no evidence on how that cap affects account health or why it was chosen.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is truncated mid-sentence, so the condition for the two-account rule is missing. No replies, thread continuation, linked media or articles were read. No revenue, pricing or customer-outcome figures are stated. The buyer-delivery anecdote is not quantified beyond the server of 40 accounts. No explanation or evidence is given for why two accounts per phone is the limit.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-09-19",
+      "topics": [
+        "account operations",
+        "phone farms",
+        "account delivery",
+        "Pamba",
+        "capacity limits",
+        "short-form content"
+      ]
+    },
+    {
+      "id": "63ceecb6c62d4362",
+      "url": "https://x.com/karolzdeb/status/2118773487766769891",
+      "title": "Karol Zdebel on 2 years engineering TikTok/Instagram bot-detection avoidance: real US iPhones, SIMs, Gmails",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Karol Zdebel posted that his team spent nearly two years engineering a way to avoid bot detection on TikTok and Instagram. He listed what he says is required: genuine iPhones, phones located physically in the US, actual US carrier SIM cards with phone numbers, Gmail accounts, and operating the devices the way a real person would. The visible post is a truncated thread opener; the practical detail about \"use the phones exactly like a real person\" cuts off in the embedded text, so the operational method, results and failure modes are not documented here. As advice, it points to device and network authenticity (real hardware, real geography, real carrier identity) as prerequisites before anything else matters — but the post provides no evidence that this works, no measured outcomes and no limits for other platforms or markets.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated mid-sentence. Linked media, thread replies and any linked article were not read. No results, metrics or failure data are given for the described approach. No revenue figures appear in the post. The post does not state whether the approach succeeded or was abandoned.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-06",
+      "topics": [
+        "bot detection",
+        "TikTok automation",
+        "Instagram automation",
+        "account operations",
+        "device fingerprinting",
+        "US SIM cards",
+        "phone farms"
+      ]
+    },
+    {
+      "id": "808891d172e3bddf",
+      "url": "https://x.com/karolzdeb/status/2101936037237072235",
+      "title": "Karol Zdebel on keeping credentials indefinitely",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Karol Zdebel states that users can keep them forever and that they retain the credentials. The page provides no context about which accounts, product or scenario the statement refers to, so it is unclear whether this concerns warmed-up accounts or something else. There is no discussion of warm-up methods, posting tactics, experiments, metrics or revenue. The only actionable point is that the accounts come with credentials the user keeps permanently; its applicability cannot be assessed without the original thread.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the parent question, thread and any linked material were not read. Context and product (Pamba) are not mentioned in the text. No warm-up tactics, experiments, metrics or revenue figures appear. Statements are from a single short reply and cannot be verified beyond the excerpt.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-09-21",
+      "topics": [
+        "account ownership",
+        "credentials",
+        "account warm-up"
+      ]
     }
   ],
   "yanme": [
@@ -37829,6 +39881,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "done-for-you UGC",
         "pricing",
         "phone farming"
+      ]
+    },
+    {
+      "id": "453d01faab6900e3",
+      "url": "https://x.com/wbyanme/status/2127778963141607910",
+      "title": "Post linking to iPhone TikTok farming insights compiled by @PuddingHammer",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The founder account yanme (@wbyanme) published a short post that points readers to a compilation of iPhone TikTok farming insights, which the post attributes to @PuddingHammer. The only substantive content visible in the supplied page is that attribution and an attached link; the post itself contains no detail about techniques, posting volume, device setup, results or revenue. The supplier did not read the linked compilation, media, threads or replies, so no tactical guidance, failed experiments or tradeoffs can be summarized from this source. There is no explicit revenue figure, USD currency, metric or measurement month in the embedded text, so the self-reported $10K and $34K MRR figures listed in the applicant profile are not evidenced here. No decision or framework can be extracted, and quoting the whole post would also mean quoting an unread-link reference rather than a backed claim.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X coverage is the public embedded post text only; the linked compilation, media, threads and replies were not read. The post attributes the insights to @PuddingHammer, not to yanme; no farming method or result is described in the visible text. No revenue amount, currency, metric or measurement month appears in the supplied post, so the profile's MRR figures are unsupported here. The post may be truncated, and the link target cannot be verified. No decision, tradeoff, failed experiment or step-by-step tactic is stated in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "iPhone farming",
+        "TikTok posting",
+        "insight compilation",
+        "link share"
       ]
     }
   ],
@@ -38291,6 +40359,132 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Big Desk Energy",
         "creator backstory"
       ]
+    },
+    {
+      "id": "f3015dbea6348b4a",
+      "url": "https://x.com/denk_tweets/status/2127052516873605417",
+      "title": "Tyler Denk disputes an article's omission of provided metrics, projecting Q4 as company's best quarter",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Tyler Denk says an unnamed female author left out metrics his company provided because they didn't suit her narrative. He defends the omitted figures by predicting Q4 will be the best quarter in company history and that the company will meet all of its aggressive annual goals. He does not name the company, the author, the article, the omitted metrics or the goals, and gives no figures. The quoted post offers no tactical detail, experiment or framework; it is a rebuttal of how coverage characterized the business. The only concrete source-backed action is the expectation that the company will meet its stated annual goals in Q4, which is a forward-looking claim rather than a reported result.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked article, media and other posts in the thread were not read. The author, the article and the specific metrics said to be omitted are not named. No revenue figures, period months or currency are given, so no revenue can be extracted. The Q4 and annual-goal claims are forward-looking projections, not reported results. The 'best quarter in company history' claim does not specify the product or the metric measured.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "beehiiv",
+        "media coverage dispute",
+        "Q4 outlook",
+        "annual goals"
+      ]
+    },
+    {
+      "id": "167ff22e61b86541",
+      "url": "https://x.com/denk_tweets/status/2128492411513176174",
+      "title": "Tyler Denk 🐝 - the most important skill of the next decade will be connecting humans...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tyler Denk, posting from his own @denk_tweets account, announced that beehiiv now lets users launch application-only masterminds, paid inner circles, chats limited to customers, and local group chats—framing community curation as fully customizable. The 42-second video carries no intelligible transcribed speech, so the announcement rests on the post description and sampled frames. Sampled frames show a Barbie-like doll going through an isolated daily routine, then a screen reading a call to build a community, followed by notifications about people joining a free community and a book club, and closing text that one's people are right there. Practical takeaway: if the product's premise is that connection is a durable skill, the advertised action is to start a gated or paid community space from an existing audience rather than build alone—though the limits are that the clip is a stylized ad, not a walkthrough, and no setup steps, pricing, or results are shown.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.8s, 7.6s, 11.3s, 15.1s, 18.9s, 22.7s, 26.4s, 30.2s, 34s, 37.8s, 41.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Audio was automatically transcribed as having no intelligible speech, so there is no spoken evidence from Denk in the clip. Sampled frames (12) are partial and OCR may err; not every frame or full visual sequence was reviewed. Feature details come from the post description, not spoken narration or a product walkthrough. No pricing, adoption metrics, revenue or results are disclosed. The clip is a stylized promotional ad, so depicted outcomes are illustrative, not documented customer results. Frames contain unlabeled meme imagery unrelated to the person; no attribution of that content to Denk beyond uploader status.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "beehiiv community features",
+        "application-only masterminds",
+        "paid inner circles",
+        "customer-only chats",
+        "local group chats",
+        "audience community building"
+      ]
+    },
+    {
+      "id": "c2526021423e9812",
+      "url": "https://x.com/denk_tweets/status/2127787249471488441",
+      "title": "Tyler Denk warns founders to identify critical vendor dependencies, citing AWS and Stripe for beehiiv",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Tyler Denk urges founders to map the vendors or services on which their entire business depends. He names AWS and Stripe as examples of such critical dependencies for beehiiv, then begins to note a little-known fact about email — but that point is cut off in the visible post text. The post does not specify how to audit dependencies, what happened when one failed, or any measurable outcome. The only actionable takeaway is to list critical dependencies explicitly; the post offers no method beyond that.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked media/video and the continuation about email were not read. The post does not detail what to do after identifying dependencies. No revenue, growth or outcome figures are stated. No specific failure or experiment is described.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "critical dependencies",
+        "vendor risk",
+        "founder operations",
+        "AWS",
+        "Stripe",
+        "beehiiv"
+      ]
+    },
+    {
+      "id": "6ac5af71d474a423",
+      "url": "https://x.com/denk_tweets/status/2128868028364239347",
+      "title": "Tyler Denk: most email platforms rely on third-party senders; beehiiv used SendGrid early on",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on X, beehiiv co-founder Tyler Denk claims most email platforms do not send their own email and instead depend on third-party delivery services. He lists examples he attributes to competitors: Substack and Ghost on Mailgun, Kit on SendGrid, and Patreon and Kajabi on Mailgun. He adds that beehiiv itself used SendGrid during its early period, described as its first four [units, truncated]. The practical takeaway is that teams evaluating an email platform should ask whether delivery runs on the platform or a third-party sender, since that affects where deliverability control sits. The post is cut off, so the length of beehiiv's SendGrid period, the reason for any later migration and the consequences are not established. The competitor mapping is Denk's assertion and is not independently verified here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was supplied; the post is visibly truncated after 'first 4' and linked media was not read. The competitor-to-provider mapping is the author's assertion and was not independently verified. No deliverability metrics, migration timeline or reasons for any change are stated. No revenue figures, pricing or business results appear in the text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "email deliverability",
+        "third-party senders",
+        "beehiiv",
+        "SendGrid",
+        "Mailgun",
+        "platform infrastructure"
+      ]
+    },
+    {
+      "id": "79c156caf002637e",
+      "url": "https://x.com/denk_tweets/status/2128244877347676343",
+      "title": "Tyler Denk offers a year free on beehiiv to people considering going independent after Business Insider news",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tyler Denk, co-founder of beehiiv, responds to Business Insider news with sympathy for people suddenly planning their next step. He invites anyone who has considered going independent to take a year of beehiiv free, describing the offer as having no strings attached. The post is truncated, so the details and conditions of the offer were not visible. The takeaway is a concrete promotional action: founders can use a free-time offer to recruit newly independent newsletter operators during layoffs or industry disruptions. The limits are that the full terms, eligibility and outcomes are unstated, and no product tactics, failed experiments or revenue figures appear in the visible text.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it is truncated at the end. The linked article and any thread or replies were not read. No revenue or growth figures appear in the visible text. The terms of the free-year offer, including eligibility, are not fully stated. No product tactics, experiments or frameworks are described in the visible excerpt.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "beehiiv",
+        "free offer",
+        "going independent",
+        "Business Insider",
+        "newsletter growth",
+        "layoffs"
+      ]
+    },
+    {
+      "id": "a5b430cc9dd46bf0",
+      "url": "https://product.beehiiv.com/p/community-access",
+      "title": "Community Access, Smart City Channels, and More",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Tyler Denk, writing on beehiiv's product update page, describes expanding beehiiv Community, launched in July, so creators can control who joins and which channels members see. Access for the whole community can now be gated by custom field, segment, subscriber tag, newsletter list or digital product purchase, with membership updating automatically as data changes; everyone else sees a call to apply, join or buy. Individual channels can likewise be made private and assigned by subscriber attributes, including answers given at signup, so creators avoid managing permissions one by one. He says locked channels show non-members a message and an upgrade or buy button, aiming to turn refusals into sales. Digital products can each carry a channel, and smart city channels open automatically once five members live within 50 miles, adding locals and moving members as they join. A live walkthrough with Alifya is scheduled for December 9 at 2 PM ET.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Extracted public page text only; no audio or video watched, and embedded videos were not reviewed. Publisher's own feature announcement, so claims about outcomes are vendor assertions, not independently verified. Creator examples (BACKCHANNEL, Socielle Society, Tod's Clubhouse) are described by the author and not verified. No revenue figures were provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "community access control",
+        "channel gating",
+        "digital product buyers",
+        "smart city channels",
+        "subscriber tags and segments",
+        "newsletter/community integration",
+        "monetization",
+        "product update"
+      ]
+    },
+    {
+      "id": "4e26d00f1c240b3e",
+      "url": "https://uk.themedialeader.com/podcasts/the-future-of-independent-journalism-is-ad-funded-with-beehiivs-tyler-denk",
+      "title": "The future of independent journalism is ad-funded – with Beehiiv's Tyler Denk | The Media Leader UK",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "This is The Media Leader's podcast page for an episode hosted by Jack Benjamin, who interviews beehiiv co-founder Tyler Denk. The page gives only a one-minute description plus timestamped highlights, not a transcript. Per the highlights, Denk discusses what distinguishes beehiiv from Substack and Patreon (more control, less lock-in), two creator-economy problems (discoverability and reliance on subscriptions), scaling beehiiv's ads business, growing the wider ad market domestically and internationally, balancing platform-style scale with support for independent journalism and transparency, moving into AV production and monetisation, and where independent journalism goes next. The article states beehiiv was founded in 2021 by ex-Morning Brew staff and hired its first VP of ad sales, Jenna Castaldo, ahead of expanding its advertising model. None of Denk's specific arguments or tactics are quoted here; the paraphrases above come from the outlet's highlight labels, not his own words.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No transcript or audio was accessed; only the article text and timestamped highlight labels. Highlight labels are written by the outlet, not verbatim quotes from Denk. Speaker attribution for individual claims cannot be verified without the episode. The episode was published 2026-11-23, but the underlying recording date is not given. No revenue figures or technical specifics appear on the page.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-23",
+      "topics": [
+        "beehiiv",
+        "creator economy",
+        "advertising monetisation",
+        "independent journalism",
+        "Substack comparison",
+        "newsletters"
+      ]
     }
   ],
   "luis-von-ahn": [
@@ -38363,6 +40557,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "video call feature",
         "motivation and gamification",
         "model selection advice"
+      ]
+    },
+    {
+      "id": "31939b4456d2ddb5",
+      "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-reports-third-quarter-2026-results",
+      "title": "Duolingo Reports Third Quarter 2026 Results (press release, von Ahn quotes)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Duolingo's own investor press release, dated Nov. 3, 2026, carries attributed quotes from Luis von Ahn, Co-Founder and CEO. He reports Q3 2026 daily active user growth accelerating to 29% year over year and says all key financial metrics came in ahead of expectations. He states that this year the company is prioritizing teaching better and user growth, and that this strategy is paying off; he points to user growth in every region and every subject taught as evidence of remaining opportunity. Going forward, he says the company will keep making Duolingo more fun and effective while gradually putting more focus on growing bookings in ways that preserve the quality of the free experience, in service of reaching a goal of one billion learners. Von Ahn and CFO Gillian Munson were slated to answer analyst questions on the webcast. The release contains no numerical revenue figures; detailed results are in a separate shareholder letter not included here, so no tactics, failed experiments or measurement methods are described.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Press release contains no revenue figures; quarterly financials are in a separate shareholder letter not provided. Only quotes attributed to von Ahn are usable; the rest is corporate/legal boilerplate. The 29% DAU growth figure is reported by the company but not independently verified in this text. Strategy statements are forward-looking and may not reflect actual future outcomes. No tactics, failed experiments or measurement methods are described. Webcast and Q&A content were not watched or transcribed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-03",
+      "topics": [
+        "Duolingo Q3 2026",
+        "DAU growth",
+        "teaching quality",
+        "user growth strategy",
+        "bookings growth",
+        "free experience",
+        "one billion learners",
+        "forward-looking statements"
       ]
     }
   ],
@@ -38487,6 +40701,43 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "email",
         "messaging",
         "personal productivity"
+      ]
+    },
+    {
+      "id": "ef06f9129a0698f2",
+      "url": "https://x.com/rahulvohra/status/2127809794891481281",
+      "title": "Rahul Vohra announces Superhuman is acquiring Hoop, an AI-native task manager",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post from his own X account, Rahul Vohra announces that Superhuman is acquiring Hoop, which he describes as an AI-native task manager. He links to further reading and a waitlist for people who want to join. The post does not explain the acquisition terms, the reasoning behind the deal, how Hoop's technology will be integrated into Superhuman, or what happens to existing Hoop users; those details, if any, are presumably behind the linked post, which was not read. It also contains no product-market fit or product-delight advice, despite his usual focus on those topics. Practical takeaway: this is a signal that an AI-native to-do tool may be folded into an email product, with a waitlist offered — but nothing here verifies what the combined product will do, so treat the waitlist only as a place to learn more rather than as evidence of shipped features.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the linked announcement, waitlist page, media and thread replies were not read. No acquisition price, terms, deal rationale or integration plan is stated in the post text. No revenue, user or growth figures are given. The post contains no product-market fit or product-delight guidance. Post text may be truncated by X embedding.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "acquisitions",
+        "Superhuman",
+        "Hoop",
+        "AI task management",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "dd5c588a6820812c",
+      "url": "https://blog.superhuman.com/superhuman-acquires-hoop",
+      "title": "Superhuman Acquires Hoop, the AI-Native Task Manager from the Makers of Trello",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Rahul Vohra, writing on Superhuman's blog, announces that Superhuman is acquiring Hoop, described as an AI-native task manager built by the team behind Trello. He frames the problem Hoop addresses: commitments are scattered across email, Slack, meeting notes, texts, document comments and systems of record, and task apps still require manual upkeep. His stated product direction is a task list that stays current automatically, prioritizes itself from explicit deadlines or implied dependencies, and eventually does the work through agents. He says he and Superhuman's chief business officer were Hoop users, and that Superhuman will fold tasks into its suite, giving examples such as emails in Superhuman Mail, Fathom meeting notes and assigned comments in Superhuman Docs, with Go able to act on them. He cites the Hoop team's 12 years on tasks, notes Superhuman's own 12 years on email and calendar, and links the acquisition to the stated 40M-user base. The post includes testimonials from named customers and promotion of a Superhuman Tasks waitlist; it provides no pricing, revenue or measured adoption data.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No audio or video was watched; only extracted public page text was available. Revenue, pricing and adoption figures are not disclosed; the 40M figure refers to users, not revenue. The post is a company announcement, so claims about Hoop's capabilities are promotional rather than independently verified. Customer testimonials are included but were not independently verified. The '12 years' references are the author's framing, not an audited history.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "acquisition",
+        "Hoop",
+        "Superhuman Tasks",
+        "AI agents",
+        "task management",
+        "product suite",
+        "Trello",
+        "waitlist"
       ]
     }
   ],
@@ -38696,6 +40947,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "household size",
         "population",
         "Airbnb"
+      ]
+    },
+    {
+      "id": "6a448d70682542ae",
+      "url": "https://x.com/bchesky/status/2127515397712924802",
+      "title": "Chesky proposes limiting Airbnb to primary-home rentals as part of a New York housing compromise",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Brian Chesky says he wants a meeting with a New York official to discuss designing a new law. He proposes a three-part policy outcome: preserve affordable housing, let ordinary New Yorkers earn money, and reduce the cost of visiting the city. His stated mechanism is limiting Airbnb to people renting their primary homes — the residences they actually live in — though the supplied text is truncated at that point, so any further conditions of his proposal are unknown. The post is a policy position and a request for a meeting, not a report of an enacted rule or a measured result; no evidence is provided that such a law exists or that its effects were tested.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X public embedded post text only; the excerpt is truncated mid-sentence. Linked articles, media, threads and replies were not read. No evidence that the proposed law exists, was adopted or was evaluated. No revenue, pricing or usage figures appear in the supplied text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Airbnb regulation",
+        "New York housing policy",
+        "primary-home rentals",
+        "short-term rentals",
+        "affordable housing",
+        "host earnings"
+      ]
+    },
+    {
+      "id": "cdf2ae770e7e4f70",
+      "url": "https://x.com/bchesky/status/2128561411089637476",
+      "title": "Brian Chesky thanks CM Kevin C. Riley for a bill supporting NYC homeowners",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Airbnb co-founder Brian Chesky publicly thanks New York City Council Member Kevin C. Riley for backing homeowners. Chesky says the bill would let New York City families earn a little extra income and remain in the city they love, which he calls real relief and the right direction. The post is a short statement of political support rather than a product, pricing or customer-experience discussion; it gives no details of the bill's terms, no data on earnings, and no account of Airbnb's role or any decision-making behind it. It also does not say whether Chesky or Airbnb advocated for the bill beyond this public thanks, so it should be treated as an expression of support, not evidence of an operating tactic or a measured outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text only; no linked article, bill text, thread or replies were read. Post is a brief statement of political support with no product, tactic or framework detail. No specifics on the bill's provisions, eligibility, or the size of permitted earnings. No evidence that Chesky or Airbnb took other advocacy action beyond this public thanks.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Airbnb regulation",
+        "New York City",
+        "home sharing",
+        "public policy",
+        "homeowner income"
+      ]
+    },
+    {
+      "id": "d983d6537850d9e4",
+      "url": "https://x.com/bchesky/status/2127956794337366041",
+      "title": "Brian Chesky on his 2014 lunch with Warren Buffett and the team email he wrote afterward",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Brian Chesky, posting on his own X account, says he flew to Omaha in 2014 for lunch with Warren Buffett and was excited enough afterward to write a long email to his team. He says he had never shared that email publicly and chose this day to do so, framing it as a June 27, 2014 note that opens with his expectation of a one-hour lunch. The post is introduced only by this framing text; the email's substance, the lessons drawn, and any outcome are not visible in the supplied page, so no tactics, decisions, or results should be attributed to Chesky here. The date of publication shown in the supplied text is the December 2026 post date, not the date of the 2014 lunch itself; the linked email content and media were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied page is only the embedded post text and is explicitly marked as possibly truncated. The linked email content, thread, and media were not read, so the substance of the Buffett conversation is unavailable. No revenue, product, or business metrics appear in the supplied text. No explicit tactics, failed experiments, or frameworks are stated in the visible framing text. Published date reflects the December 2, 2026 post, not the June 27, 2014 email date quoted within it.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Warren Buffett lunch",
+        "2014 team email",
+        "founder reflections",
+        "sharing an unpublished note"
       ]
     }
   ],
@@ -38940,6 +41242,75 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "revenue claims",
         "product walkthrough",
         "public correction"
+      ]
+    },
+    {
+      "id": "651f4f226e2780a5",
+      "url": "https://x.com/jasonfried/status/2128891744532234684",
+      "title": "Jason Fried - Daylight is live in Basecamp 5! It's a fun, and quite useful new way...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jason Fried announces that Daylight, a feature he had previewed a few weeks earlier, shipped in Basecamp that morning. In a narrated demo he walks through two entry points. Inside a project calendar, adding an event and clicking a globe control plots the attendees on a small world map with each person's local time alongside the meeting time (for example his 8:30 against Zoltan's 5:30 and Jamie's 10:30). From Reports, a Daylight view shows everyone at the company on one map; users can zoom, move the sun to see who is in daylight versus night, type names to highlight locations, and click a new-event button to start scheduling with those people. He also demonstrates universal search: typing \"Daylight\" from anywhere jumps to the global map. The shared map shows 165 people across 10 time zones. He closes by saying more is coming soon. The talk is a product tour, not a discussion of strategy, pricing or lessons learned.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.5s, 20.9s, 31.4s, 41.9s, 52.4s, 62.8s, 73.3s, 83.8s, 94.3s, 104.7s, 115.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors; only 12 frames at sampled timestamps were available, not a complete visual viewing. No strategy, failed experiment, pricing or revenue content appears in this clip. Sample map data (165 people, 10 time zones) comes from the demo workspace, not a company metric. X post metadata supplies uploader/title/publish date; the audio is undiarized, though context indicates Fried narrating. No human review of frames or full transcript.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Basecamp 5",
+        "Daylight feature",
+        "product launch",
+        "time zones",
+        "remote teams",
+        "scheduling",
+        "universal search"
+      ]
+    },
+    {
+      "id": "b1de404f52b01f44",
+      "url": "https://x.com/jasonfried/status/2127473889265816023",
+      "title": "Jason Fried - One of the most underrated features of HEY are Cover Art + Stickies. ...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jason Fried's own X post presents HEY's Cover Art and Stickies as underrated features. In the post description (written text, not spoken audio) he explains the method: choose cover art, and it hides emails already read; then place sticky notes over the artwork for quick-reference reminders. The 12 sampled frames are consistent with this demonstration: a HEY Imbox list of read messages sits above a galaxy cover image, with several dark sticky panels holding short task reminders such as a race-travel checklist, a writing task, and a service reminder for the car. Frames also show an empty 'A new note!' panel being created. No audio was transcribed, so the demonstration's narration cannot be verified; the featured items are illustrative sample content, not proven user results.\nCoverage: No audio track available; 12 frames sampled at 0s, 2.7s, 5.3s, 8s, 10.7s, 13.4s, 16s, 18.7s, 21.4s, 24.1s, 26.7s, 29.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; narration cannot be verified. Only 12 frames were sampled at listed timestamps; the video was not fully watched. OCR values are noisy and may misread names, dates and note text. The post description is text, not spoken audio, and is the main source for the stated workflow. On-screen notes and emails appear to be illustrative samples, not confirmed user data or outcomes.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "HEY",
+        "Cover Art",
+        "Stickies",
+        "email management",
+        "product demo",
+        "quick reference"
+      ]
+    },
+    {
+      "id": "45f6157e3d8a1a68",
+      "url": "https://x.com/jasonfried/status/2128887958346539387",
+      "title": "Jason Fried on the Tim Ferriss Show: seeking work that feels like gliding rather than grinding",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short clip Jason Fried posted from an appearance on Tim Ferriss's show, he describes looking for effort that feels like \"gliding and not grinding\" — work that feels like it comes easy. He says people often fear that ease, but he doesn't, though he distinguishes the feeling from avoiding struggle: he is still willing to struggle to get there. His practical signal is to watch for ease and treat it as a sign that something good is present. He frames the companion idea as self-sustaining excitement rather than manufactured willpower: instead of forcing discipline, notice whether you can't help but work on something, because enthusiasm pulls you forward. The clip is short and only states this personal heuristic; it names no specific product, project or decision, and gives no measured result. A separate speaker's line about \"propellant\" appears in the clip, so not every sentence is attributable to Fried.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.7s, 10.1s, 13.5s, 16.9s, 20.2s, 23.6s, 27s, 30.4s, 33.7s, 37.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: 37-second clip only; no full episode was reviewed. Automatic transcript is not speaker-diarized; some lines (e.g., about 'propellant') may belong to the host, not Fried. Fried's post description mentions thanking Tim but does not name the show explicitly; show identification comes from on-screen branding. OCR text from sampled frames is fragmentary and partly garbled; only the readable caption words were relied on. No specific decision, product, metric, failed experiment or revenue figure is stated; only a general personal heuristic.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "gliding vs grinding",
+        "ease as a signal",
+        "motivation and willpower",
+        "self-sustaining excitement",
+        "personal heuristics"
+      ]
+    },
+    {
+      "id": "7d0d23d1fc081f61",
+      "url": "https://x.com/jasonfried/status/2129767478486257829",
+      "title": "Jason Fried: “We weren't after the reason, we were after it working”",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Jason Fried posted a short claim that he and his team were not seeking the underlying reason for something but only wanted it to work. The post links to an unspecified destination, so the subject, context and any method behind the statement are unknown. No concrete tactic, product, experiment or outcome is described. The only actionable reading is a stated preference for getting something functioning over explaining why, but the post gives no conditions for when that tradeoff is appropriate or what was sacrificed. The post text may be truncated and its link was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked article, media, thread and replies were not read. Post may be truncated. No context for what 'it' refers to; product and outcome unknown. Single-sentence post; no tactics, steps or results to verify. Video metadata inaccessible or unsupported, per coverage note.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "pragmatism",
+        "problem solving",
+        "founder mindset"
       ]
     }
   ],
@@ -39248,6 +41619,22 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "YouSpot",
         "MCP",
         "agents"
+      ]
+    },
+    {
+      "id": "395be498e37c562d",
+      "url": "https://x.com/dharmesh/status/2129339890928418949",
+      "title": "Post by Dharmesh Shah about HubSpot moving from remote to hybrid work",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Dharmesh Shah shared a post on X stating that he wrote about HubSpot's transition from fully remote to hybrid work. The post contains only that framing sentence plus a link; no rationale, policy details, timeline, results, failures or tradeoffs are included in the visible text. The linked article or thread was not read, so the substance of the transition and any lessons from it remain unknown. The only supported takeaway is the existence of a founder-authored account of a remote-to-hybrid shift at HubSpot; the actual tactics and boundaries cannot be extracted from this source alone.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked article was not read. The post text appears truncated by a shortened link and gives no details on the remote-to-hybrid transition. No reasons, metrics, rollout steps, failed experiments or tradeoffs are stated in the visible text. No revenue figures are mentioned, so no revenue evidence is extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "remote work",
+        "hybrid work",
+        "HubSpot operations",
+        "founder commentary"
       ]
     }
   ],
@@ -39693,6 +42080,76 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "pre-idea stage",
         "program application"
       ]
+    },
+    {
+      "id": "9376fa7ec870c88d",
+      "url": "https://x.com/rauchg/status/2127848599102857551",
+      "title": "Rauch announces an open-weights model served via Vercel AI Gateway",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Guillermo Rauch says an open-weights model was trained and served to high standards and that he does not expect the future to be dominated by a single intelligence. He states that he is excited to serve this model on Vercel's AI Gateway. The post does not name the model provider, describe its capabilities or benchmarks, give pricing or availability, or explain how the Gateway integration works. It is a product announcement rather than a lesson from a failed experiment, and it contains no stated tactics, revenue figures or decisions beyond offering the model through the Gateway. Source coverage is the embedded post text only; linked media and threads were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was provided; linked media, articles and replies were not read. The post does not identify the model or its publisher by name. No benchmarks, capabilities, pricing or availability details are given. No revenue, user or adoption figures appear. The post is promotional and lacks stated tactics or experimental results.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "open weights models",
+        "Vercel AI Gateway",
+        "model serving",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "0d9b089cd3a23dd0",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "title": "Guillermo Rauch: testing P-384 post-quantum-ready certificates on Vercel CDN",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Guillermo Rauch, posting from his own X account as Vercel's founder, says Vercel CDN is testing rollout of P-384 certificates. He reports that a linked site (presumably his own domain) now scores 96/100 on a linked SSL/post-quantum testing tool, describing it as the most post-quantum-ready achievable today. He defines P-384 as a stronger 384-bit elliptic curve, up from P-256 and RSA-2048, aligning with some standard he begins to explain. Practical takeaway: a certification/lint score can be used as a concrete target while incrementally rolling out stronger curves; the post is only a short announcement, so the rollout's results, the quote continues past where the post was truncated, and no measured performance or security outcome is stated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, thread replies and truncated trailing text were not read. The P-384 explanation is cut off mid-sentence, so the standards alignment claim is incomplete. The linked site and scoring tool are anonymized as t.co links; the exact site and tool are not identifiable from the text. No technical metrics (latency, error rates, adoption) or rollout completion status are stated. Date is taken from the post display (December 3, 2026).",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "P-384 certificates",
+        "Vercel CDN",
+        "post-quantum readiness",
+        "TLS/SSL scores",
+        "elliptic curves"
+      ]
+    },
+    {
+      "id": "7b9d7818cef556f4",
+      "url": "https://x.com/rauchg/status/2128958956806803699",
+      "title": "Rauch: Vercel accelerating P-384 post-quantum certificate rollout on CDN per Google timelines",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post on his own account, Guillermo Rauch says Vercel is accelerating rollout of P-384 cryptography on its CDN in response to Google's new timelines. He states that in 100 days websites without post-quantum certificates will show a red warning screen in Google Chrome, and he points to a compatibility assessment based on existing and (text truncated) environments. The practical takeaway is that sites should plan for post-quantum certificates before Chrome's deadline; the post is truncated, so the assessment's results and any remediation steps are not available and the Chrome behavior is his characterization, not verified browser documentation.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; the post is visibly truncated mid-sentence. The linked article, images and replies were not read. The '100 days' and Chrome red-screen claim are the author's characterization, not verified against Google's documentation. No compatibility assessment results or migration steps are included in the visible text. No revenue or business metrics are given.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "post-quantum cryptography",
+        "P-384",
+        "Vercel CDN",
+        "Google Chrome timelines",
+        "certificate compatibility",
+        "TLS"
+      ]
+    },
+    {
+      "id": "2021650ec03d8fd3",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "title": "Field guide on post-quantum cryptography and an open-sourced readiness checker",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Guillermo Rauch says he wrote a field guide about surviving the coming cryptographic disruption he calls an apocalypse, organizing the practical effects across four areas: the web, data, authentication and cryptocurrencies. He also states that he built and open-source released a tool, linked in the post, for checking post-quantum readiness of a website. The practical action he offers is to run that readiness check on one's own web properties; the post text only announces the guide and tool and does not describe how the checker works, what it reports, or any results from testing it. The substantial technical content, including any migration steps or tradeoffs, is in the unread linked guide.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked field guide and its technical details were not read. The linked readiness-checker repository page was not accessible, so its features and output were not verified. The post contains no concrete results, numbers, or outcomes from using the tool. Post may be truncated; replies and any thread context were not read. The date is the post's displayed date; no separate timestamp was confirmed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "post-quantum cryptography",
+        "web security",
+        "data security",
+        "authentication",
+        "cryptocurrencies",
+        "open source tooling",
+        "Vercel"
+      ]
     }
   ],
   "tobi-lutke": [
@@ -39934,6 +42391,77 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "international reach",
         "game",
         "X post"
+      ]
+    },
+    {
+      "id": "3a00be9d897a06e6",
+      "url": "https://x.com/tobi/status/2127751738358939773",
+      "title": "Tobi Lütke: BFCM 2026 recap — $18.1B merchant sales, 94M shoppers, AI-channel orders up 6.6x",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In his own X post, Shopify co-founder Tobi Lütke recapped the Black Friday/Cyber Monday period for the company's merchants. He reported $18.1B in merchant sales, up 24% from the prior year, and said 94M shoppers bought from Shopify stores. He also cited that 46% of orders used Shop Pay, 25,500 entrepreneurs made their first sale, and orders from AI channels rose 6.6x year over year. The post began a \"nerd stats\" section (for example, 3.6 trillion of something handled by Shopify's edge) that was truncated in the supplied text. The figures are platform-wide aggregate metrics Lütke reported for merchants; the post gives no per-store results, methodology, or breakdowns by merchant size or category, and does not explain what drove the AI-channel growth. Treat the numbers as the founder's headline claims rather than audited data, and note the cutoff hides the remaining technical stats.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Supplied text is an embedded X post that is truncated mid-sentence ('3.6T…'); the full thread and remaining stats were not read. The $18.1B is platform-wide merchant sales (a GMV-like aggregate), not Shopify company revenue, so no revenue figure is extracted. No methodology, measurement dates within the BFCM window, or breakdowns are given. The 6.6x AI-channel growth is reported without definition of 'AI channels' or a baseline. Linked media and replies were not read. Date comes from the post's displayed timestamp (December 1, 2026); time zone unspecified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Black Friday Cyber Monday",
+        "merchant sales",
+        "Shop Pay",
+        "AI shopping channels",
+        "e-commerce metrics",
+        "Shopify"
+      ]
+    },
+    {
+      "id": "365d8bf090371d24",
+      "url": "https://x.com/tobi/status/2127474727698448777",
+      "title": "Tobi Lütke: pure-Rust inference server on DGX Station running Deepseek 4.1-flash",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke says he used an unnamed tool (likely Burn, based on the truncated link) and Neon to build a pure-Rust inference server for his DGX Station. He reports Deepseek 4.1-flash reaching 425 TPS, and 90 TPS above an Nvidia-optimized vLLM setup. The post gives no steps, configuration details, hardware specs beyond the DGX Station, or benchmark methodology, so the throughput claim cannot be reproduced from it. Practical takeaway, taken only from what he states: he favored a Rust-based inference stack over the vLLM baseline and reports faster throughput as a result; treat the numbers as self-reported and unverified.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; the linked page/attachment and any thread or replies were not read. The first tool's name is truncated to a t.co link; 'used this and neon' does not identify it in the visible text. No benchmark methodology, hardware configuration, batch sizes or model settings are stated. Throughput figures are self-reported and cannot be independently verified from the post. The phrase '90 TPS up from Nvidia optimized vllm setup' is ambiguous as written (could mean +90 TPS); the interpretation was not confirmed. No revenue information is present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Rust",
+        "inference server",
+        "DGX Station",
+        "Deepseek",
+        "vLLM",
+        "throughput benchmarks"
+      ]
+    },
+    {
+      "id": "934f8f97af425d95",
+      "url": "https://x.com/tobi/status/2127894467030253948",
+      "title": "Tobi Lütke: from-scratch inference project written by neon, ~$500 of tokens, claims 50% faster than tuned vLLM",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tobi Lütke shares a from-scratch coding/AI project, stating the code was written by \"neon and autoresearch\" for about $500 of tokens and is linked in the post. He reports the result runs roughly 50% or more faster than an expert-tuned vLLM setup, starts up 50x faster, and produces 500 output tokens per second, closing with a joke about \"just add hardware.\" No architecture, benchmark methodology, hardware configuration, baseline details or actual revenue details are given in the visible post text. The linked code, media and any thread were not read, and the performance figures are the author's unverified claims rather than reproduced measurements.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked code, media and replies were not accessed. Performance figures (50%+ faster, 50x startup, 500 tok/s) are unverified author claims with no benchmark methodology or hardware specified. The $500 token cost is an experimental build cost, not company revenue, so no revenue figure is extracted. Identity of 'neon' and 'autoresearch' collaborators is not clarified in the post.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "AI inference",
+        "vLLM comparison",
+        "token cost",
+        "from-scratch implementation",
+        "benchmark claims"
+      ]
+    },
+    {
+      "id": "33bcfd0ca6afd930",
+      "url": "https://x.com/tobi/status/2127495063802368194",
+      "title": "tobi lutke on X: vLLM boot time, autotune and mmap",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Lütke's X post contrasts model server startup times on identical hardware: he states vLLM needs 14 minutes to boot, versus 45 minutes with autotune, and credits mmap. The caption says 'mmap is a wonderful thing.' The 13-second screen recording shows a terminal command (ds serve -p 8002) launching a server labeled DeepSeek-V4.1-Flash-1017 on GB300 hardware, with a staged progress display (Init, Weights, Memory, Warmup) reaching 'Server Ready' with an endpoint and live stats. Sampled frames show stage timers under about eight seconds; the full run was not observed, so no speed claim is drawn from the video. No revenue or company metric is stated.\nCoverage: No audio track available; 7 frames sampled at 0s, 2.1s, 4.2s, 6.3s, 8.4s, 10.5s, 12.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech was transcribed; the claims rest on the post description. Only seven frames were sampled from a 13.2-second video; the full server boot was not observed. OCR may err, and some labels (e.g., model name, shard sizes) were not independently verified. The 14- and 45-minute figures come from the caption and are not shown being measured. No date is shown in the frames; the 2026-11-30 date comes from the supplied page metadata. The video is described as a screen recording; uploader identity does not prove who operated the terminal beyond the handle.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "vLLM",
+        "autotune",
+        "mmap",
+        "model serving",
+        "startup latency",
+        "GPU infrastructure"
       ]
     }
   ],
@@ -40662,6 +43190,129 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "time management",
         "Google Ads operator"
       ]
+    },
+    {
+      "id": "7d67d6995f7c12b7",
+      "url": "https://x.com/lifemaximised/status/2129663593205416042",
+      "title": "X post claiming Google Merchant Centre is a '7 FIGURE goldmine' and offering a Merchant Center fix process",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Max Crakanthorp of Kraken Digital claims Google Merchant Centre is a '7 FIGURE goldmine' and that he has never seen a single founder get it right without experts. He announces he is giving away the process his team uses to fix it on every ecommerce account. He illustrates with the search query 'best hiking shoes for men' and begins to describe how Google reads every store's data, but the visible post text is truncated at that point. The linked process, media, thread and replies were not read, so the specific steps and their limits are not evidenced here. The figure claim is qualitative and not a disclosed revenue metric.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X public embedded post text was read; it is truncated mid-sentence. Linked article, media, thread and replies were not read. The '7 FIGURE goldmine' phrase is a qualitative claim without explicit currency, metric, period or measurement month. Video/media metadata was inaccessible or over the 30-minute limit. No specific steps, examples with results, failed experiments or tradeoffs are visible in the supplied text. Practical takeaway limited to the announced intent to share a Merchant Center fix process.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Google Merchant Center",
+        "Google Ads",
+        "ecommerce",
+        "product feeds",
+        "agency process"
+      ]
+    },
+    {
+      "id": "b1ee914f4791f708",
+      "url": "https://x.com/lifemaximised/status/2129313710980075897",
+      "title": "Max | Google Ads: reuse top Meta ads in Demand Gen with exclusions to reach cold traffic",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Max Crakanthorp describes a Google Ads tactic: take your best-performing Meta ads and place them in a Demand Gen campaign. He suggests running one or two creatives per campaign and sending them to a landing page that matches the ad. To keep the campaign focused on cold traffic, he advises excluding past purchasers, site visitors and your email list. Then test, cut and iterate. The post is a short tactical outline and gives no results, budgets, timeframes or caveats, so it is not evidence that the approach works or how it performs.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. No performance data, budgets, timeframes or caveats are provided. The post gives no evidence that reusing Meta ads in Demand Gen works or improves outcomes. The X post text may be truncated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Google Ads",
+        "Demand Gen",
+        "Meta ad reuse",
+        "cold traffic",
+        "audience exclusions",
+        "creative testing"
+      ]
+    },
+    {
+      "id": "1801d5ef9db898ba",
+      "url": "https://x.com/lifemaximised/status/2128304195124039838",
+      "title": "X post: “How to actually make money with Google Ads…”",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Crakanthorp's own X account posted a single-line teaser reading “How to actually make money with Google Ads…”, accompanied by an image whose content was not read. The visible text contains no steps, tactics, numbers, case examples, tradeoffs or stated conclusions, so no actionable method can be attributed from this post alone. A concrete takeaway is not supported: the claim implies a forthcoming explanation of how Google Ads can generate revenue, but the post as captured does not deliver or bound that explanation. Any framework, decision or tactic would have to come from the unread image, linked material or thread, none of which is evidence here.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was captured; the attached image was not read. Linked articles, media, threads and replies were not read. The post is a one-line teaser with no steps, examples, numbers or conclusions. No revenue or performance figures are stated, so no revenue metric can be extracted. Post may be truncated, so surrounding or follow-up content could be missing.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Google Ads",
+        "paid acquisition",
+        "monetization"
+      ]
+    },
+    {
+      "id": "126c71b74423796f",
+      "url": "https://x.com/lifemaximised/status/2128575115235336214",
+      "title": "X post satirizing agency-fee objections from founders who promise to pay from profit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Crakanthorp posted a two-part joke contrasting a founder's bold offer with their reaction to the agency's bill. In the setup, the founder promises to pay 10% of anything if the arrangement is profitable and invites unlimited scaling. In the punchline, the same founder receives a $20k invoice against $200k of ad spend at 10x ROAS, although the founder's break-even ROAS is 2x. The post implies that founders who express confidence in profit-share or performance-based pricing may still balk at fees even when the campaign far exceeds break-even. The numbers ($20k fee, $200k spend, 10x ROAS, 2x break-even, 10% rate) appear only as a hypothetical example in the post, not as reported results for a client. Practical takeaway: clarify fee structure and expectations before work begins rather than relying on open-ended profit-share promises; this is inferred from the post, since no explicit recommendation is stated. The post text was read; attached media, replies, threads and video were not.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was available; attached media, thread replies and video were not read. The post is satirical and the figures are a hypothetical example, not reported agency or client results. No explicit framework, steps or recommendation is stated; the takeaway is inferred. Post may be truncated by the embed. No revenue data for Kraken Digital is provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Google Ads",
+        "agency pricing",
+        "performance-based fees",
+        "client expectations",
+        "ROAS",
+        "profit share"
+      ]
+    },
+    {
+      "id": "604cdb2203d1e08f",
+      "url": "https://x.com/lifemaximised/status/2128220247983309030",
+      "title": "Max | Google Ads: response post contrasting ecom owners' assumptions with actual Google Ads setup",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post, Max | Google Ads (@lifemaximised) contrasts a simplified view of Google Ads with what he frames as a more realistic operating order for ecom owners. The simplified version, as he presents it, is switching on Performance Max, using AI-automated setup, and raising budgets. His alternative begins with proper conversion tracking, then excluding brand traffic from PMax because he asserts Google will always favor brand, and then starting with bestsellers. The embedded text is truncated at that third point, so any remaining steps are unknown. His practical takeaway is to fix tracking and brand handling before scaling budget, but the post offers no data, test results, or evidence for the brand-bias assertion at this excerpt length.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated mid-list, so later steps are missing. No linked articles, media, threads, or replies were read. The post contains no figures, tests, or case data to substantiate the brand-bias claim. The advice is a general ecom framing, not tied to a specific client account or outcome.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Google Ads",
+        "Performance Max",
+        "conversion tracking",
+        "brand exclusion",
+        "ecommerce advertising",
+        "budget scaling"
+      ]
+    },
+    {
+      "id": "c0d96a7d4eb78bac",
+      "url": "https://x.com/lifemaximised/status/2127380001196572832",
+      "title": "Max | Google Ads on recovering near-buyers after BFCM by targeting sale-period visitors",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Crakanthorp argues that shoppers who viewed a product on Friday and almost bought it can be lost to competing sales pitches. His stated approach is to pull those near-buyers out of the customer list and push them to convert, and after BFCM to build an audience from everyone who visited during the sale. The visible post is truncated at that point, so the zero-cost build mechanism and any psychological-tactics details are not shown. Practical takeaway: segment warm sale-period visitors for reactivation rather than treating them as cold traffic; the method's execution steps and results are unverified here. No revenue or performance figures appear.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated mid-sentence and linked media, threads and replies were not read. No specific tactics, platform settings, metrics or outcomes are stated. No revenue or performance figures are present. The quoted phrase 'psychological warfare' is rhetorical and should not be read as a documented method.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Google Ads",
+        "BFCM",
+        "retargeting",
+        "audience building",
+        "customer list segmentation",
+        "ecommerce reactivation"
+      ]
+    },
+    {
+      "id": "b826e60051b53d5e",
+      "url": "https://x.com/lifemaximised/status/2128943185732751547",
+      "title": "Max | Google Ads: daily schedule for running a 7-figure Google Ads agency",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post Max Crakanthorp describes his own working day at a Google Ads agency he calls 7-figure, splitting it into fixed blocks. He starts with cardio, then spends an hour clearing overnight US communications and Slack. Two deep-work blocks (roughly 7:00–11:00 and 4:00–6:00) frame a midday strength session, team and sales calls from noon to 4:00, and evening decompression. The post presents a personal time-blocking routine rather than a general framework or measured result; it gives no evidence that the schedule causes performance, and its revenue adjective is unsized. Practical takeaway: reserve uninterrupted deep-work windows on both sides of the day and batch overnight client comms early, but readers should treat the 7-figure label as unverified and adapt the exact hours to their own timezone and client mix.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Public embedded post text only; may be truncated at the end of the schedule. No explicit revenue amount, currency, metric or measurement month, so revenue cannot be extracted. Linked media, threads and replies were not read. The '7 figure' label is an unsized adjective, not verifiable revenue evidence. Schedule hours appear to reflect the author's timezone, which is not stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "daily schedule",
+        "time blocking",
+        "agency operations",
+        "Google Ads agency",
+        "deep work",
+        "client communication",
+        "sales calls"
+      ]
     }
   ],
   "thomas-petit": [
@@ -41312,6 +43963,58 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "close variants",
         "ASO/ASA metrics"
       ]
+    },
+    {
+      "id": "f2eaffc1c5fabc35",
+      "url": "https://x.com/Thomasbcn/status/2128908442270380539",
+      "title": "X post noting a new Apple Ads feature update (details not visible)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Thomas Petit's own X post says there is another useful feature update in Apple Ads. The embedded post text is truncated and carries the substance in an attached image, so the specific feature, what changed, how to use it, and any limits are not visible in the supplied coverage. No revenue, framework, experiment or recommendation can be attributed from this text alone. The only supported takeaway is that Petit flagged an Apple Ads feature update as useful; the actionable detail requires the unread image or linked material.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the truncated public post text was provided; the attached image and any links were not read. The specific Apple Ads feature and its mechanics are not stated in the visible text. No date is explicit in the page body beyond the rendered post timestamp; treated as stated publication date. No revenue, framework, experiment or recommendation appears in the coverage.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "Apple Ads",
+        "product update",
+        "mobile advertising"
+      ]
+    },
+    {
+      "id": "527aff6615c3bfe2",
+      "url": "https://x.com/Thomasbcn/status/2129682540898226626",
+      "title": "Thomas Petit: Apple to let advertisers query more long-tail search terms (LVST), unlike Google",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short X post, Thomas Petit relays (crediting @gabetimes) that Apple will allow advertisers to query more long-tail search terms, which he calls \"LVST.\" He frames this as the reverse of Google's direction, which he says is increasingly obfuscating search terms. He states he has seven-figure ad spend on those long-tail terms and calls the change great news for him. The post is an opinion plus a claim about an upcoming platform policy change; it includes no methodology, figures by product, or confirmed rollout details, and the linked article and media were not read. Practical takeaway: if Apple Ads begins exposing more granular search-term data, advertisers with meaningful long-tail spend could gain visibility into terms previously hidden — but the post alone does not confirm timing, availability or exact reporting mechanics, so treat it as an early signal to verify against official Apple documentation before changing bidding or structure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Short X post; linked article, media, thread and replies were not read. Post relays a secondhand claim credited to @gabetimes; no official Apple source quoted. Ad spend described only as '7 digits' with no currency, metric, product breakdown or period. No methodology, rollout date or reporting mechanics provided. 'LVST' used without expansion; acronym meaning not defined in the page.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Apple Ads",
+        "long-tail search terms",
+        "LVST",
+        "search term visibility",
+        "Google Ads",
+        "ad spend",
+        "platform policy change"
+      ]
+    },
+    {
+      "id": "86c9df5573e0f64b",
+      "url": "https://x.com/Thomasbcn/status/2128424418716049691",
+      "title": "Thomas Petit on Apple removing 19 fake Meta Ads Manager apps: review enforcement should be stricter at entry",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an original X post, Thomas Petit relays a claim from another account that 19 fake Meta Ads Manager apps passed App Store review within 12 days, and says Apple removed all 19 the following day. He treats the episode as evidence for a review-policy opinion: enforcement should be stricter at the entry point rather than only fixing scams after the fact. The post is short social commentary, not a guide or a verified technical investigation; the facts about the apps rest on his summary of a third-party claim and the linked material was not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Coverage limited to the public embedded post text; links, media and replies were not read, and the post may be truncated. The 19-app claim is attributed to another account (@itsHusseinSaleh) rather than independently verified by Petit. The post gives no details on how the apps passed review or what Apple changed, if anything. No revenue, pricing, growth or product metrics are present.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "App Store review",
+        "fraudulent apps",
+        "platform enforcement",
+        "Apple",
+        "Meta Ads Manager impersonation",
+        "app security"
+      ]
     }
   ],
   "andrew-gazdecki": [
@@ -41892,6 +44595,127 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "SaaS valuation",
         "startup exits",
         "MicroAcquire/Acquire.com"
+      ]
+    },
+    {
+      "id": "e80843823eb0abd6",
+      "url": "https://x.com/agazdecki/status/2129695039404269787",
+      "title": "Andrew Gazdecki: AI SaaS listed at $480K with $336K trailing annual profit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party X post, Andrew Gazdecki markets an AI SaaS business listed on his marketplace. He states it is generating $336K in trailing annual profit with an asking price of $480K, and that operating it requires roughly 14 hours per week. He describes the product as a platform helping small businesses automate social media marketing without hiring a full staff, but the post is truncated, so those are the only specifics visible. The post is a listing teaser rather than a technical breakdown; it does not specify the product's name, customers, growth, churn or cost structure, and it offers no operating playbook. Take it as evidence of how Gazdecki frames a small, cash-generative SaaS acquisition listing—profit, asking price and weekly time commitment—not as proof of the business's results or of a repeatable method.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was supplied; it is truncated ('…') and linked media, article and replies were not read. The business is unnamed and third-party; figures are seller/listing claims as relayed by Gazdecki, not audited results. The $336K figure is profit, not revenue or ARR; revenue and cost basis are not stated. The operating-time claim (14 hours per week) is unverified and has no methodology. No decision, tactic or failed experiment is described, so no actionable framework can be captured. No video was watched; only embedded post text was available.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "SaaS acquisitions",
+        "AI SaaS",
+        "trailing annual profit",
+        "asking price",
+        "social media automation",
+        "Acquire.com listings"
+      ]
+    },
+    {
+      "id": "13003857a334c08e",
+      "url": "https://x.com/agazdecki/status/2129261549370085498",
+      "title": "X post pitching a 20-year-old digital marketing agency with a $3.4M asking price",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Gazdecki frames a listing on his marketplace as a hypothetical: a digital marketing agency launched in 2005, grown mainly by referrals for roughly two decades, now offered for sale at a $3.4M asking price. He says the founders build websites, improve Google rankings and manage online (jobs, per the truncated post). The post functions as a pitch for the business rather than an owner's account: it names no financials, no client counts and no terms, and the attached media and linked listing were not read. The $3.4M is an asking price, not revenue, profit or a completed sale, and the 2005 start and referral-led growth are Gazdecki's characterisation of someone else's business.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the attached media, linked listing and any thread or replies were not read. The post is truncated on the phrase about managing online, so the business description is incomplete. The $3.4M is a stated asking price, not revenue, profit, GMV or a completed transaction, so no revenue figure was extracted. The 2005 founding, 20-year referral-led growth and retirement intent describe an unidentified third-party business, not an outcome Gazdecki verified in the text. No financial metrics, buyer counts or deal terms are given. Embedded X posts can be edited or deleted, and no independent corroboration of the listing exists in the supplied material.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "startup acquisitions",
+        "digital marketing agency",
+        "asking price",
+        "bootstrapped growth",
+        "referral-led growth",
+        "Acquire.com"
+      ]
+    },
+    {
+      "id": "783745904d8bb2dd",
+      "url": "https://x.com/agazdecki/status/2129222243079381400",
+      "title": "Post: confidence from selling a first startup after bootstrapping Bizness Apps to an 8-figure acquisition",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post dated December 5, 2026, Andrew Gazdecki says confidence gained from a first startup exit is underdiscussed. He states he bootstrapped Bizness Apps to an \"8-figure acquisition\" at age 29 and that beyond the financial impact, the experience gave him proof he could build something. The visible text is truncated mid-sentence, so the full argument is unavailable. The post gives no exact price, currency, buyer, timeline, revenue figure or process detail, and does not prescribe a repeatable method; the only substantive claim is the personal outcome of the Bizness Apps sale.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: No exact acquisition price or currency is given; \"8-figure\" is only a size band, not revenue. Post text appears truncated, cutting off the closing argument. No linked articles, media or replies were read. No repeatable tactic or decision framework is stated. Video/media metadata was not accessible; only post text was read. Age and acquisition figure are self-reported and unverified elsewhere in this evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Bizness Apps",
+        "startup exit",
+        "bootstrapping",
+        "founder confidence",
+        "acquisition"
+      ]
+    },
+    {
+      "id": "239fad6b11644a30",
+      "url": "https://x.com/agazdecki/status/2128474048820891668",
+      "title": "Andrew Gazdecki recounts Joshua Tiernann's $1,500 no-code business sale",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this embedded X post, Andrew Gazdecki tells the story of Joshua Tiernann, who sold his first online business for $1,500 despite not knowing how to code. Gazdecki says that small exit motivated Tiernann to launch a Slack community for entrepreneurs building businesses without code. The visible post is truncated mid-sentence (\"Fast forward a few…\"), so the community's later outcome, size or any further decisions are not established here. The post offers no tactical steps, framework or failure; it is a narrative anecdote about a modest no-code exit leading to community building. Treat the $1,500 as a business sale price reported by Gazdecki, not as Acquire.com revenue or MRR.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Visible post text is truncated after \"Fast forward a few…\"; the rest, media and thread were not read. The $1,500 is a reported sale price for Joshua Tiernann's business, not Andrew Gazdecki's or Acquire.com's revenue, so no revenue entry is made. No explicit framework, tactic, failed experiment or tradeoff is stated in the visible excerpt. The story concerns Joshua Tiernann; it is Gazdecki's retelling, not a first-person account of the founder's own experience.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "no-code",
+        "business exit",
+        "online business sale",
+        "community building",
+        "small exits"
+      ]
+    },
+    {
+      "id": "24f9fa15b1f2b777",
+      "url": "https://x.com/agazdecki/status/2127406387676471297",
+      "title": "Andrew Gazdecki on bootstrapping freedom and Choppity's first paying customer (truncated X post)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X post, Andrew Gazdecki says one of his favorite aspects of bootstrapping is the freedom to choose what to do next. He cites Aaron Morris and Zara Anita Paull, who built Choppity, described as an AI video editing SaaS that converts long-form videos into short clips. Gazdecki begins to explain how they got their first paying customer, but the embedded post text is truncated before the method appears, so no specific acquisition tactic can be extracted. No revenue figures, pricing, growth metrics or technical architecture details are stated in the visible text. The post is attributed to his verified handle and dated November 30, 2026.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is cut off at 'through a…' before the first-customer method is revealed. Linked article, media, thread and replies were not read, so any numbers or tactics there are unverified. No revenue, pricing or measurement period is stated, so revenue is null. The Choppity founders' own account was not accessed; details are secondhand via Gazdecki's post. Story appears to be about Choppity's founders, not a demonstrated result of Gazdecki's own products.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "bootstrapping",
+        "startup freedom",
+        "Choppity",
+        "AI video editing",
+        "first paying customer",
+        "Acquire.com founder commentary"
+      ]
+    },
+    {
+      "id": "4af10a62e3090ac9",
+      "url": "https://x.com/agazdecki/status/2128116225280721161",
+      "title": "X post: selling a startup can be a growth strategy when distribution or growth capacity is the bottleneck",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short public X post, Andrew Gazdecki argues that selling a business is an underrated growth strategy. He gives two scenarios: a founder may have built a strong product but struggle with distribution, or may see many revenue-growth opportunities yet lack the capacity to pursue them. In such cases, he suggests finding a new owner can be the better growth path rather than continuing to operate. The post is truncated in the available text, so any further explanation of the framework or its limits is not available. It is a stated opinion with illustrative examples, not a reported experiment or measured result; no revenue, pricing or outcome figures are provided.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; it is truncated and linked articles, media, threads and replies were not reviewed. No original video or full transcript was accessed, so any spoken content is unavailable. No quantitative evidence, case study or outcome is provided for the selling-as-growth claim. The date comes from the supplied post text; no other publication metadata was verified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "selling a startup",
+        "growth strategy",
+        "distribution",
+        "founder decision",
+        "Acquire.com"
+      ]
+    },
+    {
+      "id": "0224891cfef72266",
+      "url": "https://x.com/agazdecki/status/2127754612841292163",
+      "title": "Andrew Gazdecki: selling your startup may be the most profitable CEO decision, yet it's the one founders know least about",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on his own X account, Andrew Gazdecki argues that selling a startup can be the most profitable choice a CEO ever makes, while noting it is likely the business decision they have the least experience with. He contrasts years spent learning to acquire customers, improve margins and hire well with the lack of comparable practice in selling a company. The available text is truncated after this setup, so any specific process, valuation guidance, examples or outcomes he goes on to describe are not visible. The practical point supported here is narrow: founders should recognize the inexperience gap around selling as a distinct skill area, not assume customer or hiring expertise transfers. No numbers, timeline or step-by-step method is available to reproduce.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded public post text was available; it is truncated after the ellipsis. Linked articles, media, threads and replies were not read. No video was accessible; only post text was reviewed. No revenue, figures, dates or steps beyond the publication date appear in the visible text. The claim that selling can be most profitable is the author's assertion, not supported with data here.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "startup acquisitions",
+        "founder exits",
+        "CEO decision-making",
+        "experience gaps"
       ]
     }
   ],
@@ -42868,6 +45692,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "predicted LTV",
         "qualified trials",
         "ROAS"
+      ]
+    },
+    {
+      "id": "ace0e19b4502dca8",
+      "url": "https://adapty.io/blog/google-ads-subscription-apps",
+      "title": "Google Ads for Subscription Apps: Installs from Search | Adapty",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Adapty-published guide by Samet Durgun and Burak Arslan on whether and how subscription apps should buy Google Search. The central decision is App campaign versus a standard Search campaign pointed at the store or at a website. They argue the choice turns on control: an App campaign lets Google split budget across Search, YouTube, Display and Play and hides search terms, while a standard Search campaign lets advertisers pick keywords, keep spend on Search by switching off partners and Display, and stop clicks at a store page or a pre-download web page. In one test the authors describe, an iOS App campaign spent 37% on YouTube, 34% on Display and only 29% on Search, which they say was not their choice. Before spending, they advise estimating cost per payer from click cost, click-to-open and open-to-payer rates. They also warn that an install visible in an MMP does not prove Google's bidding received it, so teams should trace click, attribution, import, bidding and business steps with real events.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Read as static page text only; no audio, video or interactive elements were reviewed. The 37/34/29 network split is an anecdote the authors attribute to one iOS App campaign test without stated dates or spend figures. Napkin-math example numbers were explicitly described as made up for illustration and are not reproduced as benchmarks. The claim that excluding brand terms changed neither ROAS nor impressions lacks disclosed app, dates and measurement detail. Authors are outside contributors, not Adapty executives; the page is published on Adapty's blog and has a promotional section for Adapty Attribution. Channel-prioritization details reflect Google announcements as of late 2026 and may change as features roll out.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Google Ads",
+        "App campaigns",
+        "Search ads",
+        "subscription apps",
+        "MMP attribution",
+        "conversion imports",
+        "iOS tracking",
+        "brand terms"
       ]
     }
   ],
@@ -44133,6 +46977,44 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "scene iteration",
         "mini-drama production"
       ]
+    },
+    {
+      "id": "f165ff1e4585ca2a",
+      "url": "https://x.com/styxscales/status/2128938836273332468",
+      "title": "styx (@styxscales): rebuilt 3D stickman animations in Claude, with a two-step topic-to-voiceover workflow and a free kit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Styx (@styxscales) posts a 62-second 3D stickman story short about an insurance-fraud driver who repeatedly brake-checks victims until a dashcam exposes him, ending on the claim that this is how the dash cam was invented. In the post description, Styx says they rebuilt the whole 3D stickman animation production in Claude and outlines a two-step process: start from a master prompt paired with a skill to generate an engaging topic, then use ElevenLabs for voiceover (described as free) while Claude cuts silence from the audio. Sampled frames show a consistent stickman face/body style placed in Blender-style 3D car interiors and road environments, with burned-in subtitles and a dashcam HUD overlay near the end. Styx says a free kit is available in the comment section. The post does not specify prompt text, cost, render time or measured results.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.6s, 11.2s, 16.9s, 22.5s, 28.1s, 33.7s, 39.3s, 44.9s, 50.6s, 56.2s, 61.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Only the post description states the workflow; the transcript is the story narration and does not explain the method. Automatic transcript may contain errors and speakers are not diarized. Only 12 frames were sampled; the videos were not fully viewed or human-reviewed. OCR of on-screen text was largely garbled and could not be confirmed beyond a few subtitle words. The free kit contents and location are not visible in the supplied text. No costs, times, prompts or results are quantified in the post description.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "3D stickman animation",
+        "Claude workflow",
+        "master prompt",
+        "ElevenLabs voiceover",
+        "silence cutting",
+        "story structure",
+        "character consistency",
+        "dashcam punchline"
+      ]
+    },
+    {
+      "id": "7038966c310a415d",
+      "url": "https://x.com/simonecanciello/status/2127077071276982544",
+      "title": "Simone Canc: reverse-prompt a viral video to make cheaper AI influencer videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Simone Canc (@simonecanciello) claims creators can make AI influencer videos \"10x cheaper & better\" by reverse-prompting an existing viral video. The post-text method is: pick a viral video you want to recreate, download it, then paste a prompt asking a model to analyze the reference frame by frame and generate a detailed (the prompt is cut off in the truncated post) description. Only the first steps and the opening of the prompt are visible; the full prompt, tool used, costs, editing steps, consistency tips and results were in the attached media or thread, which was not read. Treat the cost and quality claim as the author's self-reported assertion, not a measured outcome. The applicable tactic is extracting a reusable structure from a reference clip before generating; no boundary is stated for originality or likeness.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Official post text was truncated; the full prompt and any thread continuation were not read. Attached media and the referenced video were inaccessible, so no workflow steps beyond the setup are verified. The '10x cheaper & better' claim is self-reported and not backed by numbers in the visible text. No cost figures, character/location consistency technique, script structure or results appear in the excerpt. The post does not state what counts as acceptable reuse of a source video versus copying.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "reverse prompting",
+        "AI influencer videos",
+        "reference video analysis",
+        "frame-by-frame prompt",
+        "short-form video workflow",
+        "cost claims"
+      ]
     }
   ],
   "sean-cannell": [
@@ -45267,6 +48149,46 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Juno"
       ],
       "principle": true
+    },
+    {
+      "id": "04af8fb136c64e1e",
+      "url": "https://youtube.com/watch?v=O42ZeNeon1A",
+      "title": "Apps People Trust Do This One Thing Differently",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Tim Gabe, who runs the product design studio Zipzap, outlines a method he calls removing \"three doubts\" at the moments users decide. First, before paying, users ask whether they can get out if something goes wrong; he points to Apple's Vision Pro buy flow, which asks for a face scan to size the fit before checkout, as a case of adding a step so buyers can confirm the answer themselves. Second, during setup, users ask whether the effort is worth it; he cites Oura's intention-setting and calibration messaging for tying steps to the user's own goal. He says a health-client onboarding screen that explained its questions and echoed users' answers contributed to a double-digit onboarding lift. Third, after committing, users ask what to do now; he praises United's late-connection countdown and lays out a fintech status-screen approach with plain-language transfer holds and a support link, citing a 79% deposit-volume rise. Practical takeaway: identify the buyer's biggest uncertainty and answer it visibly at the decision point, front-loading the largest doubt, though his cases are self-reported client claims.\nCoverage: Uploader-provided captions of the full 10-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only uploader-provided captions were supplied; no audio or frames were inspected, so on-screen claims are unverified. Captions are untimed and unlabeled, so speaker identity rests on the uploader being Tim Gabe, not per-utterance attribution. Client results (double-digit onboarding lift, 79% deposit-volume rise) are self-reported without baselines, timeframes or methodology. United's connection data is attributed by Gabe to United, not independently confirmed. Captions may mishear names and numbers; exact figures were not cross-checked against visuals. No revenue figures are given in USD with a defined metric, scope or month, so revenue is null.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "product design",
+        "onboarding",
+        "checkout trust",
+        "fintech UX",
+        "Apple Vision Pro",
+        "Oura",
+        "United Airlines",
+        "Zipzap"
+      ]
+    },
+    {
+      "id": "8e4fa4b49eedcae0",
+      "url": "https://youtube.com/watch?v=FaXAMs07-ks",
+      "title": "The Science of Apps That Sell (The Fingerprint Moment)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Tim Gabe, who runs the Zipzap design studio, argues that apps should build a signature 'fingerprint moment' that could only belong to their product, and he names three places it pays off. First, the screen just before the paywall: he cites Buell and Norton's 'labor illusion' work on visible effort, and describes a Juno concept where bubbles of the user's own health data merge and a sun rises before 'Meet your Flare Coach' and the paywall. Second, the first win: a FreeCash concept where a safe opens with coins and a clear 10 euro bonus statement, giving users a few seconds of anticipation before they play. Third, the habit users return for: a Documented concept where a signature lands on a record when a parent taps seal, kept quick and subtle rather than a status pop-up. He notes a safe metaphor that suited FreeCash would feel too game-like for Documented's trust needs. Takeaways: show effort built from the user's own inputs before charging, let first rewards be anticipated, and turn repeated actions into a small ritual.\nCoverage: Uploader-provided captions of the full 10-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue claims for clients absent: FreeCash's 'billion dollars a year' is unauthored third-party attribution, not company data, and has no explicit measurement month or metric; Zipzap revenue not stated. The bonus is described as '10 euro', not USD, so no revenue figure is extracted. Speakers are not labeled in the captions; all attribution to Gabe rests on uploader identity and first-person narration. Captions can mishear names and numbers; no frames or audio were inspected. Client work (Juno, FreeCash, Documented) is described as studio design concepts; no outcome metrics were provided. Cited studies (Buell and Norton, Loewenstein, Vohs) are described by the speaker, not verified against originals.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "product design",
+        "onboarding",
+        "paywalls",
+        "first win",
+        "habit loops",
+        "personalization",
+        "trust",
+        "client case studies"
+      ]
     }
   ],
   "connor-burd": [
@@ -45680,6 +48602,125 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "app selling",
         "tool recommendation",
         "builder confidence"
+      ]
+    },
+    {
+      "id": "e45ad38e47289568",
+      "url": "https://x.com/BusDownBonnor/status/2127206476972236991",
+      "title": "X post: Connor asks for more testers for something he's been building",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "A short first-party X post from Connor (@BusDownBonnor), dated November 30, 2026, in which he says he is sharing what he has been working on and asks for more testers, with a shortened link attached. The post text does not name the product, describe its features, state any technical facts, results or metrics, or explain the work behind it; the linked destination was not read. The only actionable point is an explicit, time-bound call for additional beta testers, which is fair to cite as evidence that he was recruiting testers for a project at that date — but not as proof of what the product does, whether Payout or Mog AI is the subject, or how testing went.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the shortened link's destination, media, thread and replies were not accessed. The post does not name which product (Payout, Mog AI or another) is being tested. No technical details, metrics, revenue or results are stated, so no decision framework or revenue can be derived. Video/media content was inaccessible, so any visual context is unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "product testing",
+        "beta recruitment",
+        "X post",
+        "Connor Burd",
+        "unidentified product"
+      ]
+    },
+    {
+      "id": "48c8530239bbbc92",
+      "url": "https://x.com/BusDownBonnor/status/2127504695673716757",
+      "title": "Connor on listing advantages: verified buyers and daily data-source sync",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Responding to a question, Connor listed what he sees as the main advantages of a listing product. Buyers are limited and must verify before browsing listings, which he frames as protection from clones. The listing also connects to the user's data sources so expense and income sheets update daily, which he argues buyers value because they want current information. The post is truncated, so any further points are unknown. It states no product-specific rules or results; the practical takeaway is that limiting and verifying buyers plus refreshing linked financial data daily are the two benefits he chose to lead with.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated ('…'), so the full list of advantages is unreadable. No product name, metrics, pricing or results appear in the excerpt. No evidence the claims were tested; they are the author's stated advantages only. Replies, thread context and any linked media were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "marketplace listings",
+        "buyer verification",
+        "data integration",
+        "financial tracking",
+        "product positioning"
+      ]
+    },
+    {
+      "id": "480644ba567a7bd0",
+      "url": "https://x.com/BusDownBonnor/status/2127198858606452996",
+      "title": "X post: bootstrapper says he has spent over $1M on Facebook ads for one of his apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "First-party post on Connor's own X account. He says that, as a bootstrapper, it feels strange to realize he has spent more than a million dollars on advertising, describing it as his own money spent on Facebook for one of his apps. The post identifies no app by name and gives no timeframe, budget breakdown, spend cadence, returns or campaign tactics; it is a spend observation, not revenue and not a documented decision or framework. A linked image was not read, and the official embed text may be truncated, so nothing about the attached screenshot or thread can be relied on.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was supplied; the linked image and thread were not read. Embed text may be truncated. No app is named, so the spend cannot be tied to a specific product. No timeframe or monthly breakdown is given for the spend. The figure is advertising spend, not revenue, profit or funding. No campaign tactics, results or tradeoffs are described, so no actionable method can be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "paid acquisition",
+        "Facebook ads",
+        "bootstrapping",
+        "ad spend",
+        "self-funded apps"
+      ]
+    },
+    {
+      "id": "d0dd609864d8e2c7",
+      "url": "https://x.com/BusDownBonnor/status/2127470215050973509",
+      "title": "X post: one-year recap of a profile-picture change that reached 30M views and 18k followers",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Connor Burd reflects on a single X post from a year earlier in which he swapped his profile picture to a girl. He says that post drew 30M views and prompted more than 1,000 people, including @levelsio, to change their profile pictures too. He reports the current follower count as 18k and says the app changed his life. The post is a retrospective burst of metrics rather than a tactic breakdown: no process, failed attempt, tradeoff or causal test is described, and the linked media was not read. Treat the figures as self-reported and unverified, and do not transfer his virality to another product without a tested mechanism.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, thread, and replies were not read. View, participation, and follower counts are self-reported and unverified. The post gives no tactics, steps, experiments, or causal explanation for the reach. The app referenced is unnamed in the visible text; no link between the post and Payout or Mog AI is established. Follower and view counts reflect a single point in time and are not independently audited.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "X growth",
+        "profile picture trend",
+        "self-reported metrics",
+        "audience growth",
+        "virality",
+        "creator recap"
+      ]
+    },
+    {
+      "id": "5c5f4839deb4f7bf",
+      "url": "https://x.com/BusDownBonnor/status/2127859281135620298",
+      "title": "Connor offers free app installs in exchange for 3-month unlimited redemption codes",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Connor publicly offered to send users to developers' apps if they create an unlimited redemption offer code valid for three months, framing the trade as free installs. The post states only this offer: no terms on user volume, targeting, tracking, or which apps qualify. Practically, it is an ask to developers to supply a 3-month unlimited redemption code in exchange for promised install traffic; no results, costs, or participation details are given. Treat it as an offer announcement, not verified performance data.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; links, media, threads and replies were not read. No user volume, traffic source, tracking method or outcome is stated. No revenue or install figures are provided. The offer's eligibility and mechanics beyond a 3-month unlimited redemption code are unspecified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "app installs",
+        "redemption codes",
+        "creator partnerships",
+        "growth offer",
+        "X post"
+      ]
+    },
+    {
+      "id": "3f2322bcb0ec39e2",
+      "url": "https://x.com/BusDownBonnor/status/2129678766817386821",
+      "title": "Connor Burd tweet: subscription retention may yield 'crazy sauce' to share",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Connor Burd tweeted that if a subscription retention result holds, he will share what he called 'crazy sauce.' No product was identified, no numbers were given, and the attached image was not read. The post relays an expectation, not a completed result or a described tactic, so it offers no concrete method, step, example, or stated boundary to apply. The only explicit technical element is that some subscription retention measurement is pending.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any numbers in it were not read. No product, timeframe, baseline, or retention rate is named. The retention result is conditional and unconfirmed. The linked thread, replies, and any articles were not read. No revenue or billing figure appears in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "subscription retention",
+        "paid growth",
+        "product metrics"
+      ]
+    },
+    {
+      "id": "37b2bec05cfb2457",
+      "url": "https://x.com/BusDownBonnor/status/2129631806756655268",
+      "title": "Connor on living without a lease across 11 cities while his studio hit a record year of installs and revenue",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Connor, co-founder of Payout (per the supplied identity), posted on X that he spent this year without a lease, listing San Francisco, Yosemite, Chicago, New York City, Bali, Hong Kong, Shenzhen, Japan, Miami, Boston, San Diego and San Diego among his stays. He states that his studio still had a record year of installs and revenue. The post gives no numbers, currency, product-level breakdown, time-series or method, so the revenue claim cannot be quantified and the causal link between travel and results is his framing, not an explained tactic. Practical takeaway: this is an anecdotal claim that remote, lease-free operation coincided with record installs and revenue; it offers no reproducible steps and should not be treated as validated growth advice.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; media, threads, replies and linked content were not read. No revenue amount, currency, metric or measurement month is given, so no revenue figure can be extracted. \"Record year\" is relative to unnamed prior periods and is unaudited self-reporting. The listed locations include San Diego twice; the post may contain a typo or the text may be imperfect. No product is named in the post; attribution of the studio to Payout relies on supplied identity context, not the post. Any link between lease-free travel and results is the author's framing, not a documented experiment or tactic.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "remote work",
+        "no fixed lease",
+        "studio growth",
+        "installs",
+        "revenue claim",
+        "X post"
       ]
     }
   ],
@@ -46103,6 +49144,121 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "founder-led content",
         "profitability prediction",
         "X posts"
+      ]
+    },
+    {
+      "id": "20f113d881473f40",
+      "url": "https://x.com/wizofecom/status/2127466812539609166",
+      "title": "Money Monday at Mogul Media (X post)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mubbu posted a short note on X titled \"Money Monday at Mogul Media,\" dated November 30, 2026, linking off-platform and attaching an image. The visible post text contains no revenue figures, currency, metric, product details or methodology; the attached image and linked content were not read, so any numbers they may show cannot be attributed. No tactical steps, failed experiments, tradeoffs or framework are stated in the visible text, so none can be reported. This is a first-party founder post, but its content is a bare announcement without actionable detail.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Visible post text is a one-line announcement with a link and image; no revenue numbers appear in the text. The attached image (pic.twitter) and linked URL were not read, so any figures in them are unverified. No methodology, currency, metric or measurement month is stated. No tactics, framework, decisions or failed experiments are described in the visible text. Video/media metadata was inaccessible, per coverage notes. No threads or replies were read, so follow-up detail is unknown.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Mogul Media",
+        "founder-led content",
+        "X posts"
+      ]
+    },
+    {
+      "id": "6334df41b887487d",
+      "url": "https://x.com/wizofecom/status/2127764269491953756",
+      "title": "X post: 'Founder-Led Content 101, Lesson 2: How to Monetize Your Personal Brand'",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a first-party post on his own X account, Mubbu opens a series lesson on monetizing a personal brand, framed by surprise at how many X users are angry about creator payouts. He states he has worked with more than 500 founders on the platform and that some of them generated millions of dollars through their content, but the visible text is truncated mid-sentence and links to an article and image that were not read. No concrete method, pricing, conversion step or measured outcome for his own agency or community appears in the supplied text, so the lesson's substance cannot be summarized from this excerpt alone. The only supported practical point is his asserted scale of founder work as context for treating payouts as a monetization problem; the actual how-to and any limits remain behind the unread linked material.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated mid-sentence; the linked article and attached image were not read. The claim that some founders 'have generated millions of dollars' is attributed to unnamed clients with no amount per client, currency, metric or period, so no revenue figure is extractable. Threads and replies were not read, so any follow-on examples are missing. The 500-founders figure is an unverified self-reported count, not an audited metric. No specific tactics, pricing, conversion steps or failed experiments appear in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "personal brand monetization",
+        "founder-led content",
+        "X creator payouts",
+        "agency experience claim"
+      ]
+    },
+    {
+      "id": "ad8ec6e8ed00fe79",
+      "url": "https://x.com/wizofecom/status/2128138299487518811",
+      "title": "X post promising content formats for founder brands, with formats only in attached image",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "This is Mubbu's own post on X from his verified founder account, written while promoting founder-led content for X and LinkedIn through his agency Mogul Media. The post asserts that certain content formats will make a founder's brand impossible to ignore on X. However, the post text names no specific formats; it only points to an attached image, which was not read or transcribed here. The only visible content is the one-sentence hook and a media link. No steps, examples, failed experiments, tradeoffs, performance numbers or results are stated. Practical takeaway cannot be extracted beyond the author's claim that format choice matters for founder-brand visibility on X. To obtain actionable detail, a reader would need the attached image, which falls outside this post-text evidence.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was captured; the attached image containing the actual formats was not read or transcribed. No specific formats, tactics, examples, metrics or results are stated in the visible text. No evidence about Mogul Media or Utopia performance, pricing or revenue. Post is a promotional hook; the claim about brand visibility is unauthored beyond the author's assertion and unverified.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "founder brand",
+        "content formats",
+        "X growth",
+        "personal branding",
+        "Mogul Media"
+      ]
+    },
+    {
+      "id": "4141ccc3be6273d6",
+      "url": "https://x.com/wizofecom/status/2128582751679074530",
+      "title": "Mubbu on Max: 100+ clients, 90-person team, nearing 8-figure run rate, and a testimonial for Mogul",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this X post, Mubbu (@wizofecom) relays claims about a client named Max: more than 100 clients, a team of 90 and a trajectory toward an 8-figure run rate. Mubbu quotes Max as saying, in effect, that working with Mogul is the way to make more money. Mubbu says Max had previously been let down by agencies and ghostwriters because of how that process ran, then the post cuts off at an embedded media link, so the rest of the story and the specifics of Mogul's process are not visible. The embedded post is short and promotional; it gives no verified figures, method detail or timeframe, and the revenue claim is about Max's business, not Mogul, and is not a precise metric.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated at an attached media link. The 8-figure run rate is a third-party client claim relayed by Mubbu, with no currency, period or precise figure, so it is not usable revenue evidence. The claimed 100+ clients and 90-person team refer to Max's business, not Mubbu's, and are unverified. Linked articles, media, thread replies and the rest of the post were not read. No details of the prior agency/ghostwriter process or Mogul's method are given in the visible text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Mogul Media",
+        "client testimonial",
+        "agency vs ghostwriter",
+        "personal brand content",
+        "client growth claims"
+      ]
+    },
+    {
+      "id": "bf425adb51c2a58b",
+      "url": "https://x.com/wizofecom/status/2128488750262943915",
+      "title": "Mubbu: team-led content as a 2027 distribution strategy, after signing a founder with a $150M/year business",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mubbu predicts team-led or employee-generated content will be the strongest distribution strategy of 2027. He says he just closed a founder whose business he describes as generating $150M a year; that founder is bringing his four-person executive team into Mubbu's program and extending Mubbu's systems to the wider team. The visible excerpt stops mid-sentence, so the described systems, onboarding process and results are not shown. Read this as a sales/positioning claim about an agency engagement, not evidence that team-led content produced the founder's revenue.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is visible; it is truncated mid-sentence. Linked articles, media, threads and replies were not read. The $150M/year figure describes the client founder's business, not Mubbu's Mogul Media or Utopia. The post gives no month, source or basis for the $150M figure, so it is reported as a claim, not structured revenue. The onboarding and 'systems' are described but not detailed, so no actionable steps can be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "team-led content",
+        "employee-generated content",
+        "distribution strategy",
+        "agency sales",
+        "executive onboarding",
+        "personal branding"
+      ]
+    },
+    {
+      "id": "da685ffc50868eaf",
+      "url": "https://x.com/wizofecom/status/2128948766875209852",
+      "title": "Mubbu: client with ~100 impressions now past 10,000 followers on X",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post on his own X account, Mubbu describes a client whose company sold for nearly $100M but who previously reached only about 100 impressions per post on X. According to Mubbu, that client has now passed 10,000 followers, with millions of views generated around his expertise, experience and industry. Mubbu frames the underlying knowledge as already present before his agency became involved, implying the agency surfaced content rather than created the expertise. The excerpt is truncated and gives no audience-growth method, timeframe, view-metric definition or verification of the follower, impression or view counts. It also does not say what Mubbu's team actually changed. Treat it as a founder-promotional anecdote about packaging existing expertise, not as proof of a repeatable growth tactic or of any revenue effect.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the excerpt is truncated and the full thread was not read. No details on what Mubbu's team changed or how growth was achieved. Follower, impression and view figures are self-reported and unverified. The $100M figure is a company sale value, not revenue, and is not attributed to a named company or verifiable source. No timeframe for the growth or the previous impression baseline. Revenue extraction was not applicable because the post reports no product revenue metric.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "X growth",
+        "personal branding",
+        "founder-led content",
+        "audience building",
+        "client case study"
+      ]
+    },
+    {
+      "id": "30ac430274b3a251",
+      "url": "https://x.com/wizofecom/status/2129619385765822646",
+      "title": "X post: founder-led content has never been easier",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "A short X post by Mubbu (@wizofecom) consisting of the single claim that founder-led content has never been easier, accompanied by an attached media link. The post offers no steps, examples, metrics, revenue figures, product details or stated tradeoffs, so the practical takeaway is limited to the author's opinion that conditions for founder-led content are currently favorable. It cannot substantiate any specific tactic, decision framework or result for Mogul Media or Utopia, and the attached media was not viewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is a single sentence with no supporting detail or examples. Attached media (pic.twitter.com/T6E5S74P26) was not accessed or assessed. No revenue, product, pricing or performance figures appear. Linked articles, threads and replies were not read; content may be truncated. No actionable steps, tradeoffs or failed experiments are stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "founder-led content",
+        "X content strategy",
+        "opinion post"
       ]
     }
   ],
@@ -46666,6 +49822,45 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "content creation business",
         "France entrepreneurship"
       ]
+    },
+    {
+      "id": "6ce3cb8c47fd5fcd",
+      "url": "https://youtube.com/watch?v=h2hLosgqK5M",
+      "title": "De 0 à 4 000 €/mois en solopreneur (je ferais ça aujourd'hui)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Antoine Bouganne reviews his own Stripe history to explain how he would now reach roughly €3,000–4,000 monthly revenue as a solo creator, using €4,000 as an illustrative target rather than a guarantee. He says his early model leaned on paid advertising, and today he would avoid starting with ads. Instead he would list passions, pick a niche, and publish short-form content, as with his badminton account, before opening a YouTube channel and eventually selling products or coaching once the audience and content quality are there. He shares that his badminton shorts drew views but earned nothing before monetization eligibility, and that his mid-2017 Stripe months began at low amounts before climbing. He also describes the faster but riskier alternative: spend a few hundred to a thousand euros on a week of ads pointing to a free Google Form, noting results depend on luck and can break even; he prefers content because it builds skills, stable YouTube revenue and brand-deal potential.\nCoverage: YouTube automatic captions of the full 21-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence comes only from unlabeled French automatic captions; speakers, names and numbers may be misheard and no frames or audio were inspected. The €4,000/month figure is an illustrative target in the video, not a current measured revenue, so no revenue object is extracted. Stripe screen amounts are described verbally and cannot be verified; the earlier €20,000–40,000 months and ~€1M gross volume refer to a past business, not current earnings. The TikTok €2,000 month and recent YouTube RPM figures are self-reported and not independently verified. Speaker attribution relies on the uploader being the channel owner; captions do not label speakers, though the narration is first-person. The Running Addict ~€100,000 MRR claim is hearsay from a client, not Bouganne's own metric.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "creator monetisation",
+        "YouTube RPM",
+        "TikTok monetisation",
+        "niche selection",
+        "paid ads tradeoff",
+        "badminton channel",
+        "Stripe history"
+      ]
+    },
+    {
+      "id": "1c2324c30bd2d640",
+      "url": "https://youtube.com/watch?v=J8XHrmy7cOw",
+      "title": "Les meilleurs business de 2027 (pour ceux qui ne pensent qu’à l’argent)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Antoine Bouganne ranks 2027 content niches in a money-focused tier list, presenting examples from other creators he shares. His format: a \"no-taboo\" couple/private-life niche he says is lucrative but requires willingness to film intimate, unfiltered moments; he notes he himself would not. He describes renovation content as partly a pretext for that couple-lifestyle niche, citing couples who gathered views quickly. On gaming, he argues views are high but audiences skew younger, lowering RPM and brand pay, and fewer creators reach the top. Sport sits high for view monetization and sponsorship, but product sales are harder unless the audience pays for performance coaching. Educational niches rank at the top: he says buyers justify large spend on English or AI skills due to career ROI. He describes AI creators using free Skool communities to funnel into paid offers, and notes expertise matters. On passion niches, he warns that building them for years without revenue is risky, suggesting starting with an easier niche to fund the dream one.\nCoverage: YouTube automatic captions of the full 28-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Automatic captions only; no frames or audio reviewed, so on-screen figures are unverified. Captions are untimed and unlabeled; some creator names and numbers may be misheard. View counts, RPM figures and revenue claims are examples read from third-party channels, not audited data. No dated revenue figure in USD with month scope; RPM values in euros are per-mille rates, not company revenue. The video is promotional for his coaching and Short program; commercial bias possible.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "YouTube monetization",
+        "niche selection",
+        "RPM",
+        "brand deals",
+        "educational products",
+        "Skool funnels",
+        "passion niches",
+        "short-form badminton"
+      ]
     }
   ],
   "rob-hoffman": [
@@ -47181,6 +50376,102 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "AI agents",
         "lead generation",
         "SEO/GEO"
+      ]
+    },
+    {
+      "id": "4511d865df9e3a9a",
+      "url": "https://youtube.com/watch?v=_utWyGucLf8",
+      "title": "How To Structure Your Website To Rank #1 On Google (SEO Tutorial)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Rob Hoffman argues that site architecture is a high-leverage, set-and-forget SEO fix: messy URLs, such as all services lumped onto one page, confuse Google and AI crawlers about what a site is an authority in. He recommends organizing pages into topic folders — for example /blog/ for all posts, /services/crm/ for individual services, plus separate /compare/, /industries/ and /locations/ folders — so folder names themselves signal expertise. He explains how to choose page type by inspecting search results for a keyword: if ranking pages are mostly blog posts, publish a blog post; if services pages dominate, build a services page, with the caveat that this reflects what Google appears to reward rather than a stated rule. He adds schema as a supplementary signal that lives in source code rather than on-page text, sharing a KPMG tax services page as an example of service schema. Examples are sites he demonstrated, not measured results; his claim that Google showed his client first for 'best GTM agencies' is unverified.\nCoverage: YouTube automatic captions of the full 7-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence is YouTube automatic captions only; frames and audio were not inspected, so on-screen examples and URLs cannot be verified. Speakers are not labeled in the captions. Captions can mishear numbers, names and URLs, such as the example domains and tools. The claim about a client ranking first for 'best GTM agencies' is unverified and self-reported. The rationale about how crawlers react and how folders signal authority is the creator's explanation, not documented Google guidance. Schema examples (KPMG tax services page, an article schema tool) were only described in audio, not confirmed against screen images.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "website architecture",
+        "URL structure",
+        "technical SEO",
+        "AI search crawlers",
+        "search intent",
+        "page types",
+        "schema markup",
+        "topical authority"
+      ]
+    },
+    {
+      "id": "0dc54853a54c76d2",
+      "url": "https://youtube.com/watch?v=QLg37ZhWZ1U",
+      "title": "Claude Has Changed SEO Forever! (Full Tutorial)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Rob Hoffman, who identifies himself as CEO and founder of the SEO and AI search agency Contact, demonstrates a Claude workflow built from his agency's SOPs and connected to DataForSEO through an MCP connector. He has Claude propose pages such as service, pricing, case-study, 'best' and 'alternatives' pages, then map one primary keyword per page with secondary keywords as subheadings and human-reviewable volumes. He treats AI search volumes as directional, prioritizing purchase intent and evidence that agencies publishing 'best X agencies' pages win citations at modest domain ratings. He chooses the 'best AI SEO agency' page partly because a competitor with domain rank 15 is cited, while his site is 24. For tracking he suggests a baseline of 30–50 prompts, refreshed on a schedule, and a dashboard pulling Google Search Console, GA4 and YouTube via Windsor.ai. He warns against publishing Claude's writing unedited, citing watermarking and poor quality, and recommends adding original videos, interviews, data or testimonials; he advises against mass publishing, especially on new sites, to avoid Google penalties, and repeatedly urges expert oversight because Claude can hallucinate.\nCoverage: YouTube automatic captions of the full 19-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Evidence comes from automatic captions only; no frames or audio were inspected, speakers are not labeled and names or numbers may be misheard. The speaker describes applying his own Claude skills, but no independent performance results for the method are shown. DataForSEO sponsorship is disclosed in the description; tool praise may reflect the sponsorship. The 'AI search volume' figures are described as estimates, so the 10,000 monthly searches example is directional rather than verified. The transcript may mishear names; 'Scalers' appears only via captions and is not independently confirmed. Claims of tens of millions in client revenue are unquantified and not presented as company revenue, so no revenue figure is extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Claude SEO workflow",
+        "DataForSEO MCP",
+        "AI search visibility",
+        "keyword mapping",
+        "citation gaps",
+        "striking distance keywords",
+        "original information gain",
+        "SEO risk management"
+      ]
+    },
+    {
+      "id": "ffff50bd33b40829",
+      "url": "https://x.com/RobHoffman_/status/2127412825140482139",
+      "title": "X post promoting an interview with a one-person agency founder on AI-search lead generation and backlink agents",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hoffman's own X post advertises an episode about a woman he says built a $1m agency with no employees. The chapter markers, written in Hoffman's voice, indicate the discussion covers how a solo agency gets leads from AI, which leads AI search actually produces, an autonomous backlink outreach agent that founder uses, the tooling behind those agents, and how to get included in listicles that LLMs quote. The post is only promotional text with timestamps; it contains no substantive tactics, prompts, workflows or results from Hoffman himself, and the founder's remarks were not available in this coverage. The only practical takeaway the text supports is a topical outline: if studying AI-search visibility, the episode's structure points to lead attribution, agent-driven outreach and listicle placement as areas to examine. None of those claims can be verified or applied from the post alone, and the $1m figure is described as the unnamed woman's agency revenue, not Hoffman's or Sauce's.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public X post text was read; the linked video, media and thread were not accessed. No transcript exists in coverage, so the guest's methods and numbers cannot be checked or attributed. The $1m figure is a promotional description of an unidentified third party's agency, lacks a measurement period, and is not Hoffman's own result. The post is truncated at the chapter marker ending '19:08…', so later topics are unknown. Chapter titles are promotional summaries by Hoffman, not evidence that the described tactics work. No speaker attribution is available for the founder's quotes inside the episode.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "AI search lead generation",
+        "solo agency operations",
+        "backlink outreach agents",
+        "LLM listicle placement",
+        "agent tooling",
+        "podcast promotion"
+      ]
+    },
+    {
+      "id": "5f90820cb9e8f7d3",
+      "url": "https://x.com/RobHoffman_/status/2128179893624300030",
+      "title": "Rob Hoffman: turning agency SOPs into Claude skills for SEO strategy, publishing a page, and tracking rankings",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hoffman, who describes himself as CEO and founder of an SEO/AI-search agency, narrates a test of whether Claude can execute an SEO strategy. He condensed internal agency SOPs and strategy documents into a Claude skill, then used Data for SEO via an MCP connector to produce a spreadsheet of suggested service pages, listicle and alternatives pages, a keyword map with primary and secondary keywords, AI-search volume, an AI-visibility baseline, outreach targets, striking-distance pages, a YouTube plan and a competitor gap analysis. He says he chose a \"best AI SEO agency\" page after seeing lower-authority competitors cited in AI answers, cautioning that AI volume data is directional. He advises against publishing everything at once, citing penalty risk, calls Claude's writing poor and notes watermarking, and recommends editing and adding first-party material such as videos or original research for information gain. He tracks performance in a Claude dashboard pulling Search Console and GA4 data through Windsor.ai and warns that many suggested actions are wrong and that Claude hallucinates.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 104s, 208s, 312.1s, 416.1s, 520.1s, 624.1s, 728.2s, 832.2s, 936.2s, 1040.2s, 1144.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No diarized transcript; attribution rests on the uploader and first-person identity claim. Automatic transcript and OCR may contain errors; frames were only sampled. The agency's client revenue statement ('tens of millions') lacks currency, period and measurement month, so no revenue figure is extracted. Dashboard figures reflect Search Console performance metrics, not company revenue. Sponsorship of Data for SEO disclosed in the transcript, creating a commercial incentive.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Claude skills",
+        "SEO strategy",
+        "AI search visibility",
+        "keyword mapping",
+        "content publishing risk",
+        "information gain",
+        "rank tracking dashboard",
+        "hallucination caution"
+      ]
+    },
+    {
+      "id": "4caf37bf3eca75b3",
+      "url": "https://x.com/RobHoffman_/status/2128541781239468210",
+      "title": "Rob Hoffman reports YouTube channel growth: 141k views, 6k watch hours and 2k new subscribers in 28 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Rob Hoffman posted from his own X account a short update on the growth of his YouTube channel over the prior 28 days: 141,000 views, 6,000 watch hours and 2,000 new subscribers. He described YouTube as the most satisfying channel to grow and thanked viewers, inviting people who had not seen his videos to search for him on YouTube. The post gives no tactics, workflow, publishing cadence, video topics or revenue figures, so it cannot support a method for replicating the growth. The takeaway is limited to the reported performance snapshot; the attached image was not read and the channel itself was not inspected.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the attached image, linked content, threads and replies were not read. Figures are rounded self-reported channel metrics for a 28-day window, not independently verified. The post contains no revenue or monetization data, and no USD currency, metric or scope to classify as revenue. No specific tactics, content format, publishing cadence or failed experiments are described. The post does not state whether the reported metrics cover all of his content or particular videos.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "YouTube growth",
+        "audience building",
+        "channel metrics",
+        "subscribers",
+        "watch hours",
+        "SEO and inbound"
       ]
     }
   ],
@@ -49717,6 +53008,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "user approval",
         "data control"
       ]
+    },
+    {
+      "id": "6971cbcf9c03c192",
+      "url": "https://instagram.com/mosseri/reel/DgaCbWaBn5s",
+      "title": "AMA: Exporting Insights to Share With Brands",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Mosseri answers a viewer's request for an export view so creators can send their insights to brands or partners. He says the capability already exists: users open Edits, go to insights, and choose a share/export option that produces a clean, professional-looking PDF they can pass along to anyone. His practical takeaway is to check that export flow before requesting a new feature; he does not describe pricing, a rollout date, or the exact metrics included in the PDF, and the video is a short reply clip rather than a documented product walkthrough.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2s, 4.1s, 6.1s, 8.2s, 10.2s, 12.2s, 14.3s, 16.3s, 18.4s, 20.4s, 22.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker identity is inferred from the uploader account and post context; audio is not diarized. Automatic transcript may contain errors; an apparent 'clean-looking' phrasing appears as 'clean' in the sampled captions. Only 12 frames were sampled; not a complete visual review. No details on metrics included, availability by region, or rollout date are given. No revenue or financial figures are stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "insights export",
+        "Edits app",
+        "brand partnerships",
+        "creator analytics",
+        "PDF export"
+      ]
     }
   ],
   "james-smith": [
@@ -50352,6 +53660,66 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "content monetization",
         "personal brand",
         "video performance"
+      ]
+    },
+    {
+      "id": "11271d3fcc5c9527",
+      "url": "https://youtube.com/watch?v=mekQtllEQlI",
+      "title": "Give Me 14 Days (and I'll make you a content posting machine)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "James Smith pitches a $499, 14-day content challenge aimed at owners of existing businesses who want social media to drive impressions, clicks and leads, not influencer ad income. He contrasts his 'influencer line' with traditional influencer monetization and says his mentorship, Neutonic, his coaching app and books use social media without relying on view payments. The challenge bundles existing low-priced courses, live coaching calls with his team, and an exercise where participants try many content formats to find ones suited to their strengths, likened to picking a jiu-jitsu technique. He describes a tiered funnel: a low-priced challenge, then mentorship toward about $10K a month, then an advanced mentorship capped at 20 people monthly aimed at $10K to $1M. He says refunds are available and claims roughly 6% of challenge buyers later upgrade, without showing data.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 5-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed, speakers unlabeled, and uploader vs automatic captions not distinguished; names and numbers may be misheard. No frames or audio inspected; on-screen prices and resources could not be verified. Transcript renders product names inconsistently ('Newtonic', 'Neutonic'), and the $120 million valuation mention is garbled and not a revenue metric. No revenue figure, currency, or measurement month is stated for any product; $499 is a course price and $10K/month is a mentee goal, not company revenue. The ~6% upgrade rate and refund/outcome claims are unverified founder assertions. Attribution rests on the uploader channel; the transcript does not label who is speaking.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "content challenge",
+        "social media leads",
+        "influencer vs business use",
+        "mentorship funnel",
+        "pricing",
+        "refunds",
+        "content formats",
+        "YouTube growth"
+      ]
+    },
+    {
+      "id": "333cc30330299bc4",
+      "url": "https://youtube.com/watch?v=yHy2birfq_U",
+      "title": "Helping This Personal Trainer Scale His Business (LIVE Call)",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On a live coaching call, James Smith advises a UK online fitness coach for teachers whose current offer is £199/month or about £1,200 paid annually. The client reports 45–60 clients, roughly £100k annual revenue against about £60k costs, a 2,000-person email list, and about £1,500/month in ads. Smith argues that requiring a year upfront raises the barrier to entry and can hurt cash-flow visibility, and he suggests testing a 12-week block (he proposes £309 upfront, worth about a 75% lower cash requirement) offered first to the existing email list rather than broadcast on Instagram, with an end date and a decision point before continuing. He also recommends a teacher day-diary lead magnet (free digital, low-cost physical) that carries the coach's method, estimating a single strong post could add substantially to the list. He notes his own 2023 period of feeling lost before starting his mentorship, and cites Paul Mort's practice of showing upcoming events in welcome packs so expiring members extend. The client's own experiment of abandoning monthly billing after losing clients post-paternity leave is his, not Smith's.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 65-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Caption source (uploader or automatic, not distinguished) is untimed and speaker labels are absent; guest speech and Smith's speech cannot be separated with certainty. All business figures (£199/month, ~£1,200 yearly, £100k revenue, £60k costs, 52 clients, £1,500 ad spend) are the client's spoken, unverified claims. Revenue figure is not a company metric with a measurement month, and currency is GBP, so no revenue was extracted. No frames or audio were inspected; only the transcript panel was reviewed. The £309 price, 12-week test and day-diary lead magnet are proposals, not confirmed outcomes. Title timestamps in the description may not match the untimed transcript.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "pricing",
+        "front-end offers",
+        "paid in full vs split pay",
+        "email list monetization",
+        "lead magnets",
+        "capacity",
+        "paid ads",
+        "coaching business"
+      ]
+    },
+    {
+      "id": "06a35742a9841806",
+      "url": "https://youtube.com/watch?v=dIu6bRiKgcM",
+      "title": "Marketing Growth Just Got 10x Harder (Ex-P&G Marketing) — James Smith with Lottie Unwin",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Original upload on James Smith's channel; the transcript is unlabeled, so speaker attribution relies on context and is uncertain. James describes his earlier fitness business, built by buying a whiteboard, going live on Facebook, and posting viral reels; he says it generated about £3,500 a week from ~70 online clients and that the coaching app later did roughly £1m a year with contracted coaches paid per chat or program. He tried hiring generalist marketers to run a 300,000-person email list and lost revenue, attributing it partly to unclear briefs and poor onboarding. On email, he outsources flows but insists on human broadcast voice; he rejects obvious AI writing, sets up agents that mine his call recordings for content drafted by humans, and estimates $1m monthly DTC revenue with 30% attributed to email, so a 5% swing matters. Guest advice: test an idea by pain intensity, market size and a founder's unfair advantage; hire against specific jobs to be done.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 75-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript has no speaker labels; James vs. Lottie attribution is inferred from context, and names/numbers may be misheard by captions. No frames or audio were inspected; only the fetched transcript text was reviewed. Revenue figures in the transcript are spoken, approximate, currency-mixed and mostly undated to a measurement month, so no revenue object is extracted. Page mixes James's own statements with guest advice; only items tied to specific narration were treated as his. James's account of his earlier business, app and revenue depends on memory and was not corroborated. The $1m monthly DTC and 30% email attribution are his stated assumptions for a hypothetical, not audited figures.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-25",
+      "topics": [
+        "content marketing",
+        "email marketing",
+        "AI in marketing",
+        "hiring mistakes",
+        "lifestyle business",
+        "marketing strategy",
+        "customer acquisition",
+        "creator business economics"
       ]
     }
   ],
@@ -51199,6 +54567,99 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "short-form formats",
         "Instagram growth",
         "YouTube strategy"
+      ]
+    },
+    {
+      "id": "bf42b84a08c3daa5",
+      "url": "https://youtube.com/watch?v=MNiJKC05rsQ",
+      "title": "How to Win in the NEW Era of Social Media",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Sam Gaudet, identifying himself as creative director behind Dan Martell's content, argues social media has moved from friend-based feeds to algorithm-driven interest media and now toward \"personality media.\" He offers six principles: concentrate effort on topic choice rather than gear, using a demand/fit/interest overlap and pre-validating ideas via search and community data; build real-world credibility before optimizing posts; voice contrarian opinions backed by experience; build a personal rather than company brand; frame content around a mission; and publish strong work free, treating implementation as the paid layer. He presents others' examples: Martell's AI-agent topics, a creator's six-hour course reported to have generated 30,000 leads, and follower counts. Gaudet says he launched Topic Finder only after audience requests and reports roughly 80,000 rather than a 100,000-follower goal. Captions are unlabeled and may mishear names and figures.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 12-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's untimed transcript was provided; no frames, audio, or human review, so visual examples and exact wording are unverified. Speakers are not labeled in captions; unattributed quotes were treated as Gaudet's own narration but this is not confirmed. Automatic captions may mishear names, follower counts and numbers (e.g., the channel name/spelling and 80,000 vs. 100,000). No revenue figure is stated for Gaudet's own business; the 30,000-lead claim concerns another creator and is unverified and not revenue. Follower counts for named creators are spoken approximations, not checked against platform data. The description's Instagram/TopicFinder GPT offer is not evidence of the tool's effectiveness.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "content strategy",
+        "topic selection",
+        "personal branding",
+        "creator credibility",
+        "free content and lead generation",
+        "interest media",
+        "mission-driven marketing",
+        "Topic Finder launch"
+      ]
+    },
+    {
+      "id": "857fc44cedf10ecb",
+      "url": "https://instagram.com/sam.gaudet/reel/DgklN2Cy71l",
+      "title": "10/10 Viral Thumbnail Formats",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In his own Instagram reel, Sam Gaudet lists thumbnail formats he calls viral and shows third-party example thumbnails on screen, such as a minimal face-plus-time stamp, a whiteboard sketch, a numbered 'levels' row and a split-screen before/after. His stated tactic is to combine several of these formats in a single thumbnail rather than using one alone. The 12-second clip gives only the format labels, not the reasoning, testing data or performance evidence behind them, and the example thumbnails belong to other creators, not to Gaudet's own results. Treat the list as a starting palette for thumbnail ideation, then test combinations against your own audience; the post offers no proof that combining formats increases clickthrough.\nCoverage: Full audio automatically transcribed; 7 frames sampled at 0s, 1.9s, 3.8s, 5.8s, 7.7s, 9.6s, 11.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a short 12-second clip; some spoken words may be mis-transcribed. Seven frames sampled; not a complete visual review of the reel. On-screen example thumbnails are from other creators, not proof of Gaudet's own results. No testing data, clickthrough rates or performance evidence provided. Speaker attributed via uploader identity and delivery; no diarization of audio. No revenue information in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "thumbnails",
+        "YouTube packaging",
+        "content strategy",
+        "format combinations"
+      ]
+    },
+    {
+      "id": "1bc953f8ff739c6a",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgh8xJMye1P",
+      "title": "How to Find Viral Content Ideas (without copying your competitors)",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Sam Gaudet presents four tactics for finding content ideas without copying competitors. First, mine your own comment sections for repeated questions and answer them on camera. Second, look at adjacent niches for topics, angles and formats that work, and port the format into your niche; he names Topic Finder's format filter as the tool he uses for this. Third, pull demand signals from Reddit, Quora and Google search trends, treating active discussion and search as evidence people care. Fourth, recycle your own best-performing takes, since much of the audience may not have seen them or prefers a reminder. He also offers a personal credibility claim about helping grow Dan Martell's brand across platforms; this is his own assertion, not independently verified, and no measured results or tests are provided for the tactics. The sampler also shows a screen filled with short-form video thumbnails from other creators as an example of formats, not his own results.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.8s, 17.5s, 26.3s, 35.1s, 43.9s, 52.6s, 61.4s, 70.2s, 78.9s, 87.7s, 96.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors; speakers are not diarized. Only 12 frames were sampled; no full visual review or human verification of the video. The 100K-to-13M follower growth claim is self-reported and unverified. No quantitative tests, failures or tradeoffs for the four tactics are given. Tool behavior (Topic Finder format filter) is only described verbally, not demonstrated in detail. The thumbnail grid in one frame shows other creators' videos as examples, not proven outcomes.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "content ideation",
+        "audience comments",
+        "adjacent niches",
+        "format research",
+        "Reddit and search demand",
+        "repurposing your own content",
+        "personal branding"
+      ]
+    },
+    {
+      "id": "7053c3ab89812141",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgfh-ygyO6O",
+      "title": "Sam Gaudet on \"self-articulation\": using words people actually use in content",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a 47.9-second reel posted on his own Instagram account, Sam Gaudet names \"self-articulation\" as the most important content-creation concept he has learned. He defines it as asking whether you use concepts, words and language that your audience actually uses and wants. His concrete example for business owners who help others grow: swap \"get more revenue\" for \"make more money.\" He adds a second rule: if you do introduce a term most people wouldn't understand (including his own term \"self-articulation\"), define it immediately rather than glossing over it, and pair this with speaking in seventh-grade-or-lower English. He claims that combination will make all your content perform better than creators who overcomplicate theirs.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.3s, 8.6s, 12.9s, 17.2s, 21.6s, 25.9s, 30.2s, 34.5s, 38.8s, 43.1s, 47.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a 47.9-second reel; wording may contain errors and frames were only sampled at 12 timestamps. No revenue or pricing figures appear in the transcript; revenue is null. The performance claim is an untested assertion, not measured evidence. Speaker is inferred from the uploader account and single-speaker delivery; no diarization was performed. Sample frames were blurry and OCR unreliable; only clearly legible captions were used. Not a complete human review of the video.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "content strategy",
+        "audience language",
+        "copywriting",
+        "jargon definition",
+        "seventh-grade reading level",
+        "business content"
+      ]
+    },
+    {
+      "id": "3a76152345c457a5",
+      "url": "https://instagram.com/sam.gaudet/reel/Dgc47nzy0Um",
+      "title": "Sam Gaudet: $100M Content Strategy — the 5M method",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In this Instagram reel, Sam Gaudet lays out a five-step content process he calls the 5M method, aimed at people who find content creation slow, awkward or unproductive. First, map a small set of content buckets so each idea starts from a defined theme rather than a blank slate. Second, model high-performing topics, angles and formats from outside your niche and adapt them. Third, make content inside a 'container' — for Dan Martell he says a director sits with him in the studio and interviews him, drawing material out. Fourth, multiply: post across Instagram, Facebook, YouTube and TikTok, testing each video as a trial reel before the main feed. Fifth, measure — he argues views per post is the leading indicator and followers per post the lagging indicator of resonance. He attributes growth of Martell's brand from under 100K to over 13 million followers across platforms to this approach; that figure is his own claim, and the video gives no data, timeline or test detail.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.3s, 16.7s, 25s, 33.3s, 41.7s, 50s, 58.3s, 66.6s, 75s, 83.3s, 91.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; speakers not diarized, though uploader identity and continuous first-person delivery support attribution to Gaudet. Only 12 frames sampled, not a full visual review; OCR text is fragmentary and partly garbled. The under-100K to 13M follower growth is a self-reported claim with no timeline, baseline date or verification. No revenue or financial figures given; the '$100M Content Strategy' on-screen label is a title, not a reported figure. No data, failed experiments or limitations of the method are discussed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "content strategy",
+        "content buckets",
+        "competitor modeling",
+        "repurposing",
+        "distribution",
+        "trial reels",
+        "content metrics",
+        "creator workflow"
       ]
     }
   ],
@@ -52110,6 +55571,23 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "website redesign",
         "marketing claims",
         "MCP"
+      ]
+    },
+    {
+      "id": "8097e36f6f73add2",
+      "url": "https://x.com/ZssBecker/status/2129646094782980270",
+      "title": "X post: Bitcoin and crypto have their strongest narrative since 2017",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Becker posted a short, opinionated crypto promotion on X arguing that crypto has its strongest narrative since 2017, that crypto will become quantum-proof, and that legacy financial apps, tools and markets are run by people he dismisses as unable to secure their email. He frames the upside as going beyond the moon. The post offers a sentiment claim and no supporting data, mechanism, tactics or verifiable specifics, so it is not usable as evidence of advertising, tracking, offer, funnel or revenue practices for Hyros.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is an opinion/sentiment statement with no supporting data, sources or technical detail. It does not discuss paid ads, Meta ads, offers, funnels, Hyros or any measurable business practice. No revenue figure is stated; no USD metric, scope or measurement month is provided. The quantum-proofing claim is vague and is not tied to a specific product or technical implementation.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Bitcoin",
+        "crypto sentiment",
+        "quantum resistance",
+        "financial software",
+        "social media opinion"
       ]
     }
   ],
@@ -56439,6 +59917,116 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "content coaching",
         "market dynamics"
       ]
+    },
+    {
+      "id": "95686ca736fcf6c8",
+      "url": "https://x.com/HamzaAlsamraee/status/2128951703622049969",
+      "title": "Hamza Alsamraee - Which ad metric actually matter?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short 10-second clip, Hamza Alsamraee ranks ad metrics into two buckets. His \"important\" list is CTR, ROAS, CAC and cost per thousand accounts reached; his \"not important\" list is hook rate, hold rate, cost per click and CPM. He singles out hook rate as \"not important\" and hold rate as \"definitely not important,\" and says cost per click is \"not that important,\" while calling cost per thousand accounts reached the one that is. The takeaway is to judge creative performance on business-outcome metrics and reach cost rather than early engagement signals such as hook or hold rate; he offers no data, thresholds or examples, so the boundary of this advice is untested in the clip. Based on the automatic transcript and six sampled frames; speaker is inferred from uploader context, not diarized audio.\nCoverage: Full audio automatically transcribed; 6 frames sampled at 0s, 2s, 3.9s, 5.9s, 7.9s, 9.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a 10.3-second clip; no full context or data provided. Speakers not diarized; attribution relies on uploader identity and video framing. Only six frames sampled; not a complete visual review. No metric definitions, thresholds, examples or failed experiments given. Published date from page metadata; not independently verified. Post title text has a grammatical error and differs slightly from the on-screen question.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "ad metrics",
+        "creative testing",
+        "CTR",
+        "ROAS",
+        "CAC",
+        "CPM",
+        "hook rate",
+        "account reach cost"
+      ]
+    },
+    {
+      "id": "13cf340792fe0794",
+      "url": "https://x.com/HamzaAlsamraee/status/2128508560585986061",
+      "title": "How quickly do winning ads fatigue?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 75-second video posted from his own account, Hamza Alsamraee describes an analysis of ad fatigue drawn from \"millions of dollars of spend,\" using cost per click because he calls it the most universal cross-account metric. He reports that winners climbed about 20% in CPC from week one to week two when scaled, then flattened into a honeymoon phase through week four, after which they degraded roughly 3–4% per week, ending near 60% fatigue over about ten weeks. He adds that a tested winner sits around 60% of account-average KPI, so the testing-time advantage is effectively gone by around week ten. For creatives that fatigue unusually fast he gives two causes: ads that all look alike, and creative aimed only at very warm audiences, which he says requires moving up toward broader awareness audiences. He also warns against scaling a new creative too abruptly and suggests adding it to an existing scaled campaign with budget and stability so it ramps more organically.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.8s, 13.5s, 20.3s, 27s, 33.8s, 40.6s, 47.3s, 54.1s, 60.8s, 67.6s, 74.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript only; speakers not diarized, though the account and video framing identify the presenter. No sample size, number of accounts, verticals or currency is stated for the \"millions of dollars of spend\" claim. Only 12 frames were sampled; no complete visual review was performed. OCR of on-screen text is garbled and adds no usable evidence beyond the audio. Published date appears to be in the future relative to the identity profile; treated as stated by the page.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "ad fatigue",
+        "cost per click",
+        "creative testing",
+        "scaling",
+        "audience targeting",
+        "Meta ads"
+      ]
+    },
+    {
+      "id": "4df3b2333404b686",
+      "url": "https://x.com/HamzaAlsamraee/status/2128144699647316013",
+      "title": "Hamza Alsamraee – What actually goes into writing a good ad script?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 44.6-second clip posted from his own X account, Hamza Alsamraee argues that scriptwriting begins with deep product knowledge: understanding the product and demo so thoroughly that a hired creator, who often does not know the product, can read the lines and be convinced by them. He frames the script and idea as the foundation, saying he wants copy that could be handed to a stranger who could still sell from it. When scripting he interrogates whether the words are strong for the intended audience and whether they hit relatable pain points. He criticizes writing that sounds like empty talk to the viewer, calling it almost lazy writing. No process steps, testing results or failed experiments are described; the clip is a short opinion segment, and speakers are not diarized, so attribution rests on the uploader and on-screen framing.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4s, 8s, 12s, 16s, 20s, 24s, 28s, 32.1s, 36.1s, 40.1s, 44.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized. Identity rests on the uploader account and on-screen framing, not an independent record. Only 12 frames sampled; the video was not fully reviewed frame by frame. 44.6-second clip; context from any longer interview is absent. On-screen 'holie mcminst shau' branding is unclear in OCR and unverified. No revenue, metrics or test data appear in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "ad scripts",
+        "product knowledge",
+        "creator briefs",
+        "audience pain points",
+        "copywriting",
+        "Meta ad creative"
+      ]
+    },
+    {
+      "id": "6c93dfa8138a39af",
+      "url": "https://x.com/HamzaAlsamraee/status/2127783171433591188",
+      "title": "3 metrics to check when CAC is too high",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Hamza Alsamraee outlines a diagnostic order when cost per acquisition is too high. First, check click-through rate: under 1% suggests the message or positioning is weak, and below 0.5% means he would swap the key selling point or messaging. Second, compare CPMs against an industry benchmark; running well above it suggests the creative is not engaging, so he suggests testing different formats or fixing the hook. Third, if CAC stays high while CTR and CPM look fine, examine cost per thousand accounts reached (distinct from CPM) alongside frequency. A high figure relative to CPM signals the ad is repeatedly hitting the same audience rather than reaching new users. His remedy for that case is new creative types — a different creator or a different format in the ad account — to counteract audience exhaustion. These are tactical heuristics rather than tested case data; no benchmarks or results are cited beyond the CTR thresholds.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.8s, 9.6s, 14.4s, 19.2s, 24s, 28.8s, 33.7s, 38.5s, 43.3s, 48.1s, 52.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker identity inferred from the uploader account and direct-address video, not from a diarized transcript. Automatic transcript may contain errors; OCR frames are mostly unreadable fragments. No case studies, account data or named industry benchmarks support the metrics. Only 12 frames were sampled and the full video was not visually reviewed. No revenue or spend figures appear in the source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "CAC diagnosis",
+        "click-through rate thresholds",
+        "CPM benchmarking",
+        "cost per thousand accounts reached",
+        "frequency and audience saturation",
+        "creative formats",
+        "hooks and positioning"
+      ]
+    },
+    {
+      "id": "da7fda74a255d592",
+      "url": "https://x.com/HamzaAlsamraee/status/2127506500017111178",
+      "title": "Hamza Alsamraee - Why aren’t your app installs converting?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Short clip where Hamza discusses how high install counts can mask weak in-app conversion. His explanation: installs may be strong because the ad leaned on free features, so viewers downloaded for what they saw but were never shown a reason to want premium features. He says he repeatedly fell into that pattern — pitching benefits and a simple download CTA without giving people something they would pay for. The practical action is to check creative messaging against downstream conversion, not just installs, and to feature premium value, not only free utility. Limits: the clip is a partial conversation with at least two speakers and no diarization, so attribution of the opening question to Hamza versus the co-speaker is uncertain; no numbers, tests or platform data are given, and no named app is tied to the observation.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.6s, 9.2s, 13.9s, 18.5s, 23.1s, 27.7s, 32.3s, 37s, 41.6s, 46.2s, 50.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript is undiarized; the question about CPC and click-to-install may come from a co-speaker, not Hamza. A co-speaker labeled \"Alen, Director of Forward Deployed Creatives\" appears; separate speech cannot be reliably attributed. OCR of sampled frames is largely garbled; only some burned-in captions confirm transcript lines. 12 sampled frames and an automatic transcript do not constitute a full human review of the video. No numbers, dates, app names or test results are provided; the premium-vs-free insight is anecdotal. No revenue, spend or conversion figures appear in the clip.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "app install conversion",
+        "ad creative messaging",
+        "free vs premium features",
+        "Meta/TikTok creative analysis",
+        "install-to-paywall drop-off",
+        "self-reported mistakes"
+      ]
+    },
+    {
+      "id": "bce25b80707b9f4c",
+      "url": "https://x.com/HamzaAlsamraee/status/2129279717262119246",
+      "title": "Hamza Alsamraee on young founders: recent college grad running a 70-person company",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post replying to a discussion of a young founder (the quoted context is not included in the supplied text), Hamza Alsamraee writes that he is like the kid: he just graduated college and runs a 70-person company. He adds that he believes there should be plenty of this archetype and that his critique is cultural rather than directed at the individual. The post also cites him saying \"of course we should encourage this\" about the kid. It contains no advertising tactics, testing methods, product details or revenue figures; the 70-person headcount is a self-reported company-size claim, and the supplied text does not name which company he refers to. The post is truncated public embedded text, with no linked thread, article or media read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text is likely truncated; the quoted post he replies to is not included. The 70-person figure is an unverified self-report and the company is not named in the text. No ad-creative tactics, products, spend or revenue data appear in the post. Threads, replies, media and linked articles were not read. The phrase about the kid appears as unlabeled quoted speech; its exact form is only partially visible.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "young founders",
+        "company size",
+        "founder archetype",
+        "culture critique",
+        "self-reported headcount"
+      ]
     }
   ],
   "alex-fedotoff": [
@@ -57625,6 +61213,115 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Metа ads",
         "GetHookd MCP",
         "international e-commerce"
+      ]
+    },
+    {
+      "id": "4fa3c8aaf5fce16c",
+      "url": "https://youtube.com/watch?v=vVLSWksg8ak",
+      "title": "run ONE type of ad and prints $2M a month",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Alex Fedotoff narrates the case of community member Topi, whose ecommerce brand grew from roughly $60,000 to $2 million a month within a year by running long VSL-style video ads. Fedotoff's three steps: study one brand's ad library, copy the long-form format rather than the ad itself into another niche, then repeatedly rewrite winning VSLs against Ads Manager soft metrics such as hook rate, hold rate and average watch time. He notes Topi learned editing in Premiere Pro over about a month and that his first ad spent $500 and returned $5,000. Fedotoff stresses leading with the customer's problem before pitching and says 1:1 copied ads fail. He recounts a plateau near $100,000 a month until new products launched, and a sales dip when Topi stepped away from marketing. He also mentions post-$1M operational strains and that one member's business reportedly reached $75M a year.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Revenue figures refer to community member Topi's brand as narrated by Fedotoff, not Fedotoff's own revenue, and no measurement month is given. Transcript is automatic/uploader captions without speaker labels; the guest is never directly quoted and names (Topi/Topia/Tapi) are inconsistently transcribed. No video frames or audio were inspected, so on-screen ad examples are described only as narrated. Claimed figures ($2M/month, $500 to $5,000 first ad, 68 people scaled) are unverified and third-party revenue estimates are not allowed as evidence. The $75M-a-year client mention is garbled in the transcript and should not be treated as reliable.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "long-form VSL ads",
+        "Meta creative",
+        "ad library research",
+        "copying format not ads",
+        "hook rate and hold rate",
+        "ecommerce scaling",
+        "founder-run marketing"
+      ]
+    },
+    {
+      "id": "6556784ce7d34d95",
+      "url": "https://youtube.com/watch?v=dnWXKs2lKCY",
+      "title": "discredit your competition or nobody buys",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this short video Alex Fedotoff argues that saturated niches require differentiating from competitors, and he racks ad formats into tiers. He calls review-montage ads strong for mid- and bottom-funnel work because stacked customer reviews address objections and show appeal across age groups and customer types, though he says five review-derived reasons to buy works mainly as retargeting and does not scale alone. He rates split-screen before/after or alternative-solution comparisons as a good format, says street interviews suit younger audiences but often fail with older ones, and treats TikTok Shop live clips cut into Facebook ads as hit-or-miss without much emphasis. He dismisses stock footage as unnatural. The description separately offers a list of fast-scaling ecom brands via an Instagram keyword, not a proven step.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 1-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's transcript panel was supplied; it is untimed and may be uploader or automatic captions, and speakers are not labeled. No frames or audio were inspected, so on-screen labels and format examples are unverified. Caption names and numbers can be misheard; quotes reflect the supplied caption text only. The tier rankings and format-fit claims are unsupported opinions with no performance data. The Instagram keyword offer in the description is promotional and not evidence of the claimed brand list.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Meta ad creative",
+        "review montage ads",
+        "split-screen ads",
+        "street interviews",
+        "funnel stages",
+        "retargeting",
+        "TikTok Shop clips",
+        "stock footage"
+      ]
+    },
+    {
+      "id": "1da47900288c43f8",
+      "url": "https://x.com/FedotOff90/status/2129600589701202325",
+      "title": "Alex Fedotoff on a 38-second animated supplement ad presented as a city-on-fire 'war zone by 2042' creative running 950 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a post from his own X account, Alex Fedotoff shares a 38-second animated supplement ad and claims in the description that it has run live on Meta for 950 days. He frames the creative as opening like a movie trailer: a burning city with the on-screen line \"WAR ZONE BY 2042,\" then a pitch for supplements. The automatic transcript and sampled frames show the ad cycling through magnesium glycinate, creatine monohydrate and an NZT-48 bottle, with exaggerated on-screen claims such as sleep in under three minutes, mass \"in just weeks\" and a pill \"11 times stronger.\" The practical takeaway he implies is that a shocking cinematic first frame can hold attention before the product is identified, so the scroll-stop precedes the pitch. Caveats: the ad's claims appear satirical or deliberately absurd and are not product facts; his description does not prove the 950-day run or provide spend, sales or retention data, and the transcript is machine-generated.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.9s, 10.3s, 13.8s, 17.2s, 20.7s, 24.1s, 27.6s, 31s, 34.5s, 37.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The 950-day run is stated in the post description, not verified by platform data. Transcript is automatic and not diarized; on-screen OCR is noisy. Only 12 frames were sampled; not a complete visual viewing or human review. Ad's supplement claims are exaggerated/satirical and not factual product evidence. No spend, revenue, ROAS or conversion figures provided. Whether the creative was Fedotoff's own or a client's is not stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Meta ads",
+        "animated creative",
+        "hook-first advertising",
+        "supplements",
+        "creative longevity",
+        "dropshipping"
+      ]
+    },
+    {
+      "id": "fb30ff713c6e0e64",
+      "url": "https://x.com/FedotOff90/status/2129289738620395714",
+      "title": "Alex Fedotoff - 320 days live on Meta. A mom talking about a body pillow. \"Best mom ...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Fedotoff shares, in his own post, an example of long-running Meta ad creative: a UGC-style clip of a woman describing a body pillow (spoken as \"Huggle\"; his post names the brand Hugl) as her best recent \"mom purchase.\" The narration follows a pain-point arc, busy days, back and hip aches, poor sleep, then presents the pillow as a large U-shaped support with a memory-foam core and describes resting better. On-screen text and sampled frames match that arc. The post states the ad click goes not to a product page but to an advertorial; it also notes five different Facebook pages, four creators plus a link, running ads for the same pillow. A final card reads \"PLUFL\" with a discount and a household-count claim; that card is a shared asset, not evidence of the brand's sales. Per the post, the practical point is the advertorial destination plus many pages/creators behind one long-lived offer; no performance data is given.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.8s, 7.5s, 11.3s, 15s, 18.8s, 22.5s, 26.3s, 30s, 33.8s, 37.6s, 41.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Speaker is not diarized; the spoken audio is from an on-camera woman, not Fedotoff, so only the post text is attributed to him. The automatic transcript renders the product name differently (\"Huggle\") than the post (\"Hugl\"); spelling not confirmed against audio. Sampled frames and OCR are partial; not every frame or the full video was reviewed. Final on-screen card (PLUFL, discount, household count) appears unrelated branding to the described pillow; not proof of sales or results. No revenue, ROAS or spend figures provided. The \"320 days live\" claim comes from the post description, unverified externally.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Meta ads",
+        "UGC creative",
+        "advertorial funnel",
+        "creative longevity",
+        "pain-point messaging",
+        "multiple ad accounts/pages"
+      ]
+    },
+    {
+      "id": "d314597894d1f0e1",
+      "url": "https://x.com/FedotOff90/status/2129639663514370453",
+      "title": "X post: dog supplement ad with contrarian hook has been live on Meta for 152 days",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Fedotoff shares an example ad from a dog supplement brand that opens with the contrarian line \"Stop Giving Your Dog Supplements\" and says the ad has been live on Meta for 152 days and is still running. He describes the creative as a porch selfie of a woman with her Doberman under blown-out lighting that resembles a story screenshot rather than an ad. The excerpt cuts off as he begins to describe how the copy is written, so the full argument is not available. The example is one he shared, not a documented result from his own account; no targeting, spend or conversion data is given. Actionable take: long-running ads can be flagged as candidates for study, but longevity is only a proxy signal and the copied form should not be treated as proof of what will work for another product. The hook is a provocation he shared, not a factual claim about supplements.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the full post is truncated mid-sentence and the linked image was not read. No ad account, spend, conversion or revenue data was provided, so the 152-day figure is only a longevity signal. The example ad belongs to an unnamed dog supplement brand, not to Fedotoff, so its results are not his own. The embedded image was not viewed; the description of the selfie relies on Fedotoff's text only. No practical rationale beyond longevity is available because the copy description is cut off.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Meta ads",
+        "ad longevity",
+        "contrarian hooks",
+        "UGC-style creative",
+        "dog supplements",
+        "creative research"
+      ]
+    },
+    {
+      "id": "a9532823f568be33",
+      "url": "https://x.com/FedotOff90/status/2129610975905259775",
+      "title": "X post: 'drama ads are printing' with a swipe file of 100 examples",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Fedotoff says \"drama ads are printing\" and offers a swipe file described as containing 100 of these \"drama bangers.\" The post shares a link to the swipe file and an image, but the linked material, image contents and any supporting data were not read. The post gives no definition of a drama ad, no performance figures, no store or product examples and no instructions for adapting the format; it is a claim plus a pointer to a resource rather than a documented tactic. Practical takeaway: the only concrete action offered is to review the linked collection of 100 drama-ad examples. Any use would require independently verifying the creative against one's own product and ad account; the post alone does not establish that the approach works or why.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the embedded X post text was read; the linked swipe file, image and any thread or replies were not accessible. No definition, metrics, dates of use or product examples are provided for the drama-ad claim. The post date shown is December 6, 2026, which is in the future relative to typical crawl timelines; it is reported as displayed. No video content was available or reviewed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "drama ads",
+        "Meta ad creative",
+        "swipe file",
+        "paid social"
       ]
     }
   ],
@@ -60753,6 +64450,99 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "audience building",
         "advertising"
       ]
+    },
+    {
+      "id": "1ff57de586a1de28",
+      "url": "https://x.com/GulagGlobal/status/2127727224539213959",
+      "title": "Arnaud Labossière on choosing industries for AI agents: hinge-makers and regulated sectors",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short first-person clip, Arnaud Labossière answers which industries are good targets for full AI automation work. His recurring example: the French national trade show for makers of door hinges, where, he says, few people are building AI agents for them. His second pick is regulated industries, with a caveat: be more careful and don't say just anything, though he claims that if you take the law and the guidelines and hand them to Claude, you manage. He notes the money available to whoever becomes France's most-followed locksmith — a illustrative example he himself flags as one he isn't sure is literally a locksmith — and compresses his point into a maxim: the more serious and boring, the more relevant. The actionable tactic is to pick low-glamour or compliance-heavy niches with little AI competition, and to treat legal guidance as the model's input; the limits are that this is his opinion without data, the examples are rhetorical, the locksmith remark is hedged by him, and the clip is under a minute.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.7s, 9.4s, 14s, 18.7s, 23.4s, 28.1s, 32.7s, 37.4s, 42.1s, 46.8s, 51.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript, not human-verified; speakers not diarized though the uploader is the speaker and the narration is first-person. 12 frames sampled; OCR strings are fragmented and unconfirmed beyond the visible captions. No client results, revenue numbers or experiments are given; the hinge and locksmith cases are illustrative. The locksmith reference is explicitly hedged by the speaker as an example he is unsure about. Clip is only ~52 seconds, so the framework is asserted rather than developed. Post description is not spoken audio and was not treated as speech.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "AI agents",
+        "niche selection",
+        "regulated industries",
+        "agency positioning",
+        "boring businesses",
+        "Claude",
+        "France"
+      ]
+    },
+    {
+      "id": "f58d52913f465ae9",
+      "url": "https://x.com/GulagGlobal/status/2128451925553103358",
+      "title": "Arnaud Labossière advises thinking on paper first before using ChatGPT or Claude",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short clip, uploaded to Arnaud Labossière's own account with him on camera, he gives an unsolicited recommendation for the stage of work he calls \"mouliner\" — grinding through an idea. Rather than immediately chatting back and forth with ChatGPT or Claude about how something will go, he says to start alone with paper and pencil or a Google Doc. He calls pure AI dialogue \"slop\" that feels pleasant but claims no neurons connect; if you do use a model, he suggests printing its output, marking it up with a pencil, highlighter and annotations, and thinking through it yourself. Only afterward should you go to Claude or another tool to help fact-check your thinking and take it further. The practical takeaway: do the initial generative thinking manually, then use AI as a reviewer. His own related admission is that he is \"a bit old school\" on this. This is an opinion, not a tested outcome, and the \"no neurons\" phrasing is rhetorical rather than measured.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.4s, 8.8s, 13.3s, 17.7s, 22.1s, 26.5s, 30.9s, 35.3s, 39.8s, 44.2s, 48.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized. Uploader identity and on-camera appearance suggest but do not formally prove the speaker throughout. Clip is 49 seconds and clearly excerpted from a longer discussion; surrounding context is absent. No tested results or data are presented for the paper-first method. OCR frames were sampled and partly garbled; on-screen captions match transcript segments but full visual review was not performed. No revenue or business-model figures appear in this clip.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "AI-assisted thinking",
+        "ChatGPT",
+        "Claude",
+        "paper-based workflow",
+        "attention and processing",
+        "fact-checking your own reasoning"
+      ]
+    },
+    {
+      "id": "fa5616d982f36a62",
+      "url": "https://x.com/GulagGlobal/status/2128814323170423079",
+      "title": "Arnaud Labossière - 21 ans, fauché, introverti. Je lance quoi ?",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short video, Arnaud Labossière answers a hypothetical: a 21-year-old with no money and an introverted temperament asks what business to start. He says he would become a \"creative strategist\" or operator for companies that already work but distribute poorly. He describes approaching such firms and offering to handle concepts, ads, retargeting, SEO and clipping, set up dozens of accounts, a podcast, a newsletter and content — effectively a performance stack for them. He explicitly excludes infopreneurs, saying they have already figured all this out. The post description repeats the same list and adds that he would not target infopreneurs. This is a stated opinion/preference, not a tested playbook: no steps, pricing, client examples, results or failure cases are given, and the audio is a 37-second automatic transcript with no human review.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.3s, 6.6s, 9.9s, 13.2s, 16.5s, 19.8s, 23.1s, 26.4s, 29.7s, 33s, 36.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of a 37-second clip; no human review and possible errors. Frames sampled at 12 timestamps; not a complete visual viewing. Speakers are not diarized; the on-camera speaker matches the uploader, but identity rests on source context. Claim is a hypothetical opinion with no metrics, clients or outcomes. OCR of most frames is garbled; only subtitle text was legible. No revenue or product data on Tugan.ai, RX or ideas.xyz appears in this source.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "creative strategy",
+        "distribution",
+        "agency positioning",
+        "SEO",
+        "clipping",
+        "audience building",
+        "infopreneurs",
+        "career choice"
+      ]
+    },
+    {
+      "id": "f5887731dfb6eef8",
+      "url": "https://x.com/GulagGlobal/status/2129176691444502864",
+      "title": "Arnaud Labossière - Ce que m'a dit Tai Lopez, le type de la vidéo devant la Lamborghini :...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this short self-recorded video, Arnaud Labossière relays an idea he attributes to Tai Lopez, whom he describes meeting in Oslo: closing the gap between one's current life and the desired one requires roughly 200 weekly A/B tests of sales videos. He argues that video is the strongest medium both for selling and for spreading ideas, and that a single short sales video, reel or TikTok can reach millions of impressions and potentially generate millions in sales. His practical takeaway is to keep reworking successful short videos, since they can be recut, altered, reimagined and reuploaded repeatedly, creating a large multiplier effect. Note the guest-attributed claim about the 200 tests is Lopez's proposition as retold by Labossière, an opinion rather than a documented experiment; no specific numbers, process or results are provided.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 6.2s, 12.4s, 18.6s, 24.8s, 31s, 37.2s, 43.5s, 49.7s, 55.9s, 62.1s, 68.3s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Single short clip (~69s); no detailed process, budget or measured outcomes. The '200 weekly A/B tests' claim is attributed to Tai Lopez, not demonstrated by the speaker. No named product or campaign is used; no impressions or revenue figures are given. Automatic transcript may contain errors (e.g., name rendered as 'Tyler Opies'). Sampled OCR frames were blurred and only confirmed subtitle fragments; not a full visual review. No evidence about Tugan.ai, RX or ideas.xyz on this page.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "sales video",
+        "short-form content",
+        "A/B testing",
+        "content repurposing",
+        "Tai Lopez",
+        "video marketing"
+      ]
+    },
+    {
+      "id": "ba03fb5de3d20304",
+      "url": "https://x.com/GulagGlobal/status/2129539071814910035",
+      "title": "Arnaud Labossière — Trois croyances du coaching et produits en chaîne",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short clip posted by Arnaud Labossière, he says coaching or accompaniment sales depend on three beliefs: belief in the guru, belief in the mechanism being sold, and belief in one's own ability to apply that mechanism. He calls these the three levels of belief. He then credits Tony Robbins with treating each product purchased as a marketing vehicle that ultimately sells the next product, which he calls impressive. No specific product ladder, pricing, conversion data or failed test is given; the post description restates the same three beliefs but supplies no additional tactics. Practical takeaway: when selling a program, address the provider's credibility, the method's plausibility and the buyer's self-efficacy separately, and consider designing a product sequence in which one offer naturally leads to the next — though the clip gives no evidence of results from doing so.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 2.8s, 5.6s, 8.4s, 11.2s, 14s, 16.8s, 19.6s, 22.4s, 25.2s, 28s, 30.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized, though the uploader's own account posted the clip as first-person speech. Only 12 frames sampled; OCR was largely illegible and was checked only against those frames, not a full viewing. The claim about Tony Robbins is a characterization by the speaker, not verified against Robbins' own materials. No revenue, product specifics, pricing, conversion figures or experimental results appear in the clip. Post description is separate text, not spoken audio.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "sales beliefs",
+        "coaching offers",
+        "product sequencing",
+        "Tony Robbins",
+        "customer self-efficacy",
+        "offer design"
+      ]
     }
   ],
   "alex-hormozi": [
@@ -62021,6 +65811,203 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "career philosophy",
         "personal growth"
       ]
+    },
+    {
+      "id": "c08d2f89beb0d648",
+      "url": "https://youtube.com/watch?v=ZVmO-DcMhDQ",
+      "title": "How to Keep Going When the Results Aren’t There Yet",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this Acquisition.com video, Hormozi reframes fear of success as fear of an undefined or unplanned goal, arguing that people need a concrete outcome, a reverse-engineered plan, and clear stakes rather than more activity. He uses a goal-setting example and a story of a friend targeting a $55 million net worth without a plan. His second framework, drawn from the Sisyphus myth, treats daily effort rather than milestones as the reward; he says this made it easier to keep working, though he acknowledges a tradeoff: major milestones like ringing the NASDAQ bell or a first sale motivated him less, while ordinary days became more satisfying. He closes by describing a five-part 'MONEY' wealth roadmap (margin, optionality, net assets, equity, your terms) that he says came from studying 34 wealthy people, and offers it free through a personalized questionnaire. Action: define the target then work backward to tomorrow's inputs; limit: the video offers no measurement or proof that this improves outcomes, and milestone excerpts are his anecdotes.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 9-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel is uploader or automatic captions, not distinguished; speakers unlabeled and names/numbers may be misheard. No audio or frames inspected; only the supplied transcript panel text was reviewed. Frameworks are stated opinions/anecdotes without outcome data or measurement. Anecdotes about a friend and personal milestones cannot be independently verified from the supplied text. Revenue: the $55 million figure is a friend's net-worth goal, not company revenue, so no revenue figure is recorded here.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "fear of success",
+        "goal setting",
+        "reverse-engineered plans",
+        "effort as reward",
+        "accountability",
+        "personal wealth milestones",
+        "entrepreneurship"
+      ]
+    },
+    {
+      "id": "f1e628b7fb7e5031",
+      "url": "https://youtube.com/watch?v=WKRbbvKMP9A",
+      "title": "Did You Outgrow Your Market or Just Your Sales Channel?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "On Acquisition.com's channel, Hormozi argues that founders stuck near $1M–$10M often mistake a saturated acquisition channel for a saturated market. He gives three ways to enlarge total addressable market (TAM): sell up-market to associations, franchisors or licensors of your current customers; go adjacent to closely related verticals where existing best practices transfer; or go down-market to the tier below, noting prices run roughly 5–10x higher up-market and divided 5–10x down-market. Before moving, he says fix the artificial bottleneck by adding a channel or raising lifetime gross profit per customer. He frames shifting from an improvement offer to a business-opportunity offer, and vertical integration across the supply chain, as further TAM levers, while warning each change brings operational complexity. His own failed experiment: going down-market and cutting price but keeping service levels the same made it unviable because low-paying clients consumed too much effort.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 10-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript is untimed with speakers unlabeled; captions may mishear names and numbers, so quotations are attributed on the assumption that the presenter on this Acquisition.com upload is Alex Hormozi. No audio or frames inspected; only the YouTube transcript panel text was supplied. Reference to a '$60 billion space' and '$4 million a year' is a hypothetical illustration, not a reported company figure, so no revenue was extracted. Video description links and the trailing SOP segment are promotional or unrelated and were not used for evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "total addressable market",
+        "up-market expansion",
+        "adjacent verticals",
+        "down-market pricing",
+        "channel bottlenecks",
+        "lifetime gross profit",
+        "vertical integration",
+        "business-opportunity offers"
+      ]
+    },
+    {
+      "id": "f370b01739de8025",
+      "url": "https://youtube.com/watch?v=ALiTMc3D2_0",
+      "title": "How Much Can You Afford to Spend to Get a Customer?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Hormozi argues that the CEO's core job is ensuring the business model produces free cash flow now or later, since company value tracks discounted future cash flow. He contends growth requires cash, so rather than minimizing customer acquisition cost, owners should map lifetime profit and be willing to outspend competitors on acquisition. He cites Dan Kennedy's claim that the highest spender wins, then explains that tech firms now raise money for media and sales-led growth rather than only product, because product-led growth can take years. Cash also lowers stress and enables investment, while lacking it can make more ideas and coaching add pressure instead of relief. He closes by promoting a free wealth roadmap and a Las Vegas workshop, the latter gated to owners above $3 million a year. Limits: captions are unlabeled, may mishear, and his Goldman Sachs and investment-history remarks are uncorroborated here.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 7-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Speaker labels absent from captions; attribution to Hormozi inferred from uploader channel and first-person voice. Captions are automatic or uploader-provided and may mishear names and numbers; no audio reviewed. No frames were inspected; on-screen roadmap visuals only partially described. Goldman Sachs background, 130+ investments and '$2 billion companies' claim uncorroborated. Revenue discussion is conceptual; no CAC or LTV figures supplied. No explicit customer-acquisition metric or formula shown in the transcript.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "customer acquisition cost",
+        "lifetime value",
+        "free cash flow",
+        "growth capital",
+        "paid media",
+        "product-led growth",
+        "CEO strategy"
+      ]
+    },
+    {
+      "id": "ec8d3308c091ee09",
+      "url": "https://youtube.com/watch?v=3NWT7VZB3ek",
+      "title": "Why I Left a Partnership Call Mid-Meeting",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "In this uploader-published video on Acquisition.com's channel, the account is given as Leila Hormozi's own story, though captions do not label speakers. She recounts an early Acquisition.com deal that met the team's targets but that a colleague objected to because the counterparty stood to make far more; they demanded different terms and the deal collapsed, after which she watched the company multiply in value and concluded walking away was the wrong decision. Her proposed rule: judge a deal by whether it works for you rather than by how much the other side gains. A second example is a prospective partnership call years earlier where a man addressed her as a secretary; she identified herself as CEO and left without arguing or waiting for an apology. She advises letting actions rather than argument signal a boundary, while warning that a silent or open-ended exit meant to punish someone is escalation, not a power move. She says structured breaks, with a stated return time, preserve room for repair.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 5-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are untimed and not labeled by speaker; the narrative is in Leila Hormozi's voice, and Alex Hormozi's own views are not separately evidenced. No frames or audio were inspected, so emphasis, setting and on-screen text are unverified. The $500 million is a hypothetical counterparty exit payout in a deal that did not happen, not company revenue. The company that '10x'd' is unnamed and no numbers are given. The description and closing lines promote a free SOP download owned by Leila; its contents are not described and were not verified. Captions may mishear names and figures, and the video is only about five minutes long.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "deal evaluation",
+        "walking away",
+        "partnerships",
+        "respect and boundaries",
+        "conflict de-escalation",
+        "Acquisition.com"
+      ]
+    },
+    {
+      "id": "767a2f9cd008877d",
+      "url": "https://youtube.com/watch?v=Lrew77330hc",
+      "title": "Give Me 45 Minutes, and I'll Make You Dangerous at Business",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Hormozi compresses 15 business lessons from his experience. He argues teams improve mainly by removing the weakest performer rather than adding talent, since the worst member sets the team's minimum standard, and he recommends hiring on expected return (learning rate, work ethic, training strength) rather than experience or likeability. On AI, he advises tying every automated activity to either more customers or higher customer value; rising token spend without revenue growth signals a strategy problem. He suggests cutting several B players to fund one A player, who costs 25–50% more but produces several times the output. His scaling example: he says media returns concentrate on YouTube and Instagram, so the rest is left to repurposed automation; brick-and-mortar owners often open a second location before the first runs without them, thinning margins, the fix being to nail economics and have surplus talent before expanding.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 45-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript panel coverage only (auto or uploader captions, not distinguished); no frames or audio inspected, so visual examples cannot be verified. Speakers are not labeled in captions; assuming the single presenter is Hormozi based on uploader and description. Names and numbers may be misheard (e.g., company names, tool names, and the $250M figure). The revenue figure is an aggregate portfolio claim with no stated calendar year; treated as a lower bound, not an audited number. The $10M-to-$400M insurance referral story is an anecdote about an acquaintance, not a documented result. Acknowledged method limits: Hormozi says he only uses flat structures and smart-person-over-process in high-competence settings, not fast food. This is a general advice compilation, not a single documented decision or failed experiment; lessons are his stated opinions.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "hiring",
+        "team performance",
+        "AI strategy",
+        "business scaling",
+        "talent economics",
+        "content channels",
+        "local business expansion",
+        "leadership standards"
+      ]
+    },
+    {
+      "id": "789bdf8425e3c8c3",
+      "url": "https://x.com/AlexHormozi/status/2129799059611512978",
+      "title": "Alex Hormozi: growth requires contracting, and expanding without cutting signals low standards",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Hormozi argues that growth cycles between expansion and contraction. He treats unchecked expansion as a sign of low standards, saying no one gets every hire, product or initiative right. His practical point is that if a business never cuts anything, underperforming hires, products or initiatives keep drawing resources unnoticed. The post gives no concrete criteria, cadence or process for deciding what to cut, so the takeaway is a decision principle rather than a method: audit what you have added and remove weak elements, while expecting imperfect bets.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked articles, media, threads and replies were not read. The post is a short opinion statement with no numbers, examples, dates of experiments or outcomes. No revenue or business metrics are stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "topics": [
+        "growth strategy",
+        "pruning and focus",
+        "hiring standards",
+        "portfolio of initiatives",
+        "resource allocation"
+      ]
+    },
+    {
+      "id": "4d35e6c622c453f8",
+      "url": "https://x.com/AlexHormozi/status/2129723058705576447",
+      "title": "Alex Hormozi: being right on good calls matters more than being wrong on bad ones, citing Meta's metaverse spend",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Hormozi argues that people are judged more by how right they are on their good calls than by how wrong they are on the bad calls they make. To illustrate, he contrasts Meta's reported $30B metaverse spending with the claim that \"Muse worked,\" then concludes \"who cares.\" The post is a brief opinion statement rather than a described decision or tested method; it names no specific action, process or framework. Its practical takeaway is a stated view that poor bets should be weighed against the successes rather than treated as disqualifying. The post offers no evidence or detail about the Meta or Muse examples, and its meaning is limited without the underlying context.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X post text was available; linked articles, media, threads and replies were not read and may be truncated. The $30B metaverse figure is Hormozi's characterization of Meta spending, not a revenue figure for Hormozi's own businesses, and is not independently verified here. 'Muse worked' is asserted without explanation or evidence. The post is a short opinion statement with no described decision process, tactic, steps or failed experiment.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "decision-making",
+        "risk and upside",
+        "investment judgment",
+        "Meta metaverse",
+        "opinion"
+      ]
+    },
+    {
+      "id": "feb3c4fb90867642",
+      "url": "https://x.com/AlexHormozi/status/2129263201397448718",
+      "title": "Alex Hormozi: hard conversations are hard to start, not to have",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Hormozi argues that the difficulty in a hard conversation is initiating it rather than conducting it. His stated view is that once the truth has been stated plainly, the rest of the exchange tends to follow naturally; the practical instruction is to disclose the truth sooner rather than delay. The post gives no example, process, script or evidence for the claim, so it offers a mindset cue rather than a tested method, and it does not address cases where the other party reacts poorly after the initial disclosure.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Coverage is the official X embedded post text only; linked articles, media, threads and replies were not read. The post is very short and contains no examples, steps or supporting data. No revenue or business metrics are stated, so no revenue figure can be extracted. The claim that the rest comes naturally is the author's assertion, not a demonstrated result.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "difficult conversations",
+        "candor",
+        "communication",
+        "management"
+      ]
+    },
+    {
+      "id": "efdcc5d08f6e51c8",
+      "url": "https://x.com/AlexHormozi/status/2128977457743360024",
+      "title": "Alex Hormozi: businesses need a stronger intolerance for mediocrity across industries",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Alex Hormozi argues that in any industry a business is not intolerant of mediocrity enough to be strong. The post offers no tactic, example, metric or decision, so the only supported takeaway is his stated stance that leaders should treat ordinary-quality output as unacceptable; it does not say how to detect or correct mediocrity. The supplied text is the public embedded post alone and may be truncated, and linked media or replies were not reviewed.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Single short motivational post with no framework, steps or examples. Embedded post text may be truncated; linked media and replies not read. No product, company or metric named, so no actionable tactic or revenue figure is supported.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "standards",
+        "mediocrity",
+        "business ambition",
+        "quality"
+      ]
+    },
+    {
+      "id": "7777e2165af26ac2",
+      "url": "https://x.com/AlexHormozi/status/2128866858472505834",
+      "title": "Alex Hormozi: new hires should both receive and contribute department AI skills",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own verified X account, Alex Hormozi proposes an onboarding practice for AI skills: every new hire should arrive with a set of AI skills drawn from their department, and should also bring a set of AI skills they can contribute back. His stated rationale is reciprocal output: each person raises the team's output, and the team in turn raises each person's output. The post is a principle rather than a procedure — it names no particular tools, no method for evaluating which skills are worth loading, no cadence for updating them, and no evidence from a company where this was tried. The practical takeaway is to treat AI-skill transfer as a two-way onboarding exchange between the individual and the department, not a one-directional download; the limits are that the post gives no implementation steps and no reported results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post may be truncated. No implementation details, tools or outcomes are given, so no decision framework beyond the stated principle can be attributed. The date rests on the timestamp shown in the embedded post text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "AI skills",
+        "onboarding",
+        "hiring",
+        "team output",
+        "skill transfer",
+        "management"
+      ]
+    },
+    {
+      "id": "ee88dc6f792bc183",
+      "url": "https://x.com/AlexHormozi/status/2128504449450778886",
+      "title": "Alex Hormozi: businesses lack enough young, hungry people",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his verified X account, Alex Hormozi states that regardless of the business, it does not have enough young hungry people. The text gives no explanation, evidence, hiring method, numbers or named example to support the claim. It therefore records a general opinion about staffing rather than a tested tactic, and the post has no actionable details such as where to find such people or how to judge them. The supplied coverage is the embedded post text and may be truncated, so any context in replies or linked material was not available. Practical takeaway: treat this as a brief asserted view on talent rather than a framework; no hiring step or boundary beyond the statement itself is supported.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was provided and may be truncated. No data, example, method or evidence is given for the staffing claim. Replies, threads, media and linked material were not read. The post date is explicit in the supplied text but reflects the future-dated X page as provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "hiring",
+        "talent",
+        "young workers",
+        "staffing",
+        "business operations"
+      ]
     }
   ],
   "ben-heath": [
@@ -63243,6 +67230,106 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Ben Heath",
         "audience question"
       ]
+    },
+    {
+      "id": "146aa2eeb4af6db8",
+      "url": "https://youtube.com/watch?v=ajaR78bFvSs",
+      "title": "Facebook Ads Targeting Just Changed Forever!",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Ben Heath walks through a new Meta ad-set option, 'choose an audience for each ad creative,' available under 'further limit the reach of your ads,' and explains that the age/gender selection is made per ad creative at the ad level and acts as a suggestion rather than a hard constraint; the only hard constraint is a minimum age (up to 25). He argues this supports consolidation into one ad set with many ads, each tailored to personas, instead of separate ad sets per persona, since more data per ad set improves learning. He recommends testing it especially for newer accounts or when segmenting existing creative by audience, and notes Meta may override the suggestion. Captions only; no frames or audio reviewed.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 11-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Transcript only; no frames, audio or human review, and captions may mishear names/numbers. Speakers not labeled; assumed Heath given uploader identity and first-person framing. The feature was described as rolling out; availability varies by ad account. Claims about consolidation improving results are anecdotal, not measured data. Video includes a sponsored Google Ads segment not central to the topic. Description's $300M+ spend and $1.2B+ revenue are firm-level marketing claims without measurement period or metric definition.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Meta ads",
+        "audience targeting",
+        "ad set consolidation",
+        "per-creative suggestions",
+        "new ad accounts",
+        "creative testing"
+      ]
+    },
+    {
+      "id": "10a553c110fe1c2a",
+      "url": "https://youtube.com/watch?v=GX75-ezXnbE",
+      "title": "Do your Meta ad results fluctuate a lot?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Ben Heath explains in this short first-party video that large day-to-day swings in Meta ad performance are a normal feature of low conversion volume: with only a few conversions a day on average, some days bring more, some less, some none, while accounts generating dozens or hundreds of daily conversions see much less volatility. Rather than raising budget just to escape the swings, he advises increasing spend only when results are strong enough to justify it, and instead judging performance over a longer window such as a week, which he says typically looks more consistent and can guide decisions. He also warns against tying emotional well-being to today's or yesterday's ad account numbers, calling that a way to get in your own way and hurt long-run results.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 1-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Only YouTube's transcript panel (uploader or automatic captions, not distinguished) was reviewed; no audio or frames were inspected. Transcript is untimed and unlabeled by speaker, so attribution to Ben Heath rests on the uploader/title context, not explicit labels. Captions can mishear words and numbers; no human review or OCR confirmation was done. The video is only about one minute long; it is a brief explanation, not a detailed framework. Channel description claims ($300M+ spend, $1.2B+ revenue) are marketing claims in the description, not spoken content, and were not used as revenue evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Meta ads",
+        "conversion volume",
+        "performance volatility",
+        "budget scaling",
+        "evaluation windows",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "1ee2c9f32a41bd34",
+      "url": "https://x.com/BHeathMarketing/status/2128433430459560235",
+      "title": "Ben Heath: prioritize business needs over Meta's optimization system",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Ben Heath advises marketers not to let Meta's ad optimization preferences dictate strategy. He argues that what the business needs should take priority over what suits Meta's system, implying that campaign choices should be judged by business outcomes rather than platform-favored setups. The post states a principle only; it gives no specific tactic, example, metric or failed experiment, and no detail about how to resolve a conflict between business goals and Meta's recommendations. The practical takeaway is to evaluate Meta's suggested structures and optimizations against the advertiser's own objectives before adopting them.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, threads and replies were not read. The post is a brief principle with no supporting tactics, data or examples. No revenue, metrics or dates beyond the stated post date are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "Meta ads",
+        "ad optimization",
+        "business goals",
+        "campaign strategy"
+      ]
+    },
+    {
+      "id": "d0233d5910e71a46",
+      "url": "https://x.com/BHeathMarketing/status/2128076027171582170",
+      "title": "Ben Heath: beware one-size-fits-all Meta ads advice such as waiting 7 days before assessing ads",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this first-party X post, Ben Heath cautions against blanket Meta ads rules, arguing that advice becomes popular because it is simple to state and understand, not because it is universally correct. He gives the example of waiting seven days before evaluating ad performance, saying it fits some advertisers but implying it does not fit all. The supplied post is truncated, so the reasoning for who the seven-day rule suits and his alternative approach are not available; the practical takeaway is to treat such timing rules as conditional and match spend and assessment windows to the specific account rather than adopting a default.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated at the transition after the seven-day example. No specific budget, spend threshold or evaluation window is given beyond the example. No data, experiment results or account examples support the claim. Only the embedded post text was provided; linked material, media and replies were not read.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "Meta ads",
+        "ad testing",
+        "performance evaluation",
+        "one-size-fits-all advice"
+      ]
+    },
+    {
+      "id": "e1b540cf9c474fe4",
+      "url": "https://x.com/BHeathMarketing/status/2127706235021467825",
+      "title": "Ben Heath on X: Meta delivers what you ask for, not what you want",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Ben Heath posted a one-line observation: Meta's ad system will try to deliver whatever you explicitly ask it to, which is not necessarily the outcome you actually desire. The post is a short aphoristic statement rather than an explained tactic or case example. It implies advertisers should check that what they literally ask the system for (the optimization target or event) matches their true desired outcome; the post does not detail how to do this, name any campaign setting, or report results. Taken as marketing commentary, the practical takeaway is limited to verifying that the requested optimization goal equals the business outcome you want, with no stated evidence of impact.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public X post text was available; no linked article, media, thread or replies were read. The post is a single sentence with no supporting example, data or explanation. No revenue or performance figures appear in the post. The claim is general commentary on Meta's behavior, not a documented account of a specific campaign or result. Post date is December 1, 2026 as shown on the page; no time zone or edit history was available.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "Meta ads",
+        "campaign optimization",
+        "advertising strategy",
+        "optimization targets"
+      ]
+    },
+    {
+      "id": "9b00de4ce6130fb7",
+      "url": "https://x.com/BHeathMarketing/status/2127400533300539483",
+      "title": "Post by Ben Heath on X: ad budget need not limit the number of creatives run",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Ben Heath posted today that a Meta advertiser's ad budget does not have to restrict the number of creatives they run; the post as supplied ends with an ellipsis, suggesting the statement continues in a longer post or thread. The supplied text explains no mechanics, thresholds, testing workflow, scaling method, results or limits, so the practical takeaway is only that he questions treating budget size as a cap on creative volume. The rest of the post's advice, and any on-platform evidence for it, was not supplied, so how many creatives to run, at what budget level, or under what conditions cannot be taken from this page.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X public embedded post text was supplied; the post appears truncated with an ellipsis. Linked articles, media, threads and replies were not read, so any supporting detail is unavailable. The post contains no revenue or business figures, so revenue is null. No mechanics for how to run many creatives without budget constraint are stated in the supplied text.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Meta ads",
+        "creative testing",
+        "ad budget",
+        "creative volume"
+      ]
     }
   ],
   "wyatt-feaster": [
@@ -64017,6 +68104,59 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "English automatic captions, read in full (03:38), published 5 September 2024 (described as day 3 after being laid off). Short tips video with music breaks; advice only, no examples or data. (1) At 0:30 focus on impact: judge your own tasks by how much they move the business; imagine you were a consultant advising someone else's project and ask whether you would tell them to do design, marketing or customer outreach. (2) At 1:30 do not spend your time designing: beautiful screens, buttons and colour schemes are almost never the most important thing when growing your own business; if design brings you joy, put it in set time blocks without guilt but do not let it take most of the week. (3) At 2:30 use research as your superpower: talk to customers and users, find what works and what does not, identify problems, be empathetic and tweak the business model; he says many founders lack the habit or confidence to do this. Aside at 2:00: he cross-posts this journey to YouTube, LinkedIn and TikTok and got his first subscriber who is not his fiancée.",
       "publishedAt": "2024-09-05",
       "checkedAt": "2026-12-04"
+    },
+    {
+      "id": "e420d521c56985bd",
+      "url": "https://youtube.com/watch?v=r48U8szTZ-s",
+      "title": "Does Pretty Packaging Actually Taste Better?",
+      "type": "youtube",
+      "evidence": "verified",
+      "summary": "Uploader-attributed video in which Feaster, citing 10 years in design, pairs premium packaged foods with cheaper counterparts, explains packaging psychology, then blind-tastes each pair and ranks them. He names tactics rather than generic advice: the isolation effect (Saws' pink label standing out among beige jars), a 'trust banner' of proof badges plus an underdog story (Lovebird), the specialist effect (One Trick Pony), nostalgia cues (Aoy), picture-your-use naming (Graza's Sizzle and Drizzle), a health halo from added protein and fiber (Goodles), and smiling eggs anthropomorphized as happy chickens (Happy Eggs). Verdicts mixed: he considered Lovebird and Goodles worth extra, said Kettle and Fire exceeded flavor expectations but not the $15 price, and judged Safeway Select olive oil better than Graza, calling it a case to save money. In a non-matched bonus comparison, Ghost protein cereal beat Magic Spoon for him. Practical takeaway: he treats these as perception levers to recognize as a buyer, not proof the product is better.\nCoverage: YouTube's transcript panel (uploader or automatic captions, not told apart) of the full 15-minute video, fetched on 2026-12-07; no frames or audio inspected. Captions can mishear names and numbers and do not label speakers; not a human review. Limits: Captions are untimed and speakers are not labeled; uploader versus automatic captions is unknown, and brand names may be misheard (e.g., 'One Truck Pony', 'anthroorphism', 'Aoy'). No audio or frames were inspected, so on-screen labels and product visuals could not be verified against OCR. Taste verdicts are the presenter's subjective impressions from a single session without repeats or structured scoring. Price multiples mentioned are only approximate and in-store, not documented receipts. No revenue, retention or business-outcome figures are given; product mentions (Dugdug Studios, BlockWalk) appear only in the description. No review of whether the $15 Kettle and Fire container price refers to the same size as the cheaper jar.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-10-27",
+      "topics": [
+        "packaging design",
+        "consumer psychology",
+        "blind taste test",
+        "price premium",
+        "food branding",
+        "design review"
+      ]
+    },
+    {
+      "id": "e1b9ccb2a7c1bc51",
+      "url": "https://linkedin.com/posts/wyatt-feaster-%F0%9F%90%9B-%F0%9F%8E%A8-47b6836b_ux-ui-userexperience-activity-7275598984314855424-c8vV",
+      "title": "Would you believe that one of these helped to drive $20 Million in sales though some simple psychology and UX tactics.... | Wyatt Feaster",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "Wyatt Feaster's own LinkedIn post presents two product-page designs (A and B) and attributes a sales lift to variant B, which he says improved page hierarchy: similar content grouped, price moved front and center, key detail pushed above the fold, and best-seller badges made more prominent. He reports design B produced a 0.85% conversion-rate improvement, 1.67% more add-to-cart actions, and $19.38M in incremental gross merchandise sales, arguing a sub-one-point lift matters at scale. Practical takeaway: prioritize hierarchy and trust badges on commerce pages, but note he gives no baseline, sample size or test duration. Commenters raised alternative explanations (urgency text placement, unknown product image) and asked for a hybrid C test, so causality is not independently established.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publish date appears on the page; '1y' relative age only, so publishedAt is null. Reported $19.38M is incremental gross merchandise sales, not company revenue; no period, baseline or currency label given, so no revenue object. No traffic, sample size, test duration or statistical methodology disclosed. Only text extracted; no design images were viewed, so the A/B design differences cannot be verified. Commenter critiques (urgency text confounder, product image ambiguity) are their opinions, not founder statements. Causality between the redesign and sales is asserted by the author, not independently verified.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "UX design",
+        "conversion optimization",
+        "visual hierarchy",
+        "trust signals",
+        "e-commerce",
+        "A/B testing",
+        "merchandising"
+      ]
+    },
+    {
+      "id": "5767c37ad9460894",
+      "url": "https://linkedin.com/posts/wyattfeaster_fractional-design-is-quietly-replacing-full-time-activity-7386051062639759360-h0w5",
+      "title": "Fractional design is quietly replacing full-time roles, and nobody's talking about it….. | Wyatt Feaster",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "In a first-person LinkedIn post, Wyatt Feaster argues that AI will automate repetitive, formula-driven work first and that designers face less near-term risk than developers because design still depends on taste, judgment and creative direction. He predicts work arrangements will change more than the craft itself: fractional and freelance design roles are becoming the new full-time because the setup is more flexible and, in his view, more stable. Most early-stage startups, he says, do not need a full-time designer; founders he has spoken with have relied on engineers producing adequate designs plus a little design consultation. When those founders seek a consultant, he lists the traits they want: craft, taste, range and speed. The post ends with his self-description as a designer turned founder building in public. It offers an opinion and hiring criteria rather than tested tactics, metrics or a step-by-step method.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date on the page; the relative label '1y' is not a calendar date and was not converted. Post text only; no linked data, metrics or case studies substantiate the claims about fractional work. The 'most early-stage startups' and founder-conversation claims are unsupported opinion, not quantified evidence. Commenters are third parties; their views were not attributed to Feaster and are excluded from the summary.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "fractional design",
+        "AI and design work",
+        "early-stage startup hiring",
+        "freelance consulting",
+        "design taste and judgment",
+        "product design"
+      ]
     }
   ],
   "tai-lopez": [
@@ -65123,6 +69263,57 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "summary": "English automatic captions of his talk on the TEDx Talks channel, read in full (18 min), published 15 January 2015, given at TEDxUBIWiltz in Luxembourg. At 4:32 he names the good life after Aristotle: health, wealth, love and happiness. At 5:05 at 16 he wrote to his grandfather asking for one person with all the answers; the reply said nobody has them and a handful of people will point the way, and a box of Will Durant's history books followed. At 7:26 with about $47 in the bank (self-reported) he found a finance professional in the Yellow Pages, and at 8:38 he says he offered: 'if you show me what you know, I'll work for you for free'; the man agreed and became his first business mentor. At 9:14 his claim: your ability to copy is the biggest predictor of success. At 10:06 the law of 33%: spend a third of your time with people below you whom you can mentor, a third with peers and a third with people 10-20 years ahead who make you uncomfortable. At 10:41 the 10x rule: avoid the blind leading the blind; to learn to build a $1 million company, find someone with a $10 million company, and don't be afraid to ask people at the top. At 11:34 humility (Sam Walton arrested in a Brazilian store while measuring aisle widths) and at 12:30 perseverance (a friend who asked to meet a developer 17 times, then rode down in the elevator with him). At 14:55 books: treat a book like a friend you reread; pick about 150 books and reread them; at 15:27 most books have one or two ideas worth having, so skim three times (table of contents first, then faster, then one chapter) like a gold miner looking for one nugget; read at least one a week. At 16:03 'a nation is born stoic and dies epicurean': sacrifice present pleasure for something better later, toughen up (a week without sugar, cold showers) and don't be the sucker the 2,000 daily ads are selling to. His 'book a day' claim is self-reported, and at 15:16 he says some books take him a week.",
       "publishedAt": "2015-01-15",
       "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "895a3834d55189b7",
+      "url": "https://x.com/tailopez/status/2128258031053930555",
+      "title": "New Podcast: To Go Viral, Your Posts Need to Trigger Either Anger, Laughter, or Desire",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Tai Lopez announced a new podcast episode on X arguing that viral posts must trigger one of three emotions: anger, laughter or desire. The post lists timestamped chapters covering what makes posts go viral (0:00), a \"60/30/10 Content Formula\" (17:28), deciding what to post and how to test it (27:24), stacking promises before making an offer (32:48), and winning customers (43:35). Only the post's promotional text and chapter labels were read; the episode audio and any linked media were not, so the actual mechanics of the formula, testing method and promise-stacking are unknown and cannot be described as worked tactics, failed experiments or results.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text and chapter titles were read; the podcast audio and linked media/thread were not. The post is a promotional announcement; the substantive methods behind the 60/30/10 formula and testing are not described. No revenue, customer or refund figures appear in the source. Post text may be truncated on the embedded page. The viral-emotion claim is presented as an episode premise, not demonstrated evidence.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "viral content",
+        "content formula",
+        "emotional triggers",
+        "offer stacking",
+        "content testing"
+      ]
+    },
+    {
+      "id": "5539709ea29eafac",
+      "url": "https://x.com/tailopez/status/2129319532892479974",
+      "title": "Tai Lopez X post: \"High Net Worth Strategies\" with a t.co link",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Short first-party X post from Tai Lopez's own account (@tailopez), dated December 5, 2026, consisting only of the phrase \"High Net Worth Strategies\" followed by a t.co shortened link. The post text carries no substantive method, tactic, framework, example, failed experiment, decision or revenue figure; it functions as a pointer to off-platform content that was not read. Only the visible post text and its date can be attributed to Lopez; nothing about the linked material's content, length or claims is supported. No practical action or boundary is stated in the post itself, so no reliable takeaway can be drawn beyond noting Lopez promoted a link framed as high-net-worth strategies. Video or media content was inaccessible, and no revenue, currency, metric, period or scope is stated, so no revenue figure is extracted.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text was available; the t.co linked article/page was not fetched or read. No substantive advice, steps, examples or framework appears in the post text, so no actionable tactic can be attributed. Any media or video attached to the post was inaccessible; no frames or transcript were reviewed. No revenue, currency, metric, period or scope is stated, so revenue is null. Replies, threads and quotes were not read; the post may be part of a larger thread.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-05",
+      "topics": [
+        "Tai Lopez",
+        "X post",
+        "wealth strategies",
+        "link promotion"
+      ]
+    },
+    {
+      "id": "284f6db55f289b6a",
+      "url": "https://x.com/tailopez/status/2128928930816016552",
+      "title": "Tai Lopez - Click the link to get my ultimate dating guide for high-value entrepr...",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 44-second clip posted on his own X account, Tai Lopez asks an audience member whether he wants children and how old he is; the man answers 45. Lopez walks through a \"22-year lag\" calculation: one year to find a partner, one year of knowing her, one year to conceive, roughly a year of pregnancy, then 18 years to adulthood, landing on age 67 at the first child's graduation. On-screen graphics follow the same arithmetic step by step (45, 46, 47, 48, 49, 67). The guest pushes back, saying he isn't sure he wants even one child. The post description separately promotes a paid \"ultimate dating guide\" via a link; no pricing, sales or performance data is given. This is a live example of a blunt age-timeline argument, not a validated life-planning method, and the arithmetic assumes each stage takes a full year with no overlap.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4s, 8s, 12s, 16s, 19.9s, 23.9s, 27.9s, 31.9s, 35.9s, 39.9s, 43.9s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript; speakers are not diarized, so some lines are attributed by context only. The questioner is an unnamed audience member, not the founder; only Tai Lopez's lines are first-party. The advertised dating guide's price, sales and outcomes are absent; the post is promotional. Only 12 frames sampled; no full human review of the video.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "dating",
+        "life planning",
+        "age timeline",
+        "personal brand content",
+        "audience interaction",
+        "persuasion framing"
+      ]
     }
   ]
 };

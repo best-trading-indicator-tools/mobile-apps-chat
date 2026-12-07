@@ -439,6 +439,76 @@
         "pre-idea stage",
         "program application"
       ]
+    },
+    {
+      "id": "9376fa7ec870c88d",
+      "url": "https://x.com/rauchg/status/2127848599102857551",
+      "title": "Rauch announces an open-weights model served via Vercel AI Gateway",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a short post on his own X account, Guillermo Rauch says an open-weights model was trained and served to high standards and that he does not expect the future to be dominated by a single intelligence. He states that he is excited to serve this model on Vercel's AI Gateway. The post does not name the model provider, describe its capabilities or benchmarks, give pricing or availability, or explain how the Gateway integration works. It is a product announcement rather than a lesson from a failed experiment, and it contains no stated tactics, revenue figures or decisions beyond offering the model through the Gateway. Source coverage is the embedded post text only; linked media and threads were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was provided; linked media, articles and replies were not read. The post does not identify the model or its publisher by name. No benchmarks, capabilities, pricing or availability details are given. No revenue, user or adoption figures appear. The post is promotional and lacks stated tactics or experimental results.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-01",
+      "topics": [
+        "open weights models",
+        "Vercel AI Gateway",
+        "model serving",
+        "product announcement"
+      ]
+    },
+    {
+      "id": "0d9b089cd3a23dd0",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "title": "Guillermo Rauch: testing P-384 post-quantum-ready certificates on Vercel CDN",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Guillermo Rauch, posting from his own X account as Vercel's founder, says Vercel CDN is testing rollout of P-384 certificates. He reports that a linked site (presumably his own domain) now scores 96/100 on a linked SSL/post-quantum testing tool, describing it as the most post-quantum-ready achievable today. He defines P-384 as a stronger 384-bit elliptic curve, up from P-256 and RSA-2048, aligning with some standard he begins to explain. Practical takeaway: a certification/lint score can be used as a concrete target while incrementally rolling out stronger curves; the post is only a short announcement, so the rollout's results, the quote continues past where the post was truncated, and no measured performance or security outcome is stated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the official X embedded post text was read; linked articles, media, thread replies and truncated trailing text were not read. The P-384 explanation is cut off mid-sentence, so the standards alignment claim is incomplete. The linked site and scoring tool are anonymized as t.co links; the exact site and tool are not identifiable from the text. No technical metrics (latency, error rates, adoption) or rollout completion status are stated. Date is taken from the post display (December 3, 2026).",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "P-384 certificates",
+        "Vercel CDN",
+        "post-quantum readiness",
+        "TLS/SSL scores",
+        "elliptic curves"
+      ]
+    },
+    {
+      "id": "7b9d7818cef556f4",
+      "url": "https://x.com/rauchg/status/2128958956806803699",
+      "title": "Rauch: Vercel accelerating P-384 post-quantum certificate rollout on CDN per Google timelines",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In this post on his own account, Guillermo Rauch says Vercel is accelerating rollout of P-384 cryptography on its CDN in response to Google's new timelines. He states that in 100 days websites without post-quantum certificates will show a red warning screen in Google Chrome, and he points to a compatibility assessment based on existing and (text truncated) environments. The practical takeaway is that sites should plan for post-quantum certificates before Chrome's deadline; the post is truncated, so the assessment's results and any remediation steps are not available and the Chrome behavior is his characterization, not verified browser documentation.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; the post is visibly truncated mid-sentence. The linked article, images and replies were not read. The '100 days' and Chrome red-screen claim are the author's characterization, not verified against Google's documentation. No compatibility assessment results or migration steps are included in the visible text. No revenue or business metrics are given.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "post-quantum cryptography",
+        "P-384",
+        "Vercel CDN",
+        "Google Chrome timelines",
+        "certificate compatibility",
+        "TLS"
+      ]
+    },
+    {
+      "id": "2021650ec03d8fd3",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "title": "Field guide on post-quantum cryptography and an open-sourced readiness checker",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Guillermo Rauch says he wrote a field guide about surviving the coming cryptographic disruption he calls an apocalypse, organizing the practical effects across four areas: the web, data, authentication and cryptocurrencies. He also states that he built and open-source released a tool, linked in the post, for checking post-quantum readiness of a website. The practical action he offers is to run that readiness check on one's own web properties; the post text only announces the guide and tool and does not describe how the checker works, what it reports, or any results from testing it. The substantial technical content, including any migration steps or tradeoffs, is in the unread linked guide.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked field guide and its technical details were not read. The linked readiness-checker repository page was not accessible, so its features and output were not verified. The post contains no concrete results, numbers, or outcomes from using the tool. Post may be truncated; replies and any thread context were not read. The date is the post's displayed date; no separate timestamp was confirmed.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "post-quantum cryptography",
+        "web security",
+        "data security",
+        "authentication",
+        "cryptocurrencies",
+        "open source tooling",
+        "Vercel"
+      ]
     }
   ]
 }

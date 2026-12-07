@@ -70,6 +70,11 @@
       "title": "Post describing paywall errors an Adapty paywall-compliance skill would flag before store submission",
       "url": "https://x.com/david_attisaas/status/2125861866564145286",
       "type": "x"
+    },
+    {
+      "title": "GitHub - adaptyteam/adapty-skills: Agent skills",
+      "url": "https://github.com/adaptyteam/adapty-skills",
+      "type": "article"
     }
   ]
 }

@@ -312,3 +312,51 @@ On GenPPT's own blog, the first-person voice of the product owner explains that 
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page text only was supplied; no audio, video, or interactive export was tested. The byline is not shown in the supplied text; attribution rests on the GenPPT product-owner voice and site identity, not an explicit author line. The tested single-shot LLM comparison is described in prose without methodology, sample size, or data. The '8 of 8 checked KPIs' figure refers to an internal Fernhollow PDF test deck, not GenPPT's revenue. Pricing and competitor prices are vendor claims captured in a stated date window and may change.
 
 Source: https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Ilias Ism describes a keyword study built from 1,000 US agency keywords filtered at a CPC of $2 or more and 787,000 combined monthly searches. He says the keyword set came from Semrush and Sortlist agency directories, and that all 21,338 top-10 Google results were exported. His reported finding is that 12 of the top 15 organic domains are not agencies but directories and social platforms. The post text supplied is truncated after that list, so the named domains, the method for counting results and any follow-up analysis are not available. The stated takeaway is a competitive observation: in this agency-keyword niche, directories and social platforms appear to occupy top organic positions rather than agency sites. No tactics beyond the data pull are described, and no revenue claim is made.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text is truncated; the domain list and later points were not visible. No linked articles, media, thread or replies were read. Exact export/counting methodology is not described in the supplied text. Single post; the finding covers only the stated 1,000-keyword US agency set. No revenue, pricing or business outcome data is present.
+
+Source: https://x.com/illyism/status/2127428188376564080
+
+
+### Checked source follow-up (2026-12-07)
+
+Ilias Ism published a short post on X noting that Google is finally providing some AI visibility, and included a shortened link (t.co) with it. The available text contains no explanation of what the visibility metric is, which product or page it concerns, or how it was measured, and none of the linked material was read. Apart from the observation and the link, the post offers no tactics, steps, examples, outcomes or stated limitations that could be acted on. Its only supported takeaway is that Ism reported some Google AI visibility on this date; the underlying details would need to come from the linked page, which this evidence does not cover.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the t.co link and any underlying article or screenshot were not read. The post does not define 'AI visibility', name a product, or give any metric, method or number. No evidence of a decision, framework, tactic or result beyond the brief observation. Published date is taken from the supplied post metadata; no further timing details are available. Nothing establishes whether the visibility relates to Ism's own products or another site.
+
+Source: https://x.com/illyism/status/2127810230071525529
+
+
+### Checked source follow-up (2026-12-07)
+
+Ilias Ism announced he had shipped a hosted Google Search Console MCP server, intended so Claude Code and Cursor can retrieve real search data without the user working inside Google Cloud Console. The stated setup flow: connect your site through the linked service, described as read-only OAuth with no GCP setup, then register the server with a `claude mcp add` command. He puts setup at roughly 30 seconds. The post enumerates steps but does not describe the data pulled, the scope of queries, error handling, pricing, or any measured results from using it. Actionable takeaway: read-only OAuth to GSC can let an MCP-capable coding agent query search data without a GCP project; the post itself is a launch announcement, so verify the command and permissions before relying on it.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; it appears truncated mid-command. Linked article, media, thread and replies were not read. Any video metadata was inaccessible, so no video content was reviewed. No usage results, benchmark or revenue figures are given. Setup time of about 30 seconds is the author's own claim, unverified.
+
+Source: https://x.com/illyism/status/2127795607180062952
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party X post, Ilias Ism says he checked more than 10,000 SERP keywords with LinkDR to see how Google chooses the dateModified it displays. His stated result: visible "Updated [Date]" text outperforms hidden schema markup 8-to-1 in adoption, and printing an older "Published" date beside the updated date halves that adoption. He adds that when Google accepts the updated date something further follows, but the post is truncated at that point. The practical takeaway he shares is to show the update visibly rather than rely only on hidden schema, while he frames the older published date as a tradeoff that reduces how often the updated date is picked up. Only the public post text was available: the thread continuation, replies, the linked article and the attached media were not read, so methodology, date ranges and the underlying keyword data are unverified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only public post text was captured; the post is truncated mid-sentence and the thread continuation was not read. The linked LinkDR article/tool page and attached image were not read, so the study methodology and data are unverified. The 8-to-1 ratio and the halving with an older published date are reported without sample sizes, date ranges or confidence details. The post addresses how Google displays dates, not ranking outcomes. Replies, quote posts and linked media were outside the captured coverage.
+
+Source: https://x.com/illyism/status/2128344358516892057
+
+
+### Checked source follow-up (2026-12-07)
+
+Ilias Ism argues that buyers will pay more for flat-rate plans, citing Spotify and Claude Pro, because a flat price feels less constraining at the moment of use. He attributes this idea to Prelec and Loewenstein, who he says named it the Taxi-Meter Effect in 1998. He says the post accompanies a GenPPT slide deck showing situations where flat tiers outperform AI credits. The post states no established experiment of his own and gives no numbers for pricing, so this is a pricing-positioning argument; check the linked slides before generalizing the method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; linked slides, media and threads were not read. No concrete pricing numbers, test results or revenue figures are included. The cited Taxi-Meter Effect paper was not verified; the date and attribution are the author's claim. The post's assertion that buyers prefer flat rates is the author's opinion, not demonstrated evidence.
+
+Source: https://x.com/illyism/status/2129432172356665628
+
+
+### Checked source follow-up (2026-12-07)
+
+Ilias Ism published a very short post linking to slides made with GenPPT, one of his listed products. Visible text consists only of the statement about slides and two shortened links to those slides, so the post provides no explanation of how the slides were created, what workflow or prompting was used, what results were achieved, or what limitations apply. No decisions, experiments, metrics or recommendations are stated in the accessible text. Any practical takeaway about GenPPT's capabilities would require reading the linked slide deck, which was not accessed. The post date is explicit; other claims cannot be substantiated from the post body alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked slides were not read. No workflow, prompt, results or limitations are described in the accessible text. Media and any attached images were not reviewed. No revenue or business metric appears in the post.
+
+Source: https://x.com/illyism/status/2129403116672164139

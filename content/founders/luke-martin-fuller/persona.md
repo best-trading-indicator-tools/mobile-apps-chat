@@ -82,3 +82,11 @@ Luke Martin-Fuller posted a hiring announcement for Visible, seeking a doctoral-
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No explicit publication date is shown; only a relative '1y' label appears. Post is a hiring announcement with no revenue, metrics, or experimental results. Comment content is from third parties and not treated as founder evidence. Application link was in comments; role details beyond the post were not fetched.
 
 Source: https://linkedin.com/posts/luke-martin-fuller_were-hiring-director-of-clinical-affairs-activity-7369364335892000773-OifO
+
+
+### Checked source follow-up (2026-12-07)
+
+This is Visible's own mission page describing the company's stated approach to invisible illness. It states three goals: visibility to the user for self-management, to clinicians for support of care, and to researchers to advance treatments and cures. It describes a patient-centric, science-led approach covering pacing, mental health, recovery and progress, and nervous system regulation. On pacing, the page defines it as balancing physical, cognitive, social and emotional exertion with rest, and notes people cannot always pace as far as their health requires. On mental health, it says support should complement, not replace, medical care, and warns against attributing physical symptoms to psychological causes. On recovery, it frames progress broadly, including fewer flare-ups and greater stability, not only full recovery. On nervous system regulation, it names paced breathing, mindfulness and relaxation as techniques with early evidence, while stating they are not a cure. The team section credits co-founder Harry Leeming; Luke Martin-Fuller is not mentioned on this page.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Luke Martin-Fuller is not named or quoted on this page; the only founder credited is Harry Leeming. Page text is untrusted source material; no audio or video was watched. No publication or last-updated date is shown, so publishedAt is null. No revenue, user numbers or outcome metrics are provided. Claims about pacing and nervous system regulation are the company's own descriptions, not independently verified.
+
+Source: https://makevisible.com/about

@@ -236,3 +236,27 @@ Max posts a short video in which he introduces his father, who offers three pers
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 8.8s, 17.6s, 26.4s, 35.3s, 44.1s, 52.9s, 61.7s, 70.5s, 79.3s, 88.2s, 97s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript is not diarized; speaker attribution between Max and his father is uncertain. Only 12 frames sampled; OCR text on frames is garbled and unusable. Savings figures ($80/year cell plan, thousands wasted) are the father's anecdotes and are unverified. No mention of Maxed AI or founder business decisions. Video contents were not fully visually reviewed; transcript may contain errors.
 
 Source: https://x.com/MaxHirsch13/status/2125379994495160741
+
+
+### Checked source follow-up (2026-12-07)
+
+The supplied X post from Max Hirsch (@MaxHirsch13) is dated November 30, 2026 and displays only a t.co shortened link, which cannot be resolved or read here. No post body text, claim, product detail, tactic, result, or statement about Maxed AI is visible in the supplied text, so nothing substantive can be attributed to the founder from this page. It is treated as first-party only on the basis of the official X account and embedded post text; its content is essentially empty for evidence purposes. Any conclusions about the link's destination, a launch, revenue, or advice would be speculation and are therefore omitted; revenue and decision are null. Readers would need the linked article or the unread media/thread to extract anything actionable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post body is only a t.co short link; destination was not resolved or read. No product, tactic, metric or claim appears in the supplied text. Embedded post text may be truncated on official X pages. Linked articles, media, threads and replies were not read. Date is explicit (November 30, 2026) but no timezone or edit history is available. Nothing here confirms any activity or revenue for Maxed AI.
+
+Source: https://x.com/MaxHirsch13/status/2127195715768033378
+
+
+### Checked source follow-up (2026-12-07)
+
+In his own X post, Max Hirsch lists three quick fixes intended to raise a mobile app's revenue, starting with recovering users who abandoned onboarding. His stated tactic is to send personalized push notifications at staggered intervals — after one hour, three hours, one day, three days, one week and later — and to have an agent draw on the user's onboarding answers when composing them. The supplied text is truncated after this first item, so the remaining two fixes, any results, and any stated limits or caveats are not visible; the post is presented as a list of suggestions rather than evidence of a tested outcome.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the post is truncated after the first of three listed fixes. No metrics, case studies, or before/after results are shown to support the claimed revenue impact. Linked articles, media, thread replies and quoted material were not read. No product-specific revenue figures or dates of measurement appear, so no revenue can be extracted.
+
+Source: https://x.com/MaxHirsch13/status/2128610246369194467
+
+
+### Checked source follow-up (2026-12-07)
+
+Max Hirsch, founder of Maxed AI, argues on X that voice is an easy margin opportunity for apps that speak to users. He states that Fish Audio's new S3 Pro costs roughly $0.88 per hour of audio and that ElevenLabs costs about three times as much, framing a vendor switch as capturing what he calls free margin. The supported action is to compare per-hour speech-synthesis pricing and consider migrating to the cheaper provider when the app relies on generated voice. Limits: the cost figures are the founder's unverified claims, not measured results; the post gives no quality, latency or migration-cost comparison and no evidence of savings in his own product; linked media and thread replies were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was available; linked articles, media, threads and replies were not read. Voice pricing figures are the founder's claims, not independently verified or measured in Maxed AI. No quality, latency, migration-cost or contract details are provided. No revenue or customer figures for Maxed AI are stated. The quoted price is a vendor cost per audio hour, not revenue, so no revenue extraction is possible.
+
+Source: https://x.com/MaxHirsch13/status/2128175536694612351

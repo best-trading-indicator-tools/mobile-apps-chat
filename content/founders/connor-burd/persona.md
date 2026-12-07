@@ -55,3 +55,59 @@ Connor credits helpers, saying he spent the prior two days making UI/UX changes 
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is short and gives no product name, metrics, pricing or outcome details. The linked tool was not read, so its function and terms are unknown. Causal link between the two days of UI/UX work and the confidence increase is self-reported. Embedded post text may be truncated; threads and replies were not read.
 
 Source: https://x.com/BusDownBonnor/status/2126380560406954026
+
+
+### Checked source follow-up (2026-12-07)
+
+A short first-party X post from Connor (@BusDownBonnor), dated November 30, 2026, in which he says he is sharing what he has been working on and asks for more testers, with a shortened link attached. The post text does not name the product, describe its features, state any technical facts, results or metrics, or explain the work behind it; the linked destination was not read. The only actionable point is an explicit, time-bound call for additional beta testers, which is fair to cite as evidence that he was recruiting testers for a project at that date — but not as proof of what the product does, whether Payout or Mog AI is the subject, or how testing went.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; the shortened link's destination, media, thread and replies were not accessed. The post does not name which product (Payout, Mog AI or another) is being tested. No technical details, metrics, revenue or results are stated, so no decision framework or revenue can be derived. Video/media content was inaccessible, so any visual context is unverified.
+
+Source: https://x.com/BusDownBonnor/status/2127206476972236991
+
+
+### Checked source follow-up (2026-12-07)
+
+Responding to a question, Connor listed what he sees as the main advantages of a listing product. Buyers are limited and must verify before browsing listings, which he frames as protection from clones. The listing also connects to the user's data sources so expense and income sheets update daily, which he argues buyers value because they want current information. The post is truncated, so any further points are unknown. It states no product-specific rules or results; the practical takeaway is that limiting and verifying buyers plus refreshing linked financial data daily are the two benefits he chose to lead with.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated ('…'), so the full list of advantages is unreadable. No product name, metrics, pricing or results appear in the excerpt. No evidence the claims were tested; they are the author's stated advantages only. Replies, thread context and any linked media were not read.
+
+Source: https://x.com/BusDownBonnor/status/2127504695673716757
+
+
+### Checked source follow-up (2026-12-07)
+
+First-party post on Connor's own X account. He says that, as a bootstrapper, it feels strange to realize he has spent more than a million dollars on advertising, describing it as his own money spent on Facebook for one of his apps. The post identifies no app by name and gives no timeframe, budget breakdown, spend cadence, returns or campaign tactics; it is a spend observation, not revenue and not a documented decision or framework. A linked image was not read, and the official embed text may be truncated, so nothing about the attached screenshot or thread can be relied on.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embed text was supplied; the linked image and thread were not read. Embed text may be truncated. No app is named, so the spend cannot be tied to a specific product. No timeframe or monthly breakdown is given for the spend. The figure is advertising spend, not revenue, profit or funding. No campaign tactics, results or tradeoffs are described, so no actionable method can be extracted.
+
+Source: https://x.com/BusDownBonnor/status/2127198858606452996
+
+
+### Checked source follow-up (2026-12-07)
+
+Connor Burd reflects on a single X post from a year earlier in which he swapped his profile picture to a girl. He says that post drew 30M views and prompted more than 1,000 people, including @levelsio, to change their profile pictures too. He reports the current follower count as 18k and says the app changed his life. The post is a retrospective burst of metrics rather than a tactic breakdown: no process, failed attempt, tradeoff or causal test is described, and the linked media was not read. Treat the figures as self-reported and unverified, and do not transfer his virality to another product without a tested mechanism.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked media, thread, and replies were not read. View, participation, and follower counts are self-reported and unverified. The post gives no tactics, steps, experiments, or causal explanation for the reach. The app referenced is unnamed in the visible text; no link between the post and Payout or Mog AI is established. Follower and view counts reflect a single point in time and are not independently audited.
+
+Source: https://x.com/BusDownBonnor/status/2127470215050973509
+
+
+### Checked source follow-up (2026-12-07)
+
+Connor publicly offered to send users to developers' apps if they create an unlimited redemption offer code valid for three months, framing the trade as free installs. The post states only this offer: no terms on user volume, targeting, tracking, or which apps qualify. Practically, it is an ask to developers to supply a 3-month unlimited redemption code in exchange for promised install traffic; no results, costs, or participation details are given. Treat it as an offer announcement, not verified performance data.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; links, media, threads and replies were not read. No user volume, traffic source, tracking method or outcome is stated. No revenue or install figures are provided. The offer's eligibility and mechanics beyond a 3-month unlimited redemption code are unspecified.
+
+Source: https://x.com/BusDownBonnor/status/2127859281135620298
+
+
+### Checked source follow-up (2026-12-07)
+
+Connor Burd tweeted that if a subscription retention result holds, he will share what he called 'crazy sauce.' No product was identified, no numbers were given, and the attached image was not read. The post relays an expectation, not a completed result or a described tactic, so it offers no concrete method, step, example, or stated boundary to apply. The only explicit technical element is that some subscription retention measurement is pending.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any numbers in it were not read. No product, timeframe, baseline, or retention rate is named. The retention result is conditional and unconfirmed. The linked thread, replies, and any articles were not read. No revenue or billing figure appears in the visible text.
+
+Source: https://x.com/BusDownBonnor/status/2129678766817386821
+
+
+### Checked source follow-up (2026-12-07)
+
+Connor, co-founder of Payout (per the supplied identity), posted on X that he spent this year without a lease, listing San Francisco, Yosemite, Chicago, New York City, Bali, Hong Kong, Shenzhen, Japan, Miami, Boston, San Diego and San Diego among his stays. He states that his studio still had a record year of installs and revenue. The post gives no numbers, currency, product-level breakdown, time-series or method, so the revenue claim cannot be quantified and the causal link between travel and results is his framing, not an explained tactic. Practical takeaway: this is an anecdotal claim that remote, lease-free operation coincided with record installs and revenue; it offers no reproducible steps and should not be treated as validated growth advice.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was supplied; media, threads, replies and linked content were not read. No revenue amount, currency, metric or measurement month is given, so no revenue figure can be extracted. "Record year" is relative to unnamed prior periods and is unaudited self-reporting. The listed locations include San Diego twice; the post may contain a typo or the text may be imperfect. No product is named in the post; attribution of the studio to Payout relies on supplied identity context, not the post. Any link between lease-free travel and results is the author's framing, not a documented experiment or tactic.
+
+Source: https://x.com/BusDownBonnor/status/2129631806756655268

@@ -104,3 +104,35 @@ A short post from Jason Fried's own X account on November 24, 2026, rejecting un
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The page is the official X post text only; the attached image card containing the 'right ones' was not read. The subject of 'their numbers' is unnamed in the available text. No specific number, metric, currency or period appears in the supplied post text. Links, replies and thread context were not read.
 
 Source: https://x.com/jasonfried/status/2125321016771834176
+
+
+### Checked source follow-up (2026-12-07)
+
+Jason Fried announces that Daylight, a feature he had previewed a few weeks earlier, shipped in Basecamp that morning. In a narrated demo he walks through two entry points. Inside a project calendar, adding an event and clicking a globe control plots the attendees on a small world map with each person's local time alongside the meeting time (for example his 8:30 against Zoltan's 5:30 and Jamie's 10:30). From Reports, a Daylight view shows everyone at the company on one map; users can zoom, move the sun to see who is in daylight versus night, type names to highlight locations, and click a new-event button to start scheduling with those people. He also demonstrates universal search: typing "Daylight" from anywhere jumps to the global map. The shared map shows 165 people across 10 time zones. He closes by saying more is coming soon. The talk is a product tour, not a discussion of strategy, pricing or lessons learned.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 10.5s, 20.9s, 31.4s, 41.9s, 52.4s, 62.8s, 73.3s, 83.8s, 94.3s, 104.7s, 115.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript and OCR may contain errors; only 12 frames at sampled timestamps were available, not a complete visual viewing. No strategy, failed experiment, pricing or revenue content appears in this clip. Sample map data (165 people, 10 time zones) comes from the demo workspace, not a company metric. X post metadata supplies uploader/title/publish date; the audio is undiarized, though context indicates Fried narrating. No human review of frames or full transcript.
+
+Source: https://x.com/jasonfried/status/2128891744532234684
+
+
+### Checked source follow-up (2026-12-07)
+
+Jason Fried's own X post presents HEY's Cover Art and Stickies as underrated features. In the post description (written text, not spoken audio) he explains the method: choose cover art, and it hides emails already read; then place sticky notes over the artwork for quick-reference reminders. The 12 sampled frames are consistent with this demonstration: a HEY Imbox list of read messages sits above a galaxy cover image, with several dark sticky panels holding short task reminders such as a race-travel checklist, a writing task, and a service reminder for the car. Frames also show an empty 'A new note!' panel being created. No audio was transcribed, so the demonstration's narration cannot be verified; the featured items are illustrative sample content, not proven user results.
+Coverage: No audio track available; 12 frames sampled at 0s, 2.7s, 5.3s, 8s, 10.7s, 13.4s, 16s, 18.7s, 21.4s, 24.1s, 26.7s, 29.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible audio was transcribed; narration cannot be verified. Only 12 frames were sampled at listed timestamps; the video was not fully watched. OCR values are noisy and may misread names, dates and note text. The post description is text, not spoken audio, and is the main source for the stated workflow. On-screen notes and emails appear to be illustrative samples, not confirmed user data or outcomes.
+
+Source: https://x.com/jasonfried/status/2127473889265816023
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short clip Jason Fried posted from an appearance on Tim Ferriss's show, he describes looking for effort that feels like "gliding and not grinding" — work that feels like it comes easy. He says people often fear that ease, but he doesn't, though he distinguishes the feeling from avoiding struggle: he is still willing to struggle to get there. His practical signal is to watch for ease and treat it as a sign that something good is present. He frames the companion idea as self-sustaining excitement rather than manufactured willpower: instead of forcing discipline, notice whether you can't help but work on something, because enthusiasm pulls you forward. The clip is short and only states this personal heuristic; it names no specific product, project or decision, and gives no measured result. A separate speaker's line about "propellant" appears in the clip, so not every sentence is attributable to Fried.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.4s, 6.7s, 10.1s, 13.5s, 16.9s, 20.2s, 23.6s, 27s, 30.4s, 33.7s, 37.1s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: 37-second clip only; no full episode was reviewed. Automatic transcript is not speaker-diarized; some lines (e.g., about 'propellant') may belong to the host, not Fried. Fried's post description mentions thanking Tim but does not name the show explicitly; show identification comes from on-screen branding. OCR text from sampled frames is fragmentary and partly garbled; only the readable caption words were relied on. No specific decision, product, metric, failed experiment or revenue figure is stated; only a general personal heuristic.
+
+Source: https://x.com/jasonfried/status/2128887958346539387
+
+
+### Checked source follow-up (2026-12-07)
+
+Jason Fried posted a short claim that he and his team were not seeking the underlying reason for something but only wanted it to work. The post links to an unspecified destination, so the subject, context and any method behind the statement are unknown. No concrete tactic, product, experiment or outcome is described. The only actionable reading is a stated preference for getting something functioning over explaining why, but the post gives no conditions for when that tradeoff is appropriate or what was sacrificed. The post text may be truncated and its link was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post text only; linked article, media, thread and replies were not read. Post may be truncated. No context for what 'it' refers to; product and outcome unknown. Single-sentence post; no tactics, steps or results to verify. Video metadata inaccessible or unsupported, per coverage note.
+
+Source: https://x.com/jasonfried/status/2129767478486257829

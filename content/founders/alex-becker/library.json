@@ -900,6 +900,23 @@
         "marketing claims",
         "MCP"
       ]
+    },
+    {
+      "id": "8097e36f6f73add2",
+      "url": "https://x.com/ZssBecker/status/2129646094782980270",
+      "title": "X post: Bitcoin and crypto have their strongest narrative since 2017",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Alex Becker posted a short, opinionated crypto promotion on X arguing that crypto has its strongest narrative since 2017, that crypto will become quantum-proof, and that legacy financial apps, tools and markets are run by people he dismisses as unable to secure their email. He frames the upside as going beyond the moon. The post offers a sentiment claim and no supporting data, mechanism, tactics or verifiable specifics, so it is not usable as evidence of advertising, tracking, offer, funnel or revenue practices for Hyros.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is an opinion/sentiment statement with no supporting data, sources or technical detail. It does not discuss paid ads, Meta ads, offers, funnels, Hyros or any measurable business practice. No revenue figure is stated; no USD metric, scope or measurement month is provided. The quantum-proofing claim is vague and is not tied to a specific product or technical implementation.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Bitcoin",
+        "crypto sentiment",
+        "quantum resistance",
+        "financial software",
+        "social media opinion"
+      ]
     }
   ]
 }

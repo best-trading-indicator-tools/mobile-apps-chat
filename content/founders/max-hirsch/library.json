@@ -1895,6 +1895,60 @@
         "Amazon price sorting",
         "creator video"
       ]
+    },
+    {
+      "id": "4046ece61224b33c",
+      "url": "https://x.com/MaxHirsch13/status/2127195715768033378",
+      "title": "X post by Max Hirsch (Nov 30, 2026) with a shortened link and no visible body text",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "The supplied X post from Max Hirsch (@MaxHirsch13) is dated November 30, 2026 and displays only a t.co shortened link, which cannot be resolved or read here. No post body text, claim, product detail, tactic, result, or statement about Maxed AI is visible in the supplied text, so nothing substantive can be attributed to the founder from this page. It is treated as first-party only on the basis of the official X account and embedded post text; its content is essentially empty for evidence purposes. Any conclusions about the link's destination, a launch, revenue, or advice would be speculation and are therefore omitted; revenue and decision are null. Readers would need the linked article or the unread media/thread to extract anything actionable.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Post body is only a t.co short link; destination was not resolved or read. No product, tactic, metric or claim appears in the supplied text. Embedded post text may be truncated on official X pages. Linked articles, media, threads and replies were not read. Date is explicit (November 30, 2026) but no timezone or edit history is available. Nothing here confirms any activity or revenue for Maxed AI.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-30",
+      "topics": [
+        "Max Hirsch",
+        "Maxed AI",
+        "X post",
+        "unresolved link",
+        "no substantive content"
+      ]
+    },
+    {
+      "id": "d0393c6efe55c8b6",
+      "url": "https://x.com/MaxHirsch13/status/2128610246369194467",
+      "title": "Post on three mobile app revenue fixes, led by onboarding drop-off win-back notifications",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In his own X post, Max Hirsch lists three quick fixes intended to raise a mobile app's revenue, starting with recovering users who abandoned onboarding. His stated tactic is to send personalized push notifications at staggered intervals — after one hour, three hours, one day, three days, one week and later — and to have an agent draw on the user's onboarding answers when composing them. The supplied text is truncated after this first item, so the remaining two fixes, any results, and any stated limits or caveats are not visible; the post is presented as a list of suggestions rather than evidence of a tested outcome.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; the post is truncated after the first of three listed fixes. No metrics, case studies, or before/after results are shown to support the claimed revenue impact. Linked articles, media, thread replies and quoted material were not read. No product-specific revenue figures or dates of measurement appear, so no revenue can be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "mobile apps",
+        "onboarding drop-off",
+        "push notifications",
+        "user win-back",
+        "revenue growth tactics",
+        "AI agents"
+      ]
+    },
+    {
+      "id": "59eee15995b2c074",
+      "url": "https://x.com/MaxHirsch13/status/2128175536694612351",
+      "title": "Max Hirsch argues switching to Fish Audio S3 Pro is a margin win for voice-enabled apps",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch, founder of Maxed AI, argues on X that voice is an easy margin opportunity for apps that speak to users. He states that Fish Audio's new S3 Pro costs roughly $0.88 per hour of audio and that ElevenLabs costs about three times as much, framing a vendor switch as capturing what he calls free margin. The supported action is to compare per-hour speech-synthesis pricing and consider migrating to the cheaper provider when the app relies on generated voice. Limits: the cost figures are the founder's unverified claims, not measured results; the post gives no quality, latency or migration-cost comparison and no evidence of savings in his own product; linked media and thread replies were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was available; linked articles, media, threads and replies were not read. Voice pricing figures are the founder's claims, not independently verified or measured in Maxed AI. No quality, latency, migration-cost or contract details are provided. No revenue or customer figures for Maxed AI are stated. The quoted price is a vendor cost per audio hour, not revenue, so no revenue extraction is possible.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-02",
+      "topics": [
+        "voice AI",
+        "text-to-speech pricing",
+        "unit economics",
+        "gross margin",
+        "vendor switching",
+        "Fish Audio S3 Pro",
+        "ElevenLabs"
+      ]
     }
   ]
 }

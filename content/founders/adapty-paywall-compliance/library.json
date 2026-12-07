@@ -697,6 +697,25 @@
         "pre-submission review",
         "Adapty paywall-compliance skill"
       ]
+    },
+    {
+      "id": "b0284ecd9f8a54f7",
+      "url": "https://github.com/adaptyteam/adapty-skills",
+      "title": "GitHub - adaptyteam/adapty-skills: Agent skills",
+      "type": "article",
+      "evidence": "verified",
+      "summary": "First-party GitHub repository page for Adapty's agent skills plugin, installable via the Adapty CLI or per-agent marketplace commands for Claude Code and Codex. The page lists skills covering SDK integration, first sandbox purchase, building and auditing Flow Builder paywalls and onboardings, segment-specific paywalls, revenue-test planning from a user's own numbers, A/B tests of paywalls and flows, Apple Search Ads, attribution payback analysis, and answering docs questions. The repo description also states that the plugin README explains what each skill does, what you can ask, and what runs locally. The license is MIT, with a separate private vulnerability-reporting process. The page is a directory overview, not the paywall-compliance skill documentation itself: no compliance rules, review tactics, or worked examples for App Store, Google Play, or consumer law appear here, and the linked docs page was not fetched. No publish date or author byline is shown.\nCoverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Page is the repository overview, not the linked paywall-compliance skill documentation; no compliance guidance or consumer-law content appears in the supplied text. No explicit publish date or named individual author; speaker is attributed only to the Adapty repository. The linked docs page (adapty.io/docs/paywall-compliance-skill) was not fetched, so its claims are unverified. No revenue or business figures are stated. Description of README contents is generic; specific steps and limits of the skills are not shown.",
+      "checkedAt": "2026-12-07",
+      "topics": [
+        "agent skills",
+        "subscription paywalls",
+        "Adapty SDK",
+        "A/B testing",
+        "paywall compliance",
+        "Apple Search Ads",
+        "attribution",
+        "installation"
+      ]
     }
   ]
 }

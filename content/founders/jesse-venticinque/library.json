@@ -157,6 +157,24 @@
         "front plate raises",
         "Fitbod data"
       ]
+    },
+    {
+      "id": "7eb2d8b07e49f557",
+      "url": "https://x.com/FitbodApp/status/2129625682950955026",
+      "title": "Fitbod announces Injuries / Limitations beta that adjusts plans around user-reported issues",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Fitbod's official account announced a beta feature, Injuries / Limitations, that adjusts a user's workout plan around reported problems such as an aching elbow or a shoulder that cannot lift. The post is directed at end users, telling them to simply tell the app what is bothering them. Fitbod says the beta is being rolled out gradually and that it is collecting feedback during the rollout. The company explicitly disclaims that the feature is not a substitute for medical advice. The post gives no detail on how adjustments are computed, which exercises or muscle groups are affected, expected impact on retention, or timeline beyond gradual rollout; the linked media and thread were not read.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X post text may be truncated; linked article, media, thread and replies were not read. No details on how plan adjustments are computed or which exercises are affected. No revenue, retention or growth figures are given. No person is individually named; post is from the company account, so it is not attributed to Jesse Venticinque personally. Gradual rollout and feedback collection are stated, but no dates or scope are provided.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-06",
+      "topics": [
+        "Fitbod",
+        "injury-aware programming",
+        "beta rollout",
+        "feedback loop",
+        "product feature announcement",
+        "health disclaimer"
+      ]
     }
   ]
 }

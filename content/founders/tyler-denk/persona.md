@@ -200,3 +200,59 @@ Tyler Denk, posting from his own X account, says that building an audience and p
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is visible; the thread is truncated and any linked article or media was not read. No metrics, revenue, growth tactics or failed experiments appear in the captured text. The life-change claim is the founder's opinion, not a measured outcome. The mention of microdosing and music is an unverified personal anecdote in the visible snippet.
 
 Source: https://x.com/denk_tweets/status/2124886427171541011
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Tyler Denk says an unnamed female author left out metrics his company provided because they didn't suit her narrative. He defends the omitted figures by predicting Q4 will be the best quarter in company history and that the company will meet all of its aggressive annual goals. He does not name the company, the author, the article, the omitted metrics or the goals, and gives no figures. The quoted post offers no tactical detail, experiment or framework; it is a rebuttal of how coverage characterized the business. The only concrete source-backed action is the expectation that the company will meet its stated annual goals in Q4, which is a forward-looking claim rather than a reported result.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded public post text was available; the linked article, media and other posts in the thread were not read. The author, the article and the specific metrics said to be omitted are not named. No revenue figures, period months or currency are given, so no revenue can be extracted. The Q4 and annual-goal claims are forward-looking projections, not reported results. The 'best quarter in company history' claim does not specify the product or the metric measured.
+
+Source: https://x.com/denk_tweets/status/2127052516873605417
+
+
+### Checked source follow-up (2026-12-07)
+
+Tyler Denk, posting from his own @denk_tweets account, announced that beehiiv now lets users launch application-only masterminds, paid inner circles, chats limited to customers, and local group chats—framing community curation as fully customizable. The 42-second video carries no intelligible transcribed speech, so the announcement rests on the post description and sampled frames. Sampled frames show a Barbie-like doll going through an isolated daily routine, then a screen reading a call to build a community, followed by notifications about people joining a free community and a book club, and closing text that one's people are right there. Practical takeaway: if the product's premise is that connection is a durable skill, the advertised action is to start a gated or paid community space from an existing audience rather than build alone—though the limits are that the clip is a stylized ad, not a walkthrough, and no setup steps, pricing, or results are shown.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 3.8s, 7.6s, 11.3s, 15.1s, 18.9s, 22.7s, 26.4s, 30.2s, 34s, 37.8s, 41.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Audio was automatically transcribed as having no intelligible speech, so there is no spoken evidence from Denk in the clip. Sampled frames (12) are partial and OCR may err; not every frame or full visual sequence was reviewed. Feature details come from the post description, not spoken narration or a product walkthrough. No pricing, adoption metrics, revenue or results are disclosed. The clip is a stylized promotional ad, so depicted outcomes are illustrative, not documented customer results. Frames contain unlabeled meme imagery unrelated to the person; no attribution of that content to Denk beyond uploader status.
+
+Source: https://x.com/denk_tweets/status/2128492411513176174
+
+
+### Checked source follow-up (2026-12-07)
+
+In this X post, Tyler Denk urges founders to map the vendors or services on which their entire business depends. He names AWS and Stripe as examples of such critical dependencies for beehiiv, then begins to note a little-known fact about email — but that point is cut off in the visible post text. The post does not specify how to audit dependencies, what happened when one failed, or any measurable outcome. The only actionable takeaway is to list critical dependencies explicitly; the post offers no method beyond that.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; the linked media/video and the continuation about email were not read. The post does not detail what to do after identifying dependencies. No revenue, growth or outcome figures are stated. No specific failure or experiment is described.
+
+Source: https://x.com/denk_tweets/status/2127787249471488441
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on X, beehiiv co-founder Tyler Denk claims most email platforms do not send their own email and instead depend on third-party delivery services. He lists examples he attributes to competitors: Substack and Ghost on Mailgun, Kit on SendGrid, and Patreon and Kajabi on Mailgun. He adds that beehiiv itself used SendGrid during its early period, described as its first four [units, truncated]. The practical takeaway is that teams evaluating an email platform should ask whether delivery runs on the platform or a third-party sender, since that affects where deliverability control sits. The post is cut off, so the length of beehiiv's SendGrid period, the reason for any later migration and the consequences are not established. The competitor mapping is Denk's assertion and is not independently verified here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only public embedded post text was supplied; the post is visibly truncated after 'first 4' and linked media was not read. The competitor-to-provider mapping is the author's assertion and was not independently verified. No deliverability metrics, migration timeline or reasons for any change are stated. No revenue figures, pricing or business results appear in the text.
+
+Source: https://x.com/denk_tweets/status/2128868028364239347
+
+
+### Checked source follow-up (2026-12-07)
+
+Tyler Denk, co-founder of beehiiv, responds to Business Insider news with sympathy for people suddenly planning their next step. He invites anyone who has considered going independent to take a year of beehiiv free, describing the offer as having no strings attached. The post is truncated, so the details and conditions of the offer were not visible. The takeaway is a concrete promotional action: founders can use a free-time offer to recruit newly independent newsletter operators during layoffs or industry disruptions. The limits are that the full terms, eligibility and outcomes are unstated, and no product tactics, failed experiments or revenue figures appear in the visible text.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it is truncated at the end. The linked article and any thread or replies were not read. No revenue or growth figures appear in the visible text. The terms of the free-year offer, including eligibility, are not fully stated. No product tactics, experiments or frameworks are described in the visible excerpt.
+
+Source: https://x.com/denk_tweets/status/2128244877347676343
+
+
+### Checked source follow-up (2026-12-07)
+
+Tyler Denk, writing on beehiiv's product update page, describes expanding beehiiv Community, launched in July, so creators can control who joins and which channels members see. Access for the whole community can now be gated by custom field, segment, subscriber tag, newsletter list or digital product purchase, with membership updating automatically as data changes; everyone else sees a call to apply, join or buy. Individual channels can likewise be made private and assigned by subscriber attributes, including answers given at signup, so creators avoid managing permissions one by one. He says locked channels show non-members a message and an upgrade or buy button, aiming to turn refusals into sales. Digital products can each carry a channel, and smart city channels open automatically once five members live within 50 miles, adding locals and moving members as they join. A live walkthrough with Alifya is scheduled for December 9 at 2 PM ET.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Extracted public page text only; no audio or video watched, and embedded videos were not reviewed. Publisher's own feature announcement, so claims about outcomes are vendor assertions, not independently verified. Creator examples (BACKCHANNEL, Socielle Society, Tod's Clubhouse) are described by the author and not verified. No revenue figures were provided.
+
+Source: https://product.beehiiv.com/p/community-access
+
+
+### Checked source follow-up (2026-12-07)
+
+This is The Media Leader's podcast page for an episode hosted by Jack Benjamin, who interviews beehiiv co-founder Tyler Denk. The page gives only a one-minute description plus timestamped highlights, not a transcript. Per the highlights, Denk discusses what distinguishes beehiiv from Substack and Patreon (more control, less lock-in), two creator-economy problems (discoverability and reliance on subscriptions), scaling beehiiv's ads business, growing the wider ad market domestically and internationally, balancing platform-style scale with support for independent journalism and transparency, moving into AV production and monetisation, and where independent journalism goes next. The article states beehiiv was founded in 2021 by ex-Morning Brew staff and hired its first VP of ad sales, Jenna Castaldo, ahead of expanding its advertising model. None of Denk's specific arguments or tactics are quoted here; the paraphrases above come from the outlet's highlight labels, not his own words.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: No transcript or audio was accessed; only the article text and timestamped highlight labels. Highlight labels are written by the outlet, not verbatim quotes from Denk. Speaker attribution for individual claims cannot be verified without the episode. The episode was published 2026-11-23, but the underlying recording date is not given. No revenue figures or technical specifics appear on the page.
+
+Source: https://uk.themedialeader.com/podcasts/the-future-of-independent-journalism-is-ad-funded-with-beehiivs-tyler-denk

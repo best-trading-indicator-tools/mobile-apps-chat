@@ -253,3 +253,43 @@ Lino Leighton states on his own X account that user experience matters a lot for
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the linked image was not read or verified. The post names no product, metric, timeframe or specific UX change. The user messages referenced are not visible, so their content cannot be assessed. No revenue, growth or retention figures are stated, so none can be attributed. Thread replies and other linked content were not read.
 
 Source: https://x.com/LinoLeighton/status/2127216647173746794
+
+
+### Checked source follow-up (2026-12-07)
+
+On X, Lino says the account had another $2.4K day and attributes a ROAS move from 1.6X to roughly 2–2.5X to a few ad-account changes. The first change he states specifically: he altered the ad setup and stripped out all age targeting restrictions so TikTok's algorithm chose the audience instead. He frames that as trusting the platform's algorithm over manual demographic control. He says the second change involved running different ads, but the visible post text is cut off at that point, so the tactic is incomplete. He also reports a $2.4K day and a ROAS range, without stating the measurement window, spend, currency of profit, or product scope. The practical, source-backed move is to test widening age targeting and letting the algorithm pick the audience, measured against ROAS; its limit is that the excerpt shows only one tested change, no baselines, dates or controls, and the revenue claim cannot be independently verified.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was supplied; the post is truncated after 'different ads with different…' and the media carousel was not read. No product, brand or ad-spend figures are named, so the $2.4K day cannot be tied to AbMaxx or any specific app. The day of the $2.4K figure is not tied to a calendar month, and the ROAS range lacks a stated measurement period. The 1.6X to 2–2.5X ROAS change may reflect multiple changes, not only age targeting; the second change is cut off. Self-reported performance from the founder's own account; no independent verification or third-party data.
+
+Source: https://x.com/LinoLeighton/status/2128362988058939513
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Lino states that AbMaxx is ranked #134 in what he calls the most competitive niche on the App Store, and says they can move higher. The post names no product explicitly, gives no niche name, store category, chart type, country, timeframe or methodology for the ranking, and supplies no technical detail or tactics. It is a ranking claim plus an ambition statement, not a documented growth experiment; the attached image was not inspected, so any on-screen data is unverified. The only practical takeaway supported here is the stated rank and upward intent, not how it was achieved or whether the position has held.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; linked media, threads and replies were not read. The attached image (pic.twitter.com/GHbQA0kJHF) was not inspected; any numbers shown there are unverified. No product name is stated in the post; the AbMaxx attribution comes from external identity data, not the text. The niche, chart, country and measurement date for rank #134 are unspecified. No revenue, downloads or growth methodology is disclosed, so no financial figures can be extracted. Post text may be truncated by the embed.
+
+Source: https://x.com/LinoLeighton/status/2129082576988184735
+
+
+### Checked source follow-up (2026-12-07)
+
+Lino states that since launching on Android, his download-to-paid conversion has been poor, describing it as "cooked." The post attributes the weak metric to the Android launch but gives no figures, no product name, no timeframe beyond the launch, and no explanation of what was tried or what the conversion rate actually is. An attached image was not read, so any chart or numbers it contains are unavailable. The takeaway he implies is that an Android launch did not translate into paying users for him, but the post offers no method, threshold or remedy, so it cannot support a specific tactic. Treat it as a short negative signal about mobile-platform monetization rather than a documented experiment with measurable results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: No revenue or conversion figures are given, so no revenue record is possible. The product name is not stated in the post; AbMaxx attribution comes only from external identity data. The attached image and any linked content were not read. No explanation of tactics, failed experiments or remedies is provided. The post is a single sentence and may be truncated by the embed.
+
+Source: https://x.com/LinoLeighton/status/2129671596918894840
+
+
+### Checked source follow-up (2026-12-07)
+
+Lino's post recommends giving influencers a detailed content brief specifying exactly what you want; he says his team uses a 2–3 page brief covering what to include, how to structure videos and how to make them. The supplied audio was automatically transcribed as having no intelligible speech, and the sampled frames are too blurred for any OCR text to be confirmed, so the practical detail is limited to the written post description. A concrete action it supports is preparing a multi-page brief for each influencer engagement; its limits — e.g., how much this actually improves profitability — are not documented in the source. No revenue figures, failed experiments or step-by-step templates are given.
+Coverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.1s, 4.1s, 6.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript of the full 6.7-second audio contains no intelligible speech, so nothing spoken can be attributed. Sampled frames (0s–6.2s) are heavily blurred; no on-screen text could be confirmed, and only 4 frames were sampled. The stated tactic comes from the post description, not verified spoken content. The '2–3 page brief' claim is the author's assertion; no performance evidence or profitability data is provided. No revenue, pricing or traction figures appear in the source.
+
+Source: https://x.com/LinoLeighton/status/2129393653688742351
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short clip, Lino Leighton distinguishes two uses of clipping. His spoken audio frames clipping as a way to get a face and name widely seen; the written post description, not the audio, extends the idea to apps: he argues clipping suits brand recognition (getting an app's name and logo in front of people) rather than high conversions and strong ROAS, and he cites @ContentRewards as the tool he leaned on heavily. The practical takeaway from the description is to separate awareness goals from conversion goals when planning clipping. Limits: the 10-second automatic transcript is incomplete and stops mid-sentence, speakers are not diarized, and the six sampled frames contain only unreadable OCR noise, so no further tactics, examples or results are supported.
+Coverage: Full audio automatically transcribed; 6 frames sampled at 0s, 1.9s, 3.8s, 5.8s, 7.7s, 9.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript is 10 seconds, undiarized and ends mid-sentence; it covers only the face/name part, not the app/ROAS argument. The app-ROAS claim appears only in the post description, which is not spoken audio. Sampled OCR text is illegible noise; no on-screen numbers or examples could be confirmed. No revenue, conversion or ROAS figures are given. Only 6 frames were sampled; no full visual review was performed. Speaker identity rests on the uploader account (@LinoLeighton).
+
+Source: https://x.com/LinoLeighton/status/2128539101531865389

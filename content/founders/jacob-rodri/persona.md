@@ -195,3 +195,27 @@ Jacob Rodri reposts a short clip of a Chicago "arguing club," captioned as a pla
 Coverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.1s, 4.1s, 6.2s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: The audio transcript contains no intelligible speech; all substance comes from the post description and on-screen text. Only 4 frames were sampled; the full video was not visually reviewed. On-screen caption text is OCR and may contain errors. The clip appears to be reposted third-party footage; the arguing-club example is not Jacob Rodri's own product or result. No revenue, metrics, timeline or validation evidence is present.
 
 Source: https://x.com/jacobrodri_/status/2127042665875378258
+
+
+### Checked source follow-up (2026-12-07)
+
+Jacob Rodri posted a brief commentary about a third-party AI app builder, Anything, citing figures he attributes to it: $2M ARR reached in two weeks, $19M raised and a $100M valuation. He states that Anything will no longer be an AI app builder and asks whether Claude Code is taking over that market. The post contains no explanation of methodology, no technical details and no decision or framework from Rodri himself beyond the question. The revenue figure describes Anything, not Rodri's own products or AppKittie, and it is presented without source or verification. It should be treated as a claim he quoted rather than as evidence of his own business performance; the post was not expanded, so its context and any linked material remain unread.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Revenue figure refers to Anything, a third party, not Jacob Rodri or AppKittie; it is not his business metric. The $2M ARR claim is unattributed to any source and unverified in the post text. No measurement month is stated for the ARR figure. Post is a short embedded X text that may be truncated; linked media and thread were not read. No technical steps, decisions or failed experiments are described by the author. Valuation and raise are not revenue and are not treated as such.
+
+Source: https://x.com/jacobrodri_/status/2129579843599901108
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party X post, Jacob Rodri says he attended the Abu Dhabi Grand Prix and became curious about which Formula 1 apps were making money. He claims that among the few he found, one unnamed app is making $15K per month, and he remarks that few apps exist for such a popular sport, leaving what he calls untapped potential. The post identifies no app, developer, store listing, measurement period or method, so the figure is an unattributed claim rather than verified revenue. The only source-backed practical takeaway is his suggestion to look for popular niches with apparently few apps; the post gives no data or steps to validate that gap.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; linked media, replies and threads were not read. The app behind the $15K/month figure is unnamed and no data source is provided. No measurement month or revenue basis (gross, net, MRR) is stated. The $15K/month claim is not verified by financial statements or a store listing. Crawl coverage may truncate the post and omit attached media context.
+
+Source: https://x.com/jacobrodri_/status/2129631014721081842
+
+
+### Checked source follow-up (2026-12-07)
+
+Jacob Rodri posted a short claim on X that one unnamed app went from $500,000 per month to $0, saying the app's story is "insane" and advising readers to choose a cofounder carefully. The app is not identified, no currency is stated, the timeframe for the decline is not given, and the post provides no explanation for why revenue collapsed, so the cofounder remark is a general warning rather than a documented failure analysis. The attached media was not viewed. The concrete takeaway is only that he treats cofounder selection as consequential for an app's outcome; the post supplies no steps, evidence or boundary for applying that view.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the attached media, threads and replies were not read. The app is unnamed and no timeframe for the decline is given. The post states no currency, so the $500,000/month figure cannot be treated as USD. No explanation for the revenue drop or the cofounder's role is provided. The cofounder remark is a general opinion, not a described decision or framework. No product, dates or verified sales link the claim to AppKittie or the calorie-tracker app.
+
+Source: https://x.com/jacobrodri_/status/2128489816727879757

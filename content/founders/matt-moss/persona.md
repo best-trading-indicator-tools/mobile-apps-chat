@@ -294,3 +294,27 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 Evidence limits: Cohort and launch figures are historical self-reports; recent app-wide retention and partnership economics are unknown.
 <!-- mentor-quality-baseline:end -->
+
+
+### Checked source follow-up (2026-12-07)
+
+Matt Moss, founder of Locket, announced a new Parent Center in the app. In the same post he reported audience figures: Locket is reportedly used by nearly 10% of Gen Alpha teens in the US, and he says 60% of those users do not use Snap or Instagram. He frames this as the next generation wanting something better from social media. The post contains no revenue figures, no explanation of how Parent Center works or was built, and no described experiments, tactics or tradeoffs. The only actionable content is the announcement itself; the audience statistics are founder-stated and not independently verified here. Neither the linked page nor the accompanying media was read, so any details about Parent Center features or the basis for the percentages are unavailable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked article, media, threads and replies were not. The post reports no revenue, pricing or monetization figures, so revenue is null. Audience statistics (nearly 10% of US Gen Alpha teens; 60% not using Snap or IG) are founder-stated and unverified. No description of Parent Center features, design decisions, experiments or tradeoffs appears in the post. No technical or tactical guidance beyond the announcement. The post may be truncated by the embedding platform. Any accompanying video or image content was inaccessible or over the limit; no frames were examined.
+
+Source: https://x.com/thefuturematt/status/2128539881735700671
+
+
+### Checked source follow-up (2026-12-07)
+
+Matt Moss announced on X that Dune, an app, has been added to Locket. The post consists only of the announcement and a shortened link, with no description of how Dune works inside Locket, no revenue, user or engagement figures, and no stated rationale or tradeoff behind the integration. The embedded text is potentially truncated, and the linked content, any media and replies were not read, so nothing can be concluded about the feature's design or results from this post alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the linked URL, media and replies were not read. The post is a bare announcement of roughly two words plus a link, with no technical details, metrics or rationale. No revenue, user or engagement figures appear in the post, so the Locket ARR and DAU notes are unsupported here. The text may be truncated (noted in coverage), so additional context could exist that was not seen. No date-stamped measurement month or scope is given for any metric; the December 4, 2026 date is the post date only.
+
+Source: https://x.com/thefuturematt/status/2128670094666686954
+
+
+### Checked source follow-up (2026-12-07)
+
+Podcast episode description from Vietnam Innovators (host Hao Tran) featuring Matt Moss, founder of Locket Widget. The page frames the episode around Locket letting users send photos straight to friends' home screens, and says the app began as a small project created as a gift for the founder's girlfriend before reaching millions of users. It also poses the show's theme—building technology around human emotion and how young creators are reshaping tech's relationship to feeling. The page is episode promotion only: it contains no specific tactics, steps, failed experiments, revenue figures or Moss's own words. Treat the 'built for my girlfriend' origin and 'millions of users' scale as the show's framing, not verified founder claims, since no transcript or audio was reviewed.
+Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Only the Spotify episode description and related-episode list were available; no audio or full transcript was reviewed. No revenue, ARR, DAU or user figures with attribution appear; 'millions of users' is the promoter's framing. No specific tactics, failed experiments or tradeoffs are described in the page text. The origin story and framing come from the show's promotional description, not a verified verbatim statement by Moss. Published date is the page's listed episode date (Oct 28, 2025).
+
+Source: https://open.spotify.com/episode/0IGJfUKF5H4AH7e26glDCv

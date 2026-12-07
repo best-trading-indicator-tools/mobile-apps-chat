@@ -141,3 +141,19 @@ Mau Baron's own X post outlines a short list of actions for someone aiming to re
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the list is truncated after the daily-video item and the rest is unknown. $10k/month is stated as a goal, not as achieved revenue; no metric, period or currency details are reported. No linked articles, media, thread replies or follow-up posts were read. No concrete tactics, examples, failed experiments or measurement data appear in the visible text.
 
 Source: https://x.com/maubaron/status/2126431353923408297
+
+
+### Checked source follow-up (2026-12-07)
+
+Mau Baron states that losing “our $1,700,000 app” was painful and frames it as something founders go through, arguing one must be both an unmovable object and an unstoppable force. He adds that not even a month after being banned, the team was making more money than before. The post is a public X post by the named author, but the embedded coverage is truncated: no product name, platform, ban reason, revenue figure, metric or detection-free method is given, and the linked article, media and thread were not read. The claim of exceeding prior revenue is self-reported and lacks an explicit measurable amount or period.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated; linked article, media and thread were not read. The $1,700,000 figure refers to a lost app's value, not a revenue metric with a stated period. No product name, ban platform or ban reason is provided. The post-ban revenue claim lacks an explicit amount, metric and measurement month. The claim is self-reported by the founder and unverified.
+
+Source: https://x.com/maubaron/status/2129284885839761849
+
+
+### Checked source follow-up (2026-12-07)
+
+Mau Baron's X post asserts he made his first $100k online using only UGC reactions plus an app demo, and says he is certain these work as everything needed to get an app off the ground. The 7-second clip has no intelligible speech in the automatic transcript. The four sampled frames show a browser library interface: a header stating 'Unlocked. Downloads are the clean 1080x1920 files,' filters for 'All personas' and 'All reactions,' and a grid of vertical reaction clips labeled with names and emotion tags such as Shock, Confused, Bored, Tired, Sad, Laugh, Annoyed, Surprise, each with a Download button. This is consistent with supplying ready-made reaction footage for UGC-style edits, but the video does not show how the demo or edits were assembled, or any campaign performance. Treat the $100k as an unattributed self-report with no currency, timeframe, metric or breakdown, so it cannot be recorded as revenue.
+Coverage: Full audio automatically transcribed; 4 frames sampled at 0s, 2.2s, 4.3s, 6.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in the automatic transcript; frames are OCR-only samples at four timestamps. The $100k claim lacks currency, timeframe, metric and product attribution, so revenue is not recorded. The post caption is text, not spoken audio, and is the only stated claim. The interface shown may not be Baron's own product; its ownership is unconfirmed. No campaign results, conversion data or edit workflow are evidenced.
+
+Source: https://x.com/maubaron/status/2127828239800316140

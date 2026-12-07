@@ -129,3 +129,27 @@ Motyl's post presents a short campus activation clip: women in a sorority settin
 Coverage: Full audio automatically transcribed; 9 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s, 12.5s, 14.6s, 16.6s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video is 17 seconds; only 9 sampled frames reviewed, not a complete viewing. Automatic transcript is undiarized; speakers in the clip are not identified as Motyl. Post-description reach figures (50+ TikToks, 100 stories, 1.5M views) are unauthored claims with no measurement evidence. Video shows a sampling example, not proof the activation produced the claimed output. OCR frames are noisy and largely unreadable beyond confirmation of on-screen captions.
 
 Source: https://x.com/jakewilliammo/status/2125443246054953067
+
+
+### Checked source follow-up (2026-12-07)
+
+Jake Motyl posts a short recap of a busy week for CampusLaunch. He lists travel to San Diego for an activation with a described billion-dollar beauty brand, a second activation with a described billion-dollar beverage company, a flight to South Carolina for another activation, and a return to Los Angeles for a FOX Entertainment and Baywatch premiere. The post is a promotional activity log; it states no revenue, pricing, client names, outcomes or methods. The visible text is truncated at an ellipsis, so any remaining items are unknown. The value is limited to showing the type of campus/brand activation work CampusLaunch publicly associates itself with; it does not demonstrate results, tactics or repeatable process.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is truncated after an ellipsis; later items not visible. Companies are described only as billion-dollar brands; no names, deal sizes or outcomes given. No revenue, pricing or metrics stated, so revenue cannot be extracted. No tactics, frameworks or failed experiments described. Linked media, articles and replies were not read. No evidence that activations produced measurable results for CampusLaunch.
+
+Source: https://x.com/jakewilliammo/status/2128549403199754738
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Jake Motyl asserts that most in-person event agencies get no views and that most content agencies could not stage an event. He positions his company as the only viral event company that has mastered both content and in-person execution, claiming it averages more than 2 million organic views per event. He says the company builds events with known appeal, but the embedded post is truncated there, so the rest of the method is not visible. The post supplies no specific tactics, client examples, or measurement details, and no revenue is stated; the view claim is an unaudited self-reported assertion rather than a verified metric.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official embedded X post text was available; it appears truncated at "We build events that we know…". Linked articles, media, threads and replies were not read. The 2M-plus organic views claim is self-reported with no methodology, timeframe or per-event breakdown. No concrete tactics, client names, failed experiments or revenue figures are given. The post does not name the company behind the claims.
+
+Source: https://x.com/jakewilliammo/status/2128570603733139503
+
+
+### Checked source follow-up (2026-12-07)
+
+Jake Motyl contrasts traditional in-real-life event agencies, which he says get no views, with content agencies that he says cannot run events. He positions his company as the only viral event company that has mastered both content and in-real-life execution. Motyl states that the company averages more than 2 million organic views from its events and builds events it already knows will work; the post is truncated and does not describe the method, metrics, timeframe or audience behind that average. No actionable tactic or step is provided, and the 2M figure is a view count, not revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was available; it is truncated and the linked article, media, thread and replies were not read. No method, timeframe, platform breakdown or per-event data is given for the 2M average. Claim is self-reported and unaudited. 2M views is an engagement metric, not revenue, so no revenue figure is extracted.
+
+Source: https://x.com/jakewilliammo/status/2128571258837127596

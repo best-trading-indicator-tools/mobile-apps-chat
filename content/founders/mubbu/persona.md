@@ -155,3 +155,59 @@ In a short post on X, Mubbu (handle wizofecom) states a conviction that a partic
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original public media could not be downloaded within size/time limits; only the post text was read. Limits: Only the truncated public post text was read; the attached image/media containing the actual strategy was not accessed. No revenue figures, metrics or timeframes are stated. The post is a prediction about 2027, not a report of measured results. Replies and linked threads were not read.
 
 Source: https://x.com/wizofecom/status/2126368778120237136
+
+
+### Checked source follow-up (2026-12-07)
+
+Mubbu posted a short note on X titled "Money Monday at Mogul Media," dated November 30, 2026, linking off-platform and attaching an image. The visible post text contains no revenue figures, currency, metric, product details or methodology; the attached image and linked content were not read, so any numbers they may show cannot be attributed. No tactical steps, failed experiments, tradeoffs or framework are stated in the visible text, so none can be reported. This is a first-party founder post, but its content is a bare announcement without actionable detail.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Visible post text is a one-line announcement with a link and image; no revenue numbers appear in the text. The attached image (pic.twitter) and linked URL were not read, so any figures in them are unverified. No methodology, currency, metric or measurement month is stated. No tactics, framework, decisions or failed experiments are described in the visible text. Video/media metadata was inaccessible, per coverage notes. No threads or replies were read, so follow-up detail is unknown.
+
+Source: https://x.com/wizofecom/status/2127466812539609166
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on his own X account, Mubbu opens a series lesson on monetizing a personal brand, framed by surprise at how many X users are angry about creator payouts. He states he has worked with more than 500 founders on the platform and that some of them generated millions of dollars through their content, but the visible text is truncated mid-sentence and links to an article and image that were not read. No concrete method, pricing, conversion step or measured outcome for his own agency or community appears in the supplied text, so the lesson's substance cannot be summarized from this excerpt alone. The only supported practical point is his asserted scale of founder work as context for treating payouts as a monetization problem; the actual how-to and any limits remain behind the unread linked material.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded post text is truncated mid-sentence; the linked article and attached image were not read. The claim that some founders 'have generated millions of dollars' is attributed to unnamed clients with no amount per client, currency, metric or period, so no revenue figure is extractable. Threads and replies were not read, so any follow-on examples are missing. The 500-founders figure is an unverified self-reported count, not an audited metric. No specific tactics, pricing, conversion steps or failed experiments appear in the visible text.
+
+Source: https://x.com/wizofecom/status/2127764269491953756
+
+
+### Checked source follow-up (2026-12-07)
+
+This is Mubbu's own post on X from his verified founder account, written while promoting founder-led content for X and LinkedIn through his agency Mogul Media. The post asserts that certain content formats will make a founder's brand impossible to ignore on X. However, the post text names no specific formats; it only points to an attached image, which was not read or transcribed here. The only visible content is the one-sentence hook and a media link. No steps, examples, failed experiments, tradeoffs, performance numbers or results are stated. Practical takeaway cannot be extracted beyond the author's claim that format choice matters for founder-brand visibility on X. To obtain actionable detail, a reader would need the attached image, which falls outside this post-text evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was captured; the attached image containing the actual formats was not read or transcribed. No specific formats, tactics, examples, metrics or results are stated in the visible text. No evidence about Mogul Media or Utopia performance, pricing or revenue. Post is a promotional hook; the claim about brand visibility is unauthored beyond the author's assertion and unverified.
+
+Source: https://x.com/wizofecom/status/2128138299487518811
+
+
+### Checked source follow-up (2026-12-07)
+
+In this X post, Mubbu (@wizofecom) relays claims about a client named Max: more than 100 clients, a team of 90 and a trajectory toward an 8-figure run rate. Mubbu quotes Max as saying, in effect, that working with Mogul is the way to make more money. Mubbu says Max had previously been let down by agencies and ghostwriters because of how that process ran, then the post cuts off at an embedded media link, so the rest of the story and the specifics of Mogul's process are not visible. The embedded post is short and promotional; it gives no verified figures, method detail or timeframe, and the revenue claim is about Max's business, not Mogul, and is not a precise metric.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; the post is truncated at an attached media link. The 8-figure run rate is a third-party client claim relayed by Mubbu, with no currency, period or precise figure, so it is not usable revenue evidence. The claimed 100+ clients and 90-person team refer to Max's business, not Mubbu's, and are unverified. Linked articles, media, thread replies and the rest of the post were not read. No details of the prior agency/ghostwriter process or Mogul's method are given in the visible text.
+
+Source: https://x.com/wizofecom/status/2128582751679074530
+
+
+### Checked source follow-up (2026-12-07)
+
+Mubbu predicts team-led or employee-generated content will be the strongest distribution strategy of 2027. He says he just closed a founder whose business he describes as generating $150M a year; that founder is bringing his four-person executive team into Mubbu's program and extending Mubbu's systems to the wider team. The visible excerpt stops mid-sentence, so the described systems, onboarding process and results are not shown. Read this as a sales/positioning claim about an agency engagement, not evidence that team-led content produced the founder's revenue.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text is visible; it is truncated mid-sentence. Linked articles, media, threads and replies were not read. The $150M/year figure describes the client founder's business, not Mubbu's Mogul Media or Utopia. The post gives no month, source or basis for the $150M figure, so it is reported as a claim, not structured revenue. The onboarding and 'systems' are described but not detailed, so no actionable steps can be extracted.
+
+Source: https://x.com/wizofecom/status/2128488750262943915
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Mubbu describes a client whose company sold for nearly $100M but who previously reached only about 100 impressions per post on X. According to Mubbu, that client has now passed 10,000 followers, with millions of views generated around his expertise, experience and industry. Mubbu frames the underlying knowledge as already present before his agency became involved, implying the agency surfaced content rather than created the expertise. The excerpt is truncated and gives no audience-growth method, timeframe, view-metric definition or verification of the follower, impression or view counts. It also does not say what Mubbu's team actually changed. Treat it as a founder-promotional anecdote about packaging existing expertise, not as proof of a repeatable growth tactic or of any revenue effect.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text is available; the excerpt is truncated and the full thread was not read. No details on what Mubbu's team changed or how growth was achieved. Follower, impression and view figures are self-reported and unverified. The $100M figure is a company sale value, not revenue, and is not attributed to a named company or verifiable source. No timeframe for the growth or the previous impression baseline. Revenue extraction was not applicable because the post reports no product revenue metric.
+
+Source: https://x.com/wizofecom/status/2128948766875209852
+
+
+### Checked source follow-up (2026-12-07)
+
+A short X post by Mubbu (@wizofecom) consisting of the single claim that founder-led content has never been easier, accompanied by an attached media link. The post offers no steps, examples, metrics, revenue figures, product details or stated tradeoffs, so the practical takeaway is limited to the author's opinion that conditions for founder-led content are currently favorable. It cannot substantiate any specific tactic, decision framework or result for Mogul Media or Utopia, and the attached media was not viewed.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post text is a single sentence with no supporting detail or examples. Attached media (pic.twitter.com/T6E5S74P26) was not accessed or assessed. No revenue, product, pricing or performance figures appear. Linked articles, threads and replies were not read; content may be truncated. No actionable steps, tradeoffs or failed experiments are stated.
+
+Source: https://x.com/wizofecom/status/2129619385765822646

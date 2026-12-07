@@ -4847,6 +4847,18 @@
           "sourceUrl": "https://x.com/blakeandersonw/status/2127224217511051706",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bb0736523f1810dc",
+          "sourceUrl": "https://x.com/blakeandersonw/status/2127801148367085588",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ea378b122b85ff82",
+          "sourceUrl": "https://x.com/blakeandersonw/status/2128144820652671276",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -4874,7 +4886,27 @@
         }
       ],
       "reviewedAt": "2026-11-01",
-      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report."
+      "reviewBasis": "Local review of the cited source notes and their limitations; original sources were not all re-read. New inspections are enumerated in the audit report.",
+      "supplementalEvidence": [
+        {
+          "sourceId": "7b192830320994de",
+          "sourceUrl": "https://x.com/thefuturematt/status/2128539881735700671",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d34d0964b30ddd13",
+          "sourceUrl": "https://x.com/thefuturematt/status/2128670094666686954",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7f083d09032fee9a",
+          "sourceUrl": "https://open.spotify.com/episode/0IGJfUKF5H4AH7e26glDCv",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
     },
     {
       "slug": "jake-mor",
@@ -5008,6 +5040,36 @@
           "sourceId": "d83ca9b4f920b149",
           "sourceUrl": "https://x.com/jakemor/status/2126131762363330598",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "be5376ad073763f5",
+          "sourceUrl": "https://x.com/jakemor/status/2127449191123132896",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ad3fe6943f177417",
+          "sourceUrl": "https://apps.apple.com/us/app/function-keyboard/id6830250521",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "168f1295ac9c82df",
+          "sourceUrl": "https://x.com/jakemor/status/2129767304900604259",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "cf141e51e8d88788",
+          "sourceUrl": "https://x.com/jakemor/status/2128313260210524503",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0826e731470a94ed",
+          "sourceUrl": "https://x.com/Superwall/status/2128152972920238382",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -5442,6 +5504,24 @@
           "sourceUrl": "https://x.com/lukecarry_/status/2125665939144491284",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "24d9ef9ec18f92f2",
+          "sourceUrl": "https://x.com/lukecarry_/status/2129797753886957624",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8088b8bd1f6d1417",
+          "sourceUrl": "https://x.com/lukecarry_/status/2128827156138451054",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f5906c267e4f448c",
+          "sourceUrl": "https://x.com/lukecarry_/status/2127754060069851147",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -5644,6 +5724,30 @@
           "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2126813537544569263",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "295a4521cb444344",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2129269279069462906",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "61b5cbaebe75c24e",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2129428601724359058",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "87cda65e5636655e",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2128984261697110201",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6c835e5e3df0746d",
+          "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2129657023457325069",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -5713,6 +5817,12 @@
           "sourceId": "48679a59fe90c230",
           "sourceUrl": "https://x.com/jayvraavi/status/2124994585793351881",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "386894764be4b7b9",
+          "sourceUrl": "https://x.com/jayvraavi/status/2129004709570634134",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -5817,6 +5927,12 @@
           "sourceId": "2a638340169b0aaa",
           "sourceUrl": "https://x.com/nikitabier/status/2126848644020318491",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4facf43a8b496ca6",
+          "sourceUrl": "https://x.com/nikitabier/status/2128539378649641145",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -6013,6 +6129,18 @@
           "sourceId": "09e851aa55a2209e",
           "sourceUrl": "https://jackfriks.com/wiki",
           "checkedAt": "2026-12-01",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1ced5b83228ce879",
+          "sourceUrl": "https://x.com/jackfriks/status/2128882910036148653",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "199a8c4dea4a0d49",
+          "sourceUrl": "https://x.com/jackfriks/status/2128141968471449787",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -6334,6 +6462,42 @@
           "sourceUrl": "https://x.com/GeorgeLampro20/status/2126051364102926682",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d356c9aee4dd889c",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2127533804206113038",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "75747371e4184526",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2127395094579790247",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "420869e2093e39bd",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2127855284571849062",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "119fa679c308d039",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2127856118361948514",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3879946008a651cc",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2127659933428588992",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "06d2b78ba51bdea2",
+          "sourceUrl": "https://x.com/GeorgeLampro20/status/2128758447344652542",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -6469,6 +6633,24 @@
           "sourceId": "c8aa3d3768d7b761",
           "sourceUrl": "https://x.com/MaxHirsch13/status/2125379994495160741",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4046ece61224b33c",
+          "sourceUrl": "https://x.com/MaxHirsch13/status/2127195715768033378",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d0393c6efe55c8b6",
+          "sourceUrl": "https://x.com/MaxHirsch13/status/2128610246369194467",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "59eee15995b2c074",
+          "sourceUrl": "https://x.com/MaxHirsch13/status/2128175536694612351",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -6718,6 +6900,12 @@
           "sourceUrl": "https://x.com/marclou/status/2126661384800706993",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "419e54165b5da67a",
+          "sourceUrl": "https://x.com/marclou/status/2127368133367443862",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -6808,6 +6996,18 @@
           "sourceId": "55894952a957ba00",
           "sourceUrl": "https://x.com/maubaron/status/2126431353923408297",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b965e30fafc09a44",
+          "sourceUrl": "https://x.com/maubaron/status/2129284885839761849",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "99c8c494c0152876",
+          "sourceUrl": "https://x.com/maubaron/status/2127828239800316140",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -7017,6 +7217,42 @@
           "sourceUrl": "https://genppt.com/blog/genppt-full-bleed-slides-vs-editable-text-boxes",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ad240286e58c9370",
+          "sourceUrl": "https://x.com/illyism/status/2127428188376564080",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "602ae98446fd7941",
+          "sourceUrl": "https://x.com/illyism/status/2127810230071525529",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "68d5bea4382133df",
+          "sourceUrl": "https://x.com/illyism/status/2127795607180062952",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2e2db6ffdcca1c60",
+          "sourceUrl": "https://x.com/illyism/status/2128344358516892057",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "782ff29cda4b9d31",
+          "sourceUrl": "https://x.com/illyism/status/2129432172356665628",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d6c1a5066f5ebb91",
+          "sourceUrl": "https://x.com/illyism/status/2129403116672164139",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -7095,6 +7331,12 @@
           "sourceUrl": "https://x.com/hunterjisaacson/status/2127264820395425868",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6782a8b209f63c51",
+          "sourceUrl": "https://x.com/hunterjisaacson/status/2129802394984997034",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -7171,6 +7413,18 @@
           "sourceUrl": "https://x.com/joshmohrer/status/2127070383996109094",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6629273f1bcce1a8",
+          "sourceUrl": "https://x.com/joshmohrer/status/2129764913392628001",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d6199a5d72a434a4",
+          "sourceUrl": "https://x.com/joshmohrer/status/2128183878913253413",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -7204,6 +7458,12 @@
           "sourceId": "fc3f9b74f799a020",
           "sourceUrl": "https://x.com/FitbodApp/status/2124234410614513879",
           "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7eb2d8b07e49f557",
+          "sourceUrl": "https://x.com/FitbodApp/status/2129625682950955026",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -7377,6 +7637,12 @@
           "sourceUrl": "https://linkedin.com/posts/luke-martin-fuller_were-hiring-director-of-clinical-affairs-activity-7369364335892000773-OifO",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "05297b45921b05d4",
+          "sourceUrl": "https://makevisible.com/about",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -7538,6 +7804,24 @@
           "sourceId": "39bf8d4eceb00e39",
           "sourceUrl": "https://x.com/VechAlex/status/2126967795132825674",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5cb31c4803560286",
+          "sourceUrl": "https://x.com/VechAlex/status/2128920377489256854",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ae15d4ddb7700dfb",
+          "sourceUrl": "https://x.com/VechAlex/status/2128204118254645302",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ed66ef1a863ffc69",
+          "sourceUrl": "https://x.com/VechAlex/status/2128530223364976880",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -7710,6 +7994,36 @@
           "sourceId": "f34f35f0173b353f",
           "sourceUrl": "https://x.com/LinoLeighton/status/2127216647173746794",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ee755ff2f99ea122",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2128362988058939513",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5ced92a2630dc78b",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2129082576988184735",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7eb3ca1ae324a994",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2129671596918894840",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8a7868089d89a2e0",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2129393653688742351",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d82acd6483e637ea",
+          "sourceUrl": "https://x.com/LinoLeighton/status/2128539101531865389",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -8042,6 +8356,36 @@
           "sourceUrl": "https://x.com/mattepstein/status/2127073751540040038",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "cec19c356fac38ca",
+          "sourceUrl": "https://x.com/mattepstein/status/2128647898707501376",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f1c8f6f7c3cd0e35",
+          "sourceUrl": "https://x.com/mattepstein/status/2128546847111434390",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e086f1f8f7c5136c",
+          "sourceUrl": "https://x.com/mattepstein/status/2128561750140424224",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1060744a5aef8d43",
+          "sourceUrl": "https://x.com/mattepstein/status/2127622443703427096",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d67c627204e3e35e",
+          "sourceUrl": "https://x.com/mattepstein/status/2127651690832646149",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -8243,6 +8587,36 @@
           "sourceId": "f1434704ae2263b1",
           "sourceUrl": "https://x.com/tibo_maker/status/2125537520079241321",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "a9a80c7dfb32e2bf",
+          "sourceUrl": "https://x.com/tibo_maker/status/2127711826783658288",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "40210a2c7a9d8b2e",
+          "sourceUrl": "https://x.com/tibo_maker/status/2129584723324498241",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "cabbb1ffaada9e47",
+          "sourceUrl": "https://x.com/tibo_maker/status/2128467828709666960",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3f9b0408f8adc358",
+          "sourceUrl": "https://x.com/tibo_maker/status/2127390951232467236",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "719fa558b6d780b5",
+          "sourceUrl": "https://tmaker.io/blog/okay-i-ll-stop",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -8464,6 +8838,24 @@
           "sourceUrl": "https://levels.io/replit-pivot-post-agi-era",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "12afe05ac501265d",
+          "sourceUrl": "https://x.com/levelsio/status/2128004805549535407",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b7eb17afc5a80297",
+          "sourceUrl": "https://x.com/levelsio/status/2129121693528625612",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9e65c29bbecd20f5",
+          "sourceUrl": "https://x.com/levelsio/status/2129489619582640559",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -8622,6 +9014,42 @@
           "sourceUrl": "https://x.com/robj3d3/status/2127049840907673935",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6620d7495dd4eab3",
+          "sourceUrl": "https://x.com/robj3d3/status/2127839312259801236",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b690c1616434ec93",
+          "sourceUrl": "https://x.com/robj3d3/status/2127717481284509933",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6c62304d9f8016a7",
+          "sourceUrl": "https://x.com/robj3d3/status/2127488617849466934",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3d359238cdcb4f9d",
+          "sourceUrl": "https://x.com/robj3d3/status/2127729897573671194",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b054c59dafa9c8e3",
+          "sourceUrl": "https://x.com/robj3d3/status/2128222209764397537",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ee80ab8365ce18bb",
+          "sourceUrl": "https://x.com/robj3d3/status/2128222872384765955",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -8667,6 +9095,12 @@
           "sourceId": "717eee677baa1db9",
           "sourceUrl": "https://x.com/vahebagdasar/status/2122365371105878445",
           "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1d0c7e5bb98b8a9c",
+          "sourceUrl": "https://x.com/vahebagdasar/status/2128982888016453635",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -8921,6 +9355,24 @@
           "sourceUrl": "https://postiz.com/blog/meta-muse-ai-agent-app-marketing",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "fe8549c028ea3d2b",
+          "sourceUrl": "https://x.com/wickedguro/status/2128780040536305743",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9366e806274c027a",
+          "sourceUrl": "https://x.com/wickedguro/status/2129840851383964084",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9d5bb2797136cb8f",
+          "sourceUrl": "https://x.com/wickedguro/status/2127351105860592117",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -9102,6 +9554,24 @@
           "sourceId": "6f82ef0bc358a85a",
           "sourceUrl": "https://x.com/jacobrodri_/status/2127042665875378258",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5afaebe675a39665",
+          "sourceUrl": "https://x.com/jacobrodri_/status/2129579843599901108",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "88aa57383e8daa27",
+          "sourceUrl": "https://x.com/jacobrodri_/status/2129631014721081842",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d33cf48039178c0f",
+          "sourceUrl": "https://x.com/jacobrodri_/status/2128489816727879757",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -9494,6 +9964,90 @@
           "sourceUrl": "https://x.com/david_attisaas/status/2127070079540207735",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d2ea74b1925cd392",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128187447045403046",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b2b890d9ead354c6",
+          "sourceUrl": "https://x.com/david_attisaas/status/2127825053936967690",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c3865b0bd822dbc5",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128066661827899869",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f90f7b91e07126cf",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128791433251266689",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "01be030f60508385",
+          "sourceUrl": "https://x.com/david_attisaas/status/2127855254301761885",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b4e9d114a681d964",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128217639713431992",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0899ef7b92924d40",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128580028568908217",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bb259dd6a1f76d0e",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129244406607909232",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "295dd27a55d743d1",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129244406888992971",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "797ba79981d21395",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129304810273005806",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d931b7e0a55cc859",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129606803164123200",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "75b8e7dbbc17389b",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129584147911827636",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d86b3adc71836b5c",
+          "sourceUrl": "https://x.com/david_attisaas/status/2129134430308753722",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7d93122bb1382f98",
+          "sourceUrl": "https://x.com/david_attisaas/status/2128827407289438606",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -9604,6 +10158,12 @@
           "sourceUrl": "https://x.com/mattgittleson/status/2115794434126467325",
           "checkedAt": "2026-11-16",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5932bf4d81a3a423",
+          "sourceUrl": "https://youtube.com/watch?v=mKe3pS7odVg",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -9667,6 +10227,24 @@
           "sourceId": "076df742e040df99",
           "sourceUrl": "https://x.com/jakewilliammo/status/2125443246054953067",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e60e87cafb06400c",
+          "sourceUrl": "https://x.com/jakewilliammo/status/2128549403199754738",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1f0e5fe53339f267",
+          "sourceUrl": "https://x.com/jakewilliammo/status/2128570603733139503",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "371eb4aa133bc355",
+          "sourceUrl": "https://x.com/jakewilliammo/status/2128571258837127596",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -9846,6 +10424,18 @@
           "sourceUrl": "https://x.com/oliverbrocato/status/2127205218928689492",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5670113d7de69d9b",
+          "sourceUrl": "https://x.com/oliverbrocato/status/2128596134038052911",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3b9d39ad3f4761f9",
+          "sourceUrl": "https://x.com/oliverbrocato/status/2129319651868070116",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -9992,6 +10582,12 @@
           "sourceUrl": "https://x.com/davidim/status/2125658912498286921",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "dbb9dd29be77bfd0",
+          "sourceUrl": "https://x.com/davidim/status/2128550691727909135",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -10074,6 +10670,12 @@
           "sourceId": "96535db0ad50eabb",
           "sourceUrl": "https://x.com/RobbyFrank/status/2124588838571970927",
           "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9f645f02e607a773",
+          "sourceUrl": "https://x.com/RobbyFrank/status/2128655324139704745",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -10244,6 +10846,42 @@
           "sourceUrl": "https://x.com/evougc/status/2127221258928402689",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9a89f0d5ba16ec68",
+          "sourceUrl": "https://x.com/evodawson/status/2129235446798405751",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "26d9c197fabd02c0",
+          "sourceUrl": "https://x.com/evodawson/status/2129712616993915132",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "63517580232b8c08",
+          "sourceUrl": "https://x.com/evodawson/status/2129006649838903778",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4209b4b7c2c2f06b",
+          "sourceUrl": "https://x.com/evodawson/status/2128685940524626065",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "50f26433c226f706",
+          "sourceUrl": "https://x.com/evodawson/status/2128640616623980983",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8684d1d5cb1b4470",
+          "sourceUrl": "https://x.com/evougc/status/2129742750752878655",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -10382,6 +11020,30 @@
           "sourceId": "0b9735af820217ce",
           "sourceUrl": "https://x.com/Mauro_Botanes/status/2126983421230830039",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d6fd77fc81aca485",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2128877228461293658",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "29bfd91fde5bb11b",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2128483853652398483",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2ee2e1434c9bbbbf",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2128484845789819320",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b9b59421d60b3645",
+          "sourceUrl": "https://x.com/Mauro_Botanes/status/2128870088224952610",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -10629,6 +11291,24 @@
           "sourceUrl": "https://x.com/yongfook/status/2125041660363161794",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3b393305d7239ce2",
+          "sourceUrl": "https://x.com/yongfook/status/2127332425881866344",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "db1bc183b2a36e5c",
+          "sourceUrl": "https://x.com/yongfook/status/2128337388338602175",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2ff9b59f9da0e42f",
+          "sourceUrl": "https://x.com/yongfook/status/2128648307887223187",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -10874,6 +11554,24 @@
           "sourceUrl": "https://x.com/karolzdeb/status/2118486979432026533",
           "checkedAt": "2026-11-16",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1294491651a0b37d",
+          "sourceUrl": "https://x.com/karolzdeb/status/2101421245455872452",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "63ceecb6c62d4362",
+          "sourceUrl": "https://x.com/karolzdeb/status/2118773487766769891",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "808891d172e3bddf",
+          "sourceUrl": "https://x.com/karolzdeb/status/2101936037237072235",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -11048,6 +11746,48 @@
           "sourceUrl": "https://x.com/denk_tweets/status/2124886427171541011",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f3015dbea6348b4a",
+          "sourceUrl": "https://x.com/denk_tweets/status/2127052516873605417",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "167ff22e61b86541",
+          "sourceUrl": "https://x.com/denk_tweets/status/2128492411513176174",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c2526021423e9812",
+          "sourceUrl": "https://x.com/denk_tweets/status/2127787249471488441",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6ac5af71d474a423",
+          "sourceUrl": "https://x.com/denk_tweets/status/2128868028364239347",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "79c156caf002637e",
+          "sourceUrl": "https://x.com/denk_tweets/status/2128244877347676343",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "a5b430cc9dd46bf0",
+          "sourceUrl": "https://product.beehiiv.com/p/community-access",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4e26d00f1c240b3e",
+          "sourceUrl": "https://uk.themedialeader.com/podcasts/the-future-of-independent-journalism-is-ad-funded-with-beehiivs-tyler-denk",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -11089,6 +11829,12 @@
           "sourceId": "fff9f7c2cc366f5d",
           "sourceUrl": "https://youtube.com/watch?v=86cGAYGesnE",
           "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "31939b4456d2ddb5",
+          "sourceUrl": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-reports-third-quarter-2026-results",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11149,6 +11895,18 @@
           "sourceId": "f6609145f9cd1560",
           "sourceUrl": "https://x.com/rahulvohra/status/2125681912522108988",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ef06f9129a0698f2",
+          "sourceUrl": "https://x.com/rahulvohra/status/2127809794891481281",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "dd5c588a6820812c",
+          "sourceUrl": "https://blog.superhuman.com/superhuman-acquires-hoop",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11239,6 +11997,24 @@
           "sourceId": "1018cb684f98bb96",
           "sourceUrl": "https://x.com/bchesky/status/2127097810977976798",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6a448d70682542ae",
+          "sourceUrl": "https://x.com/bchesky/status/2127515397712924802",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "cdf2ae770e7e4f70",
+          "sourceUrl": "https://x.com/bchesky/status/2128561411089637476",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d983d6537850d9e4",
+          "sourceUrl": "https://x.com/bchesky/status/2127956794337366041",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11341,6 +12117,30 @@
           "sourceId": "8b330d9174703b75",
           "sourceUrl": "https://x.com/jasonfried/status/2125321016771834176",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "651f4f226e2780a5",
+          "sourceUrl": "https://x.com/jasonfried/status/2128891744532234684",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b1de404f52b01f44",
+          "sourceUrl": "https://x.com/jasonfried/status/2127473889265816023",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "45f6157e3d8a1a68",
+          "sourceUrl": "https://x.com/jasonfried/status/2128887958346539387",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7d0d23d1fc081f61",
+          "sourceUrl": "https://x.com/jasonfried/status/2129767478486257829",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11467,6 +12267,12 @@
           "sourceId": "77131b49b471ec1f",
           "sourceUrl": "https://simple.ai/p/same-models-different-results-the-harness-is-the-difference",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "395be498e37c562d",
+          "sourceUrl": "https://x.com/dharmesh/status/2129339890928418949",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11636,6 +12442,30 @@
           "sourceUrl": "https://x.com/rauchg/status/2125282923213733941",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9376fa7ec870c88d",
+          "sourceUrl": "https://x.com/rauchg/status/2127848599102857551",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0d9b089cd3a23dd0",
+          "sourceUrl": "https://x.com/rauchg/status/2128619417483592118",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7b9d7818cef556f4",
+          "sourceUrl": "https://x.com/rauchg/status/2128958956806803699",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "2021650ec03d8fd3",
+          "sourceUrl": "https://x.com/rauchg/status/2128588951602811012",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -11737,6 +12567,30 @@
           "sourceId": "36c1baa35b2ae791",
           "sourceUrl": "https://x.com/tobi/status/2126679143970648476",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3a00be9d897a06e6",
+          "sourceUrl": "https://x.com/tobi/status/2127751738358939773",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "365d8bf090371d24",
+          "sourceUrl": "https://x.com/tobi/status/2127474727698448777",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "934f8f97af425d95",
+          "sourceUrl": "https://x.com/tobi/status/2127894467030253948",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "33bcfd0ca6afd930",
+          "sourceUrl": "https://x.com/tobi/status/2127495063802368194",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -11937,6 +12791,48 @@
           "sourceUrl": "https://x.com/lifemaximised/status/2126417130358710537",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7d67d6995f7c12b7",
+          "sourceUrl": "https://x.com/lifemaximised/status/2129663593205416042",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b1ee914f4791f708",
+          "sourceUrl": "https://x.com/lifemaximised/status/2129313710980075897",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1801d5ef9db898ba",
+          "sourceUrl": "https://x.com/lifemaximised/status/2128304195124039838",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "126c71b74423796f",
+          "sourceUrl": "https://x.com/lifemaximised/status/2128575115235336214",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "604cdb2203d1e08f",
+          "sourceUrl": "https://x.com/lifemaximised/status/2128220247983309030",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c0d96a7d4eb78bac",
+          "sourceUrl": "https://x.com/lifemaximised/status/2127380001196572832",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b826e60051b53d5e",
+          "sourceUrl": "https://x.com/lifemaximised/status/2128943185732751547",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -12134,6 +13030,48 @@
           "sourceId": "5c87037502e87b59",
           "sourceUrl": "https://x.com/agazdecki/status/2125580730621440352",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e80843823eb0abd6",
+          "sourceUrl": "https://x.com/agazdecki/status/2129695039404269787",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "13003857a334c08e",
+          "sourceUrl": "https://x.com/agazdecki/status/2129261549370085498",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "783745904d8bb2dd",
+          "sourceUrl": "https://x.com/agazdecki/status/2129222243079381400",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "239fad6b11644a30",
+          "sourceUrl": "https://x.com/agazdecki/status/2128474048820891668",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "24f9fa15b1f2b777",
+          "sourceUrl": "https://x.com/agazdecki/status/2127406387676471297",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4af10a62e3090ac9",
+          "sourceUrl": "https://x.com/agazdecki/status/2128116225280721161",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0224891cfef72266",
+          "sourceUrl": "https://x.com/agazdecki/status/2127754612841292163",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -12357,6 +13295,12 @@
           "sourceId": "5c8c8802029d4df4",
           "sourceUrl": "https://adapty.io/docs/ua-facebook",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ace0e19b4502dca8",
+          "sourceUrl": "https://adapty.io/blog/google-ads-subscription-apps",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -12652,6 +13596,18 @@
           "sourceUrl": "https://x.com/PJaccetturo/status/2125590344830169168",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f165ff1e4585ca2a",
+          "sourceUrl": "https://x.com/styxscales/status/2128938836273332468",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7038966c310a415d",
+          "sourceUrl": "https://x.com/simonecanciello/status/2127077071276982544",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -12875,6 +13831,18 @@
           "sourceUrl": "https://youtube.com/watch?v=2luSynpYbZQ",
           "checkedAt": "2026-11-23",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "04af8fb136c64e1e",
+          "sourceUrl": "https://youtube.com/watch?v=O42ZeNeon1A",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8e4fa4b49eedcae0",
+          "sourceUrl": "https://youtube.com/watch?v=FaXAMs07-ks",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -12954,6 +13922,48 @@
           "sourceId": "bc3a651d016109e6",
           "sourceUrl": "https://x.com/BusDownBonnor/status/2126380560406954026",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e45ad38e47289568",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2127206476972236991",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "48c8530239bbbc92",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2127504695673716757",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "480644ba567a7bd0",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2127198858606452996",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d0dd609864d8e2c7",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2127470215050973509",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5c5f4839deb4f7bf",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2127859281135620298",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3f2322bcb0ec39e2",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2129678766817386821",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "37b2bec05cfb2457",
+          "sourceUrl": "https://x.com/BusDownBonnor/status/2129631806756655268",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -13118,6 +14128,24 @@
           "sourceUrl": "https://x.com/Thomasbcn/status/2125165866278858839",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f2eaffc1c5fabc35",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2128908442270380539",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "527aff6615c3bfe2",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2129682540898226626",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "86c9df5573e0f64b",
+          "sourceUrl": "https://x.com/Thomasbcn/status/2128424418716049691",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -13271,6 +14299,48 @@
           "sourceUrl": "https://x.com/wizofecom/status/2126368778120237136",
           "checkedAt": "2026-12-03",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "20f113d881473f40",
+          "sourceUrl": "https://x.com/wizofecom/status/2127466812539609166",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6334df41b887487d",
+          "sourceUrl": "https://x.com/wizofecom/status/2127764269491953756",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ad8ec6e8ed00fe79",
+          "sourceUrl": "https://x.com/wizofecom/status/2128138299487518811",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4141ccc3be6273d6",
+          "sourceUrl": "https://x.com/wizofecom/status/2128582751679074530",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bf425adb51c2a58b",
+          "sourceUrl": "https://x.com/wizofecom/status/2128488750262943915",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "da685ffc50868eaf",
+          "sourceUrl": "https://x.com/wizofecom/status/2128948766875209852",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "30ac430274b3a251",
+          "sourceUrl": "https://x.com/wizofecom/status/2129619385765822646",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -13358,6 +14428,18 @@
           "sourceId": "870e7b5a00b50834",
           "sourceUrl": "https://youtube.com/watch?v=oYKnddGirEs",
           "checkedAt": "2026-11-23",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6ce3cb8c47fd5fcd",
+          "sourceUrl": "https://youtube.com/watch?v=h2hLosgqK5M",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1c2324c30bd2d640",
+          "sourceUrl": "https://youtube.com/watch?v=J8XHrmy7cOw",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -13477,6 +14559,36 @@
           "sourceUrl": "https://x.com/RobHoffman_/status/2125246037170290960",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4511d865df9e3a9a",
+          "sourceUrl": "https://youtube.com/watch?v=_utWyGucLf8",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "0dc54853a54c76d2",
+          "sourceUrl": "https://youtube.com/watch?v=QLg37ZhWZ1U",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ffff50bd33b40829",
+          "sourceUrl": "https://x.com/RobHoffman_/status/2127412825140482139",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5f90820cb9e8f7d3",
+          "sourceUrl": "https://x.com/RobHoffman_/status/2128179893624300030",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4caf37bf3eca75b3",
+          "sourceUrl": "https://x.com/RobHoffman_/status/2128541781239468210",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -13591,6 +14703,12 @@
           "sourceUrl": "https://instagram.com/mosseri/reel/DfhtfpMh2Hw",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6971cbcf9c03c192",
+          "sourceUrl": "https://instagram.com/mosseri/reel/DgaCbWaBn5s",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -13680,6 +14798,24 @@
           "sourceId": "12ada032616a4497",
           "sourceUrl": "https://iheart.com/podcast/256-the-james-smith-show-30941148",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "11271d3fcc5c9527",
+          "sourceUrl": "https://youtube.com/watch?v=mekQtllEQlI",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "333cc30330299bc4",
+          "sourceUrl": "https://youtube.com/watch?v=yHy2birfq_U",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "06a35742a9841806",
+          "sourceUrl": "https://youtube.com/watch?v=dIu6bRiKgcM",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -13797,6 +14933,12 @@
           "sourceId": "7b940a737b07b2ab",
           "sourceUrl": "https://x.com/david_attisaas/status/2125861866564145286",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "b0284ecd9f8a54f7",
+          "sourceUrl": "https://github.com/adaptyteam/adapty-skills",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -13929,6 +15071,18 @@
           "sourceId": "599e0eea0bdf6268",
           "sourceUrl": "https://x.com/david_attisaas/status/2125289596057456975",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6a93c6c45f1295bf",
+          "sourceUrl": "https://x.com/xburak/status/2129792573543763986",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "a8f1ba57a8315ef0",
+          "sourceUrl": "https://x.com/xburak/status/2129082686115328283",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -14100,6 +15254,36 @@
           "sourceUrl": "https://instagram.com/sam.gaudet/reel/DfmrmaHSg3J",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bf42b84a08c3daa5",
+          "sourceUrl": "https://youtube.com/watch?v=MNiJKC05rsQ",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "857fc44cedf10ecb",
+          "sourceUrl": "https://instagram.com/sam.gaudet/reel/DgklN2Cy71l",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1bc953f8ff739c6a",
+          "sourceUrl": "https://instagram.com/sam.gaudet/reel/Dgh8xJMye1P",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7053c3ab89812141",
+          "sourceUrl": "https://instagram.com/sam.gaudet/reel/Dgfh-ygyO6O",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "3a76152345c457a5",
+          "sourceUrl": "https://instagram.com/sam.gaudet/reel/Dgc47nzy0Um",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -14191,6 +15375,12 @@
           "sourceId": "d1a05e94a2e1187c",
           "sourceUrl": "https://x.com/wbyanme/status/2124741888448336156",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "453d01faab6900e3",
+          "sourceUrl": "https://x.com/wbyanme/status/2127778963141607910",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -14292,6 +15482,12 @@
           "sourceId": "8ce04b6782a546cb",
           "sourceUrl": "https://x.com/ZssBecker/status/2122026710879354908",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "8097e36f6f73add2",
+          "sourceUrl": "https://x.com/ZssBecker/status/2129646094782980270",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -14420,6 +15616,36 @@
           "sourceUrl": "https://read.arnaudlabossiere.com/p/arnaud-labossiere-my-career-ventures",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1ff57de586a1de28",
+          "sourceUrl": "https://x.com/GulagGlobal/status/2127727224539213959",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f58d52913f465ae9",
+          "sourceUrl": "https://x.com/GulagGlobal/status/2128451925553103358",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "fa5616d982f36a62",
+          "sourceUrl": "https://x.com/GulagGlobal/status/2128814323170423079",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f5887731dfb6eef8",
+          "sourceUrl": "https://x.com/GulagGlobal/status/2129176691444502864",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ba03fb5de3d20304",
+          "sourceUrl": "https://x.com/GulagGlobal/status/2129539071814910035",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -14546,6 +15772,42 @@
           "sourceId": "054e586889b42924",
           "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127240344085450985",
           "checkedAt": "2026-12-03",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "95686ca736fcf6c8",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2128951703622049969",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "13cf340792fe0794",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2128508560585986061",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4df3b2333404b686",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2128144699647316013",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6c93dfa8138a39af",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127783171433591188",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "da7fda74a255d592",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2127506500017111178",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "bce25b80707b9f4c",
+          "sourceUrl": "https://x.com/HamzaAlsamraee/status/2129279717262119246",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -14748,6 +16010,72 @@
           "sourceUrl": "https://x.com/AlexHormozi/status/2124542701848998228",
           "checkedAt": "2026-11-30",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "c08d2f89beb0d648",
+          "sourceUrl": "https://youtube.com/watch?v=ZVmO-DcMhDQ",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f1e628b7fb7e5031",
+          "sourceUrl": "https://youtube.com/watch?v=WKRbbvKMP9A",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "f370b01739de8025",
+          "sourceUrl": "https://youtube.com/watch?v=ALiTMc3D2_0",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ec8d3308c091ee09",
+          "sourceUrl": "https://youtube.com/watch?v=3NWT7VZB3ek",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "767a2f9cd008877d",
+          "sourceUrl": "https://youtube.com/watch?v=Lrew77330hc",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "789bdf8425e3c8c3",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2129799059611512978",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4d35e6c622c453f8",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2129723058705576447",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "feb3c4fb90867642",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2129263201397448718",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "efdcc5d08f6e51c8",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2128977457743360024",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "7777e2165af26ac2",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2128866858472505834",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "ee88dc6f792bc183",
+          "sourceUrl": "https://x.com/AlexHormozi/status/2128504449450778886",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     },
@@ -14860,6 +16188,42 @@
           "sourceId": "9757c34976e2d041",
           "sourceUrl": "https://x.com/BHeathMarketing/status/2126284063938154636",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "146aa2eeb4af6db8",
+          "sourceUrl": "https://youtube.com/watch?v=ajaR78bFvSs",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "10a553c110fe1c2a",
+          "sourceUrl": "https://youtube.com/watch?v=GX75-ezXnbE",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1ee2c9f32a41bd34",
+          "sourceUrl": "https://x.com/BHeathMarketing/status/2128433430459560235",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d0233d5910e71a46",
+          "sourceUrl": "https://x.com/BHeathMarketing/status/2128076027171582170",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e1b540cf9c474fe4",
+          "sourceUrl": "https://x.com/BHeathMarketing/status/2127706235021467825",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "9b00de4ce6130fb7",
+          "sourceUrl": "https://x.com/BHeathMarketing/status/2127400533300539483",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -14997,6 +16361,42 @@
           "sourceId": "0c12b33b618b8389",
           "sourceUrl": "https://x.com/FedotOff90/status/2127117949916127616",
           "checkedAt": "2026-11-30",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "4fa3c8aaf5fce16c",
+          "sourceUrl": "https://youtube.com/watch?v=vVLSWksg8ak",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "6556784ce7d34d95",
+          "sourceUrl": "https://youtube.com/watch?v=dnWXKs2lKCY",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "1da47900288c43f8",
+          "sourceUrl": "https://x.com/FedotOff90/status/2129600589701202325",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "fb30ff713c6e0e64",
+          "sourceUrl": "https://x.com/FedotOff90/status/2129289738620395714",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "d314597894d1f0e1",
+          "sourceUrl": "https://x.com/FedotOff90/status/2129639663514370453",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "a9532823f568be33",
+          "sourceUrl": "https://x.com/FedotOff90/status/2129610975905259775",
+          "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
@@ -15171,6 +16571,26 @@
           "sourceUrl": "https://www.youtube.com/watch?v=gm5B2pwXzQs",
           "sourceTitle": "Wyatt Feaster: lessons from Etsy's product design team: buy-box type and hierarchy tests at scale, realistic prototype content for user tests, stop re-testing a settled experiment, take bigger risks, tie work to conversion rate (2026)"
         }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "e420d521c56985bd",
+          "sourceUrl": "https://youtube.com/watch?v=r48U8szTZ-s",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "e1b9ccb2a7c1bc51",
+          "sourceUrl": "https://linkedin.com/posts/wyatt-feaster-%F0%9F%90%9B-%F0%9F%8E%A8-47b6836b_ux-ui-userexperience-activity-7275598984314855424-c8vV",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5767c37ad9460894",
+          "sourceUrl": "https://linkedin.com/posts/wyattfeaster_fractional-design-is-quietly-replacing-full-time-activity-7386051062639759360-h0w5",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
       ]
     },
     {
@@ -15239,6 +16659,26 @@
           "answerBoundary": "This is how Tai Lopez built the 67 Steps program, described in its welcome lesson published 12 March 2017. He gives no completion or outcome data, and his 66-67 day habit figure is his reading of one study. For an app, test each mechanism (goal question, daily unlock, social proof of progress) against day-7 and day-30 retention one at a time; gate content only where it helps the user, never to push an upgrade.",
           "sourceUrl": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
           "sourceTitle": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)"
+        }
+      ],
+      "supplementalEvidence": [
+        {
+          "sourceId": "895a3834d55189b7",
+          "sourceUrl": "https://x.com/tailopez/status/2128258031053930555",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "5539709ea29eafac",
+          "sourceUrl": "https://x.com/tailopez/status/2129319532892479974",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        },
+        {
+          "sourceId": "284f6db55f289b6a",
+          "sourceUrl": "https://x.com/tailopez/status/2128928930816016552",
+          "checkedAt": "2026-12-07",
+          "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
         }
       ]
     }

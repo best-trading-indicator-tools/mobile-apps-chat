@@ -122,3 +122,11 @@ In this short post David Im states that something is "Even Cheaper than Kie" and
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was available; linked page, media and thread were not read. No price figure, currency or period is given, so the cheaper-than-Kie claim cannot be quantified. The post does not name which product is being compared or what feature is priced. Video/media metadata unavailable, so no visual or transcript confirmation exists. Post is very short; no decision, experiment or tradeoff is documented.
 
 Source: https://x.com/davidim/status/2125658912498286921
+
+
+### Checked source follow-up (2026-12-07)
+
+David Im posted a short promotional claim on X saying Sume will give a 5000x return. The embedded post text contains no explanation of what the return refers to, no time frame, no evidence, and no product details. It should be treated as a marketing assertion, not a factual or verified performance claim.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was provided; linked articles, media, threads and replies were not read. The post does not explain what the "5000x return" measures, over what period, or on what basis. No revenue, pricing, user or financial figures are stated. The claim is promotional and unverified.
+
+Source: https://x.com/davidim/status/2128550691727909135

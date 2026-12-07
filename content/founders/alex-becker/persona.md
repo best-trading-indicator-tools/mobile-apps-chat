@@ -71,3 +71,11 @@ Becker posted a short screen-capture video (no intelligible speech transcribed) 
 Coverage: No audio track available; 12 frames sampled at 0s, 3.8s, 7.5s, 11.3s, 15.1s, 18.8s, 22.6s, 26.3s, 30.1s, 33.9s, 37.6s, 41.4s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: No intelligible speech in automatic transcript; speaker identity inferred from the uploader account, not diarized audio. Only 12 frames sampled; not a complete visual viewing or human review. OCR is partial and contains errors (e.g., 'PLATFORWM', 'Hyros'/'Myros'). On-screen ROAS/scale claims are marketing copy, not audited results. No revenue figure with explicit USD, metric and measurement month. Testimonials in frames are third-party customer quotes, not founder statements.
 
 Source: https://x.com/ZssBecker/status/2122026710879354908
+
+
+### Checked source follow-up (2026-12-07)
+
+Alex Becker posted a short, opinionated crypto promotion on X arguing that crypto has its strongest narrative since 2017, that crypto will become quantum-proof, and that legacy financial apps, tools and markets are run by people he dismisses as unable to secure their email. He frames the upside as going beyond the moon. The post offers a sentiment claim and no supporting data, mechanism, tactics or verifiable specifics, so it is not usable as evidence of advertising, tracking, offer, funnel or revenue practices for Hyros.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; linked articles, media, threads and replies were not read. The post is an opinion/sentiment statement with no supporting data, sources or technical detail. It does not discuss paid ads, Meta ads, offers, funnels, Hyros or any measurable business practice. No revenue figure is stated; no USD metric, scope or measurement month is provided. The quantum-proofing claim is vague and is not tied to a specific product or technical implementation.
+
+Source: https://x.com/ZssBecker/status/2129646094782980270

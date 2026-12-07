@@ -107,3 +107,11 @@ In a short post on his own X account, Hunter J. Isaacson says he built something
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The page contains only a short post and a link; linked content, media and replies were not read. The product and any technical details are unnamed or absent. No dates beyond the post date, no metrics and no revenue figures are provided. The reference to NGL and Bags is not substantiated by the post text. Personal use over months is not evidence of commercial success or product-market fit.
 
 Source: https://x.com/hunterjisaacson/status/2127264820395425868
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Hunter J. Isaacson says he loves Flighty and describes it as a great experience. The post is a brief endorsement only: it contains no product decision, tactic, framework, failed experiment, revenue figure, or explanation of what makes the app good. It is relevant only as a passing positive opinion about a consumer app from the person the query tracks, not as evidence about NGL or Bags.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a one-line opinion with no actionable tactic, decision or framework. No mention of NGL or Bags; relevance to those products is indirect. Official X public embedded text may be truncated; linked articles, media, threads and replies were not read. No revenue, metrics or dates beyond the stated post date are provided.
+
+Source: https://x.com/hunterjisaacson/status/2129802394984997034

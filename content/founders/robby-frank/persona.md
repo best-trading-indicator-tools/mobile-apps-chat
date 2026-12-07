@@ -110,3 +110,11 @@ In a short post on his own X account, Robby Frank says Google Search traffic has
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the official X embedded post text was supplied; the attached image and any linked material were not read. The post is not attributed to a specific product among his apps (1Lookup, VoiceDrop, EmailChaser, Momentum Labs, Prymatica). No numbers, dates of measurement or traffic data are given. The post may be truncated and replies/thread content were not read. No method, tactic or causal explanation is stated, so no actionable framework can be extracted.
 
 Source: https://x.com/RobbyFrank/status/2124588838571970927
+
+
+### Checked source follow-up (2026-12-07)
+
+In a post on his own X account, Robby Frank says he took a new business from zero to almost $500K in sales within a few months, attributing the build to Claude. The post gives no company or product name tied to the figure, no time period in months, no unit breakdown, and no details on what Claude was used for or how sales were measured. Because only the public post text was available and any linked article, media or thread went unread, the claim cannot be verified or connected to 1Lookup, VoiceDrop, EmailChaser, Momentum Labs or Prymatica. The only actionable point supported here is to treat the number as a self-reported, unspecific sales claim, not as a documented tactic or repeatable method.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; linked article, media and thread were not read. No product or company is named for the sales claim. No measurement period, revenue type or method is specified. 'Almost $500K' is approximate and not independently verified. No tactics, steps or failed experiments are described.
+
+Source: https://x.com/RobbyFrank/status/2128655324139704745

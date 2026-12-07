@@ -203,3 +203,27 @@ Alex Vech posted a single short claim on X: habit apps need to survive the point
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; it is a one-line statement and may be truncated. No linked article, thread, replies or media were read. No tactics, metrics, product examples or supporting data are given. No revenue figures are stated, and none should be inferred from the post.
 
 Source: https://x.com/VechAlex/status/2126967795132825674
+
+
+### Checked source follow-up (2026-12-07)
+
+On his own X account, Alex Vech announced an 'App Wrapped 2026' post described as his library's version of a year in review. He lists the themes it covers: new launches, developer portfolios, breakout niches, onboarding albums and app twins. The post only announces the roundup and attaches an image; it does not relay findings, tactics, numbers or lessons. No product action, failure or tradeoff is stated, and no information links the roundup to Boost App Social or ScreensDesign specifically.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text and one attached image were available; the image, any linked article and thread replies were not read. The post is announcement-only and contains no tactics, metrics or stated reasoning. No explicit connection is drawn between the roundup and Boost App Social or ScreensDesign.
+
+Source: https://x.com/VechAlex/status/2128920377489256854
+
+
+### Checked source follow-up (2026-12-07)
+
+In this short post, Alex Vech urges builders to examine ten existing habit tracker apps before creating another plain one. He notes that the bird, fox and raccoon apps among them include revenue estimates. The post does not identify the apps, give any revenue figures, state the currency or period, or offer a framework for acting on the list. The practical takeaway is only his suggestion to study these listed examples first; the embedded image and any linked material were not read, so the specific apps and the revenue estimates they contain are unsupported here.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded image, which presumably shows the ten apps and the revenue estimates, was not read. No app names, revenue amounts, currency or measurement period are stated in the post text. The tweet is short and may be truncated; threads and replies were not read. The post asserts revenue estimates exist but does not substantiate them.
+
+Source: https://x.com/VechAlex/status/2128204118254645302
+
+
+### Checked source follow-up (2026-12-07)
+
+The supplied page contains only the author attribution, a shortened link and a date; no substantive post text, product claim, tactic or revenue figure is visible. The linked destination and any media or thread were not read. Nothing concrete about Boost App Social or ScreensDesign can be attributed beyond the author's identity on this post.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the X post text was supplied; it shows just a t.co link, author and date. Linked article, media, thread and replies were not read. No product, tactic, decision or revenue is stated in the visible text.
+
+Source: https://x.com/VechAlex/status/2128530223364976880

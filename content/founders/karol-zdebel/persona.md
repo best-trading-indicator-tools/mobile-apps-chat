@@ -304,3 +304,27 @@ Karol Zdebel posts a satirical first-person video in the voice of an AI-generate
 Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 4.2s, 8.3s, 12.5s, 16.6s, 20.8s, 25s, 29.1s, 33.3s, 37.4s, 41.6s, 45.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Video is a satirical AI-persona piece; spoken claims (90 videos, 'three seconds', discount code) are jokes, not facts. Product claims come from the post description, not spoken audio or visible product demo. No revenue, user or performance figures are stated. Speaker is not diarized; attribution rests on the X uploader account and Pamba branding at the end. Only 12 frames sampled and automatic transcript/OCR may err; full visual content not reviewed.
 
 Source: https://x.com/karolzdeb/status/2118486979432026533
+
+
+### Checked source follow-up (2026-12-07)
+
+In this post Karol Zdebel says the operation can support hundreds of phones and is adding dozens of devices daily, with a second rack already being set up. He states that buyers have purchased 40 accounts and received delivery within a couple of hours. He also describes an operational limit: only two accounts are placed on each phone. The post is truncated, so the stated condition governing those two accounts is not visible, and no product, pricing or outcome data is given. The practical takeaway is his stated cap of two accounts per physical phone plus same-day fulfillment, but the post offers no evidence on how that cap affects account health or why it was chosen.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded text only; the post is truncated mid-sentence, so the condition for the two-account rule is missing. No replies, thread continuation, linked media or articles were read. No revenue, pricing or customer-outcome figures are stated. The buyer-delivery anecdote is not quantified beyond the server of 40 accounts. No explanation or evidence is given for why two accounts per phone is the limit.
+
+Source: https://x.com/karolzdeb/status/2101421245455872452
+
+
+### Checked source follow-up (2026-12-07)
+
+Karol Zdebel posted that his team spent nearly two years engineering a way to avoid bot detection on TikTok and Instagram. He listed what he says is required: genuine iPhones, phones located physically in the US, actual US carrier SIM cards with phone numbers, Gmail accounts, and operating the devices the way a real person would. The visible post is a truncated thread opener; the practical detail about "use the phones exactly like a real person" cuts off in the embedded text, so the operational method, results and failure modes are not documented here. As advice, it points to device and network authenticity (real hardware, real geography, real carrier identity) as prerequisites before anything else matters — but the post provides no evidence that this works, no measured outcomes and no limits for other platforms or markets.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it is truncated mid-sentence. Linked media, thread replies and any linked article were not read. No results, metrics or failure data are given for the described approach. No revenue figures appear in the post. The post does not state whether the approach succeeded or was abandoned.
+
+Source: https://x.com/karolzdeb/status/2118773487766769891
+
+
+### Checked source follow-up (2026-12-07)
+
+Karol Zdebel states that users can keep them forever and that they retain the credentials. The page provides no context about which accounts, product or scenario the statement refers to, so it is unclear whether this concerns warmed-up accounts or something else. There is no discussion of warm-up methods, posting tactics, experiments, metrics or revenue. The only actionable point is that the accounts come with credentials the user keeps permanently; its applicability cannot be assessed without the original thread.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was supplied; the parent question, thread and any linked material were not read. Context and product (Pamba) are not mentioned in the text. No warm-up tactics, experiments, metrics or revenue figures appear. Statements are from a single short reply and cannot be verified beyond the excerpt.
+
+Source: https://x.com/karolzdeb/status/2101936037237072235

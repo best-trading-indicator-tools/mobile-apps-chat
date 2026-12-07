@@ -96,6 +96,26 @@
       "title": "Tobi Lütke: players from 150 countries played the game",
       "url": "https://x.com/tobi/status/2126679143970648476",
       "type": "x"
+    },
+    {
+      "title": "Tobi Lütke: BFCM 2026 recap — $18.1B merchant sales, 94M shoppers, AI-channel orders up 6.6x",
+      "url": "https://x.com/tobi/status/2127751738358939773",
+      "type": "x"
+    },
+    {
+      "title": "Tobi Lütke: pure-Rust inference server on DGX Station running Deepseek 4.1-flash",
+      "url": "https://x.com/tobi/status/2127474727698448777",
+      "type": "x"
+    },
+    {
+      "title": "Tobi Lütke: from-scratch inference project written by neon, ~$500 of tokens, claims 50% faster than tuned vLLM",
+      "url": "https://x.com/tobi/status/2127894467030253948",
+      "type": "x"
+    },
+    {
+      "title": "tobi lutke on X: vLLM boot time, autotune and mmap",
+      "url": "https://x.com/tobi/status/2127495063802368194",
+      "type": "x"
     }
   ]
 }

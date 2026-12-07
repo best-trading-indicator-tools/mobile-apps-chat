@@ -334,3 +334,27 @@ Nevo David, Postiz's founder, writes up a guest experiment, credited to Pedro P�
 Coverage: Extracted public page text; no audio or video watched; scripts and navigation excluded. Limits: Coverage is extracted page text only; no audio, video or live analytics dashboard was examined. The experiment was run by guest Pedro Pérez; results are not Nevo David's own and are a single unmeasured case. Views and engagement figures are self-reported in the post without independently verifiable data. Revenue is not disclosed, so revenue is null. Meta Muse pricing and features are second-hand (attributed to Reuters and The Neuron). Five of ten research references were press-based rather than verified live.
 
 Source: https://postiz.com/blog/meta-muse-ai-agent-app-marketing
+
+
+### Checked source follow-up (2026-12-07)
+
+Nevo David claims that most viewers could not distinguish real hair, a wig or an AI video in the clip he shared, and says the line between real and fake is blurring. He states the entire first section is fully AI and "quite easy to make," and that few people know the trick. Only the post text was available: the linked article, media and thread were not read, and the video metadata was inaccessible, so the specific technique, tooling, production steps and any evidence behind the ease claim are not established. The takeaway offered is rhetorical rather than procedural — AI-generated footage can pass viewer scrutiny — and no concrete method can be reproduced from this text alone.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only official X public embedded post text was read; it is truncated with an ellipsis. Linked article and media were not opened. Video metadata was inaccessible or over the limit; the video itself was not watched. The "trick" for making the AI footage is not described in the available text. No product (Postiz, Gitroom, Linvo, Nevo's Brain) is named in the post. Date shown is the post's stated date; no independent verification.
+
+Source: https://x.com/wickedguro/status/2128780040536305743
+
+
+### Checked source follow-up (2026-12-07)
+
+Nevo David says annual run rate is a metric he encountered for the first time this year, via Polsia. He introduces a bank-deposit analogy in which someone loaded $200,000 in tokens into a bank, but the embedded post text is truncated before he states what ARR is supposed to measure or what conclusion he draws. The fragment offers no verified ARR figure, no product revenue claim and no decision or method beyond the observation that he was newly exposed to the metric. Treat it as a partial first-party note, not usable revenue evidence.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Embedded X text is truncated mid-sentence; the explanation of ARR and the conclusion are missing. No explicit ARR figure for Postiz, Gitroom, Linvo or any company is given. Polsia and the $200,000 token example are referenced without confirming they are Nevo David's own figures. Linked articles, media, thread replies and quoted posts were not read.
+
+Source: https://x.com/wickedguro/status/2129840851383964084
+
+
+### Checked source follow-up (2026-12-07)
+
+In an uploaded demo, Nevo David, founder of Postiz, sets up a Facebook Page automation. He adds the page channel via Facebook OAuth, approves the Messenger conversations permission Meta requests, then opens Automations and starts a free-guide template running on every post. The trigger keyword is guide: the tool publicly replies under the comment and sends the commenter one Messenger private message with a link. He tests it from his personal profile; the public reply and private message appear, and the logs show one message sent. He states the built-in limits: one private reply per comment within seven days of it, and a stop opt-out on Messenger. The post description notes further Meta permissions were submitted for review, so this demonstrates the founder's own configuration flow on his page rather than verified results for other users.
+Coverage: Full audio automatically transcribed; 12 frames sampled at 0s, 7.3s, 14.6s, 22s, 29.3s, 36.6s, 43.9s, 51.3s, 58.6s, 65.9s, 73.2s, 80.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript may contain errors; speakers are not diarized, though the uploader is the founder and the audio is first-person. Only 12 frames were sampled; not a complete visual viewing or human review of the video. OCR text from frames is garbled and was not fully confirmable; on-screen labels were not relied on for numbers. The demonstration uses the founder's own page and a single test comment; no aggregate performance or multi-user results are shown. The post description mentions further Meta permissions still in review, so this feature set may be pending approval. No revenue, pricing or usage figures appear in the supplied text, so revenue is null.
+
+Source: https://x.com/wickedguro/status/2127351105860592117

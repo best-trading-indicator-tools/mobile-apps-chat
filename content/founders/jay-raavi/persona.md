@@ -233,3 +233,11 @@ Jay Raavi argues on X that embarrassment or shyness about appearing on camera is
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded X post text was available; it may be truncated and linked media, threads and replies were not read. The post is an opinionated call to action, not a documented experiment or framework with evidence. No revenue, customer or growth figures are stated. The author's identity is tied to the X handle jayvraavi; no independent confirmation that this handle belongs to the NomadTable founder is provided here. NomadTable is not mentioned in the post.
 
 Source: https://x.com/jayvraavi/status/2124994585793351881
+
+
+### Checked source follow-up (2026-12-07)
+
+This is the full visible text of an X post by Jay Raavi (@jayvraavi): “there in 3 weeks 🫡”. The post references a milestone the author expects in three weeks, but the supplied page does not say what that event or milestone is, nor does it connect the claim to NomadTable. No product tactic, decision, experiment, framework, limitation or revenue figure appears in the visible text. The only sourced practical fact is the stated three-week timeframe, whose subject remains unclear; treat it as an unexplained teaser rather than evidence of progress or results.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media, articles, threads and replies were not read. The post does not identify the milestone, event or product it refers to. No link to NomadTable or explanation of relevance is stated in the text. No revenue, pricing, user or growth figures are present.
+
+Source: https://x.com/jayvraavi/status/2129004709570634134

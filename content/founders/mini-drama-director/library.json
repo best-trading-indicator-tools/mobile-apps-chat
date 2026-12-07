@@ -468,6 +468,44 @@
         "scene iteration",
         "mini-drama production"
       ]
+    },
+    {
+      "id": "f165ff1e4585ca2a",
+      "url": "https://x.com/styxscales/status/2128938836273332468",
+      "title": "styx (@styxscales): rebuilt 3D stickman animations in Claude, with a two-step topic-to-voiceover workflow and a free kit",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Styx (@styxscales) posts a 62-second 3D stickman story short about an insurance-fraud driver who repeatedly brake-checks victims until a dashcam exposes him, ending on the claim that this is how the dash cam was invented. In the post description, Styx says they rebuilt the whole 3D stickman animation production in Claude and outlines a two-step process: start from a master prompt paired with a skill to generate an engaging topic, then use ElevenLabs for voiceover (described as free) while Claude cuts silence from the audio. Sampled frames show a consistent stickman face/body style placed in Blender-style 3D car interiors and road environments, with burned-in subtitles and a dashcam HUD overlay near the end. Styx says a free kit is available in the comment section. The post does not specify prompt text, cost, render time or measured results.\nCoverage: Full audio automatically transcribed; 12 frames sampled at 0s, 5.6s, 11.2s, 16.9s, 22.5s, 28.1s, 33.7s, 39.3s, 44.9s, 50.6s, 56.2s, 61.8s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Only the post description states the workflow; the transcript is the story narration and does not explain the method. Automatic transcript may contain errors and speakers are not diarized. Only 12 frames were sampled; the videos were not fully viewed or human-reviewed. OCR of on-screen text was largely garbled and could not be confirmed beyond a few subtitle words. The free kit contents and location are not visible in the supplied text. No costs, times, prompts or results are quantified in the post description.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "3D stickman animation",
+        "Claude workflow",
+        "master prompt",
+        "ElevenLabs voiceover",
+        "silence cutting",
+        "story structure",
+        "character consistency",
+        "dashcam punchline"
+      ]
+    },
+    {
+      "id": "7038966c310a415d",
+      "url": "https://x.com/simonecanciello/status/2127077071276982544",
+      "title": "Simone Canc: reverse-prompt a viral video to make cheaper AI influencer videos",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Simone Canc (@simonecanciello) claims creators can make AI influencer videos \"10x cheaper & better\" by reverse-prompting an existing viral video. The post-text method is: pick a viral video you want to recreate, download it, then paste a prompt asking a model to analyze the reference frame by frame and generate a detailed (the prompt is cut off in the truncated post) description. Only the first steps and the opening of the prompt are visible; the full prompt, tool used, costs, editing steps, consistency tips and results were in the attached media or thread, which was not read. Treat the cost and quality claim as the author's self-reported assertion, not a measured outcome. The applicable tactic is extracting a reusable structure from a reference clip before generating; no boundary is stated for originality or likeness.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Official post text was truncated; the full prompt and any thread continuation were not read. Attached media and the referenced video were inaccessible, so no workflow steps beyond the setup are verified. The '10x cheaper & better' claim is self-reported and not backed by numbers in the visible text. No cost figures, character/location consistency technique, script structure or results appear in the excerpt. The post does not state what counts as acceptable reuse of a source video versus copying.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-29",
+      "topics": [
+        "reverse prompting",
+        "AI influencer videos",
+        "reference video analysis",
+        "frame-by-frame prompt",
+        "short-form video workflow",
+        "cost claims"
+      ]
     }
   ]
 }

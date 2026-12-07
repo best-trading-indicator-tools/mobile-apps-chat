@@ -99,3 +99,11 @@ Vahe Baghdasaryan, founder of Tangent (the paywall/monetization product, formerl
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded post text was available; the attached image and any numbers in it were not read. No monetary figures, metric, scope or measurement period are stated in the text. The post is truncated coverage; threads, replies and links were not read. The claim that numbers 'always look like this' is unquantified and cannot be verified. No discussion of method, failed experiments or tradeoffs is present.
 
 Source: https://x.com/vahebagdasar/status/2122365371105878445
+
+
+### Checked source follow-up (2026-12-07)
+
+In a short post on his own X account, Tangent founder Vahe Baghdasaryan stated that he is dropping "Tangent Wrapped" the following week. The post gives no details on what Tangent Wrapped contains, how it is built, why it is being released, or any results, and it contains no revenue or growth figures. The only usable facts are the announced product/release name and the stated timing; the linked media was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Post is a single-sentence teaser with no substantive detail. Linked media (the attached image/video) was not read and may contain additional content. No revenue, metrics, tactics or reasoning stated. Thread and replies not read; coverage limited to the embedded post text, which may be truncated.
+
+Source: https://x.com/vahebagdasar/status/2128982888016453635

@@ -543,6 +543,77 @@
         "AI adoption",
         "team building"
       ]
+    },
+    {
+      "id": "d6fd77fc81aca485",
+      "url": "https://x.com/Mauro_Botanes/status/2128877228461293658",
+      "title": "Mauro Botanes: running 50+ weekly A/B tests focused on activation and retention",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Mauro Botanes says he currently runs more than 50 A/B tests on his app, with most aimed at activation and retention, and that he iterates on them weekly. He frames the work as two sequential steps: volume in marketing first, then volume in product. The post describes his testing cadence and where he concentrates experiments but gives no specific tests, results, or measured outcomes, and it does not name Symmetry explicitly. It also does not explain what changed in his process or what failed. The practical idea is to keep a large, continuously refreshed experiment backlog concentrated on activation and retention rather than one-off tests, though the post offers no data on how many tests produce wins or how results are evaluated.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Official X embedded post text only; linked articles, media, threads and replies were not read. The post does not name the app; attribution to Symmetry rests on the supplied identity context. No specific tests, results, or metrics are provided beyond the test count and focus areas. Exact test count is stated only as 'over 50'; no breakdown by activation vs retention is given. No revenue or business figures are mentioned, so no revenue data could be extracted.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "A/B testing",
+        "activation",
+        "retention",
+        "experimentation cadence",
+        "product growth",
+        "fitness app"
+      ]
+    },
+    {
+      "id": "29bfd91fde5bb11b",
+      "url": "https://x.com/Mauro_Botanes/status/2128483853652398483",
+      "title": "Mauro Botanes on staying bootstrapped versus taking the VC route",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a reply on X, Mauro Botanes tells the other person they could look at Sideshift as an option and notes they are heading for the VC route. He says his own company is fully bootstrapped and that he is happy with that. He adds that the team still wants to reach unicorn status, but he does not currently see money as the bottleneck. He frames taking VC as a one-way door and advises caution, suggesting that if someone is unsure they should not do it. The post is a short opinion, so it does not give detail on Symmetry's revenue, runway or how a bootstrapped company should evaluate a raise.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: The embedded post text is partly truncated, so the full argument and any later replies are unknown. No financial figures, including revenue or runway, are given. The unicorn goal is stated only as an aspiration, not as an achievement. Symmetry is not named in the supplied text, so the link to the company is inferred from the person's profile. It is unclear whether the bootstrapping decision was made by Botanes or by his co-founder.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "bootstrapping",
+        "venture capital",
+        "fundraising",
+        "one-way doors",
+        "unicorn goals",
+        "Symmetry"
+      ]
+    },
+    {
+      "id": "2ee2e1434c9bbbbf",
+      "url": "https://x.com/Mauro_Botanes/status/2128484845789819320",
+      "title": "X post suggesting a 2026 Annual Wrapped feature for users",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "On his own X account, Mauro Botanes posts that teams that haven't built a \"2026 Annual Wrapped\" for their users are missing out, calling it a fun task. The post is short promotional commentary attached to media that was not examined. It does not explain what data a Wrapped recap would use, how it would be built, or what result it produced, so no tactic, experiment or outcome can be attributed to Symmetry from it. The only supported point is that he recommends the year-end recap format as an engaging, enjoyable build for product teams. No revenue, decision framework or tested growth result is provided.\nCoverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was supplied; linked media and threads were not read. No technical steps, metrics, experiment results or revenue figures are present. Published date December 3, 2026 is taken from the post timestamp; coverage may be truncated. No connection between the suggestion and Symmetry's own results is stated.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-03",
+      "topics": [
+        "annual wrapped",
+        "year-end recap",
+        "product feature idea",
+        "user engagement",
+        "X post"
+      ]
+    },
+    {
+      "id": "b9b59421d60b3645",
+      "url": "https://x.com/Mauro_Botanes/status/2128870088224952610",
+      "title": "Mauro Botanes: onboarding-flow clip that surfaced a bug in an older version",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a 13-second post, Mauro Botanes shares a screen capture of a fitness app's onboarding flow (labeled Onbo Hub on onbo-hub.com) running on a phone, with no intelligible spoken audio in the automatic transcript. The sampled frames show questionnaire screens: workout experience (from never worked out to advanced), biological gender selection, an agree/disagree prompt on feeling lost in training, motivation copy about effort without visible change, a gamified body-map screen ranking muscles, and a weekly-frequency selector with per-option labels. In the post text he states the video made him notice a bug in his onboarding, adding that it is an old version, implying the flow shown is not the current build. No cause of the bug, fix, or results are given. The clip is useful only as a look at onboarding order and question framing, not as evidence of performance.\nCoverage: Full audio automatically transcribed; 7 frames sampled at 0s, 2.1s, 4.2s, 6.2s, 8.3s, 10.4s, 12.5s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Automatic transcript contained no intelligible speech; no spoken explanation is attributable. Only 7 frames were sampled from a 13-second clip; not a complete visual review. OCR of on-screen question text is imperfect and not fully confirmed. The post text identifies an onboarding bug but does not say where or why. Frames are labeled Onbo Hub; the link to Symmetry is not stated in the source. No dates, metrics, or user results are given in the visible content.",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-04",
+      "topics": [
+        "onboarding flow",
+        "fitness app",
+        "questionnaire design",
+        "bug discovery",
+        "gamification",
+        "screen recording"
+      ]
     }
   ]
 }

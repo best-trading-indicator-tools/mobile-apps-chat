@@ -89,3 +89,27 @@ Thomas Petit shares an observation, credited to @Sth1llay, about Apple Ads' Sear
 Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the public embedded post text was available; no linked thread, article or media was read. The claim is attributed to @Sth1llay, not independently documented by Thomas Petit. No Apple documentation, data or measurement period is provided for the Search Popularity change. No revenue or financial figures are present.
 
 Source: https://x.com/Thomasbcn/status/2125165866278858839
+
+
+### Checked source follow-up (2026-12-07)
+
+Thomas Petit's own X post says there is another useful feature update in Apple Ads. The embedded post text is truncated and carries the substance in an attached image, so the specific feature, what changed, how to use it, and any limits are not visible in the supplied coverage. No revenue, framework, experiment or recommendation can be attributed from this text alone. The only supported takeaway is that Petit flagged an Apple Ads feature update as useful; the actionable detail requires the unread image or linked material.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the truncated public post text was provided; the attached image and any links were not read. The specific Apple Ads feature and its mechanics are not stated in the visible text. No date is explicit in the page body beyond the rendered post timestamp; treated as stated publication date. No revenue, framework, experiment or recommendation appears in the coverage.
+
+Source: https://x.com/Thomasbcn/status/2128908442270380539
+
+
+### Checked source follow-up (2026-12-07)
+
+In this short X post, Thomas Petit relays (crediting @gabetimes) that Apple will allow advertisers to query more long-tail search terms, which he calls "LVST." He frames this as the reverse of Google's direction, which he says is increasingly obfuscating search terms. He states he has seven-figure ad spend on those long-tail terms and calls the change great news for him. The post is an opinion plus a claim about an upcoming platform policy change; it includes no methodology, figures by product, or confirmed rollout details, and the linked article and media were not read. Practical takeaway: if Apple Ads begins exposing more granular search-term data, advertisers with meaningful long-tail spend could gain visibility into terms previously hidden — but the post alone does not confirm timing, availability or exact reporting mechanics, so treat it as an early signal to verify against official Apple documentation before changing bidding or structure.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Short X post; linked article, media, thread and replies were not read. Post relays a secondhand claim credited to @gabetimes; no official Apple source quoted. Ad spend described only as '7 digits' with no currency, metric, product breakdown or period. No methodology, rollout date or reporting mechanics provided. 'LVST' used without expansion; acronym meaning not defined in the page.
+
+Source: https://x.com/Thomasbcn/status/2129682540898226626
+
+
+### Checked source follow-up (2026-12-07)
+
+In an original X post, Thomas Petit relays a claim from another account that 19 fake Meta Ads Manager apps passed App Store review within 12 days, and says Apple removed all 19 the following day. He treats the episode as evidence for a review-policy opinion: enforcement should be stricter at the entry point rather than only fixing scams after the fact. The post is short social commentary, not a guide or a verified technical investigation; the facts about the apps rest on his summary of a third-party claim and the linked material was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Coverage limited to the public embedded post text; links, media and replies were not read, and the post may be truncated. The 19-app claim is attributed to another account (@itsHusseinSaleh) rather than independently verified by Petit. The post gives no details on how the apps passed review or what Apple changed, if anything. No revenue, pricing, growth or product metrics are present.
+
+Source: https://x.com/Thomasbcn/status/2128424418716049691

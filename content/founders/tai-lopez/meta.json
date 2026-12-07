@@ -1,246 +1,261 @@
 {
- "name": "Tai Lopez",
- "headline": "Marketing & persuasion · personal brand, affiliates & AI",
- "bio": "Independent AI mentor based on Tai Lopez, an American investor and internet marketer known for the 2015 'here in my garage' YouTube ad, the 67 Steps program and The Tai Lopez Show podcast. He started in door-to-door insurance sales in 2001, moved to Google AdWords landing pages, then built a personal brand on YouTube and social media. Learn the persuasion ladder (sales, marketing, persuasion, psychology), make a personal brand people share, pick one mentor at a time, decide faster, test affiliates and AI inside a small team. In September 2025 the US SEC sued him and two partners over Retail Ecommerce Ventures; a proposed settlement was reported in November 2026. His results are self-reported and are not used as proof.",
- "apps": [
-  {
-   "name": "67 Steps",
-   "note": "His online self-improvement and business program, sold since about 2015; refund rates he cites (8.4% in 2015, about 2% in 2026) are self-reported"
-  },
-  {
-   "name": "The Tai Lopez Show",
-   "note": "His long-running interview podcast"
-  },
-  {
-   "name": "Retail Ecommerce Ventures (REV)",
-   "note": "Company he co-founded that bought distressed retail brands (RadioShack, Pier 1, Dressbarn, Linens 'n Things); subject of an SEC lawsuit filed in September 2025, with a proposed $6.8 million settlement reported in November 2026, pending approval"
-  }
- ],
- "mrr": null,
- "revenueNote": "Every income, revenue, view and refund figure he gives is self-reported and unaudited, and several move between interviews. His retail holding company is the subject of an SEC lawsuit (September 2025) alleging investors were misled; no revenue badge is shown.",
- "tags": [
-  "Marketing",
-  "Persuasion",
-  "Personal brand",
-  "Affiliate marketing",
-  "Sales",
-  "Mentors",
-  "Hiring",
-  "AI in a small business"
- ],
- "starters": [
-  "Why does nobody buy even when they like my app? Walk me through the persuasion triggers.",
-  "How do I build a personal brand that people actually share?",
-  "Is affiliate marketing worth testing for my product in 2026?",
-  "I follow ten gurus with opposite advice. How do I choose what to do?",
-  "How should a tiny team use AI agents for marketing and sales?",
-  "How do I make honest claims in my ads without sounding boring?"
- ],
- "sources": [
-  {
-   "title": "Tai Lopez: sales, then marketing, then persuasion, then psychology: his 39 persuasion triggers (pain avoidance, risk aversion, status, mating), five triggers to buy anything expensive, read psychology textbooks, daily 60-second phone video and timed random-topic drills for verbal fluidity, simplest marketing line wins, on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=76",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: people now pay for curation and confidence, not information; follow one business mentor per year instead of 25 influencers (paid ads vs organic can both be true), pick mentors who are top 10 in the world at something, act at 40-70% certainty (Colin Powell's 40/70 rule), pay geniuses for calls, on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=859",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: marketing honesty and criticism: ad disclaimers ('this testimonial is rare') did not hurt, state lower numbers than you did for the FTC, record sales calls and fire reps who promise income, judge scamminess by refund and chargeback rate, and a framework for haters (is it true, do you add value, 20% hater ratio, answer like a robot, ignore non-buyers), on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=3066",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: personal brand strategy: status is fungible so build a brand, the 10-10-10 rule against aggressive personas that fade, reach plus velocity (seen 7-14 times a day during 'here in my garage'), audiences skew within 10 years of your age, his aura formula (mystery, proven accomplishments, intellect, physique, verbal fluidity), and creating controversy around your top Google searches, on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=3852",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: AI and team: his AI CEO company with cloned AI executives (Marty the marketing chief, Steven the sales chief) and close to 50% fewer humans, human taste and judgment as what is left, hiring with an IQ test, vocabulary proxy and 'are you top 3 in the world at anything', the four M's of motivation, tying A-player pay to net results, Buffett-style pay and Sam Walton over-the-shoulder checks, on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=1351",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: the biggest opportunity now is affiliate marketing: brands moving budget from Meta and Google ads to commission-paid micro influencers, high-ticket payouts of $300-700, sales for extroverts and affiliate (even faceless or AI-face) for introverts, you still need authority, and putting a doctor as the face of a brand for 1% of profits, on CloutProfit (2026)",
-   "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=5984",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: building and evolving a personal brand as a 'mad scientist': no single trick ('good soup'), let audience data steer topics (dating posts got about 10x likes per view vs money), stake out a niche others don't cover, evolve in roughly 10-year arcs and accept dividing your audience, on Tan Chrissis's Forge Mindset (2026)",
-   "url": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=766",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: never be ashamed to charge, only for charging without delivering value: courses vs books, 'free' platforms that monetize attention, universities as the cautionary case, and 'afraid of airports' as a sign you won't go to the deal, on Tan Chrissis's Forge Mindset (2026)",
-   "url": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=77",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: choosing what to work on ('if everything paid the same, what would you do?', temperament, momentum, what you grew up around), never pick the best-paid profession, and quick answers: agency if broke, AI if introvert, personal brand if extrovert, automate people's marketing, high-ticket affiliate, in a February 2026 livestream re-uploaded by Daniel Jin (2026)",
-   "url": "https://www.youtube.com/watch?v=--FJAs2TV-s&t=2362",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: confidence, focus, skill and energy before discipline; don't overpromise goals to yourself, six months of focus can erase ten wasted years, 'always be a seven', stay in your three-foot world and be a local prince not a global emperor, in a February 2026 livestream re-uploaded by Daniel Jin (2026)",
-   "url": "https://www.youtube.com/watch?v=--FJAs2TV-s&t=53",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: his 'new 67 Steps' talk: a five-level ladder from Maslow (food and shelter, savings, love, achievement, then doing what you would do if money didn't matter), four habits that changed his life (mentors who have actually done it, rereading the best books, killing procrastination, taking action) and launching something imperfect instead of staying a cynic, on Best of Tai Lopez (2025)",
-   "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=62",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: how he builds an 'irresistible offer' in the new 67 Steps sales video: stack bonus systems instead of selling them separately, a 100% money-back guarantee with a claimed 1% refund rate, one payment framed as $1 a video, ask buyers to email results as testimonials, and a 'first thousand people only' bonus claim that Sauce does not coach, on Best of Tai Lopez (2025)",
-   "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=2440",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: ads and offers on Money Mondays: risky marketing and the 'here in my garage' Lamborghini ad built from watching where men's eyes go, one good ad or funnel behind a $67 program, the 'grandfather rule' (old categories are easy to sell, you only prove yours is best), and the affiliate route vs building a product with an AI app for recurring revenue (2025)",
-   "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=121",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: mentors and courage on Money Mondays: break 'generational curses' by temporarily joining a new 'family' and shadowing a local rich operator, the grandfather rule as the reason people fear new things, Bezos's regret-minimization framework, spend 10% of profits on mentors and advisers, and 'wealth requires allies' (2025)",
-   "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=81",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: allocating profit and judging founders on Money Mondays: Alan Nation's rule never to reinvest 100% in one business (his 60/30/10 split), back the person over the idea because almost every winner pivoted, the host's four checks on a pitch, and paying to grow a personal brand: think return on investment, not cost, boost clips with no call to action (2025)",
-   "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=1300",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: personal brand as the business AI cannot copy on Brad Lea's Dropping Bombs: aim for about 20% haters (controversy marketing), track minutes watched not views, 1 billion minutes as escape velocity, double podcast length from 60 to 120 minutes, a Google Trends show, pay to boost videos with no call to action (2025)",
-   "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=121",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: making the first money from zero on Brad Lea's Dropping Bombs: phone sales for extroverts, an AI automation agency for introverts, 'add a zero' goals from $100, a 15-client social media marketing agency at $5,000 a month, the 15-year ad-platform cycle (Google AdWords 2001, YouTube ads 2015, AI until about 2031), and realistic income targets (2025)",
-   "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=1598",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: his 'seven multipliers of wealth' on Brad Lea's Dropping Bombs: people (a strong COO), a niche personal brand, capital, a network that smiles when you call, then timing, mentors and tech; vetting an expert with three deep questions, the four-decade rule for life mentors, and his rewrite of a live-stage pitch with a 31-minute price timer (2025)",
-   "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=3680",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: running the company on Brad Lea's Dropping Bombs: rank every employee 1-10 with no 7s and keep only the shocking ones, one great coder beats 50 decent ones, a 'labs' of two people testing weird product ideas with one-video ad tests, look for hidden talent inside, do what you are curious about not what you love, and put your ego in results not beliefs (2025)",
-   "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=5560",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: AI for a one-person business on Brad Lea's Dropping Bombs (24 Feb 2025 upload): introverts should start an AI automation agency charging $2,000-$20,000, talk to ChatGPT 20 minutes a day, let agents write scripts, guest emails and Instagram DMs, demand the short answer first, AI's window runs to about 2031, and take AI tips but not life advice from 25-year-olds (2025)",
-   "url": "https://www.youtube.com/watch?v=I8LE9en8k6c",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: catch trends early and don't be cynical, his Google-ads-to-'here in my garage' origin, what beginners vs advanced should start, and the rebuild path sales -> services -> products -> holding company, on Sans Permission (2024)",
-   "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=366",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: buying a business with little cash: seller financing, buying out a feuding partner, adding a daily email newsletter, using your personal brand to get deals cheap, a top-1% lawyer and reading every page of the purchase agreement yourself, on Sans Permission (2024)",
-   "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=3222",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: the 60/30/10 rule (60% fate, 30% your behavior, 10% the people around you) to avoid both despair and cockiness, plus reading people from dress, word choice and parents, his four Ms of motivation and two competing drives, on Sans Permission (2024)",
-   "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=686",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: become a learning machine by reading primary sources (Buffett's letters, Carnegie, Freud) and opposing views, keep about 15 mentors across four pillars, the viral-vs-true dilemma for a personal brand, and a founder day of 3 deep-work hours plus calls while walking, on Sans Permission (2024)",
-   "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=1038",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: content and brand on Brad Lea's Dropping Bombs: judge posts by shares not views, relatable beats aspirational for sharing (Contagious), 'best known beats best', the B in brand is bold (Voss water), first mover vs third wave timing, and why AI celebrity voices and look-alike brands invite cease-and-desist letters (2023)",
-   "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=70",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: learning and mentors on Brad Lea's Dropping Bombs: the five mentor rule (three in person, two through books), paying retired exited founders $3-5k a month for a quarterly-call advisory board, read fewer books more often, learn audio, visual and kinesthetic, and in person beats Zoom (2023)",
-   "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=395",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: hiring on Brad Lea's Dropping Bombs: a three-step rule (pre-employment IQ and worldview quizzes, a monthly open Zoom call to cast a wide net, start the 1-in-500 pick as a paid part-time trial), IQ bands by role, and why not to IQ-test salespeople (2023)",
-   "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=3128",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: starting with $1k-10k on Brad Lea's Dropping Bombs: the 33% rule (a third on a conference ticket because 'the money's in the hallways', a third on books or courses, a third on a phone and internet to sell marketing services to local businesses after a free one-week fix), sales first, then the five asset rule (software, brand, land, cash, crypto) (2023)",
-   "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=2859",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: early marketing playbook on Brad Lea's Dropping Bombs: Google AdWords landing page, collecting emails at the door and following up, the vanity trigger ('see if your picture is on the website'), envy from lifestyle posts, 365 experiments a year, author-made summaries, personal brand as the favourite business (2023)",
-   "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=340",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: building a team on Brad Lea's Dropping Bombs: keep core architecture and security at home and outsource the rest, paying for one introduction ('pay to play'), software leverage (WhatsApp's 30 people), welfare trade-off ratios and a spreadsheet for relationships, Jack Welch-style top 20% / bottom 10% reviews (2023)",
-   "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=1680",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: knowing what drives you on Brad Lea's Dropping Bombs: the 4 M's of motivation (money, mating, mastery/status, movement/freedom), status as the hidden driver behind a personal brand, the efficient frontier and goal hijacking, four pillars, and his core book list with audiobooks at 1.5x (2023)",
-   "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=2190",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: hosting Neil Patel on first paying customers: Neil's tactics (engage small accounts of people with money, pitch Craigslist and Indeed job posters with a video, email freshly funded startups' investors via Crunchbase, sell ad management at 10-20% of spend, Google Trends plus thin Amazon competition) and Tai's own points (DMs to big accounts are not delivered, be just better than the client, one superpower, hustle means ingenuity), on Neil Patel's channel (2021)",
-   "url": "https://www.youtube.com/watch?v=FVlztc_ewbc",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: the full script of his 'here in my garage' ad: a Lamborghini hook that pivots to books and knowledge, a $47-in-the-bank origin story, mentors as the mechanism, 'not a get-rich-quick scheme' disclaimers, disqualifying cynics, and one low-friction call to action to a free two-minute video repeated four times, on Tai Lopez Partners (2019)",
-   "url": "https://www.youtube.com/watch?v=uOPuqdn62OE",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: hard work is only 25% on Tom Bilyeu's Impact Theory: hustle is a necessity not a goal, the four parts of conscientiousness (diligence, organization, perfectionism as double-checking, prudence as right decisions), a 10-minute morning plan of three projects, the backwards-compass problem and 'admit you're lost' (2017)",
-   "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=203",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: learning from people and leading with the reward on Tom Bilyeu's Impact Theory: one nugget a day, flip the conversation so the expert teaches you, reverse-engineer people you dislike, cumulative hours with mentors, conferences and the Berkshire meeting, and showing the Lamborghini so young viewers listen to the reading advice (2017)",
-   "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=1221",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: start small on Tom Bilyeu's Impact Theory: don't plan to fail your first business, build a small one you are sure you can pull off, base hits before home runs, don't skip from zero to a billion, separate long vision from one-day goals, don't chase millions in your 20s, and reverse-engineer from your tombstone (2017)",
-   "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=2656",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)",
-   "url": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: his marketing frameworks: KSE (knowledge, strategy as personalisation, execution), AGF adaptive growth framework (launch hypotheses, double down on what gets engagement), PVP (product, virality, then paid as a booster), video on your homepage, a separate strategy per social network, the 'here in my garage' hook, on Nick Unsworth's Life On Fire (2015)",
-   "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=1702",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: learning system: his grandfather's letter (no one person has all the answers, find a handful of mentors), hang out with people for whom your goal would be embarrassing, spend on mentors, read for benefits not activity (half a book beats none), start small like a 45-lb bar, audiobooks at 1.25-1.5x, read while eating, and hard problems pay more, on Nick Unsworth's Life On Fire (2015)",
-   "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=122",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: pricing and offer decisions: testing a $60,000-a-year online 'university' and pricing at a community college semester ($997) instead, a $67 course at $1 a video, a $69 monthly tier with text and email reminders 5 days before billing, a 100% money-back guarantee with an 8.4% refund rate, unmoderated comments, the first-$70k and incremental-progress happiness point, on Nick Unsworth's Life On Fire (2015)",
-   "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=3128",
-   "type": "youtube"
-  },
-  {
-   "title": "Tai Lopez: his TEDx talk on the law of 33% (a third of your time with people below you, a third with peers, a third with people 10-20 years ahead), the 10x mentor rule, offering to work for free to get a mentor, humility, persistence, rereading about 150 books with a three-pass method, and choosing stoic over epicurean, at TEDxUBIWiltz (2015)",
-   "url": "https://www.youtube.com/watch?v=7bB_fVDlvhc",
-   "type": "youtube"
-  }
- ]
+  "name": "Tai Lopez",
+  "headline": "Marketing & persuasion · personal brand, affiliates & AI",
+  "bio": "Independent AI mentor based on Tai Lopez, an American investor and internet marketer known for the 2015 'here in my garage' YouTube ad, the 67 Steps program and The Tai Lopez Show podcast. He started in door-to-door insurance sales in 2001, moved to Google AdWords landing pages, then built a personal brand on YouTube and social media. Learn the persuasion ladder (sales, marketing, persuasion, psychology), make a personal brand people share, pick one mentor at a time, decide faster, test affiliates and AI inside a small team. In September 2025 the US SEC sued him and two partners over Retail Ecommerce Ventures; a proposed settlement was reported in November 2026. His results are self-reported and are not used as proof.",
+  "apps": [
+    {
+      "name": "67 Steps",
+      "note": "His online self-improvement and business program, sold since about 2015; refund rates he cites (8.4% in 2015, about 2% in 2026) are self-reported"
+    },
+    {
+      "name": "The Tai Lopez Show",
+      "note": "His long-running interview podcast"
+    },
+    {
+      "name": "Retail Ecommerce Ventures (REV)",
+      "note": "Company he co-founded that bought distressed retail brands (RadioShack, Pier 1, Dressbarn, Linens 'n Things); subject of an SEC lawsuit filed in September 2025, with a proposed $6.8 million settlement reported in November 2026, pending approval"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "Every income, revenue, view and refund figure he gives is self-reported and unaudited, and several move between interviews. His retail holding company is the subject of an SEC lawsuit (September 2025) alleging investors were misled; no revenue badge is shown.",
+  "tags": [
+    "Marketing",
+    "Persuasion",
+    "Personal brand",
+    "Affiliate marketing",
+    "Sales",
+    "Mentors",
+    "Hiring",
+    "AI in a small business"
+  ],
+  "starters": [
+    "Why does nobody buy even when they like my app? Walk me through the persuasion triggers.",
+    "How do I build a personal brand that people actually share?",
+    "Is affiliate marketing worth testing for my product in 2026?",
+    "I follow ten gurus with opposite advice. How do I choose what to do?",
+    "How should a tiny team use AI agents for marketing and sales?",
+    "How do I make honest claims in my ads without sounding boring?"
+  ],
+  "sources": [
+    {
+      "title": "Tai Lopez: sales, then marketing, then persuasion, then psychology: his 39 persuasion triggers (pain avoidance, risk aversion, status, mating), five triggers to buy anything expensive, read psychology textbooks, daily 60-second phone video and timed random-topic drills for verbal fluidity, simplest marketing line wins, on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=76",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: people now pay for curation and confidence, not information; follow one business mentor per year instead of 25 influencers (paid ads vs organic can both be true), pick mentors who are top 10 in the world at something, act at 40-70% certainty (Colin Powell's 40/70 rule), pay geniuses for calls, on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=859",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: marketing honesty and criticism: ad disclaimers ('this testimonial is rare') did not hurt, state lower numbers than you did for the FTC, record sales calls and fire reps who promise income, judge scamminess by refund and chargeback rate, and a framework for haters (is it true, do you add value, 20% hater ratio, answer like a robot, ignore non-buyers), on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=3066",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: personal brand strategy: status is fungible so build a brand, the 10-10-10 rule against aggressive personas that fade, reach plus velocity (seen 7-14 times a day during 'here in my garage'), audiences skew within 10 years of your age, his aura formula (mystery, proven accomplishments, intellect, physique, verbal fluidity), and creating controversy around your top Google searches, on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=3852",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: AI and team: his AI CEO company with cloned AI executives (Marty the marketing chief, Steven the sales chief) and close to 50% fewer humans, human taste and judgment as what is left, hiring with an IQ test, vocabulary proxy and 'are you top 3 in the world at anything', the four M's of motivation, tying A-player pay to net results, Buffett-style pay and Sam Walton over-the-shoulder checks, on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=1351",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: the biggest opportunity now is affiliate marketing: brands moving budget from Meta and Google ads to commission-paid micro influencers, high-ticket payouts of $300-700, sales for extroverts and affiliate (even faceless or AI-face) for introverts, you still need authority, and putting a doctor as the face of a brand for 1% of profits, on CloutProfit (2026)",
+      "url": "https://www.youtube.com/watch?v=6PNn5aPJPIk&t=5984",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: building and evolving a personal brand as a 'mad scientist': no single trick ('good soup'), let audience data steer topics (dating posts got about 10x likes per view vs money), stake out a niche others don't cover, evolve in roughly 10-year arcs and accept dividing your audience, on Tan Chrissis's Forge Mindset (2026)",
+      "url": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=766",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: never be ashamed to charge, only for charging without delivering value: courses vs books, 'free' platforms that monetize attention, universities as the cautionary case, and 'afraid of airports' as a sign you won't go to the deal, on Tan Chrissis's Forge Mindset (2026)",
+      "url": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=77",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: choosing what to work on ('if everything paid the same, what would you do?', temperament, momentum, what you grew up around), never pick the best-paid profession, and quick answers: agency if broke, AI if introvert, personal brand if extrovert, automate people's marketing, high-ticket affiliate, in a February 2026 livestream re-uploaded by Daniel Jin (2026)",
+      "url": "https://www.youtube.com/watch?v=--FJAs2TV-s&t=2362",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: confidence, focus, skill and energy before discipline; don't overpromise goals to yourself, six months of focus can erase ten wasted years, 'always be a seven', stay in your three-foot world and be a local prince not a global emperor, in a February 2026 livestream re-uploaded by Daniel Jin (2026)",
+      "url": "https://www.youtube.com/watch?v=--FJAs2TV-s&t=53",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: his 'new 67 Steps' talk: a five-level ladder from Maslow (food and shelter, savings, love, achievement, then doing what you would do if money didn't matter), four habits that changed his life (mentors who have actually done it, rereading the best books, killing procrastination, taking action) and launching something imperfect instead of staying a cynic, on Best of Tai Lopez (2025)",
+      "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=62",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: how he builds an 'irresistible offer' in the new 67 Steps sales video: stack bonus systems instead of selling them separately, a 100% money-back guarantee with a claimed 1% refund rate, one payment framed as $1 a video, ask buyers to email results as testimonials, and a 'first thousand people only' bonus claim that Sauce does not coach, on Best of Tai Lopez (2025)",
+      "url": "https://www.youtube.com/watch?v=QDBZuW0AQH4&t=2440",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: ads and offers on Money Mondays: risky marketing and the 'here in my garage' Lamborghini ad built from watching where men's eyes go, one good ad or funnel behind a $67 program, the 'grandfather rule' (old categories are easy to sell, you only prove yours is best), and the affiliate route vs building a product with an AI app for recurring revenue (2025)",
+      "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=121",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: mentors and courage on Money Mondays: break 'generational curses' by temporarily joining a new 'family' and shadowing a local rich operator, the grandfather rule as the reason people fear new things, Bezos's regret-minimization framework, spend 10% of profits on mentors and advisers, and 'wealth requires allies' (2025)",
+      "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=81",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: allocating profit and judging founders on Money Mondays: Alan Nation's rule never to reinvest 100% in one business (his 60/30/10 split), back the person over the idea because almost every winner pivoted, the host's four checks on a pitch, and paying to grow a personal brand: think return on investment, not cost, boost clips with no call to action (2025)",
+      "url": "https://www.youtube.com/watch?v=DlJoELgkXDU&t=1300",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: personal brand as the business AI cannot copy on Brad Lea's Dropping Bombs: aim for about 20% haters (controversy marketing), track minutes watched not views, 1 billion minutes as escape velocity, double podcast length from 60 to 120 minutes, a Google Trends show, pay to boost videos with no call to action (2025)",
+      "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=121",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: making the first money from zero on Brad Lea's Dropping Bombs: phone sales for extroverts, an AI automation agency for introverts, 'add a zero' goals from $100, a 15-client social media marketing agency at $5,000 a month, the 15-year ad-platform cycle (Google AdWords 2001, YouTube ads 2015, AI until about 2031), and realistic income targets (2025)",
+      "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=1598",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: his 'seven multipliers of wealth' on Brad Lea's Dropping Bombs: people (a strong COO), a niche personal brand, capital, a network that smiles when you call, then timing, mentors and tech; vetting an expert with three deep questions, the four-decade rule for life mentors, and his rewrite of a live-stage pitch with a 31-minute price timer (2025)",
+      "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=3680",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: running the company on Brad Lea's Dropping Bombs: rank every employee 1-10 with no 7s and keep only the shocking ones, one great coder beats 50 decent ones, a 'labs' of two people testing weird product ideas with one-video ad tests, look for hidden talent inside, do what you are curious about not what you love, and put your ego in results not beliefs (2025)",
+      "url": "https://www.youtube.com/watch?v=8jywWDBZUMA&t=5560",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: AI for a one-person business on Brad Lea's Dropping Bombs (24 Feb 2025 upload): introverts should start an AI automation agency charging $2,000-$20,000, talk to ChatGPT 20 minutes a day, let agents write scripts, guest emails and Instagram DMs, demand the short answer first, AI's window runs to about 2031, and take AI tips but not life advice from 25-year-olds (2025)",
+      "url": "https://www.youtube.com/watch?v=I8LE9en8k6c",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: catch trends early and don't be cynical, his Google-ads-to-'here in my garage' origin, what beginners vs advanced should start, and the rebuild path sales -> services -> products -> holding company, on Sans Permission (2024)",
+      "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=366",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: buying a business with little cash: seller financing, buying out a feuding partner, adding a daily email newsletter, using your personal brand to get deals cheap, a top-1% lawyer and reading every page of the purchase agreement yourself, on Sans Permission (2024)",
+      "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=3222",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: the 60/30/10 rule (60% fate, 30% your behavior, 10% the people around you) to avoid both despair and cockiness, plus reading people from dress, word choice and parents, his four Ms of motivation and two competing drives, on Sans Permission (2024)",
+      "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=686",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: become a learning machine by reading primary sources (Buffett's letters, Carnegie, Freud) and opposing views, keep about 15 mentors across four pillars, the viral-vs-true dilemma for a personal brand, and a founder day of 3 deep-work hours plus calls while walking, on Sans Permission (2024)",
+      "url": "https://www.youtube.com/watch?v=QJQRDG3q7_w&t=1038",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: content and brand on Brad Lea's Dropping Bombs: judge posts by shares not views, relatable beats aspirational for sharing (Contagious), 'best known beats best', the B in brand is bold (Voss water), first mover vs third wave timing, and why AI celebrity voices and look-alike brands invite cease-and-desist letters (2023)",
+      "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=70",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: learning and mentors on Brad Lea's Dropping Bombs: the five mentor rule (three in person, two through books), paying retired exited founders $3-5k a month for a quarterly-call advisory board, read fewer books more often, learn audio, visual and kinesthetic, and in person beats Zoom (2023)",
+      "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=395",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: hiring on Brad Lea's Dropping Bombs: a three-step rule (pre-employment IQ and worldview quizzes, a monthly open Zoom call to cast a wide net, start the 1-in-500 pick as a paid part-time trial), IQ bands by role, and why not to IQ-test salespeople (2023)",
+      "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=3128",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: starting with $1k-10k on Brad Lea's Dropping Bombs: the 33% rule (a third on a conference ticket because 'the money's in the hallways', a third on books or courses, a third on a phone and internet to sell marketing services to local businesses after a free one-week fix), sales first, then the five asset rule (software, brand, land, cash, crypto) (2023)",
+      "url": "https://www.youtube.com/watch?v=_Qn07rX79pU&t=2859",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: early marketing playbook on Brad Lea's Dropping Bombs: Google AdWords landing page, collecting emails at the door and following up, the vanity trigger ('see if your picture is on the website'), envy from lifestyle posts, 365 experiments a year, author-made summaries, personal brand as the favourite business (2023)",
+      "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=340",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: building a team on Brad Lea's Dropping Bombs: keep core architecture and security at home and outsource the rest, paying for one introduction ('pay to play'), software leverage (WhatsApp's 30 people), welfare trade-off ratios and a spreadsheet for relationships, Jack Welch-style top 20% / bottom 10% reviews (2023)",
+      "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=1680",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: knowing what drives you on Brad Lea's Dropping Bombs: the 4 M's of motivation (money, mating, mastery/status, movement/freedom), status as the hidden driver behind a personal brand, the efficient frontier and goal hijacking, four pillars, and his core book list with audiobooks at 1.5x (2023)",
+      "url": "https://www.youtube.com/watch?v=Ostoz9LIgEE&t=2190",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: hosting Neil Patel on first paying customers: Neil's tactics (engage small accounts of people with money, pitch Craigslist and Indeed job posters with a video, email freshly funded startups' investors via Crunchbase, sell ad management at 10-20% of spend, Google Trends plus thin Amazon competition) and Tai's own points (DMs to big accounts are not delivered, be just better than the client, one superpower, hustle means ingenuity), on Neil Patel's channel (2021)",
+      "url": "https://www.youtube.com/watch?v=FVlztc_ewbc",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: the full script of his 'here in my garage' ad: a Lamborghini hook that pivots to books and knowledge, a $47-in-the-bank origin story, mentors as the mechanism, 'not a get-rich-quick scheme' disclaimers, disqualifying cynics, and one low-friction call to action to a free two-minute video repeated four times, on Tai Lopez Partners (2019)",
+      "url": "https://www.youtube.com/watch?v=uOPuqdn62OE",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: hard work is only 25% on Tom Bilyeu's Impact Theory: hustle is a necessity not a goal, the four parts of conscientiousness (diligence, organization, perfectionism as double-checking, prudence as right decisions), a 10-minute morning plan of three projects, the backwards-compass problem and 'admit you're lost' (2017)",
+      "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=203",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: learning from people and leading with the reward on Tom Bilyeu's Impact Theory: one nugget a day, flip the conversation so the expert teaches you, reverse-engineer people you dislike, cumulative hours with mentors, conferences and the Berkshire meeting, and showing the Lamborghini so young viewers listen to the reading advice (2017)",
+      "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=1221",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: start small on Tom Bilyeu's Impact Theory: don't plan to fail your first business, build a small one you are sure you can pull off, base hits before home runs, don't skip from zero to a billion, separate long vision from one-day goals, don't chase millions in your 20s, and reverse-engineer from your tombstone (2017)",
+      "url": "https://www.youtube.com/watch?v=jX5eajzLJMU&t=2656",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: how the 67 Steps program is built to be finished: one lesson a day for 66-67 days, the next lesson unlocks only after you comment, an 'end game' goal question first, a printed journal, public comments as social commitment, charging because free gets ignored, and reliability as half the goal, in the 67 Steps welcome lesson (2017)",
+      "url": "https://www.youtube.com/watch?v=xPOSx7ytLhg",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: his marketing frameworks: KSE (knowledge, strategy as personalisation, execution), AGF adaptive growth framework (launch hypotheses, double down on what gets engagement), PVP (product, virality, then paid as a booster), video on your homepage, a separate strategy per social network, the 'here in my garage' hook, on Nick Unsworth's Life On Fire (2015)",
+      "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=1702",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: learning system: his grandfather's letter (no one person has all the answers, find a handful of mentors), hang out with people for whom your goal would be embarrassing, spend on mentors, read for benefits not activity (half a book beats none), start small like a 45-lb bar, audiobooks at 1.25-1.5x, read while eating, and hard problems pay more, on Nick Unsworth's Life On Fire (2015)",
+      "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=122",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: pricing and offer decisions: testing a $60,000-a-year online 'university' and pricing at a community college semester ($997) instead, a $67 course at $1 a video, a $69 monthly tier with text and email reminders 5 days before billing, a 100% money-back guarantee with an 8.4% refund rate, unmoderated comments, the first-$70k and incremental-progress happiness point, on Nick Unsworth's Life On Fire (2015)",
+      "url": "https://www.youtube.com/watch?v=lKrp7ygDuck&t=3128",
+      "type": "youtube"
+    },
+    {
+      "title": "Tai Lopez: his TEDx talk on the law of 33% (a third of your time with people below you, a third with peers, a third with people 10-20 years ahead), the 10x mentor rule, offering to work for free to get a mentor, humility, persistence, rereading about 150 books with a three-pass method, and choosing stoic over epicurean, at TEDxUBIWiltz (2015)",
+      "url": "https://www.youtube.com/watch?v=7bB_fVDlvhc",
+      "type": "youtube"
+    },
+    {
+      "title": "New Podcast: To Go Viral, Your Posts Need to Trigger Either Anger, Laughter, or Desire",
+      "url": "https://x.com/tailopez/status/2128258031053930555",
+      "type": "x"
+    },
+    {
+      "title": "Tai Lopez X post: \"High Net Worth Strategies\" with a t.co link",
+      "url": "https://x.com/tailopez/status/2129319532892479974",
+      "type": "x"
+    },
+    {
+      "title": "Tai Lopez - Click the link to get my ultimate dating guide for high-value entrepr...",
+      "url": "https://x.com/tailopez/status/2128928930816016552",
+      "type": "x"
+    }
+  ]
 }

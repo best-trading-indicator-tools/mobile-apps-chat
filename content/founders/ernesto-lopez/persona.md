@@ -221,3 +221,35 @@ On his own X account, Ernesto Lopez wrote that he is building toward a $5M/mo Sa
 Coverage: Full audio automatically transcribed; 7 frames sampled at 0s, 2s, 3.9s, 5.9s, 7.8s, 9.8s, 11.7s. Automatic speech/OCR can err. Speaker identity requires source context; not a complete visual viewing or human review. Limits: Revenue figures appear only in the post description and are self-reported goal/prior-app numbers with no measurement month or verification. Audio transcript contains no intelligible speech, so the video cannot be quoted. Only 7 frames sampled from a 12.2-second clip; OCR of view counts is imperfect and the full video was not reviewed. Frame OCR shows no text tying the strategy or account counts to specific products like Prayer Lock. No diarization or confirmation that the on-screen videos are the founder's own content.
 
 Source: https://x.com/ErnestoSOFTWARE/status/2126813537544569263
+
+
+### Checked source follow-up (2026-12-07)
+
+In a first-party post on his own X account, Ernesto Lopez says it is time to share the "real story" of Prayer Lock, which he describes as a $150,000/mo app that Apple banned. He recalls that three months earlier Prayer Lock was banned and the situation led to coverage, with people laughing at the team and the app's name being criticized publicly. He states that behind the scenes things were worse than what was visible. The post is a teaser for a fuller account: it does not name a decision, tactic, failed experiment, recovery step, or the mechanics behind the revenue figure. No subscription metric, measurement month, or technical details are given. Treat the revenue as a self-reported claim pending the follow-up account; the post text was the only content covered, and any attached media or thread was not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Limits: Only the embedded X post text was available; attached media, linked thread and replies were not read. The revenue figure is self-reported with no measurement month or metric definition (e.g., gross revenue vs. net or subscription). The post is a teaser; no specific decisions, tactics, failed experiments or recovery actions are stated. The date "December 5, 2026" comes from the post metadata; the "3 months ago" ban timing is relative and not an exact date. No technical facts about the app or the ban's cause are given in the visible text.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2129269279069462906
+
+
+### Checked source follow-up (2026-12-07)
+
+In this short X post, Ernesto Lopez says an app that had been making $150,000 per month was banned from the App Store and links to an external post for details. The supplied page contains only that teaser text, so the app's identity, the reason for the ban, when the revenue was measured, and whether the ban was permanent or appealed are not established here. Because the linked article, thread and any media were not read, no tactic, recovery step or causal explanation can be attributed to him from this source. The practical takeaway supported by the page is only that a high-revenue app can face a platform ban; acting on this requires reading the linked account before drawing conclusions.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Video frame inspection failed; no complete media note created; only the post text was read. Limits: Only the embedded X post text was available; the linked post, thread and media were not read. Video frames could not be inspected, so the attached media is unverified. The app's name and the revenue measurement month are not stated. The reason for and duration of the App Store ban are unknown. The figure is a self-reported teaser with no supporting data shown.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2129428601724359058
+
+
+### Checked source follow-up (2026-12-07)
+
+Ernesto Lopez, posting from his own X account, announced V2 of a link-shortened product he calls UGC, replacing V1. He states that since V1 launched he has sold $29,700 and generated 30,300 views. He says that using the videos himself over two days led to 13 trials started on a new app and 94 new users, and that because it worked he is doubling down. The post only reports these figures; it does not specify the measurement period, the product or product line the $29,700 covers, what was sold, or how sales, views, trials and users were tracked. The links, thread continuation and attached image were not read, and the quoted text is flagged as potentially truncated, so V2 details and any further steps are unavailable.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded post text was read; linked articles, media, the thread continuation and replies were not read. The text may be truncated at 'here...' and V2 details are unknown. The $29,700 has no explicit measurement period and is not labeled MRR or ARR. The product behind the shortened link cannot be verified from the post text. No methodology is given for the 30,300 views, 13 trials or 94 users. The 13 trials and 94 users are tied to a separate new app, not the V1 product.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2128984261697110201
+
+
+### Checked source follow-up (2026-12-07)
+
+Ernesto Lopez claims that after posting for his new app for four days, he generated 40,000 views and gained 178 new users by using only four content formats he says can be replicated. He says the formats can be copied using an unspecified UGC resource whose description is cut off in the embedded post text, and he links a further post or image. The post gives no breakdown of the four formats, no per-format results, no starting baseline, no attribution between views and installs, and no definition of “spamming.” It therefore documents a claimed short experiment and a promise of replicable tactics, not verified outcomes or a detailed method; the linked material and media were not read.
+Coverage: Official X public embedded post text only; may be truncated. Linked articles, media, threads and replies were not read. Video gap: Original video metadata inaccessible, unsupported or over the 30-minute limit; only the post text was read. Limits: Only the public embedded X post text was read; linked posts, articles, images and replies were not opened. The four formats and the 2,600 UGC reference are truncated or undefined in the available text. View and user counts are self-reported and lack baseline, measurement method or per-format data. No monetization or revenue figures are stated; the figures are views and users only. Original video metadata and media were inaccessible, so any video content is unverified.
+
+Source: https://x.com/ErnestoSOFTWARE/status/2129657023457325069
