@@ -167,6 +167,11 @@ export function recommendMentors(brief: ProblemBrief, roster: Pick<Founder, 'slu
     const at = candidates.findIndex(m => m.slug === 'rob-hoffman');
     if (at > 0) candidates.unshift(...candidates.splice(at, 1));
   }
+  if (['build', 'ai-growth', 'ideas', 'acquisition'].includes(topic.id) && /\b(?:ai agents?|agentic|prompt(?:s|ing)?|claude code|codex|grok bot|agents?\.md|claude\.md|memory folder|context rot|(?:claude |agent |ai )?skills? files?|evals?|llm.?as.?(?:a.?)?judge|subagents?|saas is dead|greg isenberg)\b/i.test(brief.problem) && roster.some(m => m.slug === 'greg-isenberg')) {
+    const at = candidates.findIndex(m => m.slug === 'greg-isenberg');
+    if (at >= 0) candidates.splice(at, 1);
+    candidates.unshift({ slug: 'greg-isenberg', reason: 'Set up the AI agents doing the work: a clear brief, a memory folder, one skill per job and an eval that shows whether a change helped.' });
+  }
   if (['sales', 'copywriting', 'personal-brand', 'info-business', 'acquisition'].includes(topic.id) && /\bpersua\w*|(?:buying|purchase|consumer|sales) psychology|psychology (?:of|behind) (?:selling|buying|a purchase)|why (?:people|users|customers) (?:buy|don.?t buy)|triggers? (?:to|that make people) buy|too many (?:gurus|mentors)|(?:opposite|conflicting) advice|verbal fluency|\bhaters?\b|shares? (?:not|over|vs\.?|versus) views|tai lopez/i.test(brief.problem) && roster.some(m => m.slug === 'tai-lopez')) {
     const at = candidates.findIndex(m => m.slug === 'tai-lopez');
     if (at >= 0) candidates.splice(at, 1);

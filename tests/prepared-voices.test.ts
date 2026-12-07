@@ -54,6 +54,7 @@ test('prepared voices are automatic, generic fallback is labeled and explicit ch
   assert.deepEqual(mentorVoiceFor('alex-becker'), { id: 'alex-becker', kind: 'prepared', title: PREPARED_VOICES['alex-becker'].title });
   assert.deepEqual(mentorVoiceFor('alex-hormozi'), { id: 'alex-hormozi', kind: 'prepared', title: PREPARED_VOICES['alex-hormozi'].title });
   assert.deepEqual(mentorVoiceFor('ben-heath'), { id: 'ben-heath', kind: 'prepared', title: PREPARED_VOICES['ben-heath'].title });
+  assert.deepEqual(mentorVoiceFor('greg-isenberg'), { id: 'greg-isenberg', kind: 'prepared', title: PREPARED_VOICES['greg-isenberg'].title });
   assert.deepEqual(mentorVoiceFor('tai-lopez'), { id: 'tai-lopez', kind: 'prepared', title: PREPARED_VOICES['tai-lopez'].title });
   assert.deepEqual(mentorVoiceFor('wyatt-feaster'), { id: 'wyatt-feaster', kind: 'prepared', title: PREPARED_VOICES['wyatt-feaster'].title });
   assert.deepEqual(mentorVoiceFor('arnaud-labossiere'), { id: 'arnaud-labossiere', kind: 'prepared', title: PREPARED_VOICES['arnaud-labossiere'].title });

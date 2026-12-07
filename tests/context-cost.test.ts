@@ -79,7 +79,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // (the persona is at 43,837). No section budget was raised.
   // 44,300 (December 4, 2026): Wyatt Feaster's directory line adds about 210 characters on top of
   // Sabri Suby's (the persona is at 44,043 with both). No section budget was raised.
-  assert.ok(a.persona.length < 44300);
+  // 44,700 (December 7, 2026): Greg Isenberg's directory line adds about 400 characters (the persona is at 44,447 with it).
+  // No section budget was raised.
+  assert.ok(a.persona.length < 44700);
   // Includes the separately attributed visuals and decision/delivery guidance.
   // Persona/source budgets remain bounded; the added review call is estimated separately.
   // 78,000 leaves room for one capped (2,400-character) Mobile Takeaway summary inside the
@@ -120,7 +122,9 @@ test('stable prefix stays identical across questions and timestamps; topic resea
   // persona (total 87,443); context and mode are unchanged. No section budget was raised.
   // 87,900 (December 4, 2026): Wyatt Feaster's directory line adds about 210 characters to the
   // persona (total 87,649); context and mode are unchanged. No section budget was raised.
-  assert.ok(a.persona.length + a.context.length + a.mode.length < 87900);
+  // 88,300 (December 7, 2026): Greg Isenberg's directory line adds about 400 characters to the
+  // persona (total 88,053); context and mode are unchanged. No section budget was raised.
+  assert.ok(a.persona.length + a.context.length + a.mode.length < 88300);
   assert.match(a.persona, /Marc|ShipFast/);
   assert.ok(!a.context.includes('lukecarry_'));
 });

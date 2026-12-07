@@ -22,6 +22,18 @@ export const PREPARED_VOICES: Record<string, PreparedVoice> = {
       "audioSha256": "56f28272aa12f7e81e9fd71032626c4a3c5de25190cf8b46624e17a4ddee4ea0"
     }
   },
+  "greg-isenberg": {
+    "audio": "/voices/greg-isenberg.wav",
+    "source": "https://www.youtube.com/watch?v=AqqjH_uv-_w&t=226",
+    "title": "Greg Isenberg \u00b7 give away the tool",
+    "interval": "3:46.50\u20134:03.20",
+    "transcript": "But the business model is actually free. So you're actually giving away the tool. I don't know why more people aren't actually doing this. I tweeted this the other day, like give away the CRM, give away the dashboard, give away the app.",
+    "cleanup": {
+      "method": "htdemucs-vocals",
+      "checkedOn": "2026-12-07",
+      "audioSha256": "5352c702937979dfc91a30ba1893978274efae06011faf3d016293d057d46914"
+    }
+  },
   "tai-lopez": {
     "audio": "/voices/tai-lopez.wav",
     "source": "https://www.youtube.com/watch?v=_2Q8ByoIg0o&t=2675",

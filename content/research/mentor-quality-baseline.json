@@ -4706,6 +4706,30 @@
         "question": "How should I structure a TikTok slideshow that promotes my app without it looking like an ad?",
         "guidance": "Cite Vu (@TeeDevh), whose study of 64 app slideshows (63M views) found one promise on the cover then one app per slide, 5-8 slides; grouping by job (median 846k) and ranking with your own app #1 on the last slide (Ladder: 1.4M views from 6.7k followers), or teaching something the app answers (6.4M from 3.6k followers); disclose your app in the caption.",
         "answerBoundary": "Self-reported study of winners only, views and saves, no installs; he sells Reelazy."
+      },
+      {
+        "sourceId": "greg-isenberg-ai-agents-guide-2026-12-03",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "sourceTitle": "Greg Isenberg: how to get good with AI agents: brief it like a new hire, give it a memory folder, write one-page skills, test with pass or fail evals, keep a taste file, then run parallel agents and nightly reviews",
+        "question": "What is a good prompt template for getting real work out of Claude or ChatGPT?",
+        "guidance": "Cite Greg Isenberg's 3 December 2026 guide: brief the agent like a new hire with Goal, Context, Done looks like, Avoid and Check your work, then ask it to put up to five questions to you before it starts; fix the brief, not the output, when a result misses.",
+        "answerBoundary": "His method and opinion, with no measured comparison of answer quality."
+      },
+      {
+        "sourceId": "greg-isenberg-ai-agents-guide-2026-12-03",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "sourceTitle": "Greg Isenberg: how to get good with AI agents: brief it like a new hire, give it a memory folder, write one-page skills, test with pass or fail evals, keep a taste file, then run parallel agents and nightly reviews",
+        "question": "How can I tell whether changing my AI prompt or skill made it better?",
+        "guidance": "Cite Greg Isenberg's eval method: about 20 real past cases (a third hard), 3 to 6 pass or fail questions graded by a different model checked against your own grades, one change at a time kept only if the pass rate rises, five cases held back.",
+        "answerBoundary": "Rules of thumb from his 3 December 2026 article, not tested thresholds; an eval only covers its cases."
+      },
+      {
+        "sourceId": "greg-isenberg-ai-agents-guide-2026-12-03",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "sourceTitle": "Greg Isenberg: how to get good with AI agents: brief it like a new hire, give it a memory folder, write one-page skills, test with pass or fail evals, keep a taste file, then run parallel agents and nightly reviews",
+        "question": "My AI agent forgets everything between sessions. How do I give it memory?",
+        "guidance": "Cite Greg Isenberg: a folder of one-page plain files the agent reads first (AGENTS.md or CLAUDE.md rules, me, voice, facts, decisions, people, projects), filled by a short interview, updated at the end of every task, plus a handoff.md to start fresh sessions.",
+        "answerBoundary": "His practice, no data on time saved; keep secrets and customer data out of the folder."
       }
     ]
   },
@@ -16679,6 +16703,75 @@
           "sourceUrl": "https://x.com/tailopez/status/2128928930816016552",
           "checkedAt": "2026-12-07",
           "verification": "Automated source extraction plus separate evidence check; source notes state text, audio and sampled-frame coverage. No human or generated-answer review."
+        }
+      ]
+    },
+    {
+      "slug": "greg-isenberg",
+      "reviewedAt": "2026-12-07",
+      "reviewBasis": "His 3 December 2026 X article 'How to get dangerously good with AI agents' read in full through the public FxTwitter mirror, with its four diagrams (it reached David through Dam's (@damianonotes) 7 December 2026 ten-card summary, checked against the article), plus 13 YouTube episodes from his channel (30 March to 11 November 2026, about 8.5 hours) read in full from the watch page's transcript panel in David's Chrome, because YouTube refused caption downloads from his Mac (HTTP 429): six solo episodes and seven with guests (George of Wrestle AI, Jonathan Courtney, Cody Schneider twice, Ryan Carson, Ross Mike twice). 44 notes; guests' claims stay attributed to the guest. Sponsor reads and his plugs for Late Checkout, Ideabrowser and Boring Marketing were not used as evidence. No frames were inspected beyond the avatar and the voice reference.",
+      "gaps": [
+        "Revenue, view, follower and cost figures from him and his guests are self-reported, recalled or second-hand (Cal AI at $50M ARR, early Facebook clicks at 5 cents, a friend's MCP server with 150+ installs).",
+        "His frameworks (distribution first, date the product and marry the niche, free tool plus paid intelligence, the agent setup and eval loop) come without outcome data; several are predictions about where software is going.",
+        "Much of the channel is guests: in seven of the 13 episodes most of the method is the guest's, and he mostly asks questions.",
+        "He rarely addresses App Store or Google Play rules, subscription paywalls or app pricing directly; those questions go to the app and paywall mentors."
+      ],
+      "decisions": [
+        {
+          "sourceId": "greg-isenberg-agent-setup-brief-like-a-new-hire-2026",
+          "question": "I keep getting generic answers from ChatGPT and Claude. How should I prompt an AI agent so the output is actually usable?",
+          "guidance": "Stop writing one-line prompts and write a brief, the way you would hand a project to a smart new hire: Goal (what you want and why it matters), Context (who it is for, what exists, which files to read first), Done looks like (the exact output, format and length), Avoid (what you already tried and rejected), Check your work (how it should test the result before showing you), then ask it to put up to five questions to you before starting. For big jobs approve a plan first, show one example you love and one you hate, ask what it would do differently if the project were its own, and when a result misses, fix the brief and rerun rather than editing the output by hand.",
+          "answerBoundary": "This is Greg Isenberg's method from his 3 December 2026 X article. It is his practice and opinion, with no measured comparison of answer quality; the five fields are a template to adapt, not a proven formula.",
+          "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229#part-1-brief",
+          "sourceTitle": "Greg Isenberg: the edge with AI agents is the setup around the model (briefs, memory, skills, evals, taste), pick one agent tool you open daily and keep everything as plain files, and brief the agent like a new hire with Goal, Context, Done looks like, Avoid, Check your work and 'ask me up to five questions', in his X article (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-agent-memory-folder-context-rot-handoff-2026",
+          "question": "Every new Claude or Codex session I have to re-explain my business. How do I give my agent a memory?",
+          "guidance": "Make a folder of plain text files the agent reads before every task: AGENTS.md (or CLAUDE.md) with the rules (read me, voice and facts first, never delete, date every new fact, ask when two files disagree or when unsure), me.md, voice.md, facts.md, decisions.md and one page per person and project. Fill it by letting the agent interview you (one question at a time, at most 25) and by having it write voice.md from your sent emails with real sentences as examples. End every task by asking it to update the brain, keep each file to about a page, run a weekly cleanup, and start fresh sessions often with a one-page handoff.md instead of letting one session rot.",
+          "answerBoundary": "This is Greg Isenberg's setup from his 3 December 2026 X article; he gives no data on time saved. File names vary by tool, and anything in the folder is sent to the model provider, so keep secrets and customer data out of it.",
+          "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229#part-2-memory",
+          "sourceTitle": "Greg Isenberg: give your agent a memory folder (AGENTS.md rules, me.md, voice.md, facts.md, decisions.md, people and projects pages), fill it by a 25-question interview and old emails, end every task with 'update the brain', keep files to a page, clean up weekly, and fight context rot with fresh sessions, handoff.md and subagents, in his X article (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-evals-pass-fail-grader-self-improving-skill-loop-2026",
+          "question": "How do I know if my AI workflow or prompt change made things better or worse?",
+          "guidance": "Build an eval for one skill instead of judging by feel: read about thirty past runs and note the four or five failures that repeat, collect about twenty real past cases with the result you actually shipped (at least a third hard), and grade with a script where possible and otherwise a different model answering three to six pass or fail questions taken from those failures. Check the judge against ten of your own grades, run each case three times, log cost and time, hold five cases back, and change one thing at a time, keeping it only if the pass rate rises. Once you trust it, let the agent run that keep-if-better loop on the skill file alone, never on the cases or the grader.",
+          "answerBoundary": "This is Greg Isenberg's method from his 3 December 2026 X article, crediting the loop to Andrej Karpathy; the twenty cases, three runs and 95 percent stop are his rules of thumb, not tested thresholds. An eval only measures what its cases cover.",
+          "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229#part-4-evals",
+          "sourceTitle": "Greg Isenberg: test agents with evals, not feel: read 30 past runs, collect about 20 real cases with a third hard, grade with 3 to 6 pass or fail questions by a different model checked against your own grades, run each case three times, hold five cases back, then let the agent improve one skill file in a keep-if-better loop up to 20 times, in his X article (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-ai-mobile-app-idea-gotcha-feature-2026",
+          "question": "I want to build an AI consumer app. How do I pick an idea that can actually spread on TikTok?",
+          "guidance": "Start from what AI newly unlocks: an AI-first experience clearly better than the old way, like photographing a meal to get its calories. Then design the app around the one short video that would go viral, and if you cannot describe that video and the product in one sentence, the idea is too complicated. Keep one core 'gotcha' feature a viewer understands in a few seconds, in a niche you know.",
+          "answerBoundary": "This is Greg Isenberg's own framework from his 15 June 2026 episode with George (Wrestle AI), whose results (about 1M views and $17K in a month for one app, 1.8M views and $35 for a me-too app) are self-reported. Views are not revenue: check that the feature people share is also the one they pay for.",
+          "sourceUrl": "https://www.youtube.com/watch?v=LYomocq6Dpo&t=160",
+          "sourceTitle": "Greg Isenberg with George (Wrestle AI): picking an AI consumer mobile app idea, a niche you know, an AI-first experience that is better than the old one, one 'gotcha' feature a viewer understands in 3 to 5 seconds, reverse-engineering the TikTok or Reel before building, and the Wrestle AI vs 'Green' lesson that 1.8M views of a me-too app made $35, on The Startup Ideas Podcast (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-distribution-map-hooks-curator-yapping-2026",
+          "question": "I can build an app in a weekend but nobody uses what I ship. How do I get distribution?",
+          "guidance": "Treat distribution as research, not posting: pick the niche, list the 20 places its attention already lives (newsletters, creators, subreddits, groups, podcasts, search terms, tools they pay for), write the painful sentence they would say out loud, and write 20 hooks for the same idea before you build. Ask which existing desire the product points at. Build an audience early, even a small one (he says about 1,000 people) that you can ask what they need and launch to, and own it through channels or theme pages rather than renting reach with ads that keep getting dearer.",
+          "answerBoundary": "This is Greg Isenberg's position across his 30 March, 25 June and 6 October 2026 episodes; the latest (6 October) still says to start with distribution. In his 15 June episode his guest argued the idea matters more than distribution; both can hold: a weak product does not convert a warm audience. His follower and cost-per-click figures are illustrations or recollections, not data.",
+          "sourceUrl": "https://www.youtube.com/watch?v=jJIOA4GroBw&t=289",
+          "sourceTitle": "Greg Isenberg: distribution as a skill, not posting: map the 20 places a niche's attention lives, write the one painful sentence they would say out loud, write 20 hooks (curiosity, fear, status, money, 'I wish I knew'), ask what existing desire you aim at before you build, and build an audience by curating your niche in talking-head short form with a 'most people think X, it actually means Y' take, on The Startup Ideas Podcast (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-saas-is-dead-free-tool-upsell-intelligence-2026",
+          "question": "AI makes my SaaS easy to copy. How should I price my tool now?",
+          "guidance": "Consider giving the basic tool away free in a niche where people still pay for the old version, so users pay first with usage, data and network effects, and charge for 'intelligence' (agents that do the work for the user, priced per use or per outcome) or for a human service on top (a coach, a done-for-you service). His consumer example is a free calorie tracker that charges for agent-made meal plans or a weekly coach.",
+          "answerBoundary": "This is Greg Isenberg's opinion and prediction from 29 October 2026, with no results data; he says large enterprises may keep paying per seat. On 4 November 2026 he ranked 'customers paying for results' as the least defensible business on its own unless paired with unique data or a partnership, so a free tool needs a real moat. Model the cost of free users before copying it, and on iOS charge for digital features through in-app purchase.",
+          "sourceUrl": "https://www.youtube.com/watch?v=AqqjH_uv-_w&t=47",
+          "sourceTitle": "Greg Isenberg: 'SaaS is dead, long live SaaS', since AI makes the tool easy to build, give the tool away free (the CRM, the dashboard, the app) to collect proprietary data and network effects, then charge for intelligence (AI agents, priced per token or per outcome) or human service (weekly or monthly fee), with a consumer calorie tracking app example and enterprise as the exception that still pays per seat, on The Startup Ideas Podcast (2026)"
+        },
+        {
+          "sourceId": "greg-isenberg-date-product-marry-niche-elder-pet-vertical-health-2026",
+          "question": "I have three app ideas in different markets. How do I choose the niche?",
+          "guidance": "Date the product, marry the niche: commit to a group of people you like and have an edge with, who are underserved, have disposable income and a big painful problem, and let the product change as you learn. Look where money is already spent on the problem (he suggests the crowded over-the-counter aisles of a pharmacy, or what is sold to humans that could be made for pets) and at groups builders ignore, such as people over 65, without marketing to them with stereotypes.",
+          "answerBoundary": "This is Greg Isenberg's rule from his 18 May 2026 episode with Jonathan Courtney; the market sizes and revenue examples he gives (pet health, Cal AI) are his unverified estimates. Health products need care with medical claims and app review rules.",
+          "sourceUrl": "https://www.youtube.com/watch?v=IFLY6L3YPGo&t=1624",
+          "sourceTitle": "Greg Isenberg: 'date the product, marry the niche' (a niche you love, with an unfair advantage, underserved, with disposable income and a big pain point), elder tech for 65+ ('fish where the fish are'), pet health with AI and hardware, copying what sponsors human wellness podcasts for pets, and vertical 'Zoe for X' nutrition apps found from pharmacy aisles, with Jonathan Courtney, on The Startup Ideas Podcast (2026)"
         }
       ]
     }

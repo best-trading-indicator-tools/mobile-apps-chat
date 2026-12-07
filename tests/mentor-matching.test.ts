@@ -390,3 +390,8 @@ test('Persuasion, buying psychology, too many gurus and haters route to Tai Lope
     assert.equal(recommendMentors({ problem, topicId, product: 'mobile', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'tai-lopez', problem);
   assert.equal(recommendMentors({ problem: 'My sales calls do not close and prospects say they will think about it.', topicId: 'sales', product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'alex-hormozi');
 });
+
+test('AI agent setup, prompting and eval questions route to Greg Isenberg first', () => {
+  for (const [problem, topicId] of [['How should I prompt Claude Code so it builds features the way I want?', 'build'], ['My AI agents keep forgetting my business between sessions. How do I set up an AGENTS.md and memory?', 'ai-growth'], ['How do I write evals to check whether my prompt changes help?', 'build']] as const)
+    assert.equal(recommendMentors({ problem, topicId, product: 'saas', team: true, stage: '', constraints: '', outcome: '' }, PERSONA_ROSTER)[0]?.slug, 'greg-isenberg', problem);
+});

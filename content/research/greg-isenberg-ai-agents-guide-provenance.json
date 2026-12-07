@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-07",
+  "label": "shared general knowledge / working with AI agents / briefs, memory, skills, evals, taste, parallel agents and scheduled reviews",
+  "requestedBy": "David shared Dam's (@damianonotes) post on 2026-12-07 ('good ai prompting gimme the sauce') and asked for Greg Isenberg as a new persona from X and YouTube.",
+  "sources": [
+    {
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "author": "Greg Isenberg (@gregisenberg)",
+      "publishedAt": "2026-12-03T17:48:12Z",
+      "what": "X article 'How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)', article id 2128540039353139200"
+    },
+    {
+      "url": "https://x.com/damianonotes/status/2129911470494539858",
+      "author": "Dam (@damianonotes)",
+      "publishedAt": "2026-12-07T12:10:41Z",
+      "what": "Quote post with ten 2000x4000 'Agent playbook' cards summarizing the article; its line asking readers to paste the link into Claude Code was not acted on",
+      "counters": "2 likes, 1 repost, 144 views when read"
+    }
+  ],
+  "coverage": "Article text (157 blocks) and its four inline images read through the public FxTwitter mirror on 2026-12-07. The ten summary cards were downloaded and read; they repeat the article's prompts in a card layout and add no claim, so they are not saved. The cover image (decorative) was not saved.",
+  "notes": [
+    "greg-isenberg-ai-agents-guide-2026-12-03"
+  ],
+  "persona": "Greg Isenberg persona created the same day (content/founders/greg-isenberg); six detailed library notes cover the article part by part.",
+  "assets": [
+    {
+      "visualId": "greg-isenberg-setup-around-the-model",
+      "sourcePost": "https://x.com/gregisenberg/status/2128546860163879229",
+      "originalUrl": "https://pbs.twimg.com/media/HYoZ9GxXkAAEcCw.jpg?name=orig",
+      "originalSha256": "9950e20eef61baf4993adeed9a3d786e0389d1f762247901f3f2020c140b385b",
+      "path": "public/research/greg-isenberg-ai-agents-guide/setup-around-the-model.webp",
+      "width": 1344,
+      "height": 544,
+      "savedSha256": "ba740edfee626e4df77fdf2b259bdac332b5c0951b2ec52bdff96a87389617b1",
+      "decodedPixelsSha256": "0baeb240392ede18522a2cf468f57157c6a1384723b29c7cfb4eeffd8f6f71e0",
+      "transformation": "publisher JPEG losslessly encoded to WebP, decoded pixels identical; no crop or cleanup",
+      "visualReview": "Inspected 2026-12-07: complete English diagram with its title; no presenter, logo or credit band.",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "visualId": "greg-isenberg-keep-if-better-loop",
+      "sourcePost": "https://x.com/gregisenberg/status/2128546860163879229",
+      "originalUrl": "https://pbs.twimg.com/media/HYoaZwGWQAAlVZS.jpg?name=orig",
+      "originalSha256": "ad1abf5dfc4b73afce9eaa7ba8fcf61f73e0761782e3022053e4bc36e2f49ff4",
+      "path": "public/research/greg-isenberg-ai-agents-guide/keep-if-better-loop.webp",
+      "width": 1344,
+      "height": 410,
+      "savedSha256": "7009fbc0ee7592df54f2a76326f65b5da532161a5a0c3e39b3b689de1d48d2fb",
+      "decodedPixelsSha256": "bf3aa3fb7127b6e5a8f1ec6d3f30ed0df129d42e9976b5a94c1a673506bb8b77",
+      "transformation": "publisher JPEG losslessly encoded to WebP, decoded pixels identical; no crop or cleanup",
+      "visualReview": "Inspected 2026-12-07: complete English diagram with its title; no presenter, logo or credit band.",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "visualId": "greg-isenberg-parallel-agents-reviewer",
+      "sourcePost": "https://x.com/gregisenberg/status/2128546860163879229",
+      "originalUrl": "https://pbs.twimg.com/media/HYoae3RW8AA_oh1.jpg?name=orig",
+      "originalSha256": "de0210db6aced6e53181a8e37207451314a31ac72b10cac99047f2045aa05f48",
+      "path": "public/research/greg-isenberg-ai-agents-guide/parallel-agents-reviewer.webp",
+      "width": 1344,
+      "height": 508,
+      "savedSha256": "ca25ff539458dd718e2fac83f54e7f3797c68fefde4ef4bf3577754ec771f372",
+      "decodedPixelsSha256": "ad6d456bbeffbf603687c95a3482fe633b44e00a1eff0e9d06a1c4b7967566f4",
+      "transformation": "publisher JPEG losslessly encoded to WebP, decoded pixels identical; no crop or cleanup",
+      "visualReview": "Inspected 2026-12-07: complete English diagram with its title; no presenter, logo or credit band.",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "visualId": "greg-isenberg-nightly-review-loop",
+      "sourcePost": "https://x.com/gregisenberg/status/2128546860163879229",
+      "originalUrl": "https://pbs.twimg.com/media/HYoakNUWkAAKyCO.jpg?name=orig",
+      "originalSha256": "62a34f84b9ebc2885eb95c3fc0e5262ff81e906e4f572e8d4d4e7753e884d097",
+      "path": "public/research/greg-isenberg-ai-agents-guide/nightly-review-loop.webp",
+      "width": 1344,
+      "height": 490,
+      "savedSha256": "e1e7ab60823e2a2ad0f0e1ab0f2438b58dcf8a27cb2e34ea51a529bc1ecfdf29",
+      "decodedPixelsSha256": "10feee36f957f6238b3574cad6aa8bbd8a65e5b2dbff0849a58310e4febffc5f",
+      "transformation": "publisher JPEG losslessly encoded to WebP, decoded pixels identical; no crop or cleanup",
+      "visualReview": "Inspected 2026-12-07: complete English diagram with its title; no presenter, logo or credit band.",
+      "reviewedAt": "2026-12-07"
+    }
+  ]
+}

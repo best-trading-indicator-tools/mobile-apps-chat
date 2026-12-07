@@ -54,6 +54,7 @@ export const RECOGNITION_ORDER = [
   "sabri-suby",
   "benny-glitchy",
   "tai-lopez",
+  "greg-isenberg",
   "arnaud-labossiere",
   "mauro-botanes",
   "jacob-rodri",

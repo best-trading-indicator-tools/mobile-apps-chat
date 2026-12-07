@@ -1,0 +1,266 @@
+{
+  "name": "Greg Isenberg",
+  "headline": "Startup ideas, distribution & AI agents",
+  "bio": "Independent AI mentor based on Greg Isenberg, CEO of the product studio Late Checkout and host of The Startup Ideas Podcast on YouTube, where he and his guests break down startup ideas, mobile and AI apps, distribution and how to work with AI agents. Learn how to pick a niche and an idea that fits in one viral video, build distribution before or alongside the product, price software when the tool itself is easy to copy, and set up AI agents properly: briefs, a memory folder, skills, evals and taste. Every revenue, view and follower figure he or his guests give is self-reported.",
+  "apps": [
+    {
+      "name": "Late Checkout",
+      "note": "His product and design studio, which builds AI-native products and workflows for companies; he plugs it in his videos and articles, and those plugs are not used as evidence"
+    },
+    {
+      "name": "The Startup Ideas Podcast",
+      "note": "His YouTube show and podcast of startup ideas, AI tools and guest breakdowns"
+    },
+    {
+      "name": "Ideabrowser",
+      "note": "His startup-ideas website, plugged in his videos; not used as evidence"
+    },
+    {
+      "name": "Boring Marketing",
+      "note": "A marketing service he plugs ('forward deployed marketing'); not used as evidence"
+    }
+  ],
+  "mrr": null,
+  "revenueNote": "He does not publish revenue for his own companies in the sources read. Revenue, MRR, view and follower figures quoted by him or his guests are self-reported and unaudited; no revenue badge is shown.",
+  "tags": [
+    "Startup ideas",
+    "Distribution",
+    "AI agents",
+    "Prompting",
+    "Evals",
+    "Mobile AI apps",
+    "SaaS pricing",
+    "Community",
+    "Niches"
+  ],
+  "starters": [
+    "How do I set up Claude or Codex so it actually knows my business?",
+    "Write me a better prompt: how should I brief an AI agent for this task?",
+    "How do I test whether my AI workflow got better or worse?",
+    "Which mobile app idea should I build, and how do I know it can go viral?",
+    "SaaS is getting easy to copy. How should I price my tool now?",
+    "How do I get distribution before my product is ready?"
+  ],
+  "sources": [
+    {
+      "title": "Greg Isenberg: the edge with AI agents is the setup around the model (briefs, memory, skills, evals, taste), pick one agent tool you open daily and keep everything as plain files, and brief the agent like a new hire with Goal, Context, Done looks like, Avoid, Check your work and 'ask me up to five questions', in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-1-brief",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: give your agent a memory folder (AGENTS.md rules, me.md, voice.md, facts.md, decisions.md, people and projects pages), fill it by a 25-question interview and old emails, end every task with 'update the brain', keep files to a page, clean up weekly, and fight context rot with fresh sessions, handoff.md and subagents, in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-2-memory",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: write a one-page skill for each repeated job by doing it once with the agent, correcting it, then asking it to save when to use it, the steps, the checks and every mistake you corrected; write the description in the words you say, give reasons, add examples, one job per skill, and test it in a fresh session, in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-3-skills",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: test agents with evals, not feel: read 30 past runs, collect about 20 real cases with a third hard, grade with 3 to 6 pass or fail questions by a different model checked against your own grades, run each case three times, hold five cases back, then let the agent improve one skill file in a keep-if-better loop up to 20 times, in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-4-evals",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: when everyone has the same models, taste and agency separate people: keep a taste.md built from rejections and five-version comparisons, a reviewer agent that says ship, fix or start over, a running annoyance list you fix weekly, refuse the first no, and write down which decisions agents may make alone, in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-5-taste",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: run two or three agents in parallel on independent briefs in separate worktrees with a manager agent and a reviewer on a different lab's model, review in batches, add a second lab before more seats, then connect tools read-only one at a time and schedule a drafts-only morning briefing and a nightly review that proposes memory and skill changes, in his X article (2026)",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229#part-6-7-agents-routines",
+      "type": "x"
+    },
+    {
+      "title": "Greg Isenberg: using a personal AI agent as an orchestrator, with Ross Mike: one bot per serious project and one general engineering bot for throwaway ideas, deleting bots that stop being useful, sending random app ideas to be built overnight to GitHub, having the agent drive Claude Code for the actual coding while it also handles emails and supplier negotiation, and running security checks before shipping apps that touch payments or user data, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=1cWZ7Ekff6E&t=133",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: do not go straight from prompt to code: lock a design system that fits your ICP first (fonts, colors, spacing, components), cut unwanted features and avoid 'AI smell'; Ross Mike's method of building a design system from a reference site in a design tool via MCP, commenting on the design and telling the agent to address the comments, then generating code, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=1cWZ7Ekff6E&t=1314",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: AI in a creator's content pipeline, with Ross Mike: an agent that scans X at 9 a.m. and 5 p.m. for three topics with tweets, title ideas and resources, no AI scripting because 'people prefer people', an editor bot to turn vague taste into editing instructions; plus Greg's own test of recording a phone video and having Claude Code edit short-form clips with a framework of what makes a good video, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=1cWZ7Ekff6E&t=1874",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: give an agent your finances and goals so it can stop shiny-object decisions, with Ross Mike: an advisor bot connected to bank data that vetoes off-plan purchases and new ventures, government-contract scanning judged against your real business, and Greg's advice to ignore 'SaaS is dead' doomerism and keep blinders on, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=1cWZ7Ekff6E&t=2242",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with Cody Schneider: the environment a marketing agent needs before it can run ads (a data pipeline plus warehouse such as Airbyte and ClickHouse that the agent queries instead of the ad APIs, write-only ad platform API tokens so agents do not get accounts banned, and paid tool APIs for images, video, LLMs and lead data), with Greg's point that the founder's job is now building that system, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=uJuxenfe-NU&t=268",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with Cody Schneider: Cody's AI ad pipeline (a static ads skill that pulls brand style, the competitor ad library and Reddit pain points into five concepts, AI avatar UGC made from a voice clone MP3 plus a real creator reference image plus the exact script at 480p then upscaled, a word-by-word transcript check that fixes mispronounced words, about $5 an ad against $300 to $500 for human UGC with motion graphics, and paid human creators at about $40 a video through creator networks), on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=uJuxenfe-NU&t=1431",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: give your ad agent a swipe warehouse of thousands of examples and a creative director agent trained on Ogilvy and the best ad podcasts that scores every draft and only shows you work rated 8 or 9 out of 10, with Cody Schneider's creative velocity rule (go from 10 to hundreds of ads, test in cohorts of 30, let Meta's algorithm find the buyers) and his warning against 'God in a box' agents, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=uJuxenfe-NU&t=1244",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: how to make a new business AI proof: physical 'atoms' businesses AI cannot clone, permission moats (licenses, regulation, preferred-vendor partnerships, partnering with a licensed professional), mixing moat categories, and why he ranks 'customers paying for results' AI services as the weakest moat, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=b3tMAOFB71o&t=77",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: attention as an underrated moat: build a media machine (newsletters, meme pages, founder-led short form edited with AI) around a micro niche, use personal agents to monitor niche trends and be first mover, and accept that the first product may not be AI proof because the data, brand and trust it collects are, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=b3tMAOFB71o&t=244",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: three AI-age business types to build: paid belonging (communities, accountability groups, IRL events priced as a no-brainer, the 'Hampton for X' idea), marketplaces with a new mechanic or underserved niche run by a 1 to 5 person team with agents and launched off a creator's audience, and curated data (directories people pay for, or data sold to AI labs), with consumer flagged as riskier, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=b3tMAOFB71o&t=499",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: 'SaaS is dead, long live SaaS', since AI makes the tool easy to build, give the tool away free (the CRM, the dashboard, the app) to collect proprietary data and network effects, then charge for intelligence (AI agents, priced per token or per outcome) or human service (weekly or monthly fee), with a consumer calorie tracking app example and enterprise as the exception that still pays per seat, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=AqqjH_uv-_w&t=47",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: AI-native service firms where agents do about 90% of delivery and humans review exceptions, priced per completed job or monthly (bookkeeping, logos or ads as a service), domain-specific harnesses as 'the new GPT wrapper', and vertical agents owning one recurring job in one industry (purchasing for indie restaurants), on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=bQPU6UJ4iCw&t=75",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: why distribution beats building now: paid clicks went from about 5 cents in early Facebook ads to dollars, so own organic audiences (several meme pages, YouTube channels, Instagram accounts), get paid by advertisers while you learn the niche, then follow audience, community, product (ACP), plus why marketplaces and social networks are worth building again, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=bQPU6UJ4iCw&t=342",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: offline and physical bets for the agent era: start an offline business as a 'food truck' MVP (Othership began in the founder's backyard), membership experience businesses, physical products for nerdy fan followings (Fellow kettles, minimal phones funded on Kickstarter), selling or renting robots without building them, older adults as an ignored customer, and security for agent workflows, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=bQPU6UJ4iCw&t=178",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with Cody Schneider: Cody's signal-based outbound agent (scrape the people who react to or comment on posts by 10 to 20 outlier creators or company pages your buyers follow, check ICP fit with an LLM, waterfall enrichment from the cheapest email source down, verify every address, send from burner domains for about $200 a month to start, add LinkedIn DMs, and let an agent answer positive replies and book demos), on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=mD7JpNHLT70&t=197",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: organic distribution with agents, his advice to run theme or topic pages (like Julian Shapiro's Growth Tactics account for his agency) or team personal brands if you do not want a personal brand, the social media manager becoming a manager of content agents across many accounts, with Cody Schneider's source-material engine (interview transcripts to posts, scheduled to team LinkedIn accounts, analytics fed back, winners remixed every 90 days), on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=mD7JpNHLT70&t=1938",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with Cody Schneider: build marketing agents as plain software (code plus an optional thinking loop plus a live data stream, deployed on a server on a schedule) rather than paying tokens for every action or handing an autonomous agent your ad account, copy the exact process of a top human operator, and Greg's view that the hard part is strategy and every builder now runs a software factory, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=mD7JpNHLT70&t=785",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: running many coding agents as a solo founder with Ryan Carson: cloud agents instead of local development, five to ten parallel sessions, working half the time from the phone, pinning the day's high-stakes threads, a 25-minute check-in cadence and keeping production keys away from agents, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=vJEy3nP2_C8&t=642",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: agent automations a founder should set up, with Ryan Carson: a browser end-to-end signup test three times a week (about $60 in tokens per run) that triggers a fix session, a daily 9 a.m. production watchdog summary of paying customers' activity with links to the real screens, and a daily rubric-graded self-improvement loop on the product's AI chats, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=vJEy3nP2_C8&t=1465",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: agent token costs and stack choice with Ryan Carson: $20k of tokens in a month called not viable, about $5k a month per engineer as the likely norm, routing tasks to cheaper models, a $200 frontier-lab plan being fine for a one-person shop, and moving to an independent agent lab rather than building your own software factory once you have product-market fit and hire, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=vJEy3nP2_C8&t=2078",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: build credibility by sharing what you are learning in public on X, with Ryan Carson: write helpful X articles (the algorithm still rewards them) for relationships rather than pay-per-post, 'I don't know' is an acceptable stance, and Greg's example of Sahil Bloom learning in public to a million followers, a bestselling book, companies and a fund, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=vJEy3nP2_C8&t=2500",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: how to learn to build agents: start with a small daily briefing agent (calendar, notes folder, saved links), add a rule to show sources and ask approval before sending, judge it by a clear metric such as minutes saved, avoid the all-knowing agent, and learn where local models fit for privacy and cost, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=jJIOA4GroBw&t=57",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: distribution as a skill, not posting: map the 20 places a niche's attention lives, write the one painful sentence they would say out loud, write 20 hooks (curiosity, fear, status, money, 'I wish I knew'), ask what existing desire you aim at before you build, and build an audience by curating your niche in talking-head short form with a 'most people think X, it actually means Y' take, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=jJIOA4GroBw&t=289",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: the builder-distributor 48-hour loop (build the smallest ugly version with AI, then make 10 pieces of distribution: a demo video, 3 clips, 3 posts, 2 DMs to people with the problem, a landing page), his view that the moat is shifting from software and mobile apps toward hardware, and starting IRL community with 6 to 8 person dinners around one sharp question plus a recap, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=jJIOA4GroBw&t=1148",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with George (Wrestle AI): picking an AI consumer mobile app idea, a niche you know, an AI-first experience that is better than the old one, one 'gotcha' feature a viewer understands in 3 to 5 seconds, reverse-engineering the TikTok or Reel before building, and the Wrestle AI vs 'Green' lesson that 1.8M views of a me-too app made $35, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=LYomocq6Dpo&t=160",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with George (Wrestle AI): influencer distribution for a new mobile app, 50/50 equity partner vs paying ad rates first and offering equity only after content converts (Greg's view), a brand Instagram with demos and collab posts as funnel and social proof, a for-you page trained to your ideal customer as lead list, a VA outreaching creators above 25K average views, calls instead of DMs and $1 to $2 CPM deals, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=LYomocq6Dpo&t=568",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg with George (Wrestle AI): onboarding that educates, personalizes and creates FOMO with a fake analysis before the paywall, the 'mom test' for UX, a 14-day AI build, Meta ads with 5 to 15 creatives at $100 a day and one creator remaking Ad Library winners, then optimizing at 100+ downloads a day, $2 ARPU per download and fixing churn with useful non-viral features, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=LYomocq6Dpo&t=976",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: 'action apps', agent-first mobile apps that do the task for the user (an email app where agents answer 80% and you approve the rest) as the Instagram-vs-Facebook moment of agents, built as agent wrappers on existing SDKs in a niche with willingness to pay and a TikTok-able workflow, and AI employees sold by picking a vertical and job title and listing its 50 jobs to be done at a tenth of the cost, with Jonathan Courtney, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=IFLY6L3YPGo&t=477",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: 'date the product, marry the niche' (a niche you love, with an unfair advantage, underserved, with disposable income and a big pain point), elder tech for 65+ ('fish where the fish are'), pet health with AI and hardware, copying what sponsors human wellness podcasts for pets, and vertical 'Zoe for X' nutrition apps found from pharmacy aisles, with Jonathan Courtney, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=IFLY6L3YPGo&t=1624",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: businesses around loneliness (membership-based IRL experiences like 222 and Fabric, niche groups such as 'dads who play X'), live unscripted shows for high-value audiences after the reported TBPN sale, and AI-native media companies built with avatars but only top-1% quality with a human in the loop, plus Jonathan Courtney's show-to-premium-retreat model for entrepreneurs, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=IFLY6L3YPGo&t=75",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: keep agent context minimal, with Ross Mike: assume current models are good, skip AGENTS.md or CLAUDE.md for 95% of projects unless you have proprietary rules needed every turn, prefer skills because only their name and description load until needed (53 tokens versus 944 for the same file), stay under about 70% of the context window, and start from a solid template, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=S_oN3vlzpMw&t=81",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: how to write agent skills that work, with Ross Mike: do the workflow with the agent step by step first, convert it into a skill only after a successful run, then update the skill after every failure (five loops for an eight-source report), expect about two weeks of investment, and do not install other people's skills; Greg's framing is to train agents like a new employee, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=S_oN3vlzpMw&t=432",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: running many fast experiments instead of one six-month bet (idea, AI-built product, landing page, Stripe in a day), why that only works if you already have an email list or audience, and why he still favors building in public with the audience as co-builders, since community is the moat when businesses can be forked like repos, with a 12 to 24 month window, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=lyqk7zxbCKs&t=69",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: vertical AI versus vertical SaaS (agents replace headcount, so a bigger market than IT budget), picking a less funded wedge in a sub-niche of boring phone-and-fax industries with little red tape, the shift from per-seat to usage to outcome pricing (e.g. paying per resolved ticket), and which SaaS categories he expects to die, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=lyqk7zxbCKs&t=480",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: '100 true fans' micro-monopoly math (a 500 to 5,000 person niche audience, a custom app built in about 48 hours, 100 customers at $50 a month run with agents, paid Meta ads if you have no audience), human-made and human-led as the premium tier against commodity fully-AI services, founder-agent fit and ghost-team org charts, and agent permission hygiene, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=lyqk7zxbCKs&t=991",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: distribution before product for vibe-coded SaaS (grow about 1,000 people, ask what they need, build in days, launch warm), marketers as the new top of the hierarchy, an MCP server as a zero-CAC sales team listed in MCP registries, and answer engine optimization with citation-worthy structured answers to the top 20 customer questions, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=YeoGehNsrLc&t=68",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: programmatic SEO from a 'best X for Y' or 'service in city' keyword pattern with scraped structured data and AI-written unique pages (start with 100, watch indexing, then scale), and a free tool calendar (grader, analyzer, calculator built in a day) that captures email, gets shared and upsells to the paid product, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=YeoGehNsrLc&t=416",
+      "type": "youtube"
+    },
+    {
+      "title": "Greg Isenberg: shareable output artifacts (what does the user want to brag about, made beautiful with a subtle logo and a prefilled share button), buying a 5K to 50K subscriber niche newsletter for $5K to $20K instead of building an audience, and an AI repurposing engine turning one 30-minute recording into tweets, LinkedIn posts, shorts and a newsletter, on The Startup Ideas Podcast (2026)",
+      "url": "https://www.youtube.com/watch?v=YeoGehNsrLc&t=947",
+      "type": "youtube"
+    }
+  ]
+}

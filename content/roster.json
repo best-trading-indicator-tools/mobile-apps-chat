@@ -947,5 +947,18 @@
     "accent": "#b8860b",
     "avatar": "/avatars/tai-lopez.jpg",
     "addedAt": "2026-12-06T15:30:00Z"
+  },
+  {
+    "slug": "greg-isenberg",
+    "kind": "expert",
+    "name": "Greg Isenberg",
+    "profile": {
+      "label": "@GregIsenberg on YouTube",
+      "url": "https://www.youtube.com/@GregIsenberg"
+    },
+    "headline": "Startup ideas, distribution & AI agents",
+    "accent": "#2f6fdf",
+    "avatar": "/avatars/greg-isenberg.jpg",
+    "addedAt": "2026-12-07T13:00:00Z"
   }
 ]

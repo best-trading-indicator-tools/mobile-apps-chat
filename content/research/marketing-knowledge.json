@@ -36356,5 +36356,127 @@
         "decision": "How to promote an app in a slideshow without it reading as an ad."
       }
     ]
+  },
+  {
+    "id": "greg-isenberg-ai-agents-guide-2026-12-03",
+    "title": "Greg Isenberg: how to get good with AI agents: brief it like a new hire, give it a memory folder, write one-page skills, test with pass or fail evals, keep a taste file, then run parallel agents and nightly reviews",
+    "author": "Greg Isenberg (@gregisenberg), CEO of Late Checkout and host of The Startup Ideas Podcast",
+    "url": "https://x.com/gregisenberg/status/2128546860163879229",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-07",
+    "coverage": "His full X article (seven parts, four diagrams) read through the FxTwitter mirror on 2026-12-07. Shared by David through Dam's (@damianonotes) 7 December 2026 ten-card summary, checked against the article. His detailed notes are in his persona library.",
+    "topics": [
+      "ai agents",
+      "prompting",
+      "prompt template",
+      "agent memory",
+      "agents.md",
+      "claude skills",
+      "evals",
+      "llm as judge",
+      "taste",
+      "parallel agents",
+      "nightly review",
+      "claude code",
+      "codex",
+      "grok bot"
+    ],
+    "activationTopics": [
+      "prompt",
+      "agent",
+      "eval"
+    ],
+    "activationPhrases": [
+      "how to prompt",
+      "better prompt",
+      "ai agent setup",
+      "agents.md",
+      "claude.md",
+      "memory folder",
+      "context rot",
+      "write a skill",
+      "evals",
+      "llm as judge",
+      "pass rate",
+      "taste file",
+      "parallel agents",
+      "nightly review",
+      "morning briefing"
+    ],
+    "summary": "Greg Isenberg (3 December 2026 X article): the edge is the setup around the model, not the model. 1) Brief like a new hire: Goal, Context, Done looks like, Avoid, Check your work, then 'ask me up to five questions'. 2) Memory: a folder of one-page files (AGENTS.md rules, me, voice, facts, decisions, people, projects), filled by a 25-question interview, updated after every task; fresh sessions with a handoff.md against context rot. 3) Skills: do a job once, correct it, have the agent save steps, checks and every correction as a one-page SKILL.md. 4) Evals: about 20 real cases, pass or fail questions graded by a different model, one change at a time, five cases held back, then an agent loop that edits only the skill. 5) A taste file built from rejections and a reviewer agent. 6) Two or three parallel agents with a reviewer on another lab's model. 7) Read-only tools first, a drafts-only morning briefing and a nightly review that proposes changes.",
+    "application": "For an app team: start with the memory folder and one skill for a weekly job (release notes, store listing updates, support replies, metrics), build an eval from past real outputs before letting it touch customers, and keep sending, paying and deleting behind an ask-first rule.",
+    "limits": "His method and opinion; no measured data on quality or time saved. Thresholds (20 cases, 3 runs, 95 percent) are rules of thumb. His company plugs are not evidence. Context-dependent vs Ross Mike (April 2026, on his show): most projects do not need an AGENTS.md; both agree skills come from corrected runs. Test: run one skill's eval with and without the rules file.",
+    "visuals": [
+      {
+        "id": "greg-isenberg-setup-around-the-model",
+        "title": "The edge is the setup around the model",
+        "url": "https://gimmethesauce.com/research/greg-isenberg-ai-agents-guide/setup-around-the-model.webp",
+        "basis": "conceptual",
+        "topics": [
+          "ai agent setup",
+          "prompting"
+        ],
+        "caption": "Greg Isenberg's diagram: everyone has the same model; the edge is the setup around it: briefs (what you want), memory (what you know), skills (how you work), evals (how you check) and taste (what good is).",
+        "publisher": "Greg Isenberg (@gregisenberg)",
+        "speaker": "Greg Isenberg",
+        "stage": "operations",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "metrics": []
+      },
+      {
+        "id": "greg-isenberg-keep-if-better-loop",
+        "title": "The agent keeps a change only when the pass rate goes up",
+        "url": "https://gimmethesauce.com/research/greg-isenberg-ai-agents-guide/keep-if-better-loop.webp",
+        "basis": "conceptual",
+        "topics": [
+          "evals",
+          "self improving skill"
+        ],
+        "caption": "Greg Isenberg's diagram of the self-improving skill loop: run the eval, read the failures, make one change in the skill file only, run it again and keep the change if the pass rate rose, up to 20 times.",
+        "publisher": "Greg Isenberg (@gregisenberg)",
+        "speaker": "Greg Isenberg",
+        "stage": "operations",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "metrics": []
+      },
+      {
+        "id": "greg-isenberg-parallel-agents-reviewer",
+        "title": "Three agents work, one reviews, you read one summary",
+        "url": "https://gimmethesauce.com/research/greg-isenberg-ai-agents-guide/parallel-agents-reviewer.webp",
+        "basis": "conceptual",
+        "topics": [
+          "parallel agents",
+          "reviewer model"
+        ],
+        "caption": "Greg Isenberg's diagram of parallel agents: a manager hands out briefs to three agents, each in its own worktree; a reviewer on a different model checks the work; you read one summary.",
+        "publisher": "Greg Isenberg (@gregisenberg)",
+        "speaker": "Greg Isenberg",
+        "stage": "operations",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "metrics": []
+      },
+      {
+        "id": "greg-isenberg-nightly-review-loop",
+        "title": "Each night the setup learns from the work of the day",
+        "url": "https://gimmethesauce.com/research/greg-isenberg-ai-agents-guide/nightly-review-loop.webp",
+        "basis": "conceptual",
+        "topics": [
+          "nightly review",
+          "agent memory"
+        ],
+        "caption": "Greg Isenberg's diagram of the nightly review: you work with agents, a nightly review finds corrections and repeated asks, it proposes memory and skill changes, you approve them in the morning.",
+        "publisher": "Greg Isenberg (@gregisenberg)",
+        "speaker": "Greg Isenberg",
+        "stage": "operations",
+        "kind": "framework",
+        "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
+        "metrics": []
+      }
+    ]
   }
 ]

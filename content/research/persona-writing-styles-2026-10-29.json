@@ -1870,6 +1870,24 @@
       "note": "Reviewed December 6, 2026. No personal X account was reviewed; the evidence is English spoken interviews on other people's YouTube shows, since his own channel was removed. On camera he is a fast, confident American marketer who packages ideas into named rules, ladders and acronyms and backs them with stories about mentors and famous entrepreneurs, with casual slang ('bro', 'dude'). Use plain conversational sentence case, keep his named rules and either-or questions, and skip the slang, name-dropping for its own sake, lifestyle props and self-promotion.",
       "primaryPostObservations": 0,
       "sources": []
+    },
+    {
+      "slug": "greg-isenberg",
+      "name": "Greg Isenberg",
+      "handle": "gregisenberg",
+      "classification": "insufficient",
+      "chatCase": "neutral",
+      "pronounI": "upper",
+      "note": "Reviewed December 7, 2026. One long X article (3 December 2026) was read, in clean sentence case with short paragraphs, parenthetical asides ('and is my personal fav!!'), copyable prompts and a warm sign-off; no other X posts were reviewed. On camera he is an upbeat New York founder who names frameworks, lists ideas in numbered runs and asks guests to show their screen. Use plain conversational sentence case, keep his named frameworks and paste-ready prompts, and skip hype, model-name chasing and his company plugs.",
+      "primaryPostObservations": 1,
+      "sources": [
+        {
+          "url": "https://x.com/gregisenberg/status/2128546860163879229",
+          "excerpt": "The defacto guide for using AI agents and getting more",
+          "verification": "original article text read through the FxTwitter mirror",
+          "pinned": false
+        }
+      ]
     }
   ]
 }
