@@ -7,7 +7,7 @@ import { APP_ENTITIES } from './apps';
 import { COMPARISONS } from './comparisons';
 import { GLOSSARY } from './glossary';
 import { PLAYBOOKS } from './playbooks';
-import { FEATURE_CONCEPTS } from './viral-features';
+import { FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_NICHES } from './viral-features';
 import { evidenceLabel, isPersonProfile, lastChecked, mentorDecisions, profileFaq, profileSources } from './founder-profile';
 import { ORIGIN, SITE_DEFINITION, truncate } from './site';
 import { BENCHMARKS, CATEGORIES, REPORTS, categorySlug, getTable } from './benchmarks';
@@ -98,7 +98,7 @@ ${WHEN_TO_USE}
 - [Subscription pricing by category](${ORIGIN}/tools/subscription-pricing/health-and-fitness-apps): the pricing calculator pre-filled with a category's median weekly, monthly and annual prices; replace health-and-fitness-apps with any benchmark category slug
 - [Why no views](${ORIGIN}/no-views): 32 reasons app videos get no views on TikTok and Instagram, each with a fix, from an analysis of 1,633 app videos
 - [Viral formats](${ORIGIN}/viral-formats): 71 short-video formats for TikTok and Reels, each with a real example and its view count, why it holds attention and how to use it for an app
-- [Viral features](${ORIGIN}/viral-features): ${FEATURE_CONCEPTS.length} viral features that work in any app niche (famous voice, incoming call, scan to see the stock you could have bought, your life as a song, live match commentary, push-ups to unlock TikTok...) and more app feature ideas users screen-record and post for you, sorted by 22 angles (roast, score, future you, talking objects, stakes, recaps, money back...) across 33 niches, each with its 3-second moment, a hook and the lines not to cross
+- [Viral features](${ORIGIN}/viral-features): ${FEATURE_CONCEPTS.length} viral features that work in any app niche (famous voice, incoming call, scan to see the stock you could have bought, your life as a song, live match commentary, push-ups to unlock TikTok...) and more app feature ideas users screen-record and post for you, sorted by ${FEATURE_ANGLES.length} angles (roast, toxic mode, brutal truth, unsent messages, score, future you, talking objects, stakes, recaps...) across ${FEATURE_NICHES.length} niches, from AI girlfriends and AI chat to short dramas,, each with its 3-second moment, a hook and the lines not to cross
 - [Growth IQ](${ORIGIN}/growth-iq): three 10-question benchmark quizzes with a public leaderboard
 - [MCP tools](${ORIGIN}/connect/tools): Every tool the Sauce MCP server exposes
 - [Changelog](${ORIGIN}/changelog): New mentors, tools and features

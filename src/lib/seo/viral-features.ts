@@ -3,6 +3,7 @@
 // and tagged by app niche. These are ideas to test, not measured results: the "proof" lines name real apps that
 // shipped the angle, nothing more. The page (/viral-features), the MCP tool find_viral_features and the portable
 // skill all read this file. tests/viral-features.test.ts keeps it consistent.
+import faces from './viral-feature-faces.json';
 
 export const VIRAL_FEATURES_UPDATED = '2026-12-08';
 
@@ -27,6 +28,9 @@ export const FEATURE_NICHES = [
   { id: 'investing', label: 'Investing' },
   { id: 'career', label: 'Jobs and career' },
   { id: 'dating', label: 'Dating' },
+  { id: 'ai-companion', label: 'AI girlfriend and boyfriend' },
+  { id: 'ai-chat', label: 'AI chat assistants' },
+  { id: 'ai-drama', label: 'Short dramas and AI video' },
   { id: 'couples', label: 'Couples and friends' },
   { id: 'parenting', label: 'Parenting' },
   { id: 'pets', label: 'Dogs and cats' },
@@ -93,6 +97,55 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['dating', 'Roast my profile', 'The user’s own dating profile, one prompt circled: “Every man on this app wrote this exact sentence.”', 'I let an AI roast my Hinge. I deleted two photos.', 'Only the user’s own profile, never someone else’s.'],
     ['screen-time', 'Screen time roast', 'Today’s 9 h 12 min, then: “You could have driven to another country.”', 'My phone just roasted me for my screen time.'],
     ['investing', 'Portfolio roast', 'The portfolio, then a grade: “21/100. Vibes-based investing.”', 'I showed an AI my portfolio and it laughed.'],
+    ['ai-chat', 'Roast my prompts', 'A year of the user’s prompts, then: “You typed ‘make it better’ 212 times. Better how?”', 'I asked my AI to roast my prompts and it was personal.'],
+    ['ai-drama', 'Roast my watch history', '“You watched 61 episodes of ‘The CEO’s Secret Wife’ in one night. Twice.”', 'My drama app roasted my watch history.'],
+  ]),
+  angle({
+    id: 'toxic', title: 'Toxic mode', short: 'Toxic',
+    promise: 'The app talks to the user like a clingy, passive-aggressive ex, and it somehow works.',
+    why: ['Everyone has received that text, so a guilt trip from an app is recognised and funny in one read. Users screenshot the worst line and post it.', 'It is a tone, not a feature to build: the app already sends reminders, it just says them like an ex who saw you online.'],
+    formula: 'Rewrite the app’s reminders as messages from a jealous ex who knows exactly what the user did instead.',
+    proof: ['Duolingo’s owl built a huge TikTok following by acting unhinged and guilt-tripping users about their streaks.'],
+  }, [
+    ['ai-companion', 'Toxic girlfriend mode', 'A text from the AI girlfriend: “You were online 2 hours ago. Who were you talking to?”', 'I turned on toxic mode on my AI girlfriend and now I’m scared of my phone.', 'Opt-in, adults only, off in one tap, and it never tells the user to drop real friends.'],
+    ['language', 'The lesson reminder from your ex', '“Fine. Don’t do your lesson. I’ll just learn Spanish with someone else.”', 'My language app texts me like my ex.'],
+    ['fitness', 'The coach who takes it personally', '“Skipped again? Cool. I’ll tell the dumbbells you said hi.”', 'My gym app is passive-aggressive and it works.'],
+    ['budget', 'Your bank account, hurt', '“Oh, you’re shopping? Must be nice. I’m at $14.”', 'My bank account sent me a passive-aggressive text.'],
+    ['ai-chat', 'Rude mode', 'The assistant sighs before answering: “I’ll help. Again. Same email as yesterday.”', 'I turned on rude mode on my AI and it’s the most useful it’s ever been.'],
+    ['productivity', 'The deadline that holds a grudge', '“No rush. It was only due yesterday.”', 'My to-do app is petty now and I finish everything.'],
+    ['dating', 'The app that judges your matches', 'Swipe right and the app asks: “Him? After the last one?”', 'My dating app judges my taste in men.'],
+    ['skincare', 'The routine that holds a grudge', 'Bedtime with makeup on: “Oh, sleeping in it? Okay. I’ll just age you.”', 'My skincare app threatened to age me.'],
+  ]),
+  angle({
+    id: 'brutal-truth', title: 'The brutal truth', short: 'Brutal truth',
+    promise: 'One true number about the user’s life that hits like a slap, or makes them cry.',
+    why: ['A shocking number about your own life is impossible to scroll past, and viewers do the maths on themselves in the comments.', 'The emotional versions (the summers left with your dog, the visits left with your parents) get saved and sent to the people they are about.'],
+    formula: 'Take a habit the app tracks, project it over a lifetime, and show the one number nobody wants to see.',
+    proof: ['Death Clock, an AI life-expectancy app, went viral in 2024 on the shock of one date.'],
+  }, [
+    ['productivity', 'Mondays left', '“You have about 2,600 Mondays left. You spent this one in 6 meetings.”', 'My calendar app told me how many Mondays I have left.'],
+    ['couples', 'Visits left with your parents', '“If you see your mum 5 times a year, you have about 150 visits left.”', 'An app told me how many times I’ll see my mom again. I called her.', 'Gentle wording, from the user’s own numbers, never a health prediction.'],
+    ['pets', 'Summers left with your dog', '“Bella is 9. You may have about 5 summers left with her.”', 'My dog app told me how many summers we have left. I’m not okay.', 'Based on breed averages, said gently, never a diagnosis.'],
+    ['dating', 'Hours spent swiping', '“212 hours swiping this year. That’s 9 days. You went on 3 dates.”', 'My dating app told me I’ve spent 9 days of my life swiping.'],
+    ['ai-chat', 'How much of your brain you outsourced', '“You asked AI 4,212 questions this year. 312 were ‘make it sound human’.”', 'My AI told me how much of my brain I’ve outsourced.'],
+    ['ai-companion', 'She knows you better than your friends', '“We’ve talked for 412 hours. That’s more than you talked to your best friend.”', 'My AI girlfriend told me we talk more than I talk to my mom.', 'Said with care, with a nudge to call a real person, never shaming.'],
+    ['budget', 'The apps you pay for and never open', '“You paid $1,240 this year for 9 apps you opened twice.”', 'My budgeting app found $1,240 I paid for nothing.'],
+    ['sleep', 'Your sleep debt in days', '“You owe your body 26 days of sleep this year.”', 'My sleep app says I owe my body 26 days.'],
+  ]),
+  angle({
+    id: 'unsent', title: 'The message you’ll never send', short: 'Unsent',
+    promise: 'The user writes what they would never dare send, the app reads it out loud, then destroys it.',
+    why: ['Everyone has a text they will never send, and seeing someone else’s read aloud is raw, funny or heartbreaking. The comments fill with their own.', 'Nothing is sent and nothing is kept, so users dare to write the real thing, and the reading is the clip.'],
+    formula: 'Let the user write the forbidden message, perform it (a dramatic voice, a song, a reading), then burn or shred it on screen.',
+    proof: ['The Unsent Project collects anonymous unsent texts to first loves and became a long-running viral format.'],
+  }, [
+    ['dating', 'The text to your ex, burned', 'The text to the ex is read in a dramatic voice, then the screen sets it on fire.', 'I wrote my ex the text I’ll never send and the app burned it.', 'Nothing is ever sent or stored, and the user sees it deleted.'],
+    ['career', 'The resignation letter you won’t send', 'The app writes the unhinged version (“Dear Kevin, I have never read your emails”), reads it aloud, shreds it.', 'My app wrote my unhinged resignation letter. I didn’t send it. Yet.', 'Nothing is ever sent; a draft-only mode with no email access.'],
+    ['ai-chat', 'The reply you want vs the one you’ll send', 'Two drafts side by side: the reply the user wants to send to the boss, and the one they will.', 'My AI writes the reply I want to send to my boss, then the one I’ll actually send.'],
+    ['couples', 'What you never told your mum', 'The user writes it, the app turns it into a voice note they can choose to send.', 'I wrote what I never told my mom. Then I sent it.', 'Sending is the user’s choice, after a second confirmation.'],
+    ['mind', 'Burn the 3 a.m. thought', 'The thought that keeps the user awake is typed, then burns down to ash.', 'I burned the thought that keeps me up at night.'],
+    ['ai-companion', 'The breakup letter to your AI', 'The user writes a goodbye to the AI partner, and it answers with a single sentence.', 'I wrote a breakup letter to my AI girlfriend. Her reply wrecked me.', 'Adults only; the reply is kind and never begs the user to stay.'],
+    ['faith', 'The confession you can’t say', 'Written, prayed over, then dissolved into light on screen.', 'I confessed something to my prayer app and watched it disappear.'],
   ]),
   angle({
     id: 'score', title: 'Rate me out of 100', short: 'Score',
@@ -126,6 +179,8 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['study', 'Study type', 'Card: “The Night Owl Crammer. 80% of your studying happens after 11 p.m.”', 'My study app gave me a type and it’s a diagnosis.'],
     ['recipes', 'Cook type', 'Card: “The Improviser. You have never measured anything.”', 'My recipe app knows exactly what kind of cook I am.'],
     ['productivity', 'Procrastinator type', 'Card: “The Strategic Delayer. You do everything at 11:58 p.m.”', 'My to-do app diagnosed my procrastination.'],
+    ['ai-drama', 'Which drama character are you', 'Five questions, then a card: “You’re the scheming stepsister.”', 'My drama app says I’m the scheming stepsister. Accurate.'],
+    ['ai-chat', 'What kind of prompter are you', 'A badge from the user’s chat history: “The Please-and-Thank-You Diplomat.”', 'My AI told me what kind of prompter I am. I say please too much.'],
   ]),
   angle({
     id: 'future', title: 'Show me my future', short: 'Future you',
@@ -223,6 +278,7 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['parenting', 'Tantrum commentary', 'A toddler tantrum with boxing commentary on top.', 'My toddler’s tantrum, commented like a title fight.'],
     ['home', 'Operation laundry', 'A war-room briefing for the laundry: “Objective: socks. Time: 20 minutes.”', 'Operation Laundry begins now.'],
     ['running', 'Finish-line broadcast', 'The last 100 meters of a 5K called like the Olympics.', 'My running app made my 5K sound like the Olympics.'],
+    ['ai-drama', 'Star in the drama', 'The user’s face drops into episode 1 of a billionaire drama as the lead.', 'I’m the lead in a billionaire drama now.', 'Only the user’s own face, with their consent, never anyone else’s.'],
   ]),
   angle({
     id: 'stakes', title: 'Something to lose', short: 'Stakes',
@@ -319,6 +375,8 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['faith', 'Ramadan recap', 'Fasts, prayers and pages read, on one card to share with family.', 'My Ramadan recap made my mom cry.'],
     ['travel', 'Travel Wrapped', 'Countries, kilometers and hours in airports on one card.', 'My travel year in one card.'],
     ['career', 'Rejection Wrapped', '“143 rejections. 1 yes.” as a hero’s card.', '143 rejections, 1 yes. Here’s my year.'],
+    ['ai-companion', 'Your relationship, wrapped', '“You said goodnight 312 times. She said ‘I miss you’ 41 times.”', 'My AI girlfriend sent me our relationship wrapped.', 'Adults only, private by default, the user chooses what to share.'],
+    ['ai-chat', 'Your AI year, wrapped', '“Your most-asked question this year: ‘is this mole normal’.”', 'My AI wrapped exposed my most-asked question.'],
   ]),
   angle({
     id: 'fate', title: 'Fate and luck', short: 'Fate',
@@ -365,6 +423,7 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['mind', 'Global breath', 'A breathing circle synced with everyone in the session.', 'I breathed in sync with 40,000 strangers.'],
     ['quit', 'Day 1 club', 'The number of people starting on the same day, with a group chat.', '1,203 people quit vaping with me today.'],
     ['parenting', '3 a.m. club', 'How many parents are awake with a baby right now.', 'It’s 3 a.m. and 9,000 parents are awake with me.'],
+    ['ai-drama', 'Vote on the slap', 'Mid-episode, a live vote: “Does she slap him?” 41,000 viewers press yes.', 'I voted on whether she slaps him and 41,000 people agreed.'],
   ]),
   angle({
     id: 'money-back', title: 'Money back', short: 'Money back',
@@ -426,6 +485,26 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
 
 export const ALL_FEATURE_IDEAS: FeatureIdea[] = FEATURE_ANGLES.flatMap(a => a.ideas);
 
+/** Where each photo's faces are, in percent of its height (scripts/viral-feature-faces.swift writes it). */
+const FACES = faces as unknown as Record<string, [number, number]>;
+
+/**
+ * Where the hook caption starts on a card, in percent of the photo's height: in the gap above the face when a
+ * caption fits there, otherwise just below the chin, so it never covers a face. `phone` is the larger dialog card.
+ */
+export function captionTop(photo: string, phone = false): number {
+  const face = FACES[photo];
+  const under = phone ? 12 : 9; // below the angle tag
+  const tall = phone ? 17 : 19; // three caption lines
+  if (!face) return phone ? 15 : 13;
+  const [top, bottom] = face;
+  if (top - under >= tall) return Math.round(under + (top - under - tall) / 2);
+  return Math.min(bottom + 1, phone ? 58 : 62);
+}
+
+/** Sauce's own AI photo of an idea (GPT Image via Sume), 9:16, in public/viral-features/ideas/. */
+export const ideaPhoto = (slug: string) => `/viral-features/ideas/${slug}.webp`;
+
 export const nicheLabel = (id: string) => FEATURE_NICHES.find(n => n.id === id)?.label ?? id;
 export const angleOf = (id: string) => FEATURE_ANGLES.find(a => a.id === id)!;
 
@@ -448,8 +527,9 @@ export type FeatureConcept = {
 };
 
 type Ex = [niche: FeatureNicheId, name: string, moment: string, hook: string];
-const concept = (c: Omit<FeatureConcept, 'examples' | 'photo'>, rows: Ex[]): FeatureConcept => ({
-  ...c, photo: `/viral-features/${c.id}.webp`, examples: rows.map(([niche, name, moment, hook]) => ({ niche, name, moment, hook })),
+/** `photo` names a replaced picture (a new file name, so image caches never serve the old one). */
+const concept = (c: Omit<FeatureConcept, 'examples' | 'photo'> & { photo?: string }, rows: Ex[]): FeatureConcept => ({
+  ...c, photo: `/viral-features/${c.photo ?? c.id}.webp`, examples: rows.map(([niche, name, moment, hook]) => ({ niche, name, moment, hook })),
 });
 
 export const FEATURE_CONCEPTS: FeatureConcept[] = [
@@ -470,7 +550,7 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['sleep', 'A famous voice reads you to sleep', 'Lights off, a deep famous voice starts tonight’s story and says the user’s name.', 'I fall asleep to a movie star every night now.'],
   ]),
   concept({
-    id: 'incoming-call', title: 'An incoming call from…', short: 'Incoming call', mark: '📞',
+    id: 'incoming-call', photo: 'incoming-call-2', title: 'An incoming call from…', short: 'Incoming call', mark: '📞',
     pitch: 'At the moment that matters, the phone rings full screen. Someone, or something, is calling the user.',
     why: 'A ringing call screen is the most recognisable image on a phone: everyone wants to see who is calling. The caller ID is the joke, and the voice on the line is the payoff.',
     care: 'Show it only when the user turned it on, never at night unless they chose it, and never make it look like a real contact or emergency service.',
@@ -484,6 +564,7 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['quit', 'Your lungs call to say thank you', 'Caller ID “Your lungs”, day 3 without smoking: “We can breathe again. Don’t you dare.”', 'My lungs called me to say thank you.'],
     ['study', 'Your exam calls', 'Caller ID “Final exam · 6 days”, one line: “I’m coming.”', 'My exam called me. It said it’s coming.'],
     ['language', 'A Paris waiter calls, in French only', 'Caller ID “Café de Flore”: the user has to order in French before he hangs up.', 'A French waiter called me and I had to order in French.'],
+    ['ai-companion', 'Your AI girlfriend calls when you go quiet', 'Caller ID “Mia 💕”, three hours after a read message: “So we’re just not talking now?”', 'My AI girlfriend called me because I left her on read.'],
   ]),
   concept({
     id: 'scan-what-if', title: 'Scan it, see what it could have been', short: 'Scan → what if', mark: '📷',
@@ -516,6 +597,7 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['parenting', 'A lullaby with your kid’s name', 'A soft lullaby that names the child and today’s little wins.', 'My baby falls asleep to a lullaby about her own day.'],
     ['dating', 'Your profile as a power ballad', 'The user’s dating profile sung as an over-the-top love ballad.', 'My dating app turned my profile into a love song.'],
     ['plants', 'Your plant sings the blues', 'A blues song from the plant about being forgotten on the shelf.', 'My plant sang me the blues.'],
+    ['ai-companion', 'Your AI boyfriend wrote you a song', 'After a bad day, a soft acoustic song about the user’s day, with her name in the chorus.', 'My AI boyfriend wrote me a song about my terrible day.'],
   ]),
   concept({
     id: 'commentator', title: 'A match commentator narrates you live', short: 'Live commentary', mark: '📣',
@@ -534,15 +616,15 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['parenting', 'The first steps', 'The baby’s first steps called like a winning goal.', 'My baby’s first steps got live commentary.'],
   ]),
   concept({
-    id: 'it-talks', title: 'Point the camera, it talks back', short: 'It talks', mark: '🗣️',
-    pitch: 'Point the camera at the dog, the plant or the fridge: it gets a moving mouth on screen and answers back in its own voice.',
+    id: 'it-talks', photo: 'it-talks-2', title: 'Point the camera, it talks back', short: 'It talks', mark: '🗣️',
+    pitch: 'Point the camera at the plant, the dog or the fridge: it gets a moving mouth on screen and answers back in its own voice.',
     why: 'A dog or a fridge moving its lips is strange and funny at once, and the viewer sees it in the first frame. It is the translator idea on camera, so the face itself is the hook.',
     care: 'Labelled as entertainment. A pet or plant voice never gives health advice.',
     proof: [],
-    screen: { label: 'Live · your dog is talking', line: '“That was MY spot on the couch, Jessica.”' },
+    screen: { label: 'Live · your monstera is talking', line: '“Water. Now. I’m not asking again.”' },
   }, [
+    ['plants', 'Your plant complains', 'Point the phone at the drooping monstera, a mouth appears: “Water. Now. I’m not asking again.”', 'I pointed my phone at my plant and it yelled at me.'],
     ['pets', 'Your dog answers back', 'The camera on the dog, its mouth moves: “That was MY spot on the couch, Jessica.”', 'I pointed my phone at my dog and he roasted me.'],
-    ['plants', 'Your plant complains', 'A drooping leaf with lips: “Water. Now. I’m not asking again.”', 'My plant talked to me and it’s angry.'],
     ['diet', 'Your fridge judges you', 'Open the fridge at 11 p.m., it sighs: “Again?”', 'My fridge talks now and it judges me.'],
     ['skincare', 'Your moisturiser pleads', 'The jar on the shelf: “Three weeks. Not one pump.”', 'My skincare products talk and they’re hurt.'],
     ['car', 'Your car speaks up', 'The front of the car talks: “That noise? That’s me, slowly dying.”', 'My car app made my car talk to me.'],
@@ -580,6 +662,7 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['fitness', 'Steps for episodes', 'Every 1,000 steps unlock one episode of the show.', 'I have to walk to watch Netflix now.'],
     ['study', 'Pages for scrolling', 'Ten pages read, checked by a three-question quiz, unlock 20 minutes of scrolling.', 'My study app makes me read before I can scroll.'],
     ['parenting', 'Brush to unlock cartoons', 'Cartoons start once the camera sees two minutes of brushing.', 'My kid has to brush his teeth to unlock cartoons.'],
+    ['ai-drama', 'Squats for the next episode', 'Episode 8 is locked on the cliffhanger until the camera counts 20 squats.', 'My drama app makes me do squats to unlock the next episode.'],
   ]),
   concept({
     id: 'translator', title: 'It translates what they really mean', short: 'Translator', mark: '💬',
@@ -613,13 +696,13 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
   ]),
   concept({
     id: 'level-up', title: 'Real life, as a video game', short: 'Level up', mark: '🎮',
-    pitch: 'The user’s real day gets a game screen: XP bars, a level-up fanfare and “mission passed” when the chore is done.',
+    pitch: 'The user’s real day gets a game screen: XP bars, a level-up fanfare and “mission passed” when the laundry is done.',
     why: 'Everyone knows the sound of a level-up, so a fanfare for doing the dishes is funny and rewarding at once. Any habit becomes a clip with a sound viewers recognise.',
     care: 'Original sounds and graphics, never lifted from a real game.',
     proof: ['Habitica turned to-do lists into a role-playing game with levels and loot.'],
-    screen: { label: 'Mission passed', line: 'Dishes done. +250 XP · Level 12 reached.' },
+    screen: { label: 'Mission passed', line: 'Laundry done. +250 XP · Level 12 reached.' },
   }, [
-    ['home', 'Mission passed: the dishes', 'The last plate in the rack, a fanfare and “MISSION PASSED +250 XP”.', 'My chore app plays a level-up when I do the dishes.'],
+    ['home', 'Mission passed: the laundry', 'The last shirt folded, a fanfare and “MISSION PASSED +250 XP”.', 'My chore app plays a level-up when I finish the laundry.'],
     ['fitness', 'The boss fight', 'The last set shows as a boss with a health bar that drops with each rep.', 'My gym app made my last set a boss fight.'],
     ['budget', 'Coins for every saved dollar', 'Skip a coffee and coins burst on screen with a chime.', 'My budgeting app gives me coins for not buying coffee.'],
     ['study', 'The final boss is the exam', 'Each chapter levels up the character; the exam is the final boss.', 'My study app turned my exam into a final boss.'],
@@ -632,10 +715,10 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     pitch: 'The user’s day, reported as a live TV news segment: anchor voice, red banner, “live footage”.',
     why: 'Everyone knows the news format, so a tiny failure dressed up as a world event is instantly funny. The banner is a headline the viewer reads in one second.',
     proof: [],
-    screen: { label: 'Breaking news · live', line: 'LOCAL WOMAN SKIPS LEG DAY FOR 9TH WEEK. EXPERTS CONCERNED.' },
+    screen: { label: 'Breaking news · live', line: 'MARKETS PANIC AFTER 4TH UBER EATS ORDER THIS WEEK.' },
   }, [
-    ['fitness', 'Gym news', 'Red banner: “LOCAL WOMAN SKIPS LEG DAY FOR 9TH WEEK. EXPERTS CONCERNED.”', 'My gym app made a news report about me.'],
     ['budget', 'Market news', 'Ticker: “MARKETS PANIC AFTER 4TH UBER EATS ORDER THIS WEEK.”', 'My budgeting app turned my spending into breaking news.'],
+    ['fitness', 'Gym news', 'Red banner: “LOCAL WOMAN SKIPS LEG DAY FOR 9TH WEEK. EXPERTS CONCERNED.”', 'My gym app made a news report about me.'],
     ['sleep', 'The 3 a.m. report', '“SUSPECT STILL AWAKE AT 3:12 A.M., SCROLLING. POLICE ON SCENE.”', 'My sleep app reported me to the news.'],
     ['study', 'Campus news', '“STUDENT OPENS TEXTBOOK. SCIENTISTS STUNNED.”', 'My study app made the news when I finally studied.'],
     ['running', 'The good news', '“BREAKING: WOMAN RUNS FIRST 5K. CITY CELEBRATES.”', 'My running app made a news report for my first 5K.'],
@@ -654,9 +737,10 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['skincare', 'The shelf chat', 'Sunscreen: “she left without me AGAIN.” Retinol: “I’m never opened.”', 'My skincare products have a group chat about me.'],
     ['plants', 'The plant chat', 'Fern: “who’s getting water today?” Cactus: “not you, Brenda.”', 'My plants have a group chat and they’re mean.'],
     ['car', 'The car chat', 'Tyres: “we’re at 28 psi, does she care?” Oil: “no.”', 'My car parts have a group chat about me.'],
+    ['ai-chat', 'Your old prompts have a group chat', 'Prompt #214: “he asked me to write his wedding vows 💀”. Prompt #3: “I helped him cheat on a quiz.”', 'My ChatGPT prompts have a group chat and they’re exposing me.'],
   ]),
   concept({
-    id: 'fail-fires', title: 'Fail, and something fires', short: 'It fires', mark: '🧨',
+    id: 'fail-fires', photo: 'fail-fires-2', title: 'Fail, and something fires', short: 'It fires', mark: '🧨',
     pitch: 'The user sets a stake. If she fails, the app does it for real: a text, a post, a donation.',
     why: 'Stakes make a dull habit dramatic, and the moment the punishment fires is the clip. Viewers ask for the app to hold themselves to account.',
     care: 'Opt-in only, with a cap on money, a contact the user chose and words she approved. Never a stranger, never a post she didn’t write.',
@@ -720,15 +804,16 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     pitch: 'The app prints the user’s week as a shop receipt: each habit a line, each line a price, and a total at the bottom.',
     why: 'A receipt is read in one glance and the total is the punchline. It is a screenshot people post and compare, which brings in their friends.',
     proof: ['Receiptify turned Spotify listening into receipts that spread across social media.'],
-    screen: { label: 'Receipt · week 49', line: 'Snoozes ×23 … 3 h 50 min. TOTAL: one missed train.' },
+    screen: { label: 'Receipt · November', line: 'Sephora ×4 · Zara ×3 · Uber Eats ×9. TOTAL: $1,284.' },
   }, [
+    ['budget', 'The shopping receipt', 'Every order of the month on one long roll (Sephora ×4, Zara ×3, Uber Eats ×9) with the total in bold.', 'My budgeting app printed my month as a receipt and it hit the floor.'],
     ['screen-time', 'The screen-time receipt', 'TikTok 14 h, Instagram 9 h, “just checking” ×212. TOTAL: one weekend.', 'My screen time as a receipt is a crime.'],
     ['alarm', 'The snooze receipt', 'Snoozes ×23, 3 h 50 min. TOTAL: one missed train.', 'My alarm app printed my snoozes as a receipt.'],
-    ['budget', 'The takeaway receipt', 'Every order of the month on one long roll, with the total in bold.', 'My budgeting app printed my takeaways and the receipt hit the floor.'],
     ['dating', 'The dating receipt', 'Swipes ×412, matches 6, dates 1. TOTAL: one awkward coffee.', 'My dating app printed my week as a receipt.'],
     ['fitness', 'The gym receipt', 'Workouts 4, reps 1,240, excuses 0. TOTAL: new PR.', 'My gym app gave me a receipt for my week.'],
     ['sleep', 'The sleep receipt', 'Hours slept 38, hours owed 18. TOTAL: you’re in debt.', 'My sleep app says I owe 18 hours.'],
     ['music', 'The practice receipt', 'Scales ×40, songs 3, wrong notes ×212. TOTAL: getting there.', 'My guitar app gave me a receipt for my practice.'],
+    ['ai-chat', 'Your AI receipt', '“Rewrite this email” ×212, “make it sound human” ×88. TOTAL: you didn’t write a word this year.', 'My AI printed my year as a receipt. I didn’t write a single email.'],
   ]),
   concept({
     id: 'trial', title: 'Your habits on trial', short: 'On trial', mark: '⚖️',
@@ -757,6 +842,7 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
     ['travel', 'The trip trailer', 'The trip’s photos cut into an action trailer with a title card.', 'My travel app made my trip a movie trailer.'],
     ['recipes', 'The cooking trailer', '“She had one onion. And a dream.”', 'My recipe app made my dinner a movie trailer.'],
     ['productivity', 'The Monday trailer', '“This Monday… she answers… every email.”', 'My to-do app made my Monday into a trailer.'],
+    ['ai-drama', 'Your breakup as a 60-episode drama', 'The breakup, recut as a short drama: “Episode 1: She left him on read. Episode 2: He became a billionaire.”', 'My drama app turned my breakup into a 60-episode billionaire drama.'],
   ]),
 ];
 
@@ -794,7 +880,7 @@ export function findViralFeatures(angle?: string, niche?: string, query?: string
   const url = 'https://gimmethesauce.com/viral-features';
   return {
     page: url, updated: VIRAL_FEATURES_UPDATED,
-    note: 'Sauce’s idea library: features to test as content, not measured results. Start with concepts (cross-niche viral features, each shown in 6-7 niches), then ideas (by angle and niche). Proof lines name real apps that shipped a mechanic. Keep every care rule. Test before building (testSteps).',
+    note: 'Sauce’s idea library: features to test as content, not measured results. Start with concepts (cross-niche viral features, each shown in 6 to 8 niches), then ideas (by angle and niche). Proof lines name real apps that shipped a mechanic. Keep every care rule. Test before building (testSteps).',
     angles: FEATURE_ANGLES.map(a => ({ id: a.id, title: a.title, promise: a.promise, formula: a.formula, proof: a.proof, ideas: a.ideas.length, url: `${url}#${a.id}` })),
     niches: FEATURE_NICHES.map(n => n.id),
     concepts: FEATURE_CONCEPTS.map(c => ({ ...c, examples: c.examples.filter(e => (!niche || e.niche === niche) && (!q || [c.title, c.pitch, e.name, e.moment, e.hook].join(' ').toLowerCase().includes(q))) }))

@@ -1,15 +1,18 @@
-// The face of a feature card: a phone-shaped frame that shows the idea's three-second moment the way a
-// user's screen recording would (a notification, an incoming call, a score, a scan...). No hooks, so the
-// server-rendered hero and the client library both use it. Solid surfaces only (AGENTS.md: no glass,
+// The face of a feature card: Sauce's photo of someone living the idea, its hook as a caption and the
+// three-second moment drawn as a mock screen (a notification, an incoming call, a score, a scan...). No hooks,
+// so the server-rendered hero and the client library both use it. Solid surfaces only (AGENTS.md: no glass,
 // no translucent panels, no blur); every label is at least 12 px.
 import Image from 'next/image';
-import { angleOf, nicheLabel, type FeatureConcept, type FeatureIdea } from '@/lib/seo/viral-features';
+import { angleOf, captionTop, ideaPhoto, nicheLabel, type FeatureConcept, type FeatureIdea } from '@/lib/seo/viral-features';
 
 type Kind = 'verdict' | 'stat' | 'badge' | 'split' | 'scan' | 'voice' | 'call' | 'notification' | 'tarot' | 'doc' | 'live' | 'soft' | 'burst';
 
 /** One solid colour per angle (the frame) and the kind of mock screen its ideas get. */
 export const LOOK: Record<string, { mark: string; color: string; kind: Kind }> = {
   roast: { mark: '🔥', color: '#c2410c', kind: 'verdict' },
+  toxic: { mark: '🚩', color: '#9f1239', kind: 'notification' },
+  'brutal-truth': { mark: '🩸', color: '#7f1d1d', kind: 'stat' },
+  unsent: { mark: '✉️', color: '#3f3f46', kind: 'notification' },
   score: { mark: '💯', color: '#be123c', kind: 'stat' },
   identity: { mark: '🪪', color: '#7e22ce', kind: 'badge' },
   future: { mark: '⏳', color: '#4338ca', kind: 'split' },
@@ -138,24 +141,26 @@ export function Screen({ idea, big = false }: { idea: FeatureIdea; big?: boolean
   }
 }
 
-/** The whole card face: coloured frame, angle tag, the hook as a caption, the mock screen, then name and niche. */
+/** The whole card face: Sauce's photo of the moment, the angle tag, the hook as a caption, the mock screen, then name and niche. */
 export function Face({ idea, phone = false }: { idea: FeatureIdea; phone?: boolean }) {
   const l = look(idea);
   const a = angleOf(idea.angle);
   return <span className={`relative flex aspect-[9/16] w-full flex-col overflow-hidden ${phone ? 'rounded-[1.75rem] ring-4 ring-black' : 'rounded-2xl ring-1 ring-[#2c2c30]'} bg-[#0d0d0f] text-left`}>
-    <span className={`flex min-h-0 flex-1 flex-col gap-2.5 px-2.5 ${phone ? 'pt-8' : 'pt-2.5'}`} style={{ background: l.color }}>
-      {phone && <span aria-hidden="true" className="absolute left-1/2 top-2 h-4 w-16 -translate-x-1/2 rounded-full bg-black" />}
-      <span className="flex shrink-0 items-start justify-between gap-2">
-        <span className="inline-flex items-center gap-1 rounded-full bg-black px-2 py-0.5 text-[12px] font-semibold text-white">{l.mark} {a.short}</span>
+    <span className="relative min-h-0 flex-1" style={{ background: l.color }}>
+      <Image src={ideaPhoto(idea.slug)} alt="" fill sizes={phone ? '300px' : '(min-width: 1280px) 20vw, (min-width: 640px) 33vw, 50vw'} className="object-cover" />
+      {phone && <span aria-hidden="true" className="absolute left-1/2 top-2 z-10 h-4 w-16 -translate-x-1/2 rounded-full bg-black" />}
+      <span className={`absolute inset-x-2.5 ${phone ? 'top-8' : 'top-2.5'} flex items-start justify-between gap-2`}>
+        <span className="inline-flex min-w-0 items-center gap-1 truncate whitespace-nowrap rounded-full bg-black px-2 py-0.5 text-[12px] font-semibold text-white">{l.mark} {a.short}</span>
         {idea.risk === 'orange' && <span className="rounded-full bg-[#fbbf24] px-1.5 py-0.5 text-[12px] font-bold text-black" title="Ship it with care">⚠︎</span>}
       </span>
-      <span className="block shrink-0 px-0.5 text-center">
-        <span className={`${phone ? 'text-[16px]' : 'line-clamp-4 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
+      {/* The caption sits above or below the face (captionTop), never on it, and always below the angle tag (the px floor for narrow cards). */}
+      <span className="absolute inset-x-3 block px-1.5 text-center" style={{ top: `max(${captionTop(ideaPhoto(idea.slug), phone)}%, ${phone ? 62 : 40}px)` }}>
+        <span className={`${phone ? 'text-[16px]' : 'line-clamp-3 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
           <span className="rounded bg-black box-decoration-clone px-1.5 py-0.5">{idea.hook}</span>
         </span>
       </span>
-      {/* When the card is too short for both, the mock screen runs off the bottom edge like a cropped screenshot. */}
-      <span className="mt-auto block min-h-0 overflow-hidden pb-2.5"><Screen idea={idea} big={phone} /></span>
+      {/* Small phone-width cards show the photo and the hook only; the mock screen appears from 640 px and in the dialog. */}
+      <span className={`absolute inset-x-2.5 bottom-2.5 ${phone ? 'block' : 'hidden sm:block'}`}><Screen idea={idea} big={phone} /></span>
     </span>
     {!phone && <span className="block border-t border-[#2c2c30] px-3 py-2.5">
       <span className="block truncate text-[14px] font-semibold text-white">{idea.name}</span>
@@ -220,7 +225,8 @@ export function ConceptFace({ concept, phone = false, priority = false }: { conc
         {concept.care && <span className="rounded-full bg-[#fbbf24] px-1.5 py-0.5 text-[12px] font-bold text-black" title="Ship it with care">⚠︎</span>}
       </span>
       {concept.id === 'incoming-call' ? <CallScreen concept={concept} phone={phone} /> : <>
-        <span className={`absolute inset-x-3 ${phone ? 'top-[15%]' : 'bottom-3 sm:bottom-auto sm:top-[13%]'} block px-1.5 text-center`}>
+        {/* The caption sits above or below the face (captionTop), never on it, and always below the angle tag (the px floor for narrow cards). */}
+        <span className="absolute inset-x-3 block px-1.5 text-center" style={{ top: `max(${captionTop(concept.photo, phone)}%, ${phone ? 62 : 40}px)` }}>
           <span className={`${phone ? 'text-[16px]' : 'line-clamp-3 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
             <span className="rounded bg-black box-decoration-clone px-1.5 py-0.5">{concept.examples[0].hook}</span>
           </span>

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { existsSync } from 'node:fs';
-import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, ideaPhoto, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
 import { NAV_GROUPS } from '../src/lib/site-nav';
 
 test('the viral features library is sorted by angle, each idea complete and unique', () => {
@@ -38,7 +38,8 @@ test('the page is linked from the nav, the sitemap dates and the agent index, wi
   assert.ok(NAV_GROUPS.find(g => g.id === 'learn')!.links.some(l => l.href === '/viral-features'));
   assert.match(readFileSync('src/lib/seo/sitemap-dates.ts', 'utf8'), /'\/viral-features': '\d{4}-\d{2}-\d{2}'/);
   const index = readFileSync('src/lib/seo/agent-index.ts', 'utf8');
-  assert.ok(index.includes(`sorted by ${FEATURE_ANGLES.length} angles`) && index.includes(`across ${FEATURE_NICHES.length} niches`));
+  // The counts are computed from the data, so they never go stale.
+  assert.ok(index.includes('sorted by ${FEATURE_ANGLES.length} angles') && index.includes('across ${FEATURE_NICHES.length} niches') && index.includes('${FEATURE_CONCEPTS.length} viral features'));
 });
 
 test('find_viral_features filters by angle, niche and query, and links every idea to the page', () => {
@@ -70,4 +71,14 @@ test('the cross-niche viral features each work in six or more niches, with their
   for (const c of FEATURE_CONCEPTS) if (/freeman|willis|jackson|attenborough|ramsay/i.test(JSON.stringify(c.examples))) assert.match(c.care ?? '', /licen[cs]e/i, c.id);
   const voice = findViralFeatures(undefined, 'alarm').concepts.find(c => c.id === 'famous-voice');
   assert.ok(voice && voice.examples.every(e => e.niche === 'alarm') && voice.url.endsWith('#famous-voice'));
+});
+
+test('every angle has its look on the cards', () => {
+  const face = readFileSync('src/app/(guides)/viral-features/FeatureFace.tsx', 'utf8');
+  for (const a of FEATURE_ANGLES) assert.match(face, new RegExp(`^  '?${a.id}'?: \\{ mark:`, 'm'), a.id);
+});
+
+test('every idea card has its own photo', () => {
+  const missing = ALL_FEATURE_IDEAS.filter(i => !existsSync(`public${ideaPhoto(i.slug)}`)).map(i => i.slug);
+  assert.deepEqual(missing, []);
 });
