@@ -4,6 +4,7 @@ import { validDevice, type DeviceConnection } from '@/lib/device-connection';
 import { useSyncExternalStore } from "react";
 
 import { PROVIDERS, type ProviderId, isProvider } from "@/lib/provider-catalog";
+import { isMonidKey } from '@/lib/live-social';
 import { isSearchProvider, webMode, type SearchProvider, type WebMode } from '@/lib/web-lookup';
 import { isFishModel, isVoiceId, isVoiceSpeed, type FishModel, type MentorVoice } from '@/lib/voice';
 export { PROVIDERS as PROVIDER_INFO, type ProviderId } from "@/lib/provider-catalog";
@@ -22,6 +23,8 @@ export type Settings = {
   hybridSearch?: boolean;
   searchAccess?: Partial<Record<ProviderId, string>>;
   fishKey?: string;
+  /** The visitor's own Monid key, for live TikTok/YouTube/X lookups once Sauce's free quota is used up. */
+  monidKey?: string;
   fishModel?: FishModel;
   voiceSpeed?: number;
   callTranscription?: 'local' | 'fish';
@@ -76,7 +79,7 @@ function credentialMap(raw: unknown): Partial<Record<ProviderId, string>> {
   return Object.fromEntries(Object.entries(raw).filter(([provider, value]) => isProvider(provider) && typeof value === 'string' && value.length > 0 && value.length <= 4096));
 }
 
-function readCredentials(): Pick<Settings, 'keys' | 'spareKeys' | 'searchAccess' | 'fishKey'> {
+function readCredentials(): Pick<Settings, 'keys' | 'spareKeys' | 'searchAccess' | 'fishKey' | 'monidKey'> {
   try {
     let raw = localStorage.getItem(CREDENTIALS_KEY);
     if (raw === null) {
@@ -86,7 +89,8 @@ function readCredentials(): Pick<Settings, 'keys' | 'spareKeys' | 'searchAccess'
     }
     const stored = JSON.parse(raw || '{}');
     const fishKey = typeof stored.fishKey === 'string' && stored.fishKey.length <= 4096 ? stored.fishKey : undefined;
-    return { spareKeys: credentialMap(stored.spareKeys), keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), fishKey };
+    const monidKey = isMonidKey(stored.monidKey) ? stored.monidKey : undefined;
+    return { spareKeys: credentialMap(stored.spareKeys), keys: credentialMap(stored.keys), searchAccess: credentialMap(stored.searchAccess), fishKey, monidKey };
   } catch {
     return { keys: {}, searchAccess: {} };
   }
@@ -95,8 +99,9 @@ function readCredentials(): Pick<Settings, 'keys' | 'spareKeys' | 'searchAccess'
 function writeCredentials(settings: Settings) {
   const keys = credentialMap(settings.keys), searchAccess = credentialMap(settings.searchAccess);
   const fishKey = typeof settings.fishKey === 'string' && settings.fishKey ? settings.fishKey : undefined;
-  if (!Object.keys(keys).length && !fishKey) localStorage.removeItem(CREDENTIALS_KEY);
-  else localStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, ...(Object.keys(settings.spareKeys || {}).length ? {spareKeys:credentialMap(settings.spareKeys)} : {}), searchAccess, ...(fishKey ? { fishKey } : {}) }));
+  const monidKey = isMonidKey(settings.monidKey) ? settings.monidKey : undefined;
+  if (!Object.keys(keys).length && !fishKey && !monidKey) localStorage.removeItem(CREDENTIALS_KEY);
+  else localStorage.setItem(CREDENTIALS_KEY, JSON.stringify({ keys, ...(Object.keys(settings.spareKeys || {}).length ? {spareKeys:credentialMap(settings.spareKeys)} : {}), searchAccess, ...(fishKey ? { fishKey } : {}), ...(monidKey ? { monidKey } : {}) }));
   try { sessionStorage.removeItem(CREDENTIALS_KEY); } catch { /* Nothing to clean up. */ }
 }
 

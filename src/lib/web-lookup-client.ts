@@ -1,6 +1,6 @@
 import type { HistoryMessage } from './chat-history';
 import { cleanLinkedPages, readableLinks as linksIn, unreadableNote, type LinkedPage } from './linked-pages';
-import { cleanLiveSocial, socialIntent, type LiveSocial } from './live-social';
+import { cleanLiveSocial, savedMonidKey, socialIntent, type LiveSocial } from './live-social';
 import { cleanWebLookup, type LookupQuestion, type WebConnection, type WebLookup, type WebMode } from './web-lookup';
 
 // Only recent user text and public product identifiers go to the search provider.
@@ -60,8 +60,9 @@ async function liveSocial(history: HistoryMessage[], signal: AbortSignal, reques
   const app = current.appContext ? { name: current.appContext.name, category: current.appContext.listings[0]?.category } : undefined;
   if (!socialIntent(current.content, app)) return null;
   try {
+    const monidKey = savedMonidKey();
     const response = await request('/api/live-social', { method: 'POST', signal,
-      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question: current.content.slice(0, 2000), ...(app ? { app } : {}) }) });
+      headers: { 'Content-Type': 'application/json', ...(monidKey ? { Authorization: `Bearer ${monidKey}` } : {}) }, body: JSON.stringify({ question: current.content.slice(0, 2000), ...(app ? { app } : {}) }) });
     if (!response.ok) return null;
     const body = await response.json() as { social?: unknown };
     return body.social ? cleanLiveSocial(body.social) || null : null;

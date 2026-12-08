@@ -17,3 +17,11 @@ test('live social results are validated before reaching mentors', () => {
   assert.match(liveSocialText(ok!), /LIVE SOCIAL LOOKUP: found/);
   assert.equal(cleanLiveSocial({ ...ok, posts: [{ ...ok!.posts[0], url: 'https://evil.example/x' }] }), undefined);
 });
+
+test('a quota-exhausted lookup keeps its reason so the visitor can add their own Monid key', async () => {
+  const { isMonidKey } = await import('../src/lib/live-social');
+  assert.ok(isMonidKey('monid_live_Abc123def456'));
+  assert.equal(isMonidKey('sk-123'), false);
+  const quota = cleanLiveSocial({ status: 'unavailable', checkedAt: '2026-12-08T08:00:00Z', query: 'q', platforms: ['tiktok'], days: 7, posts: [], reason: 'quota', note: 'used up' });
+  assert.equal(quota?.reason, 'quota');
+});
