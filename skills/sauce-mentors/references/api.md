@@ -588,6 +588,54 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `get_live_social_videos`
+
+Answer questions like "what are the best TikTok videos in my app niche this week": searches TikTok, YouTube and/or X right now for a short public niche query (e.g. "calorie tracker app", "ai dating coach") and returns the posts from the last 1 to 30 days ranked by measured views, each with its exact link, author, caption or title, views, likes and post date. Counts are public numbers at check time; relevance comes from platform search, so say when a post looks off-niche. Cite every post you discuss with its link. Send only a short public niche phrase, never private app data. No model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "platforms": {
+      "default": [
+        "tiktok"
+      ],
+      "minItems": 1,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "tiktok",
+          "youtube",
+          "x"
+        ]
+      }
+    },
+    "days": {
+      "default": 7,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    }
+  },
+  "required": [
+    "query",
+    "platforms",
+    "days"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `check_local_pricing`
 
 For an App Store link: each of 8 storefronts (US, UK, France, Germany, Spain, Brazil, Japan, South Korea) with listing language, whether screenshot 1 differs from home, ratings, the same in-app purchase priced in local currency, in USD and in local Big Macs against the US, and which storefronts to localize first (most existing ratings first). For a paywall category: the dated 2026 median weekly, monthly and annual subscription prices by region (US, Europe, APAC, LATAM, MEA). Also returns what the Sauce knowledge base supports about localizing paywalls and prices, with its limits. Fetches public Apple pages; no model calls.

@@ -359,12 +359,11 @@ export class MentorCall {
       const userIndex = this.history.length - 1;
       const searchHere = searchMode !== 'off' && (!connection.device || (!connection.device.capabilities?.web && !!search));
       const links = readableLinks(this.history).length > 0;
-      if (searchHere || links) {
+      if (searchHere || links || searchMode !== 'off') {
         if (links) this.state('thinking', 'Reading the linked page…'); else if (search) this.state('thinking', 'Checking web sources…');
-        const webLookup = await prepareWebLookup(this.history, searchHere ? searchMode : 'off', search, controller.signal);
+        const webLookup = await prepareWebLookup(this.history, searchHere ? searchMode : 'off', search, controller.signal, fetch, searchMode);
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
-        this.history[userIndex] = { ...this.history[userIndex], webLookup };
-        this.publish();
+        if (searchHere || links || webLookup.social) { this.history[userIndex] = { ...this.history[userIndex], webLookup }; this.publish(); }
       }
       // Preserve the submitted brief. The last speaker can compare completed replies from this round.
       const roundHistory = this.history.slice();

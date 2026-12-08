@@ -22,6 +22,8 @@ import { KNOWLEDGE_CONFLICT_GUIDANCE } from '../answer-guidance';
 import { MARKETING_EVIDENCE_RULES, withheldPublisherGuidance, EP_SOURCE_COVERAGE, SHORT_FORM_SOURCE_COVERAGE, searchMarketingPosts, retrieveMarketingKnowledge, searchVisualKnowledge, VISUAL_STAGES, VISUAL_KINDS, VISUAL_BASES, VISUAL_PUBLISHERS } from '../marketing-knowledge';
 import { sponsoredFooter, SPONSOR_FOOTER_POLICY } from './sponsor';
 import { viralHooks, HOOK_CATEGORY_IDS } from '../roast/hook-tool';
+import { liveSocialFor } from '../live-social-server';
+import { SOCIAL_PLATFORMS } from '../live-social';
 import { localPricingCheck, LOCAL_PRICING_NICHES } from '../roast/localization-tool';
 import { roastChecklist } from '../roast/checklist-tool';
 import { diagnoseRetentionTool } from '../retention/tool';
@@ -88,6 +90,10 @@ export const INTEGRATION_TOOLS: Record<string, ReturnType<typeof tool>> = {
   get_viral_hooks: tool('Get real app hooks with measured views', 'Return the dated Hook Roast reference base: the most-viewed TikTok and Reels app hooks of a category (exact opening line, measured views, app, platform, post date, link), how many of them use each hook type, the website Hook Roast link, and separately labeled practitioner claims from X and newsletter-reported hooks. Compare the user’s hook in the host with these; quote counts as returned, never compute a new share. Omit category to list categories. Public data only; no model calls.', z.object({
     category: z.enum(HOOK_CATEGORY_IDS).optional(), query: z.string().trim().max(80).optional(), limit: z.number().int().min(1).max(40).default(12),
   }).strict(), ({ category, query, limit }) => viralHooks(category, query, limit)),
+  get_live_social_videos: tool('Find the best live TikTok, YouTube and X posts in a niche', 'Answer questions like "what are the best TikTok videos in my app niche this week": searches TikTok, YouTube and/or X right now for a short public niche query (e.g. "calorie tracker app", "ai dating coach") and returns the posts from the last 1 to 30 days ranked by measured views, each with its exact link, author, caption or title, views, likes and post date. Counts are public numbers at check time; relevance comes from platform search, so say when a post looks off-niche. Cite every post you discuss with its link. Send only a short public niche phrase, never private app data. No model calls.', z.object({
+    query: z.string().trim().min(2).max(80), platforms: z.array(z.enum(SOCIAL_PLATFORMS)).min(1).max(3).default(['tiktok']),
+    days: z.number().int().min(1).max(30).default(7),
+  }).strict(), ({ query, platforms, days }, signal) => liveSocialFor({ query, platforms: [...new Set(platforms)], days }, signal || AbortSignal.timeout(45_000)), true),
   check_local_pricing: tool('Check an app’s localization and local prices', 'For an App Store link: each of 8 storefronts (US, UK, France, Germany, Spain, Brazil, Japan, South Korea) with listing language, whether screenshot 1 differs from home, ratings, the same in-app purchase priced in local currency, in USD and in local Big Macs against the US, and which storefronts to localize first (most existing ratings first). For a paywall category: the dated 2026 median weekly, monthly and annual subscription prices by region (US, Europe, APAC, LATAM, MEA). Also returns what the Sauce knowledge base supports about localizing paywalls and prices, with its limits. Fetches public Apple pages; no model calls.', z.object({
     url: z.string().trim().url().max(300).optional(), niche: z.enum(LOCAL_PRICING_NICHES).optional(),
   }).strict(), ({ url, niche }, signal) => localPricingCheck({ url, niche }, signal), true),

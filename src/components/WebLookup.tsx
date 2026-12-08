@@ -45,10 +45,31 @@ export function WebSearchSettings({ settings, disabled }: { settings: Settings; 
   </fieldset>;
 }
 
+const PLATFORM_LABEL = { tiktok: 'TikTok', youtube: 'YouTube', x: 'X' } as const;
+const compact = (n: number | null) => n === null ? '' : Intl.NumberFormat('en', { notation: 'compact' }).format(n);
+
+function SocialSources({ social, expanded }: { social: NonNullable<WebLookup['social']>; expanded: boolean }) {
+  if (social.status !== 'found') return social.note ? <p role="status" className="mt-3 text-xs text-muted">{social.note}</p> : null;
+  return <details open={expanded || undefined} className="mt-4 rounded-xl border border-line px-4 py-3 text-xs text-muted bg-panel">
+    <summary className="cursor-pointer text-text">{social.posts.length} live {social.platforms.map(p => PLATFORM_LABEL[p]).join('/')} post{social.posts.length === 1 ? '' : 's'} · “{social.query}” · last {social.days} days</summary>
+    <p className="mt-2 text-[11px] text-dim">Ranked by views · checked {new Date(social.checkedAt).toLocaleString()} · shared with all mentors</p>
+    <ul className="mt-3 space-y-2">{social.posts.map(post => <li key={post.url}>
+      <a className="text-sauce underline underline-offset-4 break-words" href={post.url} target="_blank" rel="noreferrer">{post.text.slice(0, 90) || post.url} ↗</a>
+      <span className="ml-2 text-dim">{PLATFORM_LABEL[post.platform]}{post.author ? ` · @${post.author}` : ''}{post.views !== null ? ` · ${compact(post.views)} views` : ''} · {new Date(post.postedAt).toLocaleDateString()}</span>
+    </li>)}</ul>
+  </details>;
+}
+
 export function WebLookupSources({ lookup, expanded = false }: { lookup?: WebLookup; expanded?: boolean }) {
   if (!lookup) return null;
+  const social = lookup.social ? <SocialSources social={lookup.social} expanded={expanded} /> : null;
+  return <>{social}<WebSources lookup={lookup} expanded={expanded} /></>;
+}
+
+function WebSources({ lookup, expanded }: { lookup: WebLookup; expanded: boolean }) {
   const pages = lookup.pages?.length ? <p className="mt-3 text-xs text-muted">Read {lookup.pages.map((page, i) => <span key={page.url}>{i ? ', ' : ''}<a className="text-sauce underline underline-offset-4 break-words" href={page.url} target="_blank" rel="noreferrer">{page.title} ↗</a></span>)} · shared with all mentors</p> : null;
   if (lookup.status === 'off' || lookup.status === 'skipped') return pages || (lookup.note ? <p role="status" className="mt-3 text-xs text-muted">{lookup.note}</p> : null);
+  if (lookup.status === 'unavailable' && lookup.social?.status === 'found') return pages;
   if (lookup.status !== 'searched') return <>{pages}<p role="status" className="mt-3 text-xs text-muted">{lookup.note || 'Web lookup unavailable. Answers use existing context.'}</p></>;
   return <>{pages}<details open={expanded || undefined} className="mt-4 rounded-xl border border-line px-4 py-3 text-xs text-muted bg-panel">
     <summary className="cursor-pointer text-text">{lookup.sources.length} web source{lookup.sources.length === 1 ? '' : 's'} · shared with all mentors</summary>
