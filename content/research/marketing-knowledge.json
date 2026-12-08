@@ -36680,5 +36680,95 @@
     "application": "Sauce synthesis for apps: write 3-5 hooks that keep the same core facts (who, problem, app, timeframe) and vary only the framing; test one that does not name the app up front. A seasonal or unusual character can lift attention, but check what the character connotes for your audience first and keep a plain version as the control.",
     "limits": "Source context: DTC ecommerce supplements (Primal Queen, a beef-organ capsule for women) on Meta, not apps. The video is an unsolicited pitch to Primal Queen recorded live by one strategist; he gives no spend, CPA or ROAS for any ad, and the script he writes was not shown running or measured. Claims about the brand's winners come from what an ad-spy tool showed him; his stage and format judgments are opinion. The brand's health claims (hormones, ferritin, libido) are its ad copy, not facts Sauce endorses. Explicit language throughout.",
     "visuals": []
+  },
+  {
+    "id": "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07",
+    "title": "Lorenzo Pravata (Meta ads): to tell which agency or creative team is better, ignore their ROAS reports and read each one's share of spend; past $20-30K a month make 10+ new concepts a month with 5 hooks each",
+    "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads and performance creative agency owner (growthub.agency); says $100M+ revenue generated for clients",
+    "url": "https://x.com/lorenzo_pravata/status/2129937800745103860",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "coverage": "Two text posts from the same day read in full via the FxTwitter mirror on 2026-12-08: share of spend (2129937800745103860) and creative as the bottleneck (https://x.com/lorenzo_pravata/status/2130030837332939211). No images in either.",
+    "topics": [
+      "compare two agencies",
+      "which agency is better",
+      "agency ROAS reports",
+      "share of spend by team",
+      "several agencies in one account",
+      "concepts per month at $20-30K",
+      "hooks per concept",
+      "lorenzo pravata"
+    ],
+    "activationTopics": [
+      "lorenzopravata",
+      "pravata"
+    ],
+    "activationPhrases": [
+      "two agencies",
+      "several agencies",
+      "which agency is better",
+      "compare agencies",
+      "compare creative teams",
+      "agency sends roas reports",
+      "great roas reports",
+      "how many new concepts and hooks",
+      "new concepts and hooks",
+      "concepts and hooks should we",
+      "25k a month on meta",
+      "20k a month on meta",
+      "30k a month on meta"
+    ],
+    "summary": "Self-reported agency practice (two X posts, 7 Dec 2026). 1) Share of spend is the only agency number he trusts, because many clients also run ads from other teams. Put the team's name in every ad name; each Monday add up 7-day spend per team. If total spend and a team's share both grow, its ads are taking the new budget; a share falling week after week means its ads lose the auction, whatever its report says. A few ads can show great ROAS on a small budget. His accounts: $31K to $52K a week with his share 52% to 63%; a dog treat brand $29K to $47K a week, share 34% to 41%. 2) Between $20K and $30K a month, new ads become what moves the account. His floor: 10 new concepts a month (some clients 16), each a new format, persona, angle or awareness level, 5 hooks on every concept, the old winner left alone while new ones get budget.",
+    "application": "Sauce synthesis: when an in-house creator, a UGC agency and a media buyer feed one app account, tag the source in the ad name and read weekly share of spend next to cost per payer, not instead of it. Proposal.",
+    "limits": "Self-reported DTC clients, no CPA or ROAS for the two accounts; conflict of interest: he sells creative services. Share of spend shows what Meta's auction prefers, not what pays. Complementary with William Kast's share-of-spend test verdicts (https://x.com/williamkast_/status/2124167990484807723). Context-dependent with Thomas Petit's games volume table (thomas-petit-x-creative-volume-by-budget) and Hamza Alsamraee's calculator: about 50 ads a month at $20-30K a month is a DTC agency floor. No conflict found. Test: 10 concepts x 5 hooks a month in a separate ad set for 4 weeks; keep the pace if new concepts take 30%+ of spend and cost per payer rises under 10%.",
+    "visuals": []
+  },
+  {
+    "id": "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07",
+    "title": "Antoine Blanco (PlugKit, $14,950 MRR on TrustMRR): after card-required trials more people were lost to declined cards than to cancellations, a 2-day lift shrank to 3 points over a week, and trial reels brought 7x the trials of Meta ads",
+    "author": "Antoine Blanco (@AntoineBlanco99), founder of PlugKit, a SaaS that lets Claude or ChatGPT run social media and ads; $14,950 MRR and 285 subscriptions shown as verified on TrustMRR (Whop API) on 7 Dec 2026",
+    "url": "https://x.com/AntoineBlanco99/status/2129969945249284274",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "coverage": "Build-in-public post (day 92) read in full via the FxTwitter mirror on 2026-12-08, with its TrustMRR screenshot (revenue proof only, not saved as a visual).",
+    "topics": [
+      "free trial with card",
+      "trial to paid",
+      "declined cards at trial end",
+      "failed payments",
+      "Instagram trial reels vs Meta ads",
+      "Meta CAC limit",
+      "SaaS",
+      "antoine blanco"
+    ],
+    "activationTopics": [
+      "plugkit",
+      "antoineblanco"
+    ],
+    "activationPhrases": [
+      "requires a card",
+      "trial requires a card",
+      "card required trial",
+      "trials pay",
+      "of trials pay",
+      "card declined",
+      "cards declined",
+      "declined cards",
+      "failed payment at trial end",
+      "organic instagram",
+      "instagram worth",
+      "trial reels vs meta",
+      "per customer than my limit",
+      "meta ads cost me",
+      "cac limit"
+    ],
+    "summary": "Self-reported build-in-public numbers (X, 7 Dec 2026, day 92); MRR and subscriptions verified on TrustMRR. PlugKit: $14,950 MRR, 285 subscriptions, 7-day free trial with a card. Trials kept past the first hour, 23-29 Nov: 126, 51 paid (40%); the week before 161, 59 paid (37%); daily rates 23% to 65%. A 55% read from two days after closing an 'access leak' was worth 3 points, not 18, over the full week. The other 60%: 34 cancelled and 40 had their card declined at trial end, more than cancelled; on 22 trials due 7 Dec, 6 paid, 4 cancelled, 12 declined. Sources of 157 kept trials in 7 days: search 54, Instagram trial reels 37, direct 26, own content 19, UGC creators 11, Meta ads 5. Meta since September: EUR 4,966 for 18 payers, EUR 276 each against his EUR 150 limit. Trial reels went 18 to 37 in a week; next, every trial reel starts from a concept that already got views.",
+    "application": "Sauce synthesis: split non-payers into cancelled vs declined before changing the offer; declines call for payment recovery (retries, a card-check email before trial end), not a new paywall. Judge a change on a full week of cohorts. Proposals.",
+    "limits": "Self-reported funnel figures, one young web-billed SaaS, cohorts of 125-160 trials; conflict of interest: he sells PlugKit, which automates posting and ads. Complementary with Ira Bodnar (https://x.com/irabukht/status/2122309140236161464: failed payments about 30% of churn, retries cut churn about half) and Zach Rance's trial-reel routine. No conflict found. Test: a card-check email 24 hours before trial end plus 7 days of retries for two weekly cohorts; keep it if declined trials fall by a third with refunds no higher.",
+    "visuals": []
   }
 ]

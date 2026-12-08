@@ -4708,6 +4708,38 @@
         "answerBoundary": "Self-reported study of winners only, views and saves, no installs; he sells Reelazy."
       },
       {
+        "sourceId": "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2129937800745103860",
+        "sourceTitle": "Lorenzo Pravata: share of spend by team",
+        "question": "We have two agencies making Meta ads for our app and both send great ROAS reports. How do I tell which one is actually better?",
+        "guidance": "Cite Lorenzo Pravata (@lorenzo_pravata): put each team's name in every ad name, add up last-7-day spend per team each Monday, and watch share of spend; a rising share while total grows means Meta trusts that team's ads with new budget, a falling one means they are losing the auction (his accounts: $31K to $52K a week with share 52% to 63%). Check it against cost per payer.",
+        "answerBoundary": "Self-reported DTC agency figures; he sells creative services."
+      },
+      {
+        "sourceId": "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2129937800745103860",
+        "sourceTitle": "Lorenzo Pravata: creative is the bottleneck past $20-30K a month",
+        "question": "We spend about $25K a month on Meta for our app. How many new concepts and hooks should we be making each month?",
+        "guidance": "Cite Lorenzo Pravata (@lorenzo_pravata): between $20K and $30K a month new ads become what moves the account; his floor is 10 new concepts a month (some clients 16), each a new format, persona, angle or awareness level, with 5 hooks each, leaving the old winner alone.",
+        "answerBoundary": "Self-reported DTC agency practice, no CPA data."
+      },
+      {
+        "sourceId": "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07",
+        "sourceUrl": "https://x.com/AntoineBlanco99/status/2129969945249284274",
+        "sourceTitle": "Antoine Blanco: declined cards at trial end",
+        "question": "Our SaaS free trial requires a card but only about 40% of trials pay. Should we change the offer?",
+        "guidance": "Cite Antoine Blanco (@AntoineBlanco99, PlugKit, MRR verified on TrustMRR): split non-payers first; in his week 51 paid, 34 cancelled and 40 had their card declined, so more were lost to the bank than to a decision; fix payment recovery (retries, a card-check email before trial end) before the offer.",
+        "answerBoundary": "Self-reported funnel numbers from one web-billed SaaS over one week."
+      },
+      {
+        "sourceId": "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07",
+        "sourceUrl": "https://x.com/AntoineBlanco99/status/2129969945249284274",
+        "sourceTitle": "Antoine Blanco: trial reels vs Meta ads",
+        "question": "Meta ads cost me way more per customer than my limit. Is organic Instagram worth more of my time for my SaaS?",
+        "guidance": "Cite Antoine Blanco (@AntoineBlanco99): in 7 days Instagram trial reels brought 37 kept trials against 5 from Meta ads, while Meta cost EUR 276 per paying customer against his EUR 150 limit; his next step is to make every trial reel from concepts that already got views.",
+        "answerBoundary": "Self-reported, one week, one SaaS; he sells a tool that automates posting and ads."
+      },
+      {
         "sourceId": "greg-isenberg-ai-agents-guide-2026-12-03",
         "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
         "sourceTitle": "Greg Isenberg: how to get good with AI agents: brief it like a new hire, give it a memory folder, write one-page skills, test with pass or fail evals, keep a taste file, then run parallel agents and nightly reviews",

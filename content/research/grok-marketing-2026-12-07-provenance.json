@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-08",
+  "label": "shared general knowledge / paid ads (Meta) / agency evaluation by share of spend and creative volume past $20-30K a month (Lorenzo Pravata); shared general knowledge / SaaS trial-to-paid / declined cards at trial end and trial reels vs Meta ads (Antoine Blanco) (Grok intake 2026-12-07)",
+  "requestedBy": "Daily Grok marketing intake for 2026-12-07 (docs/grok-marketing-daily.md).",
+  "coverage": "Three X text posts read in full via the FxTwitter mirror on 2026-12-08: Lorenzo Pravata 2129937800745103860 and 2130030837332939211 (no images), Antoine Blanco 2129969945249284274 (one TrustMRR dashboard screenshot, revenue proof only, not saved as a visual). No videos. No visual saved for either note.",
+  "authorGates": {
+    "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07": "Bio: scaling brands past $1M/month on Meta, $100M+ revenue generated for clients; the post gives two client accounts ($31K to $52K a week, $29K to $47K a week). Self-reported; already filed on 2026-11-27; sells Meta creative services.",
+    "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07": "Post and screenshot: $14,950 MRR and 285 active subscriptions on TrustMRR, shown as verified through the Whop API (last updated 7 Dec 2026). Funnel figures self-reported; sells PlugKit."
+  },
+  "notes": [
+    "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07",
+    "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07"
+  ],
+  "course": {
+    "lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07": "Paragraph added to step 8 paid > creative-testing > 'Budget the testing, not just the media'.",
+    "antoine-blanco-plugkit-declined-cards-trial-reels-day-92-2026-12-07": "Paragraph added to step 7 retention > subscription-churn > 'Real cancellations and failed payments'."
+  }
+}
