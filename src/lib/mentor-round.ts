@@ -10,14 +10,14 @@ import { cleanApplePolicyCheck } from './apple-policy-types';
 import { supportsImages, MAX_REQUEST_BYTES } from './chat-types';
 import { splitReply } from './chat-followups';
 import { videoForRequest } from './video-types';
-import { prepareWebLookup } from './web-lookup-client';
+import { prepareWebLookup, readableLinks } from './web-lookup-client';
 import type { WebConnection, WebLookup, WebMode } from './web-lookup';
 import { refreshSearchAccess } from './search-access-client';
 
 export function mentorRequestHistory(history: HistoryMessage[]) {
   const lastUser = history.findLastIndex(m => m.role === 'user');
   history = [...pastTurnMedia(history.slice(0, lastUser)), ...history.slice(lastUser)];
-  const recentLookups = history.filter(m => m.webLookup?.status === 'searched').slice(-2);
+  const recentLookups = history.filter(m => m.webLookup?.status === 'searched' || !!m.webLookup?.pages?.length).slice(-2);
   return history.filter(m => m.content || m.images?.length || m.video || m.imageNames?.length || m.videoName).map(m => {
     const current = m === history[lastUser];
     const appImages = current ? m.appImages || [] : [];
@@ -98,10 +98,12 @@ export async function runMentorRound({ history: originalHistory, hostSlug, parti
   let connection = primary;
   let searchAccess = typeof window !== 'undefined' && hybridSearch && !connection.device
     ? await refreshSearchAccess(connection, signal, request) : connection.searchAccess;
-  if (lookup && (!connection.device || (!connection.device.capabilities?.web && lookup.connection))) {
-    onLookupStatus?.(lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
+  const searchHere = !!lookup && (!connection.device || (!connection.device.capabilities?.web && !!lookup.connection));
+  const links = readableLinks(history).length > 0;
+  if (lookup && (searchHere || links)) {
+    onLookupStatus?.(links ? 'Reading the linked page…' : lookup.mode !== 'off' && lookup.connection ? 'Checking the web for this question…' : '');
     try {
-      const result = await prepareWebLookup(history, lookup.mode, lookup.connection, signal, request);
+      const result = await prepareWebLookup(history, searchHere ? lookup.mode : 'off', lookup.connection, signal, request);
       const index = history.findLastIndex(m => m.role === 'user');
       history[index] = { ...history[index], webLookup: result };
       onLookup?.(result);

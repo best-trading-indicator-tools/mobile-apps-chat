@@ -6,7 +6,7 @@ import type { ModeId } from './modes';
 import type { Settings } from '@/components/settings-store';
 import { activeConnection } from '@/components/settings-store';
 import type { TeamRound } from './mentor-context';
-import { prepareWebLookup } from './web-lookup-client';
+import { prepareWebLookup, readableLinks } from './web-lookup-client';
 import { searchConnection, webMode } from './web-lookup';
 import { mentorRetryContext, runMentorRound } from './mentor-round';
 import { LocalCallTranscriber, VoicePlayer } from './voice-audio';
@@ -357,9 +357,11 @@ export class MentorCall {
       this.history.push(user); this.publish(); submission?.onSent();
       // Search once per question. Every addressed mentor and any single-speaker retry reuse this result.
       const userIndex = this.history.length - 1;
-      if (searchMode !== 'off' && (!connection.device || (!connection.device.capabilities?.web && search))) {
-        if (search) this.state('thinking', 'Checking web sources…');
-        const webLookup = await prepareWebLookup(this.history, searchMode, search, controller.signal);
+      const searchHere = searchMode !== 'off' && (!connection.device || (!connection.device.capabilities?.web && !!search));
+      const links = readableLinks(this.history).length > 0;
+      if (searchHere || links) {
+        if (links) this.state('thinking', 'Reading the linked page…'); else if (search) this.state('thinking', 'Checking web sources…');
+        const webLookup = await prepareWebLookup(this.history, searchHere ? searchMode : 'off', search, controller.signal);
         if (this.ended || epoch !== this.epoch || controller.signal.aborted) return;
         this.history[userIndex] = { ...this.history[userIndex], webLookup };
         this.publish();
