@@ -1,0 +1,54 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
+import { NAV_GROUPS } from '../src/lib/site-nav';
+
+test('the viral features library is sorted by angle, each idea complete and unique', () => {
+  assert.ok(FEATURE_ANGLES.length >= 20, 'roast must be one angle among many');
+  assert.equal(new Set(FEATURE_ANGLES.map(a => a.id)).size, FEATURE_ANGLES.length);
+  assert.equal(new Set(ALL_FEATURE_IDEAS.map(i => i.slug)).size, ALL_FEATURE_IDEAS.length);
+  assert.ok(ALL_FEATURE_IDEAS.length >= 150);
+  for (const a of FEATURE_ANGLES) {
+    assert.ok(a.ideas.length >= 6, a.id);
+    assert.ok(a.why.length >= 2 && a.promise.length > 20 && a.formula.length > 30, a.id);
+    // An angle is a feeling, not a niche: its ideas must span several niches.
+    assert.ok(new Set(a.ideas.map(i => i.niche)).size >= 5, `${a.id} covers too few niches`);
+  }
+  const nicheIds = new Set<string>(FEATURE_NICHES.map(n => n.id));
+  for (const i of ALL_FEATURE_IDEAS) {
+    assert.ok(nicheIds.has(i.niche), i.slug);
+    assert.ok(i.moment.length > 25 && i.hook.length > 10 && i.name.length > 3, i.slug);
+    assert.equal(i.risk === 'orange', Boolean(i.care), `${i.slug}: an orange idea carries its rule, a green one none`);
+  }
+  for (const n of FEATURE_NICHES) assert.ok(ALL_FEATURE_IDEAS.some(i => i.niche === n.id), `no idea for ${n.id}`);
+  assert.equal(FEATURE_TESTS.length, 4);
+  assert.ok(FEATURE_LINES.length >= 5 && FEATURE_TEST_STEPS.length >= 4);
+});
+
+test('the library never claims measured results or recommends unlicensed famous voices', () => {
+  const text = JSON.stringify(FEATURE_ANGLES);
+  assert.doesNotMatch(text, /\b\d+(\.\d+)?[KM]? views\b/i, 'ideas are not measured results');
+  assert.doesNotMatch(text, /morgan freeman|clone (a|the) (celebrity|famous)/i);
+  assert.ok(FEATURE_LINES.some(l => /licen[cs]e/i.test(l.title + l.text)));
+});
+
+test('the page is linked from the nav, the sitemap dates and the agent index, with live counts', () => {
+  assert.ok(NAV_GROUPS.find(g => g.id === 'learn')!.links.some(l => l.href === '/viral-features'));
+  assert.match(readFileSync('src/lib/seo/sitemap-dates.ts', 'utf8'), /'\/viral-features': '\d{4}-\d{2}-\d{2}'/);
+  const index = readFileSync('src/lib/seo/agent-index.ts', 'utf8');
+  assert.ok(index.includes(`sorted by ${FEATURE_ANGLES.length} angles`) && index.includes(`across ${FEATURE_NICHES.length} niches`));
+});
+
+test('find_viral_features filters by angle, niche and query, and links every idea to the page', () => {
+  const all = findViralFeatures();
+  assert.equal(all.angles.length, FEATURE_ANGLES.length);
+  assert.equal(all.matches, ALL_FEATURE_IDEAS.length);
+  const faith = findViralFeatures(undefined, 'faith', undefined, 40);
+  assert.ok(faith.ideas.length >= 5 && faith.ideas.every(i => i.niche === 'faith'));
+  assert.ok(new Set(faith.ideas.map(i => i.angle)).size >= 4, 'a niche gets ideas from several angles');
+  const roast = findViralFeatures('roast', 'budget');
+  assert.ok(roast.ideas.length >= 1 && roast.ideas.every(i => i.angle === 'roast' && i.niche === 'budget'));
+  assert.ok(findViralFeatures(undefined, undefined, 'alarm').ideas.length >= 3);
+  for (const i of all.ideas) assert.match(i.url, /^https:\/\/gimmethesauce\.com\/viral-features#[a-z0-9-]+$/);
+});

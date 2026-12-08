@@ -1,0 +1,473 @@
+// App features built to be filmed: when a user screen-records the feature, the clip is the ad.
+// Sauce's own idea library (8 December 2026), sorted by ANGLE (the feeling that makes people film and share)
+// and tagged by app niche. These are ideas to test, not measured results: the "proof" lines name real apps that
+// shipped the angle, nothing more. The page (/viral-features), the MCP tool find_viral_features and the portable
+// skill all read this file. tests/viral-features.test.ts keeps it consistent.
+
+export const VIRAL_FEATURES_UPDATED = '2026-12-08';
+
+export type FeatureNiche = { id: string; label: string };
+
+export const FEATURE_NICHES = [
+  { id: 'alarm', label: 'Alarm and wake-up' },
+  { id: 'fitness', label: 'Fitness and gym' },
+  { id: 'running', label: 'Running and steps' },
+  { id: 'recipes', label: 'Recipes and cooking' },
+  { id: 'diet', label: 'Calories, diet and fasting' },
+  { id: 'drinks', label: 'Coffee, water and drinks' },
+  { id: 'sleep', label: 'Sleep' },
+  { id: 'skincare', label: 'Skincare and beauty' },
+  { id: 'fashion', label: 'Fashion and outfits' },
+  { id: 'quit', label: 'Quit smoking or drinking' },
+  { id: 'mind', label: 'Mood, journaling and meditation' },
+  { id: 'faith', label: 'Prayer and Bible' },
+  { id: 'astrology', label: 'Astrology and tarot' },
+  { id: 'affirmations', label: 'Affirmations and manifestation' },
+  { id: 'budget', label: 'Budgeting and saving' },
+  { id: 'investing', label: 'Investing' },
+  { id: 'career', label: 'Jobs and career' },
+  { id: 'dating', label: 'Dating' },
+  { id: 'couples', label: 'Couples and friends' },
+  { id: 'parenting', label: 'Parenting' },
+  { id: 'pets', label: 'Dogs and cats' },
+  { id: 'plants', label: 'Plants and gardening' },
+  { id: 'language', label: 'Language learning' },
+  { id: 'study', label: 'Study and reading' },
+  { id: 'music', label: 'Music and singing' },
+  { id: 'screen-time', label: 'Screen time' },
+  { id: 'productivity', label: 'To-do, habits and focus' },
+  { id: 'home', label: 'Cleaning and home' },
+  { id: 'travel', label: 'Travel' },
+  { id: 'weather', label: 'Weather' },
+  { id: 'car', label: 'Cars and driving' },
+  { id: 'photo', label: 'Photo and selfie' },
+  { id: 'gaming', label: 'Gaming and sports' },
+] as const satisfies readonly FeatureNiche[];
+
+export type FeatureNicheId = (typeof FEATURE_NICHES)[number]['id'];
+
+export type FeatureIdea = {
+  slug: string; angle: string; niche: FeatureNicheId; name: string;
+  /** What is on screen in the first three seconds of a user's screen recording. */
+  moment: string;
+  /** A first line a user or the app's account could post over that recording. */
+  hook: string;
+  risk: 'green' | 'orange';
+  /** For orange ideas: what makes it safe to ship. */
+  care?: string;
+};
+
+export type FeatureAngle = {
+  id: string; title: string; short: string;
+  /** The feeling the viewer gets, in one line. */
+  promise: string;
+  why: string[];
+  /** The feature pattern in one line, to apply to any app. */
+  formula: string;
+  proof: string[];
+  ideas: FeatureIdea[];
+};
+
+type Row = [niche: FeatureNicheId, name: string, moment: string, hook: string, care?: string];
+
+const slugify = (s: string) => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function angle(a: Omit<FeatureAngle, 'ideas'>, rows: Row[]): FeatureAngle {
+  return { ...a, ideas: rows.map(([niche, name, moment, hook, care]) => ({ slug: `${a.id}-${slugify(name)}`, angle: a.id, niche, name, moment, hook, risk: care ? 'orange' : 'green', ...(care ? { care } : {}) })) };
+}
+
+export const FEATURE_ANGLES: FeatureAngle[] = [
+  angle({
+    id: 'roast', title: 'Roast me', short: 'Roast',
+    promise: 'The app says out loud what the user already suspects about themselves.',
+    why: ['A user can share a joke at their own expense without looking like they are bragging, and every viewer wonders what the app would say about them. The comment section fills with “do mine”.', 'It only works on the user’s own data. The roast has to quote a real number from their account, or it reads as a generic insult.'],
+    formula: 'Take one number the app already has about the user and turn it into one brutal, funny sentence, read aloud.',
+    proof: ['Cleo, a budgeting app, made “roast mode” on your spending part of its brand.', 'Carrot Weather lets the forecaster insult you, with a personality slider from polite to unhinged.'],
+  }, [
+    ['budget', 'Roast my bank statement', 'The month’s spending scrolls by, then one line: “You spent more on DoorDash than on your future.”', 'I asked my budgeting app to roast me and I need therapy now.'],
+    ['fitness', 'Gym attendance roast', 'A calendar with three gym days out of thirty, then: “Your membership is a donation.”', 'My gym app looked at my month and chose violence.'],
+    ['recipes', 'Fridge roast', 'Photo of the fridge, then a verdict: “Three sauces and no food. Bold.”', 'The app looked in my fridge and asked if I’m okay.'],
+    ['sleep', 'Bedtime roast', 'Last night’s chart with 2:47 a.m. circled: “You had work in five hours. Interesting choice.”', 'My sleep app saw what time I fell asleep and lost respect for me.'],
+    ['music', 'Playlist roast', 'Top songs of the month, then: “This is a breakup playlist and it’s June.”', 'I let an AI roast my playlist. It was right.'],
+    ['career', 'Resume roast', 'The resume with lines highlighted in red: “‘Team player’ is not a skill.”', 'An AI recruiter read my resume and called it a horoscope.'],
+    ['dating', 'Roast my profile', 'The user’s own dating profile, one prompt circled: “Every man on this app wrote this exact sentence.”', 'I let an AI roast my Hinge. I deleted two photos.', 'Only the user’s own profile, never someone else’s.'],
+    ['screen-time', 'Screen time roast', 'Today’s 9 h 12 min, then: “You could have driven to another country.”', 'My phone just roasted me for my screen time.'],
+    ['investing', 'Portfolio roast', 'The portfolio, then a grade: “21/100. Vibes-based investing.”', 'I showed an AI my portfolio and it laughed.'],
+  ]),
+  angle({
+    id: 'score', title: 'Rate me out of 100', short: 'Score',
+    promise: 'A number about the user, with a one-line verdict.',
+    why: ['Everyone wants to know their number, and a number begs comparison: viewers post theirs in the comments, which pushes the video.', 'The verdict line is the shareable part. “63/100” is data; “63/100, giving substitute teacher” is content.'],
+    formula: 'Photo or data in, a score out of 100 and one short verdict out, on one card made to be screenshotted.',
+    proof: ['Yuka scores food and cosmetics from 0 to 100 after a scan, and users film the red scores.'],
+  }, [
+    ['recipes', 'Plate score', 'Photo of dinner, a score counts up to 34/100: “Beige food is not a personality.”', 'My dinner got a 34 and the app was not nice about it.'],
+    ['fashion', 'Outfit score', 'Mirror selfie, 6/10: “Giving substitute teacher.”', 'I let AI rate my outfit every day for a week.', 'Adults only, the user’s own photo, the outfit judged, never the body.'],
+    ['home', 'Room mess score', 'Photo of the bedroom, 9/100: “Archaeologists will study this.”', 'My room got a 9 out of 100.'],
+    ['drinks', 'Latte art score', 'Close-up of the cup, 3/10: “Is that a swan or a crime scene?”', 'An AI barista judged my latte art.'],
+    ['dating', 'Rizz score', 'The user types their opener, it scores 2/10 with a rewrite.', 'My pickup line got a 2 out of 10 rizz score.'],
+    ['sleep', 'Sleep age', 'Morning card: “You are 27. Your sleep is 63.”', 'I’m 27 but my sleep is 63 years old.'],
+    ['fitness', 'Body age', 'After a quick test: “Real age 31. Fitness age 44.”', 'My body is 13 years older than me.'],
+    ['car', 'Parking score', 'Photo of the parked car, 2/10: “The lines were a suggestion?”', 'My parking app rates my parking now.'],
+    ['music', 'Singing score', 'The user sings a line, three judge faces react, 41/100.', 'I sang for AI judges and one walked out.'],
+  ]),
+  angle({
+    id: 'identity', title: 'Tell me who I am', short: 'Identity',
+    promise: 'The app gives the user a label they will repeat to their friends.',
+    why: ['People share what they think says something about them. A funny type (“Certified Snooze Criminal”) becomes a badge, and friends get tagged to find theirs.', 'Labels work best in sets: when there are twelve types, every viewer wants to know which one they are.'],
+    formula: 'Turn the user’s behavior into one of a dozen named types, each with an illustration and a two-line description.',
+    proof: ['Spotify Wrapped’s personality cards are shared every December.', '16Personalities turned four letters into an identity people put in their bios.'],
+  }, [
+    ['alarm', 'Snooze type', 'After a week: “You are a Snooze Negotiator: you bargain with time and always lose.”', 'My alarm app gave me a personality type and it’s an insult.'],
+    ['budget', 'Money personality', 'Card: “The Soft-Life Spender. You treat yourself for surviving Tuesday.”', 'My budgeting app just exposed my money personality.'],
+    ['investing', 'Investor animal', 'Card: “Golden retriever investor: you buy what you love and hold it forever.”', 'Apparently I invest like a golden retriever.'],
+    ['dating', 'Dating archetype', 'Card: “The Situationship Architect.”', 'The app told me my dating type and my friends agreed too fast.'],
+    ['pets', 'Your dog’s personality', 'Photo of the dog: “The Drama Queen. Fake limps for treats.”', 'The app read my dog’s personality and it’s accurate.'],
+    ['study', 'Study type', 'Card: “The Night Owl Crammer. 80% of your studying happens after 11 p.m.”', 'My study app gave me a type and it’s a diagnosis.'],
+    ['recipes', 'Cook type', 'Card: “The Improviser. You have never measured anything.”', 'My recipe app knows exactly what kind of cook I am.'],
+    ['productivity', 'Procrastinator type', 'Card: “The Strategic Delayer. You do everything at 11:58 p.m.”', 'My to-do app diagnosed my procrastination.'],
+  ]),
+  angle({
+    id: 'future', title: 'Show me my future', short: 'Future you',
+    promise: 'The user sees themselves, or their money or body, years from now.',
+    why: ['Your own face or your own bank balance in twenty years is impossible to scroll past, and it carries both fear and hope.', 'It travels best when the user films their own reaction next to the result.'],
+    formula: 'Project the user’s current habit forward with their own data or face, and show both paths: keep going vs change.',
+    proof: ['FaceApp’s old-age filter went around the world in 2019.'],
+  }, [
+    ['quit', 'Future smoker face', 'The user’s face, then the same face at 60 if they keep smoking, then if they quit.', 'This is me at 60 if I don’t quit. I’m quitting.', 'The user’s own face only, labeled as a simulation.'],
+    ['skincare', 'Skin without SPF', 'Selfie, then the same face in ten years without sunscreen.', 'I skipped sunscreen for years. The app showed me the result.', 'The user’s own face only, labeled as a simulation.'],
+    ['investing', 'Retirement age verdict', 'The plan as it stands: “At this rate, you retire at 94.” A slider brings it to 61.', 'My app told me I retire at 94.'],
+    ['budget', 'Your bank in ten years', 'Two lines on a chart: the current habit vs saving $5 a day.', 'I saw my bank account in ten years and changed one habit.'],
+    ['fitness', 'Body in a year', 'An avatar of the user now, then after a year at the current workout rate.', 'The app showed me my body in a year if I keep skipping.', 'An avatar, not a body photo; no weight-loss promise.'],
+    ['screen-time', 'Disappointed future self', 'Opening TikTok shows a short clip of the user’s older self shaking their head first.', 'My future self appears every time I open TikTok.', 'Generated from the user’s own selfie, with their consent.'],
+    ['language', 'You, fluent', 'A clip of the user’s own voice speaking the language fluently, as a goal to reach.', 'I heard myself speaking fluent Spanish. Now I have to earn it.', 'Clone only the user’s own voice, with their consent.'],
+    ['career', 'Career path preview', 'Two timelines: the job as it is in five years vs the switch.', 'The app showed me where my job leads in five years.'],
+  ]),
+  angle({
+    id: 'real-cost', title: 'Say it in hours, years and objects', short: 'Real cost',
+    promise: 'A number the user ignored, turned into something they can feel.',
+    why: ['“$412” means nothing; “a trip to Bali” or “9 years of your life” lands in one second. The conversion is the shock.', 'Viewers redo the math for themselves in the comments.'],
+    formula: 'Convert the user’s habit into hours of life, years, or objects they want.',
+    proof: ['Death Clock, an AI life-expectancy app, spread in 2024 by turning habits into a date.'],
+  }, [
+    ['screen-time', 'Years on your phone', 'Today’s use projected: “At this rate, 9 years of your life on TikTok.”', 'I’m going to spend 9 years of my life on TikTok.'],
+    ['drinks', 'Coffee in trips', '“Your lattes this year = one week in Bali.”', 'I drank a trip to Bali this year.'],
+    ['budget', 'Price in work hours', 'Before checkout: “These sneakers cost 31 hours of your life.”', 'I see every price in hours of my life now.'],
+    ['quit', 'Money saved as objects', 'Counter turning into icons: “You’ve saved 3 jet skis.”', 'Quit vaping 4 months ago. I’ve saved an iPhone.'],
+    ['recipes', 'Cooked vs delivered', 'Each home meal shows what the delivery would have cost: “+$412 this month.”', 'Cooking saved me $412 and the app won’t let me forget it.'],
+    ['gaming', 'Hours into degrees', '“1,200 hours in this game. That’s a master’s degree.”', 'I spent a master’s degree in this game.'],
+    ['productivity', 'Meeting cost meter', 'A live dollar counter during the meeting: “$1,400 so far.”', 'This meeting cost $1,400 and decided nothing.'],
+    ['travel', 'Hours in airports', '“41 hours in airports this year. That’s a season of a show.”', 'I spent a whole season of TV in airports.'],
+  ]),
+  angle({
+    id: 'reveal', title: 'Scan it, see the truth', short: 'Scan and reveal',
+    promise: 'Point the camera, get a hidden truth in one second.',
+    why: ['The payoff is instant and visual: a red light, a hidden ingredient, a price. Viewers want to scan the things in their own home.', 'The scan is the hook; the surprise result is why they stay.'],
+    formula: 'The user points the camera at something they own, and the app reveals what they couldn’t see.',
+    proof: ['Yuka turned scanning a label into a habit and a TikTok genre.', 'Merlin Bird ID names a bird from its song.'],
+  }, [
+    ['skincare', 'Ingredient scan', 'Scan a $90 serum: “87% water. Here are 3 cheaper twins.”', 'I scanned my $90 serum. It’s mostly water.'],
+    ['pets', 'Dog food scan', 'Scan the bag, ingredients flash red and green.', 'I scanned my dog’s food and switched brands.'],
+    ['plants', 'Plant ID with a warning', 'Scan a plant: “Toxic to cats.”', 'I scanned my plant and it’s poisonous to my cat.'],
+    ['car', 'Engine noise check', 'Record the noise: “Likely brake pads. Usual cost: $150 to $300.”', 'I recorded my car’s noise and the app knew.', 'Say “likely”, show a range, and send to a mechanic.'],
+    ['fashion', 'Thrift value scan', 'Scan a $4 jacket: “Resells for about $180.”', 'I found a $4 jacket worth $180.'],
+    ['diet', 'Hidden sugar scan', 'Scan a “healthy” granola: “11 sugar cubes per bowl”, cubes drop on screen.', 'I scanned my healthy breakfast. 11 sugar cubes.'],
+    ['drinks', 'Wine label scan', 'Scan the bottle: tasting notes, food pairing, and the store price.', 'I scanned my $8 wine and the app was kind.'],
+    ['home', 'Listing lie detector', 'Paste a rental ad: “‘Cozy’ means 9 square meters.”', 'I put an apartment listing through a lie detector.'],
+  ]),
+  angle({
+    id: 'voice', title: 'A voice in the app', short: 'Voice',
+    promise: 'A character speaks to the user, so the clip has sound and a face to react to.',
+    why: ['Most app videos are silent screens. A voice gives the viewer something to hear in the first second and the user something to react to.', 'The character is the brand: viewers come back for the voice, not the feature.'],
+    formula: 'Give the app one recurring character voice (drill sergeant, nature narrator, grandmother) or a licensed famous voice, and let it say the key moment.',
+    proof: ['Calm hired Matthew McConaughey to read a sleep story.', 'Hallow, a prayer app, uses licensed voices such as Mark Wahlberg and Jonathan Roumie.', 'Waze sells navigation in licensed celebrity voices.'],
+  }, [
+    ['alarm', 'Narrator alarm', 'A deep documentary voice: “Day 3. The subject has once again chosen the snooze button.”', 'My alarm narrates my mornings like a nature documentary.'],
+    ['fitness', 'Drill sergeant coach', 'A sergeant voice that gets louder with each skipped day.', 'I skipped leg day and my app started yelling.'],
+    ['recipes', 'Angry chef', 'A chef voice reacts to the photo of the plate: “Raw. Raw!”', 'I let an AI chef judge my dinner and he called it a crime scene.'],
+    ['recipes', 'Disappointed nonna', 'A grandmother voice: “Cream in the carbonara? I’m calling your mother.”', 'My recipe app has a nonna and she hates me.'],
+    ['affirmations', 'Aggressive affirmations', '“YOU ARE WORTHY OF LOVE. SAY IT BACK.” in a drill-sergeant voice.', 'I tried aggressive affirmations and I’ve never felt more loved.'],
+    ['faith', 'A call at prayer time', 'An incoming call screen, then a warm voice says one line just for the user.', 'I got a call at prayer time and I’m not okay.'],
+    ['mind', 'Unhinged calm voice', '“Breathe in… you have 47 unread emails. Breathe out.”', 'Meditation for people who can’t meditate.'],
+    ['running', 'Pace commentator', 'A sports commentator calls the run live: “A grandmother has just passed him.”', 'My running app said a grandma passed me.'],
+    ['language', 'The teacher calls you', 'A real incoming call where the tutor only speaks the target language.', 'An Italian grandma called me and I had to answer in Italian.'],
+  ]),
+  angle({
+    id: 'alive', title: 'Things that talk back', short: 'It talks',
+    promise: 'A plant, a pet, a bank account or a car has feelings and texts the user.',
+    why: ['A screenshot of a plant texting “nice of you to visit” is a joke anyone gets. It works as a notification, a widget and a video.', 'The guilt is gentle and the object becomes a character people get attached to.'],
+    formula: 'Give the thing the app tracks a voice and a mood, and let it message the user in character.',
+    proof: ['Finch makes self-care a little bird that grows when you look after yourself.', 'Tamagotchi made a pet that needs you a global craze.'],
+  }, [
+    ['plants', 'Passive-aggressive plant', 'Notification: “Nice of you to remember I exist. Water. Now.”', 'My plant texts me passive-aggressive messages.'],
+    ['pets', 'Your dog’s inner voice', 'A video of the dog with its voiceover: “She left. She is never coming back. Oh she’s back.”', 'The app gave my dog an inner voice and now I can’t unhear it.'],
+    ['investing', 'Stock texts like an ex', 'After a sale: “u up? I went up 12% since you left.”', 'The stock I sold just texted me like an ex.'],
+    ['car', 'Car texts you', '“It’s been 9,000 miles. I would like my oil changed. Please.”', 'My car texted me about its oil change.'],
+    ['budget', 'Savings goal as a pet', 'The savings goal is a hamster that looks thinner when the user overspends.', 'My savings goal is a hamster and it’s starving.'],
+    ['music', 'Guitar guilt trip', '“It’s been 6 days. I’m just going to sit here in the corner.”', 'My guitar texted me “it’s been 6 days”.'],
+    ['quit', 'Lungs voice note', 'A voice note from the user’s lungs on day 30: “we can breathe.”', 'My lungs left me a voicemail.'],
+    ['faith', 'Prayer candle', 'A candle that stays lit while the streak lasts and flickers when the user is about to miss.', 'Day 41 of not letting my candle go out.'],
+  ]),
+  angle({
+    id: 'main-character', title: 'Main character', short: 'Main character',
+    promise: 'The user’s dull day becomes a movie trailer, a documentary or a sports final.',
+    why: ['Everyone wants to be the hero. Cinematic music over doing the dishes is a contrast that makes people laugh and share.', 'The user brings their own footage, so every video is different.'],
+    formula: 'Take the user’s data or clip and render it as an epic format: trailer, documentary, match commentary, news report.',
+    proof: [],
+  }, [
+    ['study', 'Exam trailer', '“In 14 days… one student… must face… organic chemistry.”', 'My study app turned my exam into a movie trailer.'],
+    ['sleep', 'Sleep as a final', 'Last night commented like a football final: “He wakes at 3:12! Can he get back?”', 'My sleep got commented like the World Cup final.'],
+    ['productivity', 'Your week as a horror film', 'Calendar shown with horror music: “Five meetings. No lunch.”', 'My calendar turned my week into a horror trailer.'],
+    ['travel', 'Trip as a movie', 'The trip’s photos cut into a 15-second trailer with a title card.', 'The app made my vacation into a movie trailer.'],
+    ['mind', 'Journal documentary', 'The week’s journal read by a documentary narrator.', 'My journal narrated like a nature documentary is the saddest thing I’ve heard.'],
+    ['parenting', 'Tantrum commentary', 'A toddler tantrum with boxing commentary on top.', 'My toddler’s tantrum, commented like a title fight.'],
+    ['home', 'Operation laundry', 'A war-room briefing for the laundry: “Objective: socks. Time: 20 minutes.”', 'Operation Laundry begins now.'],
+    ['running', 'Finish-line broadcast', 'The last 100 meters of a 5K called like the Olympics.', 'My running app made my 5K sound like the Olympics.'],
+  ]),
+  angle({
+    id: 'stakes', title: 'Something to lose', short: 'Stakes',
+    promise: 'Skipping costs the user something: money, a streak, a pet, their pride.',
+    why: ['Fear of losing moves people more than the promise of a gain, and a loss on camera is drama.', 'The punishment itself is the clip: the tree dying, the dollar leaving, the message going out.'],
+    formula: 'Let the user put something at stake on their goal and make the loss visible and a little funny.',
+    proof: ['Forest grows a tree while you stay off your phone and kills it if you leave.', 'stickK and Beeminder made commitment contracts with real money a product.', 'Duolingo’s streak is the reason many users open it.'],
+  }, [
+    ['alarm', 'Snooze tax', 'Each snooze moves $1 to the roommates’ pot, with a cash-register sound.', 'Every snooze costs me $1 and my roommates are getting rich.', 'Opt-in, a cap per week, and the money can be withdrawn.'],
+    ['fitness', 'Skip and they’ll know', 'A missed workout sends a message to a friend the user picked.', 'If I skip the gym, my app texts my best friend.', 'The user picks the contact and the message in advance.'],
+    ['productivity', 'Streak funeral', 'The broken 87-day streak gets a tombstone and a eulogy.', 'My 87-day streak died. The app held a funeral.'],
+    ['screen-time', 'Focus city burns', 'A small city builds while the user stays focused and burns if they leave.', 'I left the app for two seconds and my city burned.'],
+    ['study', 'Study pet', 'A pet that gets sad, then sick, when study sessions are missed.', 'I killed my study pet by opening Instagram.'],
+    ['dating', 'No-contact streak', 'Day 23 of not texting the ex, with a big red button that resets it.', 'Day 23 of not texting him. The app is my sponsor.'],
+    ['quit', 'Relapse heads-up', 'A slip sends a supportive message to a buddy, not a public post.', 'If I vape, my little sister gets a message.', 'Supportive wording, a buddy chosen by the user, never public.'],
+    ['diet', 'Fast boss fight', 'The fast is a boss with health draining hour by hour; eating early gives it back.', 'Hour 16. The hunger boss is at 4%.'],
+  ]),
+  angle({
+    id: 'prove-it', title: 'Prove it in real life', short: 'Prove it',
+    promise: 'The app won’t stop until the user does something physical in front of the camera.',
+    why: ['The mission is absurd and visual: scanning a toothbrush at 6 a.m., screaming an affirmation. People film the struggle.', 'It also works: getting up to do the mission is what wakes people.'],
+    formula: 'Make the user complete a real-world action, checked by the camera, mic or sensors, to stop the alarm or unlock the reward.',
+    proof: ['Alarmy calls itself the most annoying alarm in the world: it stops only after a photo, a math problem or shaking the phone.'],
+  }, [
+    ['alarm', 'Scan your toothbrush', 'The alarm rings until the user scans their toothbrush in the bathroom.', 'My alarm only stops when I scan my toothbrush.'],
+    ['affirmations', 'Say it to stop it', 'A volume meter: the alarm stops only when the affirmation is said loud enough.', 'My alarm won’t stop until I scream “I am HIM”.'],
+    ['faith', 'Face the qibla', 'The Fajr alarm stops when the phone faces the qibla.', 'My alarm only stops when I face Mecca.'],
+    ['fitness', '20 squats to unlock', 'The camera counts 20 squats before social apps open.', 'I have to do 20 squats to open Instagram.'],
+    ['screen-time', 'Confess to unlock', 'Unlocking TikTok means saying “I am choosing to scroll” out loud.', 'I have to confess out loud to open TikTok.'],
+    ['drinks', 'Show me the glass', 'A photo of a full glass of water is the only way to stop the reminder.', 'My water app wants proof now.'],
+    ['home', 'Photo of the made bed', 'The morning checklist only completes with a photo of the made bed.', 'My app won’t start my day until I make my bed.'],
+    ['pets', 'Walk check-in', 'The walk counts only when the GPS shows the user actually left the house.', 'My dog’s app knows if I faked the walk.'],
+  ]),
+  angle({
+    id: 'overkill', title: 'Absurdly serious', short: 'Overkill',
+    promise: 'A tiny problem gets a legal, military or corporate-grade solution.',
+    why: ['The joke is the mismatch: a formal legal notice about dishes. Anyone gets it, and it is easy to send to the person concerned.', 'Keep it a joke the user chooses to send. A letter that pretends to be from a real lawyer is not a joke.'],
+    formula: 'Answer an everyday annoyance with the tone and format of a serious institution.',
+    proof: ['DoNotPay made the “robot lawyer” famous, and was ordered by the FTC in 2024 to stop claims it could not back: keep the seriousness a joke, not a promise.'],
+  }, [
+    ['home', 'Legal notice to the roommate', 'A formal letter with a seal: “Re: The Dishes, Case No. 47.”', 'I sent my roommate a legal notice about the dishes.', 'Clearly a parody: no fake law firm, no real legal threat.'],
+    ['astrology', 'Mercury retrograde excuse', 'An official-looking letter to the boss blaming the planets for being late.', 'I sent my boss a doctor’s note from Mercury.'],
+    ['affirmations', 'Order confirmed by the universe', '“Your manifestation has shipped. Estimated delivery: March.”', 'The universe just emailed me a delivery date.'],
+    ['productivity', 'Fired by your to-do list', 'Three missed tasks: a termination letter from “Management”.', 'My to-do app fired me.'],
+    ['couples', 'Fight referee', 'Both sides typed in, a judge gavel, a verdict and a sentence.', 'We let an AI judge our fight. I lost.'],
+    ['budget', 'Debt as a boss fight', 'The credit card is a boss with a health bar that drops with each payment.', 'Credit card boss: 34% health left.'],
+    ['diet', 'Leftover rescue mission', 'A countdown: “The lasagna has 14 hours to live.”', 'My leftovers have 14 hours to live.'],
+    ['career', 'LinkedIn translator', '“I’m thrilled to announce” translated into plain English.', 'I translated my boss’s LinkedIn post into English.'],
+  ]),
+  angle({
+    id: 'compete', title: 'Beat the world', short: 'Compete',
+    promise: 'The user sees where they rank against everyone else, or races a clock.',
+    why: ['“Better than 93% of users” is a brag and a challenge at once. Viewers try to beat it and post their result.', 'Speedruns and leaderboards give a reason to film several attempts.'],
+    formula: 'Rank the user against all users or a clock, and show the percentile or the time on a shareable card.',
+    proof: ['Duolingo’s weekly leagues and Strava’s segment leaderboards keep people coming back to beat someone.'],
+  }, [
+    ['recipes', 'Recipe speedrun', 'A timer against the recipe’s time and a world leaderboard.', 'I speedran a lasagna. World rank 212.'],
+    ['mind', 'Breath-hold ranking', 'Hold your breath, then “longer than 93% of users”.', 'I held my breath longer than 93% of people on this app.'],
+    ['language', 'Accent score race', 'Say the phrase, get an accent score, compare with friends.', 'My French accent is 12% French.'],
+    ['home', 'Speed clean', 'A 15-minute timer, a crowd cheering at the end, the time posted.', 'I cleaned my kitchen in 11 minutes with a stadium cheering.'],
+    ['study', 'Reading speed rank', 'A one-minute read, then the percentile.', 'I read slower than 80% of people.'],
+    ['running', 'Ghost race', 'Race the user’s own best time shown as a ghost runner.', 'I raced my own ghost and lost.'],
+    ['gaming', 'Rage quit counter', 'A monthly count of rage quits against the community.', 'I rage quit 34 times this month. Top 5%.'],
+    ['drinks', 'Water league', 'Weekly hydration league with friends and promotion zones.', 'I got relegated in the water league.'],
+  ]),
+  angle({
+    id: 'friends', title: 'Bring friends in', short: 'Friends',
+    promise: 'Friends become part of the feature: they wake you, bet on you or vote.',
+    why: ['Every user brings people in, which is distribution the app does not pay for.', 'Friends turn a private habit into a group story worth filming.'],
+    formula: 'Give the user’s friends a role in the feature: a voice, a vote, a bet or a witness.',
+    proof: ['BeReal and the Locket widget grew because using them meant bringing friends.'],
+  }, [
+    ['alarm', 'Friends’ voice notes as alarm', 'The alarm plays a voice note a friend recorded last night.', 'My friends control my alarm and they are evil.'],
+    ['study', 'Friends bet you fail', 'Friends bet points that the user won’t study tonight; the timer proves them wrong.', 'My friends bet I won’t study tonight. Watch.'],
+    ['fashion', 'Group votes the outfit', 'Two outfits sent to the group, votes come in live.', 'My group chat picks my outfit every day now.'],
+    ['couples', 'Couple wrapped', 'Who says sorry first, who picks the movie, shared by both.', 'Our couple stats exposed who apologizes first.', 'Both partners opt in.'],
+    ['fitness', 'Duo streak', 'One person skips, both lose the streak.', 'My best friend skipped the gym and ruined both our streaks.'],
+    ['language', 'Family league', 'The family’s weekly ranking, with the last place named.', 'I’m last in my family’s Spanish league.'],
+    ['sleep', 'Snore battle', 'Two roommates’ snore recordings, loudness compared.', 'My boyfriend snores louder than a truck. Proof.', 'Both people opt in to the recording.'],
+    ['astrology', 'Compatibility with a friend', 'Both birthdays in, a compatibility card with a cheeky verdict.', 'Me and my best friend are “a car crash in slow motion”.'],
+  ]),
+  angle({
+    id: 'recap', title: 'Wrapped', short: 'Recap',
+    promise: 'A month or year of the user’s data, turned into cards they want to post.',
+    why: ['Recaps are identity content: people post them to say who they are, and each share carries the app’s name.', 'A savage title on the first card does more than ten charts.'],
+    formula: 'At the end of a month or year, give the user a few vertical cards with their numbers, a title and a ranking.',
+    proof: ['Spotify Wrapped takes over feeds every December.', 'Duolingo’s Year in Review copies the format for learning.'],
+  }, [
+    ['alarm', 'Snooze Wrapped', '“214 snoozes. Title: Certified Snooze Criminal.”', 'My alarm app made me a Wrapped and it’s a crime record.'],
+    ['budget', 'Money Wrapped', '“Top merchant: DoorDash. You visited 112 times.”', 'My budget Wrapped is humiliating.'],
+    ['diet', 'Food Wrapped', '“You ate 14 kg of pasta this year.”', 'I ate 14 kilos of pasta this year.'],
+    ['screen-time', 'Screen time Wrapped', '“41 days on your phone this year.”', 'I spent 41 days on my phone this year.'],
+    ['productivity', 'Procrastination Wrapped', '“You postponed ‘call mom’ 47 times.”', 'My to-do app counted how many times I postponed calling my mom.'],
+    ['faith', 'Ramadan recap', 'Fasts, prayers and pages read, on one card to share with family.', 'My Ramadan recap made my mom cry.'],
+    ['travel', 'Travel Wrapped', 'Countries, kilometers and hours in airports on one card.', 'My travel year in one card.'],
+    ['career', 'Rejection Wrapped', '“143 rejections. 1 yes.” as a hero’s card.', '143 rejections, 1 yes. Here’s my year.'],
+  ]),
+  angle({
+    id: 'fate', title: 'Fate and luck', short: 'Fate',
+    promise: 'A daily pull, sign or prediction the user reacts to on camera.',
+    why: ['A card flip or a daily sign is a small moment of suspense every day, which makes a habit and a video format.', 'People share the pulls that feel uncannily right, and argue with the ones that don’t.'],
+    formula: 'Give the user a daily reveal with suspense (a flip, a countdown) and a verdict that feels personal.',
+    proof: ['Co-Star became known for blunt daily astrology push notifications that people screenshot.'],
+  }, [
+    ['astrology', 'Brutally honest horoscope', 'Today’s horoscope with no sugarcoating: “You are the problem today.”', 'My horoscope app just told me I’m the problem.'],
+    ['astrology', 'Live tarot pull', 'A card flips with a dramatic sound; the reader gasps.', 'My tarot app pulled a card and said “oh no, not you again”.'],
+    ['astrology', 'Tarot for petty decisions', 'A full spread for “should I text him”.', 'I let tarot decide if I should text my ex.'],
+    ['faith', 'Verse for this moment', 'The user types how they feel; one verse appears, read slowly.', 'I told the app I was about to give up and it sent me this.'],
+    ['affirmations', 'Daily luck score', 'A morning luck score with one thing to do today.', 'My luck score today is 94. Watch me use it.'],
+    ['mind', 'Dream decoder', 'The user describes a dream; a dramatic reading comes back.', 'I told the app my teeth fell out and it said “call your mother”.'],
+    ['weather', 'Your day’s forecast', 'A weather report about the user’s mood, not the sky.', 'Forecast: emotional storm, 90% chance of crying at ads.'],
+    ['dating', 'Will they text back', 'A countdown with odds that the match replies tonight.', 'The app gave me odds that he texts back.', 'Labeled entertainment; built only from the user’s own chat timing.'],
+  ]),
+  angle({
+    id: 'transform', title: 'Before and after', short: 'Before/after',
+    promise: 'The user sees their thing transformed: a room, a haircut, a photo, a plan.',
+    why: ['Before and after is the oldest payoff in video: the swipe between the two is the moment people wait for.', 'It works best on the user’s own stuff, so every result is new.'],
+    formula: 'Take a photo of the user’s thing and show the transformed version with a swipe or a wipe.',
+    proof: ['Remini’s photo enhancement and FaceApp’s filters spread through before-and-after clips.'],
+  }, [
+    ['home', 'Room redesign', 'Photo of the dull bedroom, wipe to the redesigned room, shop list below.', 'I let AI redesign my ugly bedroom.'],
+    ['fashion', 'Haircut try-on', 'Selfie, then bangs, a buzz cut, a bob, swiped one by one.', 'I tried bangs on AI before cutting them.'],
+    ['photo', 'Old photo revival', 'A faded family photo restored and gently animated.', 'I brought my grandparents’ wedding photo back to life.', 'Only the user’s own family photos.'],
+    ['plants', 'Garden plan', 'Photo of an empty balcony, then the planted version with plant names.', 'My empty balcony, then what the app planned.'],
+    ['fashion', 'Tattoo on your skin', 'The design placed on the user’s arm before booking.', 'I tried my tattoo on before getting it. Good thing.'],
+    ['recipes', 'Leftovers to dinner', 'Photo of random leftovers, then the finished plate.', 'This app made dinner out of four random leftovers.'],
+    ['skincare', 'Makeup try-on', 'Three looks on the user’s face, swiped.', 'I tried three looks without opening a palette.'],
+    ['car', 'Car wrap preview', 'The user’s car in five colors.', 'I wrapped my car five times without paying.'],
+  ]),
+  angle({
+    id: 'together', title: 'Together, live', short: 'Together',
+    promise: 'A real live counter shows the user they are not alone.',
+    why: ['A big live number (“12,481 people praying with you right now”) gives a feeling of belonging that people film and share.', 'It must be real. A made-up counter is fake social proof.'],
+    formula: 'Show the real number of people doing the same thing right now, with a map or a counter.',
+    proof: [],
+  }, [
+    ['faith', 'Praying with you now', 'A live counter and a world map of people praying at this minute.', 'I asked strangers to pray for my mom. Look at this number.'],
+    ['study', 'Live study hall', '“8,412 people studying with you right now”, with a quiet timer.', 'Studying with 8,412 strangers right now.'],
+    ['running', 'Run with the world', 'A map of everyone running this morning in the user’s city.', '2,300 people in my city ran before me today.'],
+    ['mind', 'Global breath', 'A breathing circle synced with everyone in the session.', 'I breathed in sync with 40,000 strangers.'],
+    ['quit', 'Day 1 club', 'The number of people starting on the same day, with a group chat.', '1,203 people quit vaping with me today.'],
+    ['parenting', '3 a.m. club', 'How many parents are awake with a baby right now.', 'It’s 3 a.m. and 9,000 parents are awake with me.'],
+  ]),
+  angle({
+    id: 'money-back', title: 'Money back', short: 'Money back',
+    promise: 'The app finds money or a win the user did not know they had.',
+    why: ['“This app got me $600” is the most saved type of claim: viewers want the same and keep the video for later.', 'It must be true for most users, and the number must be the user’s own.'],
+    formula: 'Find money owed, money wasted or value hidden, and show the amount recovered on screen.',
+    proof: ['Rocket Money built its brand on canceling forgotten subscriptions.', 'AirHelp claims compensation for delayed flights.'],
+  }, [
+    ['travel', 'Delayed flight refund', 'A delayed flight, then a claim, then “$600 approved”.', 'This app got me $600 for a delayed flight.'],
+    ['budget', 'Subscription graveyard', 'Tombstones for each forgotten subscription, with a cancel button.', 'I’m paying for 4 apps I haven’t opened since 2024.'],
+    ['career', 'Salary truth', '“People in your role and city earn $18K more.”', 'I found out I’m underpaid by $18K.'],
+    ['fashion', 'Closet resale value', 'Scan the closet: “About $1,240 you could sell.”', 'My closet is worth $1,240 and I had no idea.'],
+    ['budget', 'Price drop refund', 'A purchase dropped in price; the app files for the difference.', 'The app got me $40 back on something I already bought.'],
+    ['car', 'Parking ticket fighter', 'A ticket photo, a drafted appeal, the outcome shared later.', 'The app wrote my parking ticket appeal. Update in two weeks.', 'Show real outcomes, wins and losses; no promised result.'],
+  ]),
+  angle({
+    id: 'tears', title: 'Make them cry', short: 'Emotion',
+    promise: 'A moment that makes the user, or their family, emotional.',
+    why: ['Tears are shared to family and close friends, a different audience from jokes and often an older one.', 'This is the angle for sensitive niches (faith, grief, health): never mock the faith or the illness; let the feature say something kind.'],
+    formula: 'Use the user’s own memories, people or progress to produce one moving moment, then let them send it to someone.',
+    proof: ['StoryWorth turns a parent’s answers to weekly questions into a printed book.'],
+  }, [
+    ['parenting', 'Grandma interview', 'The app interviews grandma with ten questions and returns a short documentary.', 'I let an app interview my grandma. I’m crying.'],
+    ['faith', 'Prayer answered wall', 'Users mark prayers as answered; the counter and stories scroll by.', 'Three months ago I posted this prayer. Today I marked it answered.'],
+    ['pets', 'Letter from your dog', 'A letter from the dog to the user on its birthday, read aloud.', 'My dog wrote me a letter for his 10th birthday.'],
+    ['mind', 'Note to your past self', 'A year-ago journal entry next to today’s, with a note between them.', 'The app showed me what I wrote a year ago. Look how far.'],
+    ['quit', 'Day 365 message', 'A video of the user’s day-1 selfie next to day 365.', 'One year sober. The app showed me day one.'],
+    ['fitness', 'One-year progress reel', 'Every check-in photo stitched into a ten-second reel.', 'One year of showing up in ten seconds.', 'Progress the user chooses to show; no body-shaming captions.'],
+  ]),
+  angle({
+    id: 'prank', title: 'Prank and escape', short: 'Prank',
+    promise: 'A harmless trick the user plays on themselves or on a friend who is in on it.',
+    why: ['Reaction videos are a format of their own, and a prank feature hands users the setup.', 'The rule: the target laughs at the end, or it does not ship.'],
+    formula: 'Give the user a harmless setup (a fake call, a dramatic message) and let them film the reaction.',
+    proof: [],
+  }, [
+    ['dating', 'Escape call', 'One tap during a bad date and the phone rings with a realistic emergency call.', 'Bad date? This app calls you with an emergency.'],
+    ['couples', 'Dramatic narration for a friend', 'Send a friend a narrated recap of their day in a documentary voice.', 'I sent my best friend a documentary about her day.', 'Only facts the friend shared, and they are in on it.'],
+    ['recipes', 'Secret vegan swap', 'A plan that hides the vegan swap from a meat-loving family member, with the reveal at the end.', 'I fed my carnivore dad vegan for a week. He didn’t notice.', 'No hidden allergens; reveal it at the end.'],
+    ['music', 'Duet with a legend', 'The user sings a line, a famous-style character voice answers.', 'I did a duet with an AI legend.', 'An original character voice or a licensed one, labeled as AI.'],
+    ['parenting', 'A call from a dragon', 'A fictional dragon calls the kid to congratulate them on homework.', 'A dragon called my son about his homework.'],
+    ['gaming', 'Trash-talking bot', 'The chess or quiz bot trash-talks every move in a funny voice.', 'This chess bot roasts every move I make.'],
+  ]),
+  angle({
+    id: 'satisfying', title: 'Oddly satisfying', short: 'Satisfying',
+    promise: 'Completing something looks and sounds so good people replay it.',
+    why: ['Satisfying clips loop: viewers watch them twice, which platforms count as a strong signal.', 'The feature is a sound and an animation, cheap to build on top of something the app already does.'],
+    formula: 'Give the key action a big, crisp animation and sound: things exploding, filling, clicking into place.',
+    proof: [],
+  }, [
+    ['productivity', 'Mass unsubscribe', '212 newsletters vanish one after the other with little explosions.', 'I unsubscribed from 212 newsletters in 30 seconds.'],
+    ['budget', 'Round-up jar', 'Each purchase drops a coin into a jar with a clink.', 'Every coffee I buy drops a coin in my jar.'],
+    ['productivity', 'Stadium for a task', 'Ticking off “do the dishes” triggers a stadium crowd and confetti.', 'I did the dishes and got a standing ovation.'],
+    ['home', 'Declutter crusher', 'Each item marked to donate gets crushed into a box with a thud.', 'Decluttering feels like a game now.'],
+    ['drinks', 'Bottle fill', 'The water bottle on screen fills drop by drop as the day goes.', 'Watching my water bottle fill is my new hobby.'],
+    ['study', 'Flashcard shred', 'Mastered flashcards get shredded with a satisfying sound.', 'Shredding the flashcards I finally know.'],
+  ]),
+];
+
+export const ALL_FEATURE_IDEAS: FeatureIdea[] = FEATURE_ANGLES.flatMap(a => a.ideas);
+
+export const nicheLabel = (id: string) => FEATURE_NICHES.find(n => n.id === id)?.label ?? id;
+export const angleOf = (id: string) => FEATURE_ANGLES.find(a => a.id === id)!;
+
+/** The four checks a feature has to pass before it is worth building for views. */
+export const FEATURE_TESTS = [
+  { title: 'The moment fits in three seconds', text: 'A voice line, a score, a reveal or a punishment going off: something a screen recording catches right away.' },
+  { title: 'It makes a sound or a face', text: 'A voice, a verdict or a shock gives the user something to react to. Silent screens don’t travel.' },
+  { title: 'A stranger gets it with no context', text: '“My alarm narrates my mornings like a documentary” needs no explanation.' },
+  { title: 'The viewer wants it on themselves', text: 'Comments like “do mine” and “what app is this?” are the signal that views turn into installs.' },
+];
+
+/** What to keep out of these features, whatever the views. */
+export const FEATURE_LINES = [
+  { title: 'A famous voice or face needs its owner’s licence', text: 'Calm, Hallow and Waze paid for the famous voices they use. An unlicensed clone breaks personality rights, gets apps rejected in review and videos taken down. Use an original character voice or a licensed one.' },
+  { title: 'No fake social proof', text: 'No invented reviews, user counts or “someone sent you a message”. NGL settled with the FTC in 2024 for $5 million over fake anonymous messages.' },
+  { title: 'Health and money verdicts are entertainment', text: 'A “skin age” or “death date” is built from the user’s real inputs and labeled as fun, not medical or financial advice.' },
+  { title: 'Only the user is the target', text: 'Roasts, scores and scans apply to the user’s own data, photos and things, or to friends who opted in. Never strangers or exes.' },
+  { title: 'No looks scores for minors', text: 'Face, body or outfit ratings are for adults only.' },
+  { title: 'Punishments are opt-in, capped and reversible', text: 'Money at stake has a cap and can be withdrawn; messages go to a contact the user chose, with words they approved.' },
+];
+
+/** How to test an angle as content before building the feature. */
+export const FEATURE_TEST_STEPS = [
+  'Pick three ideas from three different angles that fit the app.',
+  'Fake the moment: a mockup screen and the voice, score or reveal generated once, filmed as if a user screen-recorded it, with a face-cam reaction. Put the moment in the first three seconds.',
+  'Post three videos per idea on the same accounts, with the same kind of hook.',
+  'After 48 hours, rank them by “what app is this?” and “do mine” comments per 1,000 views, then by shares and saves. Views alone mislead.',
+  'Build only the winner, and give it a one-tap button that exports a vertical clip with the app’s name on it. Until it ships, say “coming soon” and collect a waitlist: never present the mockup as a live feature.',
+];
+
+export function findViralFeatures(angle?: string, niche?: string, query?: string, limit = 12) {
+  const q = query?.toLowerCase().trim();
+  const ideas = ALL_FEATURE_IDEAS.filter(i => (!angle || i.angle === angle) && (!niche || i.niche === niche)
+    && (!q || [i.name, i.moment, i.hook, nicheLabel(i.niche), angleOf(i.angle).title].join(' ').toLowerCase().includes(q)));
+  const url = 'https://gimmethesauce.com/viral-features';
+  return {
+    page: url, updated: VIRAL_FEATURES_UPDATED,
+    note: 'Sauce’s idea library: features to test as content, not measured results. Proof lines name real apps that shipped an angle. Test before building (testSteps).',
+    angles: FEATURE_ANGLES.map(a => ({ id: a.id, title: a.title, promise: a.promise, formula: a.formula, proof: a.proof, ideas: a.ideas.length, url: `${url}#${a.id}` })),
+    niches: FEATURE_NICHES.map(n => n.id),
+    matches: ideas.length,
+    ideas: ideas.slice(0, limit).map(i => ({ name: i.name, angle: i.angle, niche: i.niche, moment: i.moment, hook: i.hook, risk: i.risk, ...(i.care ? { care: i.care } : {}), url: `${url}#${i.slug}` })),
+    checks: FEATURE_TESTS.map(t => t.title), lines: FEATURE_LINES, testSteps: FEATURE_TEST_STEPS,
+  };
+}

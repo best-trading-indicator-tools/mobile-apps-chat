@@ -588,6 +588,100 @@ Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
 }
 ```
 
+### `find_viral_features`
+
+Return feature ideas an app can ship so users screen-record and post them (the feature is the ad), from the Sauce viral features library, sorted by angle (roast, score, identity, future you, real cost, scan and reveal, voice, talking objects, main character, stakes, prove it, overkill, compete, friends, recap, fate, before/after, live together, money back, emotion, prank, satisfying) and tagged by app niche. Each idea has its 3-second on-screen moment, a hook, a risk flag with the rule that makes it safe, and a link; each angle has its pattern and the real apps that shipped it. Also returns the four checks, the lines not to cross and the test-as-a-video protocol. These are ideas to test, not measured results: never present them as view counts or outcomes. Omit filters to list the angles. Public data only; no model calls.
+
+Connection: https://gimmethesauce.com/mcp. Authentication: none. Read-only.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "angle": {
+      "type": "string",
+      "enum": [
+        "roast",
+        "score",
+        "identity",
+        "future",
+        "real-cost",
+        "reveal",
+        "voice",
+        "alive",
+        "main-character",
+        "stakes",
+        "prove-it",
+        "overkill",
+        "compete",
+        "friends",
+        "recap",
+        "fate",
+        "transform",
+        "together",
+        "money-back",
+        "tears",
+        "prank",
+        "satisfying"
+      ]
+    },
+    "niche": {
+      "type": "string",
+      "enum": [
+        "alarm",
+        "fitness",
+        "running",
+        "recipes",
+        "diet",
+        "drinks",
+        "sleep",
+        "skincare",
+        "fashion",
+        "quit",
+        "mind",
+        "faith",
+        "astrology",
+        "affirmations",
+        "budget",
+        "investing",
+        "career",
+        "dating",
+        "couples",
+        "parenting",
+        "pets",
+        "plants",
+        "language",
+        "study",
+        "music",
+        "screen-time",
+        "productivity",
+        "home",
+        "travel",
+        "weather",
+        "car",
+        "photo",
+        "gaming"
+      ]
+    },
+    "query": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "limit": {
+      "default": 12,
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 40
+    }
+  },
+  "required": [
+    "limit"
+  ],
+  "additionalProperties": false
+}
+```
+
 ### `get_live_social_videos`
 
 Answer questions like "what are the best TikTok videos in my app niche this week": searches TikTok, YouTube and/or X right now for a short public niche query (e.g. "calorie tracker app", "ai dating coach") and returns the posts from the last 1 to 30 days ranked by measured views, each with its exact link, author, caption or title, views, likes and post date. Counts are public numbers at check time; relevance comes from platform search, so say when a post looks off-niche. Cite every post you discuss with its link. Send only a short public niche phrase, never private app data. No model calls.
