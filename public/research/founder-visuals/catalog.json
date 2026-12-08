@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-08",
-  "count": 454,
+  "count": 455,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -21192,6 +21192,83 @@
             "conversions"
           ],
           "decision": "Compare your organic, paid and retargeting mix with your region on web and app."
+        }
+      ]
+    },
+    {
+      "id": "elijah-khasabo-hook-stack-ugc-ads-2026-12-08",
+      "title": "Elijah Khasabo: hook-stack a UGC ad — 3 or 4 hooks in the first 5-10 seconds, a re-hook before the mid-video dip, one CTA",
+      "author": "Elijah Khasabo (@elijahkhasabo), co-founder of @vidovougc, a UGC agency that finds winning formats for brands on Meta and TikTok Shop",
+      "url": "https://x.com/elijahkhasabo/status/2130321291538321739",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-08",
+      "checkedAt": "2026-12-08",
+      "topics": [
+        "hook stacking",
+        "hooks",
+        "ugc ads",
+        "paid ads",
+        "creative strategy",
+        "re-hook",
+        "retention",
+        "first 3 seconds",
+        "video ad structure",
+        "meta ads",
+        "tiktok ads",
+        "ad script",
+        "cta",
+        "hook types",
+        "skeptic hook",
+        "open loop"
+      ],
+      "activationTopics": [
+        "elijahkhasabo",
+        "vidovougc",
+        "rehook",
+        "stacking",
+        "stacked"
+      ],
+      "activationPhrases": [
+        "several hooks",
+        "multiple hooks",
+        "more than one hook",
+        "stack hooks",
+        "hook stack",
+        "which hook to use",
+        "people scroll past my ad",
+        "people skip my ad",
+        "first 5 seconds of my ad",
+        "first few seconds of my ugc",
+        "ugc ad script",
+        "structure a ugc ad",
+        "where to put a re-hook",
+        "drop off in the middle of my ad",
+        "stack several hooks",
+        "re hook"
+      ],
+      "coverage": "Full post (2,578 characters) and its one image read via FxTwitter on 2026-12-08. The image, a framework diagram of the stack and six hook types, is saved. The Mid-Day Squares ads themselves are not linked or watched.",
+      "summary": "Elijah, whose agency makes UGC ads for brands, argues against betting an ad on one opener: the creator fires 3 or 4 hooks in the first 5 to 10 seconds, so if one misses the next may catch the viewer, then a re-hook mid-video right where people usually drop. His example, one of three stacks tested on the same Mid-Day Squares snack: on-screen text 'POV: You thought you were cheating on your diet... but your diet was winning' (calls out guilty snackers), 'What if your cheat snack was actually helping you hit your goals?' (opens a loop), 'Oh now you're interested' (self-aware, buys seconds), 'This little square just ended my war with cravings' (personal stakes, sets up the product), and 'But here's the twist...' as the re-hook before the nutrition part. Each hook builds on the last: one names what viewers already believe, the next takes the blame off them, another rapid-fires through their go-to snacks so everyone hears their own. Hook types in his diagram: a visual that stops the scroll before a word is said, the skeptic line, a line naming what they believe, a line taking the blame off them, rapid-fire callouts, a format they stay for (a 'Reality Check Scale'). In a taste test, each flavour gets its own mini hook. The body and the single CTA stay the same however the hooks are cut; test several stacks on the same product.",
+      "application": "Sauce synthesis for app ads: open a UGC ad with a stack such as the screen or result that stops the scroll, the skeptic line your users think ('another AI app that...'), a line taking the blame off them, then the personal stake that introduces the app; put a re-hook just before the feature walkthrough, where app demos usually lose people. Keep body and CTA fixed and test 2-3 stacks against your best single-hook version on hold rate and cost per trial. A proposal, not tested on apps here.",
+      "limits": "No figures (no hold rate, CTR, spend or results for the three Mid-Day Squares stacks), and the agency sells this work: conflict of interest. Physical snack product, not an app. Complementary to Briar Cochran's re-hook around the 40% mark (https://www.instagram.com/reel/Df1BkJChg0X/) and Ernesto Lopez's retention and re-hook notes, which cover the mid-video re-hook but not stacking several opening hooks. No conflict found in the material checked. Proposed test: one app UGC body with a 3-hook stack vs the same body with its best single hook; metric 3-second and 50% hold plus cost per trial at equal spend, guardrail the CTA click rate. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "elijah-khasabo-hook-stack-diagram",
+          "title": "How to hook-stack a UGC ad: four hooks into the body, one CTA, six hook types",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-08/elijah-khasabo-hook-stack.webp",
+          "sourceUrl": "https://x.com/elijahkhasabo/status/2130321291538321739",
+          "basis": "conceptual",
+          "topics": [
+            "hook stacking",
+            "hook types",
+            "ugc ads"
+          ],
+          "caption": "Elijah Khasabo's diagram: in the first 5 to 10 seconds hooks that call viewers out, open a loop, buy a few more seconds and set up the product lead into one body and one CTA that stays the same however the hooks are cut; plus six hook types. A framework, not measured results.",
+          "publisher": "Elijah Khasabo (@elijahkhasabo)",
+          "speaker": "Elijah Khasabo",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "How to open a UGC ad so fewer viewers scroll past."
         }
       ]
     },

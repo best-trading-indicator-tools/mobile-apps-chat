@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-08",
+  "label": "shared general knowledge / launches and paid ads creative / subscription retention: the launch plan around the video (Andy, Shown Media), hook-stacking UGC ads (Elijah Khasabo), paid saves vs pause in cancel flows (George Lindh), native-ads learnings (Mariano Diaz) (X For You scout 2026-12-08 evening, approved by David)",
+  "requestedBy": "David approved the four items the X For You scout report of 2026-12-08 evening (output/x-for-you-scout/2026-12-08-soir.md) advised to ingest (1 to 4) with 'Ouais, tout ce que tu conseilles, c'est bon là.' Items 5 to 7 were advised as leads to keep and item 8 to ignore, so they are not ingested.",
+  "coverage": "Four X posts read in full via the FxTwitter mirror on 2026-12-08: Andy's long post (text only), Elijah Khasabo's long post and its one image, George Lindh's post (text only) and Mariano Diaz's X article (all 12 learnings and the to-do list). One image saved, in English, no redraw needed: Elijah's hook-stack diagram. Mariano's article cover is a promotional banner and is not saved. Publication times from FxTwitter: Andy 2026-12-08T14:28:46Z, Elijah 2026-12-08T15:19:10Z, George 2026-12-08T11:38:00Z, Mariano 2026-12-08T17:42:37Z.",
+  "authorGate": "No operator results are verified for any of the four. Andy: co-founder of Shown Media with roster mentor Matt Epstein, '70+ launches, 260M+ views' (bio); his note is shared knowledge credited to him, not Matt Epstein's own experience. Elijah: co-founder of @vidovougc, a UGC agency (bio). George: retention consultant naming four subscription brands as clients (bio). Mariano: creative strategist, 'brands spending up to $5M/mo', '$22M ad spent' (bio). Conflicts of interest: all four sell the service they describe; Mariano's article ends with a paid SOP link.",
+  "notes": [
+    "andy-shown-media-launch-plan-beyond-the-video-2026-12-08",
+    "elijah-khasabo-hook-stack-ugc-ads-2026-12-08",
+    "george-lindh-cancel-flow-paid-saves-not-pause-2026-12-08",
+    "mariano-diaz-native-ads-learnings-4m-spend-2026-12-08"
+  ],
+  "updatedNotes": [],
+  "assets": [
+    {
+      "visualId": "elijah-khasabo-hook-stack-diagram",
+      "sourcePost": "https://x.com/elijahkhasabo/status/2130321291538321739",
+      "originalFile": "https://pbs.twimg.com/media/HZBr60hWQAAU-x2.png?name=orig",
+      "originalSha256": "c98bc2c37fc7122adb5d1aa4a5a3e3c74d4fba997dc63222552ab296d21b9c50",
+      "path": "public/research/x-for-you-scout-2026-12-08/elijah-khasabo-hook-stack.webp",
+      "width": 2160,
+      "height": 3432,
+      "savedSha256": "efa7d49039bf65b2ece583f4079ce4bc587b757a75b16a4b8330f5ce124ee73e",
+      "decodedPixelsSha256": "473997a221b150cdec31df552877af90079d8f05e7b43f6e436fc2009738df2e",
+      "transformation": "Full original post image (PNG, RGBA), no crop. Losslessly encoded to WebP; decoded RGB pixels verified identical to the decoded PNG. No AI cleanup.",
+      "visualReview": "Inspected after saving: title 'UGC FOR PAID ADS 101 / How to Hook Stack an Ad'; a 'First 5 to 10 seconds' box with Hook 1 'Calls them out', Hook 2 'Opens a loop', Hook 3 'Buys a few more seconds', Hook 4 'Sets up the product', arrows into BODY ('The meat of the video. Make it something they can relate to.'), then CTA 'One CTA. It stays the same however you cut the hooks.'; six hook types; the author's handle bottom right, kept as part of the original. All text legible, in English."
+    }
+  ],
+  "excluded": [
+    {
+      "sourcePost": "https://x.com/AdsWithMarian/status/2130357394953621620",
+      "originalFile": "https://pbs.twimg.com/media/HY6_vruXkAAC5Sh.jpg",
+      "reason": "Article cover: promotional banner ('Learnings after $4.2M ad spend in native ads. Get the exact step by step...', Ads with Marian logo), no data or framework."
+    }
+  ],
+  "comparison": {
+    "andy-shown-media-launch-plan-beyond-the-video-2026-12-08": "Complementary to Matt Epstein's launch notes (https://x.com/mattepstein/status/2066664675542999369, https://x.com/mattepstein/status/2074545983304696208): same agency, so not independent; adds list building, landing page, follow-up and retargeting. No conflict found.",
+    "elijah-khasabo-hook-stack-ugc-ads-2026-12-08": "Complementary to briar-cochran-rehook-at-the-40-percent-mark and ernesto-viral-video-skills-retention (mid-video re-hook); stacking several opening hooks is new. No conflict found.",
+    "george-lindh-cancel-flow-paid-saves-not-pause-2026-12-08": "Partial conflict with growth-gems-cancellation-flows-and-win-back (pause, discounts or downgrades cutting churn 10-20%): different metric (paid saves vs churn) and different products (ecommerce replenishment vs subscription apps). Both kept; test proposed.",
+    "mariano-diaz-native-ads-learnings-4m-spend-2026-12-08": "Complementary to app-case-visual-blinkist-advertorial-bridge, growth-gems-ad-creative-formats-and-benchmarks and alex-iterate-winning-ads-high-beta-variables-2026-11-23. No conflict found."
+  }
+}

@@ -4882,6 +4882,38 @@
         "question": "Is the web more organic than the app? What share of new users comes from organic on web versus mobile apps?",
         "guidance": "Cite AppsFlyer: organic is 62% of web new users versus 46% on mobile apps, and retargeting is 58.8% of app conversions versus 44.1% on web, with eCommerce and gaming going in opposite directions; compare your own mix with the matching vertical row.",
         "answerBoundary": "One 30-day window of AppsFlyer-measured conversions, eCommerce-heavy, with no subscription or web-funnel slice."
+      },
+      {
+        "sourceId": "andy-shown-media-launch-plan-beyond-the-video-2026-12-08",
+        "sourceUrl": "https://x.com/axndy__/status/2130308611830133228",
+        "sourceTitle": "Andy (Shown Media): the launch plan around the video",
+        "question": "My launch video on X got views but nobody signed up. What should the plan around the video look like?",
+        "guidance": "Cite Andy (@axndy__, Shown Media co-founder): decide what the launch is for, line up 30 to 70 trusted accounts with personal asks for the top 25, have the landing page with one CTA and an email capture ready before posting, post one main founder post with funnel-stage supporting posts and quote tweets, reply for 48 hours, then follow up the 30-50% who opt in but don't convert and retarget the 25/50/75% video viewers.",
+        "answerBoundary": "Agency practice for sales-led launches, no conversion data; Shown Media sells launches."
+      },
+      {
+        "sourceId": "elijah-khasabo-hook-stack-ugc-ads-2026-12-08",
+        "sourceUrl": "https://x.com/elijahkhasabo/status/2130321291538321739",
+        "sourceTitle": "Elijah Khasabo: hook-stack a UGC ad",
+        "question": "Should my UGC ad use one hook or stack several hooks at the start?",
+        "guidance": "Cite Elijah Khasabo (@elijahkhasabo): stack 3 or 4 hooks in the first 5 to 10 seconds (scroll-stopping visual, the skeptic line, a line taking the blame off the viewer, the personal stake), add a re-hook before the mid-video dip, keep one body and one CTA, and test several stacks on the same product.",
+        "answerBoundary": "Agency framework from a snack brand, no figures shown."
+      },
+      {
+        "sourceId": "george-lindh-cancel-flow-paid-saves-not-pause-2026-12-08",
+        "sourceUrl": "https://x.com/georgelindh_/status/2130265634302771211",
+        "sourceTitle": "George Lindh: count paid saves, not pauses, in a cancel flow",
+        "question": "Should I offer a pause option in my subscription cancel flow?",
+        "guidance": "Cite George Lindh (@georgelindh_): pause and skip inflate the save rate but what counts is paid saves; he pushes a new billing date, frequency, reason-based offer or product swap instead, and reports 62% rebill after a date change vs 33% after a skip on one brand. Give the Growth Gems view too (pause or discounts cutting churn 10-20%) and note App Store subscriptions have no pause.",
+        "answerBoundary": "One unnamed ecommerce subscription brand, self-reported, no sample or window."
+      },
+      {
+        "sourceId": "mariano-diaz-native-ads-learnings-4m-spend-2026-12-08",
+        "sourceUrl": "https://x.com/AdsWithMarian/status/2130357394953621620",
+        "sourceTitle": "Mariano Diaz: learnings from $4.2M on native ads",
+        "question": "Do long-copy native ads that read like a Facebook post still work, and how should I iterate one that wins?",
+        "guidance": "Cite Mariano Diaz (@AdsWithMarian): check the age breakdown first (older buyers suit the format), keep page name, headline, first lines and landing page congruent, match the angle to awareness, and on a winner rewrite only the first 2 to 6 lines; he reports about 3,000 words converting best and scaling by adapting a winner to a new avatar.",
+        "answerBoundary": "Self-reported learnings from supplement and physical-product Meta ads; he sells an SOP."
       }
     ]
   },
