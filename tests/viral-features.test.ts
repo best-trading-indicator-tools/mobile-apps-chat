@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
+import { existsSync } from 'node:fs';
+import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
 import { NAV_GROUPS } from '../src/lib/site-nav';
 
 test('the viral features library is sorted by angle, each idea complete and unique', () => {
@@ -51,4 +52,22 @@ test('find_viral_features filters by angle, niche and query, and links every ide
   assert.ok(roast.ideas.length >= 1 && roast.ideas.every(i => i.angle === 'roast' && i.niche === 'budget'));
   assert.ok(findViralFeatures(undefined, undefined, 'alarm').ideas.length >= 3);
   for (const i of all.ideas) assert.match(i.url, /^https:\/\/gimmethesauce\.com\/viral-features#[a-z0-9-]+$/);
+});
+
+test('the cross-niche viral features each work in six or more niches, with their own photo and a care rule for famous voices', () => {
+  assert.ok(FEATURE_CONCEPTS.length >= 12);
+  const ids = new Set<string>([...FEATURE_ANGLES.map(a => a.id), ...ALL_FEATURE_IDEAS.map(i => i.slug)]);
+  const nicheIds = new Set<string>(FEATURE_NICHES.map(n => n.id));
+  for (const c of FEATURE_CONCEPTS) {
+    assert.ok(!ids.has(c.id), `${c.id} collides with an angle or idea anchor`);
+    ids.add(c.id);
+    assert.ok(new Set(c.examples.map(e => e.niche)).size >= 6, `${c.id} must work across niches`);
+    for (const e of c.examples) assert.ok(nicheIds.has(e.niche) && e.moment.length > 20 && e.hook.length > 10, `${c.id}: ${e.name}`);
+    assert.ok(existsSync('public' + c.photo), `${c.id} photo missing`);
+    assert.ok(c.screen.label && c.screen.line && c.pitch.length > 30 && c.why.length > 60, c.id);
+  }
+  // A famous name in a feature is allowed only with the licence-or-labelled-parody rule.
+  for (const c of FEATURE_CONCEPTS) if (/freeman|willis|jackson|attenborough|ramsay/i.test(JSON.stringify(c.examples))) assert.match(c.care ?? '', /licen[cs]e/i, c.id);
+  const voice = findViralFeatures(undefined, 'alarm').concepts.find(c => c.id === 'famous-voice');
+  assert.ok(voice && voice.examples.every(e => e.niche === 'alarm') && voice.url.endsWith('#famous-voice'));
 });

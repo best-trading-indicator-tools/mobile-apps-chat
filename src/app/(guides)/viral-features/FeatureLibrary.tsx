@@ -96,7 +96,7 @@ export function FeatureLibrary() {
     </button>;
   };
 
-  return <div id="library" className="mt-12 scroll-mt-20 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8">
+  return <div id="library" className="mt-6 scroll-mt-20 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8">
     <aside className="hidden lg:block">
       <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto pr-1">
         <p className="px-2.5 text-[12px] font-semibold uppercase tracking-[0.14em] text-dim">{FEATURE_ANGLES.length} angles</p>

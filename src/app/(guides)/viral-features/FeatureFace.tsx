@@ -2,7 +2,8 @@
 // user's screen recording would (a notification, an incoming call, a score, a scan...). No hooks, so the
 // server-rendered hero and the client library both use it. Solid surfaces only (AGENTS.md: no glass,
 // no translucent panels, no blur); every label is at least 12 px.
-import { angleOf, nicheLabel, type FeatureIdea } from '@/lib/seo/viral-features';
+import Image from 'next/image';
+import { angleOf, nicheLabel, type FeatureConcept, type FeatureIdea } from '@/lib/seo/viral-features';
 
 type Kind = 'verdict' | 'stat' | 'badge' | 'split' | 'scan' | 'voice' | 'call' | 'notification' | 'tarot' | 'doc' | 'live' | 'soft' | 'burst';
 
@@ -159,6 +160,74 @@ export function Face({ idea, phone = false }: { idea: FeatureIdea; phone?: boole
     {!phone && <span className="block border-t border-[#2c2c30] px-3 py-2.5">
       <span className="block truncate text-[14px] font-semibold text-white">{idea.name}</span>
       <span className="block truncate text-[12px] text-[#a1a1aa]">{nicheLabel(idea.niche)}</span>
+    </span>}
+  </span>;
+}
+
+/** The mock screen drawn over a concept's photo: a news banner, a timer or a notification. */
+function ConceptScreen({ concept, big }: { concept: FeatureConcept; big: boolean }) {
+  const { label, line } = concept.screen;
+  const text = big ? 'text-[15px]' : 'text-[12px] sm:text-[13px]';
+  if (concept.id === 'breaking-news') return <span className="block overflow-hidden rounded-lg shadow-[0_6px_18px_rgba(0,0,0,0.45)]">
+    <span className="flex items-center gap-1.5 bg-[#dc2626] px-2.5 py-1 text-[12px] font-black uppercase tracking-wider text-white"><span className="size-1.5 rounded-full bg-white motion-safe:animate-pulse" />{label}</span>
+    <span className={`block bg-white px-2.5 py-1.5 font-extrabold uppercase leading-tight text-black ${text}`}>{line}</span>
+  </span>;
+  if (concept.id === 'countdown') return <span className={`block rounded-2xl p-3 text-center ${DARK}`}>
+    <span className="block text-[12px] text-[#a1a1aa]">{label}</span>
+    <span className={`mt-0.5 block font-mono font-black tabular-nums text-[#f87171] ${big ? 'text-3xl' : 'text-xl'}`}>{line}</span>
+  </span>;
+  return <span className="block rounded-2xl bg-white p-3 text-black shadow-[0_6px_18px_rgba(0,0,0,0.45)]">
+    <span className="flex items-center gap-1.5 text-[12px] text-[#52525b]"><span aria-hidden="true">{concept.mark}</span><span className="truncate font-semibold">{label}</span></span>
+    <span className={`mt-1 block font-semibold leading-snug ${text} ${big ? '' : 'line-clamp-3'}`}>{line}</span>
+  </span>;
+}
+
+const Handset = ({ className }: { className: string }) => <svg viewBox="0 0 24 24" aria-hidden="true" className={className}><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" /></svg>;
+
+/** The incoming-call concept is drawn as the phone's own call screen: caller name on top, Decline and Accept below. */
+function CallScreen({ concept, phone }: { concept: FeatureConcept; phone: boolean }) {
+  const shadow = { textShadow: '0 1px 3px rgba(0,0,0,0.85), 0 0 14px rgba(0,0,0,0.6)' };
+  const button = phone ? 'size-14' : 'size-10 sm:size-12';
+  return <>
+    <span className={`absolute inset-x-3 ${phone ? 'top-14' : 'top-10 sm:top-11'} block text-center text-white`} style={shadow}>
+      <span className="block text-[12px] font-medium">{concept.screen.label}…</span>
+      <span className={`block font-semibold leading-tight tracking-tight ${phone ? 'text-[30px]' : 'text-[19px] sm:text-[24px]'}`}>{concept.screen.line}</span>
+    </span>
+    <span className={`absolute inset-x-3 ${phone ? 'top-[44%]' : 'top-[40%] sm:top-[42%]'} block px-1.5 text-center`}>
+      <span className={`${phone ? 'text-[16px]' : 'line-clamp-3 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
+        <span className="rounded bg-black box-decoration-clone px-1.5 py-0.5">{concept.examples[0].hook}</span>
+      </span>
+    </span>
+    <span className={`absolute inset-x-0 ${phone ? 'bottom-8' : 'bottom-3 sm:bottom-5'} flex justify-around px-4 text-white`} style={shadow}>
+      <span className="flex flex-col items-center gap-1"><span className={`grid place-items-center rounded-full bg-[#ff3b30] ${button}`}><Handset className="size-1/2 rotate-[135deg]" /></span><span className="text-[12px] font-medium">Decline</span></span>
+      <span className="flex flex-col items-center gap-1"><span className={`grid place-items-center rounded-full bg-[#34c759] ${button}`}><Handset className="size-1/2" /></span><span className="text-[12px] font-medium">Accept</span></span>
+    </span>
+  </>;
+}
+
+/** A concept card: Sauce's photo of someone reacting, the first example's hook as a caption, the mock screen on top. */
+export function ConceptFace({ concept, phone = false, priority = false }: { concept: FeatureConcept; phone?: boolean; priority?: boolean }) {
+  return <span className={`relative flex aspect-[9/16] w-full flex-col overflow-hidden bg-[#0d0d0f] text-left ${phone ? 'rounded-[1.75rem] ring-4 ring-black' : 'rounded-2xl ring-1 ring-[#2c2c30]'}`}>
+    <span className="relative min-h-0 flex-1">
+      <Image src={concept.photo} alt="" fill sizes={phone ? '300px' : '(min-width: 1280px) 20vw, (min-width: 640px) 33vw, 50vw'} priority={priority} className="object-cover" />
+      {phone && <span aria-hidden="true" className="absolute left-1/2 top-2 z-10 h-4 w-16 -translate-x-1/2 rounded-full bg-black" />}
+      <span className={`absolute inset-x-2.5 ${phone ? 'top-8' : 'top-2.5'} flex items-start justify-between gap-2`}>
+        <span className="inline-flex min-w-0 items-center gap-1 truncate whitespace-nowrap rounded-full bg-black px-2 py-0.5 text-[12px] font-semibold text-white">{concept.mark} {concept.short}</span>
+        {concept.care && <span className="rounded-full bg-[#fbbf24] px-1.5 py-0.5 text-[12px] font-bold text-black" title="Ship it with care">⚠︎</span>}
+      </span>
+      {concept.id === 'incoming-call' ? <CallScreen concept={concept} phone={phone} /> : <>
+        <span className={`absolute inset-x-3 ${phone ? 'top-[15%]' : 'bottom-3 sm:bottom-auto sm:top-[13%]'} block px-1.5 text-center`}>
+          <span className={`${phone ? 'text-[16px]' : 'line-clamp-3 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
+            <span className="rounded bg-black box-decoration-clone px-1.5 py-0.5">{concept.examples[0].hook}</span>
+          </span>
+        </span>
+        {/* Small phone-width cards show the photo and the hook only; the mock screen appears from 640 px and in the dialog. */}
+        <span className={`absolute inset-x-2.5 bottom-2.5 ${phone ? 'block' : 'hidden sm:block'}`}><ConceptScreen concept={concept} big={phone} /></span>
+      </>}
+    </span>
+    {!phone && <span className="block border-t border-[#2c2c30] px-3 py-2.5">
+      <span className="block truncate text-[14px] font-semibold text-white">{concept.title}</span>
+      <span className="block truncate text-[12px] text-[#a1a1aa]">Works in {concept.examples.length} niches</span>
     </span>}
   </span>;
 }

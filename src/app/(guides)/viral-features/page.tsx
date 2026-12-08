@@ -4,14 +4,15 @@ import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { PLAYBOOKS, playbookMentors } from '@/lib/seo/playbooks';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction } from '@/components/seo/PageParts';
-import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, VIRAL_FEATURES_UPDATED } from '@/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, FEATURE_LINES, FEATURE_NICHES, FEATURE_CONCEPTS, FEATURE_TEST_STEPS, VIRAL_FEATURES_UPDATED } from '@/lib/seo/viral-features';
 import { FeatureLibrary } from './FeatureLibrary';
-import { Face } from './FeatureFace';
+import { ConceptFace } from './FeatureFace';
+import { ConceptGallery } from './ConceptGallery';
 
 const total = ALL_FEATURE_IDEAS.length;
-const HERO = ['alive-passive-aggressive-plant', 'voice-narrator-alarm', 'score-room-mess-score'].map(slug => ALL_FEATURE_IDEAS.find(i => i.slug === slug)!);
-const title = `${total} App Feature Ideas Built to Go Viral, Sorted by ${FEATURE_ANGLES.length} Angles`;
-const description = `Features users screen-record and post for you: roasts, scores, talking plants, alarms that won't stop, recaps and more. ${total} ideas across ${FEATURE_NICHES.length} app niches, each with its 3-second moment and a hook.`;
+const HERO = ['incoming-call', 'famous-voice', 'scan-what-if'].map(id => FEATURE_CONCEPTS.find(c => c.id === id)!);
+const title = `${FEATURE_CONCEPTS.length} Viral App Features That Work in Any Niche, and ${total} More Ideas`;
+const description = `Features users film and post for you: a famous voice in your app, an incoming call from your future self, a scan that shows the stock you could have bought. ${FEATURE_CONCEPTS.length} cross-niche features and ${total} more ideas across ${FEATURE_NICHES.length} app niches, each with its 3-second moment and a hook.`;
 export const metadata: Metadata = { title, description, alternates: { canonical: '/viral-features' }, openGraph: { title, description, url: '/viral-features' } };
 
 export default function ViralFeaturesPage() {
@@ -28,29 +29,31 @@ export default function ViralFeaturesPage() {
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Organic growth · Idea library</p>
         <h1 className="mt-3 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">Features that make the ad for you</h1>
-        <p className="mt-5 max-w-2xl text-lg leading-8 text-[#d8d7d5]">The cheapest app video is the one your user films. Build a feature people want to screen-record (an alarm that roasts them, a plant that texts them, a score they can’t help posting) and every clip is an ad with your app on screen.</p>
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-[#d8d7d5]">The cheapest app video is the one your user films. Build a feature people want to film (Morgan Freeman narrating their alarm, a call from their future self, a scan that shows the stock they could have bought) and every clip is an ad with your app on screen.</p>
         <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-          <a href="#library" className="inline-flex min-h-12 items-center rounded-full bg-sauce px-6 text-[0.975rem] font-semibold text-bg hover:bg-[#ff824d]">Browse the {total} ideas ↓</a>
-          <p className="text-sm text-muted">{FEATURE_ANGLES.length} angles · {FEATURE_NICHES.length} niches · each with its 3-second moment and a hook</p>
+          <a href="#features" className="inline-flex min-h-12 items-center rounded-full bg-sauce px-6 text-[0.975rem] font-semibold text-bg hover:bg-[#ff824d]">See the {FEATURE_CONCEPTS.length} viral features ↓</a>
+          <a href="#library" className="text-sm font-semibold text-text underline decoration-line-strong underline-offset-4 hover:decoration-text">Browse {total} more ideas by niche</a>
         </div>
       </div>
-      <div aria-label="Three ideas from the library" className="relative mx-auto flex w-full max-w-[26rem] justify-center py-2 sm:max-w-[30rem]">
-        {HERO.map((idea, i) => <a key={idea.slug} href={'#' + idea.slug} aria-label={`${idea.name}: open`}
+      <div aria-label="Three viral features" className="relative mx-auto flex w-full max-w-[26rem] justify-center py-2 sm:max-w-[30rem]">
+        {HERO.map((concept, i) => <a key={concept.id} href={'#' + concept.id} aria-label={`${concept.title}: open`}
           className={`relative w-[46%] shrink-0 sm:w-[38%] rounded-2xl shadow-[0_18px_40px_rgba(0,0,0,0.55)] transition duration-200 hover:z-20 hover:-translate-y-2 focus-visible:z-20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce motion-reduce:transition-none ${i === 0 ? 'block -rotate-6 translate-y-4' : i === 1 ? 'z-10 -ml-[6%] block rotate-3 sm:-mx-[5%] sm:rotate-0' : 'hidden rotate-6 translate-y-4 sm:block'}`}>
-          <Face idea={idea} />
+          <ConceptFace concept={concept} priority />
         </a>)}
       </div>
     </header>
 
-    <ol className="mt-10 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
-      {FEATURE_TESTS.map((t, i) => <li key={t.title} className="rounded-xl border border-line bg-panel p-3.5">
-        <p className="font-mono text-xs text-sauce">Test {i + 1} of a feature worth filming</p>
-        <p className="mt-1 text-sm font-semibold leading-5">{t.title}</p>
-        <p className="mt-1 text-[13px] leading-5 text-muted">{t.text}</p>
-      </li>)}
-    </ol>
+    <section id="features" aria-labelledby="features-title" className="mt-14 scroll-mt-20">
+      <h2 id="features-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">{FEATURE_CONCEPTS.length} viral features that work in any app</h2>
+      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">One feature, the same moment, a different app each time. Open one to see it in six or seven niches, with the hook to post over it.</p>
+      <ConceptGallery />
+    </section>
 
-    <FeatureLibrary />
+    <section aria-labelledby="library-title" className="mt-20 border-t border-line pt-8">
+      <h2 id="library-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">{total} more ideas, by angle and niche</h2>
+      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">Pick your niche to see every idea that fits it, or an angle (the feeling that makes people film) to see it across apps.</p>
+      <FeatureLibrary />
+    </section>
 
     <section aria-labelledby="test-first" className="mt-20 border-t border-line pt-8">
       <div className="grid gap-x-10 gap-y-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">

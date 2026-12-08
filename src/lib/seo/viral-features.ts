@@ -429,6 +429,239 @@ export const ALL_FEATURE_IDEAS: FeatureIdea[] = FEATURE_ANGLES.flatMap(a => a.id
 export const nicheLabel = (id: string) => FEATURE_NICHES.find(n => n.id === id)?.label ?? id;
 export const angleOf = (id: string) => FEATURE_ANGLES.find(a => a.id === id)!;
 
+/** A viral feature that works in many niches at once: one mechanic, the same moment, a different app each time. */
+export type FeatureConcept = {
+  id: string; title: string; short: string; mark: string;
+  /** The feature in one line. */
+  pitch: string;
+  /** Why people film it and why viewers ask for it. */
+  why: string;
+  /** What makes it safe to ship, when it needs care. */
+  care?: string;
+  /** Real apps that shipped the mechanic, nothing more. */
+  proof: string[];
+  /** The mock screen drawn over the photo: a label and one line. */
+  screen: { label: string; line: string };
+  /** Sauce's own AI photo (GPT Image via Sume), 9:16, in public/viral-features/. */
+  photo: string;
+  examples: { niche: FeatureNicheId; name: string; moment: string; hook: string }[];
+};
+
+type Ex = [niche: FeatureNicheId, name: string, moment: string, hook: string];
+const concept = (c: Omit<FeatureConcept, 'examples' | 'photo'>, rows: Ex[]): FeatureConcept => ({
+  ...c, photo: `/viral-features/${c.id}.webp`, examples: rows.map(([niche, name, moment, hook]) => ({ niche, name, moment, hook })),
+});
+
+export const FEATURE_CONCEPTS: FeatureConcept[] = [
+  concept({
+    id: 'famous-voice', title: 'A famous voice runs your app', short: 'Famous voice', mark: '🎙️',
+    pitch: 'The voice every viewer knows wakes, coaches or judges the user, at the exact moment they would film.',
+    why: 'Viewers recognise the voice in the first second, before they read anything, and every comment asks for it in their own app. It fits any app that already talks: alarms, coaches, readers, narrators.',
+    care: 'A real star’s voice needs their licence before it ships in the app, on its store page or in paid ads (Calm licensed Matthew McConaughey, Hallow licensed Mark Wahlberg). To test the idea first, post organic videos with an AI voice labelled “AI parody voice”, and keep a sound-alike character voice ready to replace it.',
+    proof: ['Calm hired Matthew McConaughey to read a sleep story.', 'Hallow, a prayer app, uses licensed voices such as Mark Wahlberg and Jonathan Roumie.'],
+    screen: { label: 'Now speaking · Morgan Freeman (AI parody)', line: '“Day 41. She hit snooze again. Some people simply cannot be saved.”' },
+  }, [
+    ['alarm', 'Morgan Freeman wakes you up', 'The alarm goes off in that calm narrator voice: “Day 41. She hit snooze again. Some people simply cannot be saved.”', 'I made Morgan Freeman narrate my mornings and now I can’t sleep in.'],
+    ['fitness', 'Bruce Willis spots your last rep', 'On the last rep, an action-hero growl: “Come on. I crawled through air vents for less than this.”', 'Bruce Willis yelled at me through my gym app.'],
+    ['faith', 'Tonight’s verse in the voice of God', 'The evening verse is read in Morgan Freeman’s voice, and it ends with the user’s name.', 'God has Morgan Freeman’s voice in my prayer app and I’m not okay.'],
+    ['recipes', 'A celebrity chef judges your plate', 'The user snaps dinner, a famous furious-chef voice: “It’s RAW. You’re feeding this to people?”', 'My recipe app has a Gordon Ramsay voice and he hates my pasta.'],
+    ['budget', 'Samuel L. Jackson reads your bank statement', 'Each line of the month read aloud, getting angrier: “Seven Uber Eats orders. In ONE week?”', 'I let Samuel L. Jackson read my bank statement out loud.'],
+    ['pets', 'David Attenborough narrates your dog', 'Over a clip of the dog: “Here, the rare house beagle stalks its prey… a sock.”', 'My dog app narrates my dog like a nature documentary.'],
+    ['sleep', 'A famous voice reads you to sleep', 'Lights off, a deep famous voice starts tonight’s story and says the user’s name.', 'I fall asleep to a movie star every night now.'],
+  ]),
+  concept({
+    id: 'incoming-call', title: 'An incoming call from…', short: 'Incoming call', mark: '📞',
+    pitch: 'At the moment that matters, the phone rings full screen. Someone, or something, is calling the user.',
+    why: 'A ringing call screen is the most recognisable image on a phone: everyone wants to see who is calling. The caller ID is the joke, and the voice on the line is the payoff.',
+    care: 'Show it only when the user turned it on, never at night unless they chose it, and never make it look like a real contact or emergency service.',
+    proof: [],
+    screen: { label: 'Incoming call', line: 'You, age 70' },
+  }, [
+    ['fitness', 'Your future self calls', 'Full-screen call, caller ID “You, age 70”: “Hey. Remember leg day? Yeah. Go.”', 'My future self called me because I skipped the gym.'],
+    ['plants', 'Your plant calls you', 'Caller ID “Monstera 🌿 (dying)”, a raspy voice: “It’s been twelve days.”', 'My plant just called me. It sounded thirsty.'],
+    ['budget', 'Your bank account calls, crying', 'Caller ID “Checking account”, sobbing: “Another Uber Eats? I have $14 left.”', 'My bank account called me crying.'],
+    ['recipes', 'Nonna calls when you skip cooking', 'Caller ID “Nonna 👵” on a night nothing was cooked: “You order pizza? I make you pizza!”', 'My cooking app makes my grandma call me when I order takeout.'],
+    ['quit', 'Your lungs call to say thank you', 'Caller ID “Your lungs”, day 3 without smoking: “We can breathe again. Don’t you dare.”', 'My lungs called me to say thank you.'],
+    ['study', 'Your exam calls', 'Caller ID “Final exam · 6 days”, one line: “I’m coming.”', 'My exam called me. It said it’s coming.'],
+    ['language', 'A Paris waiter calls, in French only', 'Caller ID “Café de Flore”: the user has to order in French before he hangs up.', 'A French waiter called me and I had to order in French.'],
+  ]),
+  concept({
+    id: 'scan-what-if', title: 'Scan it, see what it could have been', short: 'Scan → what if', mark: '📷',
+    pitch: 'Point the camera at something you bought, and the app shows the other life that money could have had.',
+    why: 'The scan is a satisfying three-second moment, and the number at the end is a small shock the viewer wants to try on their own stuff. Every comment becomes “now do my iPhone”.',
+    care: 'Use real prices and real market data, show the date, and label money projections as illustrations, not advice.',
+    proof: ['Yuka built a top-chart app on one scan and one score.'],
+    screen: { label: 'Scanned · sneakers, $140', line: 'If you’d bought the brand’s stock instead in 2019: $612 today.' },
+  }, [
+    ['investing', 'Scan it, see the stock', 'Scan sneakers: “If you’d bought the brand’s stock instead in 2019, you’d have $612.”', 'I scanned my sneakers and found out what I could have had in stock.'],
+    ['quit', 'Scan your pack, see the trip', 'Scan a cigarette pack: “Your year of these is a week in Bali.”', 'I scanned my cigarettes and saw the holiday I smoked.'],
+    ['diet', 'Scan your food, see the run', 'Scan a burger: “52 minutes of running. Start now?”', 'I scanned my burger and the app told me how far to run.'],
+    ['drinks', 'Scan your coffee, see the year', 'Scan a latte: “$6.40 × 312 days = $1,997. That’s a laptop.”', 'My coffee app turned my latte into a laptop.'],
+    ['fashion', 'Scan your outfit, see the cost per wear', 'Scan a dress: “Worn twice. $94 per wear.”', 'I scanned my closet and got the cost per wear. Pain.'],
+    ['career', 'Scan a price tag, see your hours', 'Scan a $120 jacket: “That’s 11 hours of your job.”', 'I see every price in hours of my life now.'],
+    ['home', 'Scan your room, see the resale', 'Scan a cluttered shelf: “These 14 things sell for $430.”', 'My app found $430 in my room.'],
+  ]),
+  concept({
+    id: 'future-face', title: 'Your face in 20 years', short: 'Future face', mark: '⏳',
+    pitch: 'The camera ages the user’s face along the habit they keep, or the one they quit.',
+    why: 'A face changing on screen stops the scroll, and the user’s own reaction is the video. Viewers immediately want to see theirs.',
+    care: 'Built from the user’s own inputs, labelled as an illustration, adults only, and never sold as a medical prediction.',
+    proof: ['FaceApp’s ageing filter went viral worldwide in 2019.'],
+    screen: { label: 'You at 50 · if you keep going', line: 'Smoking 10 a day, no sunscreen, 5 h of sleep.' },
+  }, [
+    ['quit', 'The smoker’s face', 'Today’s selfie, then the same face at 50 if they keep smoking, then if they quit today.', 'This is me at 50 if I don’t quit. I’m quitting.'],
+    ['skincare', 'The no-sunscreen face', 'One side of the face aged with sunscreen, the other side without.', 'I saw my face without sunscreen in 20 years.'],
+    ['sleep', 'The five-hours-a-night face', 'The face after a year of five-hour nights.', 'My sleep app showed me my face after a year of no sleep.'],
+    ['fitness', 'Your body in a year', 'The user’s body today, then in a year at this week’s pace.', 'My gym app showed me my body in a year and I booked a class.'],
+    ['diet', 'The sugar face', 'The face after a year of today’s sugar.', 'I saw what sugar does to my face.'],
+    ['screen-time', 'The phone neck', 'The user’s posture after ten years of nine hours a day.', 'My screen time app showed me my neck at 40.'],
+  ]),
+  concept({
+    id: 'breaking-news', title: 'Breaking news: you', short: 'Breaking news', mark: '📺',
+    pitch: 'The user’s day, reported as a live TV news segment: anchor voice, red banner, “live footage”.',
+    why: 'Everyone knows the news format, so a tiny failure dressed up as a world event is instantly funny. The banner is a headline the viewer reads in one second.',
+    proof: [],
+    screen: { label: 'Breaking news · live', line: 'LOCAL WOMAN SKIPS LEG DAY FOR 9TH WEEK. EXPERTS CONCERNED.' },
+  }, [
+    ['fitness', 'Gym news', 'Red banner: “LOCAL WOMAN SKIPS LEG DAY FOR 9TH WEEK. EXPERTS CONCERNED.”', 'My gym app made a news report about me.'],
+    ['budget', 'Market news', 'Ticker: “MARKETS PANIC AFTER 4TH UBER EATS ORDER THIS WEEK.”', 'My budgeting app turned my spending into breaking news.'],
+    ['sleep', 'The 3 a.m. report', '“SUSPECT STILL AWAKE AT 3:12 A.M., SCROLLING. POLICE ON SCENE.”', 'My sleep app reported me to the news.'],
+    ['study', 'Campus news', '“STUDENT OPENS TEXTBOOK. SCIENTISTS STUNNED.”', 'My study app made the news when I finally studied.'],
+    ['running', 'The good news', '“BREAKING: WOMAN RUNS FIRST 5K. CITY CELEBRATES.”', 'My running app made a news report for my first 5K.'],
+    ['plants', 'The crime report', '“MONSTERA FOUND DEHYDRATED. OWNER QUESTIONED.”', 'My plant app made a news report about me.'],
+  ]),
+  concept({
+    id: 'trial', title: 'Your habits on trial', short: 'On trial', mark: '⚖️',
+    pitch: 'An AI court tries the user: prosecutor, exhibits from their own data, verdict and sentence.',
+    why: 'A court case has a built-in arc in fifteen seconds (charge, evidence, verdict) and the sentence is the punchline. Viewers wait for the verdict, which keeps them watching.',
+    proof: [],
+    screen: { label: 'Verdict', line: 'GUILTY of 6 h 40 min of TikTok. Sentence: one walk, outside.' },
+  }, [
+    ['screen-time', 'The screen-time trial', 'Exhibit A: 6 h 40 min of TikTok. Verdict: guilty. Sentence: one walk, outside.', 'My phone put me on trial for my screen time.'],
+    ['budget', 'The spending trial', 'The prosecutor reads three purchases. The jury gasps.', 'My budgeting app took me to court.'],
+    ['diet', 'The midnight snack trial', 'Exhibit B: the fridge at 1:12 a.m. Verdict: guilty, with mercy.', 'My diet app put me on trial for a midnight snack.'],
+    ['productivity', 'The procrastination trial', 'The charge: “Moved one task 14 times.” The defence has no case.', 'My to-do app took me to court.'],
+    ['pets', 'Your dog on trial', 'The defendant: the dog. Exhibit A: what is left of the shoe.', 'I put my dog on trial and he looked guilty.'],
+    ['skincare', 'The slept-in-makeup trial', 'Evidence: last night’s mascara on the pillow. Sentence: double cleanse.', 'My skincare app put me on trial.'],
+  ]),
+  concept({
+    id: 'translator', title: 'It translates what they really mean', short: 'Translator', mark: '💬',
+    pitch: 'Something that can’t talk (a dog, a baby, a boss’s email) gets a translation, as subtitles.',
+    why: 'Everyone has wondered what their dog is thinking. Subtitles over a real clip are a format viewers already love, and the user films it with no effort.',
+    care: 'Labelled as entertainment. A baby or pet translation never gives health advice.',
+    proof: [],
+    screen: { label: 'Translated from dog', line: '“You left for 11 minutes. I assumed you died.”' },
+  }, [
+    ['pets', 'The dog translator', 'The dog barks at the door, subtitles: “You left for 11 minutes. I assumed you died.”', 'I translated my dog’s bark and I feel terrible.'],
+    ['parenting', 'The baby translator', 'The baby cries, subtitles: “The sock is ON my foot, Karen.”', 'This app translated my baby’s cry and it’s rude.'],
+    ['career', 'The boss translator', 'Paste the email: “Per my last email” → “I am losing my mind.”', 'I ran my boss’s email through a translator.'],
+    ['couples', 'The “I’m fine” translator', 'A partner’s text, translated: “I’m fine” → “You have 24 hours.”', 'This app translated my girlfriend’s texts.'],
+    ['car', 'The car-noise translator', 'Record the weird noise: “That’s your brake pads. About $180.”', 'My car app translated the noise my car makes.'],
+    ['plants', 'The plant translator', 'A leaf droops, subtitles: “I am being dramatic but also dying.”', 'I translated my plant and it’s dramatic.'],
+  ]),
+  concept({
+    id: 'group-chat', title: 'The group chat of your stuff', short: 'Group chat', mark: '👥',
+    pitch: 'The things the app tracks have a group chat, and the user can read them talking about her.',
+    why: 'A group chat screenshot is the most shared image online, and objects gossiping about their owner is a joke anyone gets in one read.',
+    proof: [],
+    screen: { label: 'The Fridge Gang (4)', line: 'Fridge: she opened me 9 times and took nothing again 💀' },
+  }, [
+    ['home', 'The kitchen chat', 'Fridge: “she opened me 9 times and took nothing again 💀”. Oven: “I haven’t been touched since March.”', 'I found the group chat my kitchen has about me.'],
+    ['budget', 'The wallet chat', 'Credit card: “she’s at Sephora again.” Savings: “I’m scared.”', 'My bank app showed me what my cards say about me.'],
+    ['fitness', 'The gym-bag chat', 'Dumbbells: “anyone seen her?” Gym bag: “I live in the car now.”', 'My workout gear has a group chat and they miss me.'],
+    ['skincare', 'The shelf chat', 'Sunscreen: “she left without me AGAIN.” Retinol: “I’m never opened.”', 'My skincare products have a group chat about me.'],
+    ['plants', 'The plant chat', 'Fern: “who’s getting water today?” Cactus: “not you, Brenda.”', 'My plants have a group chat and they’re mean.'],
+    ['car', 'The car chat', 'Tyres: “we’re at 28 psi, does she care?” Oil: “no.”', 'My car parts have a group chat about me.'],
+  ]),
+  concept({
+    id: 'fail-fires', title: 'Fail, and something fires', short: 'It fires', mark: '🧨',
+    pitch: 'The user sets a stake. If she fails, the app does it for real: a text, a post, a donation.',
+    why: 'Stakes make a dull habit dramatic, and the moment the punishment fires is the clip. Viewers ask for the app to hold themselves to account.',
+    care: 'Opt-in only, with a cap on money, a contact the user chose and words she approved. Never a stranger, never a post she didn’t write.',
+    proof: ['Stickk lets users put money on a goal and send it to an “anti-charity” they dislike if they fail.'],
+    screen: { label: 'Alarm missed · stake fired', line: 'Your worst selfie was sent to Close Friends.' },
+  }, [
+    ['alarm', 'Snooze sends the selfie', 'Snooze twice and the app sends a chosen bad selfie to Close Friends.', 'My alarm posts my worst selfie if I snooze. I’m awake.'],
+    ['fitness', 'Skip and $10 goes to the rival club', 'No gym by Friday: $10 to the fan fund of the club the user hates.', 'If I skip the gym, my money goes to the team I hate.'],
+    ['quit', 'Smoke and Mom gets the text', 'A logged cigarette sends the user’s approved message to her mum.', 'My quit app tells my mom if I smoke.'],
+    ['study', 'Skip study, lose Instagram', 'No study session today: the social apps lock until it’s done.', 'My study app holds my Instagram hostage.'],
+    ['budget', 'Overspend, fund the party you hate', 'Over budget this week: $5 goes to a cause the user picked to hate.', 'If I overspend, I donate to the party I hate.'],
+    ['language', 'Miss a day, text your friend in bad Spanish', 'Streak broken: the app texts a friend the user chose, in her bad Spanish.', 'My language app texts my friend in broken Spanish if I skip.'],
+  ]),
+  concept({
+    id: 'trailer', title: 'Your week as a movie trailer', short: 'Trailer', mark: '🎬',
+    pitch: 'The app cuts the user’s week into an epic trailer: deep voice, slow-motion, big title cards.',
+    why: 'Turning a normal week into an action film is funny and flattering at once, so users post it and tag their friends. It is a recap with drama.',
+    proof: ['Spotify Wrapped made a yearly recap the most-shared moment of the year.'],
+    screen: { label: 'Coming this Friday', line: '“In a world… where one woman… ran 5K.”' },
+  }, [
+    ['running', 'The 5K trailer', '“In a world… where one woman… ran 5K.” Slow-motion of the finish.', 'My running app made a movie trailer of my 5K.'],
+    ['fitness', 'The transformation trailer', 'Week 1 to week 12, cut like a boxing film.', 'My gym app made my progress into a movie trailer.'],
+    ['study', 'The finals trailer', '“This exam season… one student… one coffee… one chance.”', 'My study app made my finals week a movie.'],
+    ['travel', 'The trip trailer', 'The trip’s photos cut into an action trailer with a title card.', 'My travel app made my trip a movie trailer.'],
+    ['recipes', 'The cooking trailer', '“She had one onion. And a dream.”', 'My recipe app made my dinner a movie trailer.'],
+    ['productivity', 'The Monday trailer', '“This Monday… she answers… every email.”', 'My to-do app made my Monday into a trailer.'],
+  ]),
+  concept({
+    id: 'lie-detector', title: 'The app knows you’re lying', short: 'Lie detector', mark: '🫣',
+    pitch: 'The front camera “reads” the user’s face while she answers one question. The needle goes wild.',
+    why: 'Being caught out is the funniest face a person makes, and the user’s face is the content. Friends film each other with it.',
+    care: 'Say clearly it is a game: it does not detect lies, and it is never used on someone who didn’t agree to play.',
+    proof: [],
+    screen: { label: 'Lie detector · reading face', line: '“Did you take off your makeup last night?” → 94% LIE' },
+  }, [
+    ['skincare', 'The makeup question', '“Did you take off your makeup last night?” The needle hits 94% LIE.', 'My skincare app has a lie detector and it got me.'],
+    ['fitness', 'The three-sets question', '“Did you really do three sets?” LIE.', 'My gym app caught me lying about my sets.'],
+    ['diet', 'The one-cookie question', '“Was that your only cookie?” The needle swings.', 'My diet app has a lie detector. I’m done.'],
+    ['couples', 'The “I love your cooking” question', 'Both partners agree to play: “Do you like my cooking?”', 'We used a lie detector app on each other.'],
+    ['parenting', 'The teeth question', 'A kids’ game: “Did you brush your teeth?” The needle wiggles, the kid runs.', 'This app made my kid brush his teeth.'],
+    ['study', 'The did-you-read question', '“Did you read the chapter?” 100% LIE.', 'My study app knows I didn’t read.'],
+  ]),
+  concept({
+    id: 'countdown', title: 'A clock ticking on you', short: 'Countdown', mark: '⏱️',
+    pitch: 'A live countdown to something about to happen if the user does nothing.',
+    why: 'A ticking timer creates urgency in one frame, and users screenshot it at its most dramatic. It works as a widget, a lock-screen alert and a video.',
+    proof: ['Duolingo’s streak clock turned a missed lesson into a daily countdown people post about.'],
+    screen: { label: 'Your monstera dies in', line: '2 d 04 h 13 min' },
+  }, [
+    ['plants', 'Time until your plant dies', 'Lock-screen widget: “Monstera dies in 2 d 04 h 13 min.”', 'My plant app gave my plant a death countdown.'],
+    ['budget', 'Time until you’re broke', '“At this pace you’re broke on March 14 at 3 p.m.”', 'My budgeting app told me the exact minute I go broke.'],
+    ['quit', 'Time until the craving passes', '“This craving passes in 4:59.” The timer runs down.', 'My quit app counts down my cravings.'],
+    ['sleep', 'Time left to sleep', '“Close the app now: 5 h 12 min of sleep left.”', 'My sleep app counts down my sleep and I panic.'],
+    ['skincare', 'Time until you burn', '“UV 9. You burn in 23 minutes.”', 'My skincare app gave me a sunburn countdown.'],
+    ['car', 'Time until the ticket', '“Your parking ends in 6 min. Ticket is $45.”', 'My parking app counts down to my ticket.'],
+  ]),
+  concept({
+    id: 'clone-you', title: 'Your own voice, but better', short: 'Your clone', mark: '🪞',
+    pitch: 'The app speaks in the user’s own cloned voice: fluent, confident, singing in tune.',
+    why: 'Hearing yourself do something you can’t do yet gives goosebumps, and that reaction is the clip. It turns a goal into something the user can hear.',
+    care: 'Clone only the user’s own voice, with her consent, and never let it be used to speak as someone else.',
+    proof: [],
+    screen: { label: 'Playing · your voice', line: '“Hola, me llamo Sofía y hablo español con fluidez.”' },
+  }, [
+    ['language', 'You, fluent', 'The user’s own voice speaks fluent Spanish, as the goal to reach.', 'I heard myself speaking fluent Spanish. Now I have to earn it.'],
+    ['music', 'You, in tune', 'Her voice, cleaned up and in tune, singing the chorus.', 'I heard myself sing in tune for the first time.'],
+    ['affirmations', 'Affirmations in your own voice', 'Each morning’s affirmations read in her own voice.', 'My affirmations are in my own voice now and I cried.'],
+    ['mind', 'A note from future you', 'Her own voice, calm and older, reads a note from the future.', 'My future self left me a voice note.'],
+    ['parenting', 'Bedtime in your voice', 'A parent away on a trip: the story is read in their voice.', 'I’m away but my kid still gets my voice at bedtime.'],
+    ['career', 'Your pitch, confident', 'Her interview answer, replayed with no ums.', 'I heard what I sound like with confidence.'],
+  ]),
+  concept({
+    id: 'legends', title: 'A legend gives you advice', short: 'Legends', mark: '🏛️',
+    pitch: 'A historical figure coaches the user in character: Marcus Aurelius on your Monday, Cleopatra on your skincare.',
+    why: 'The mismatch between an ancient legend and a modern problem is the joke, and public-domain figures need no licence.',
+    proof: [],
+    screen: { label: 'Marcus Aurelius', line: '“You have power over your mind, not over your inbox. Open it anyway.”' },
+  }, [
+    ['mind', 'Marcus Aurelius on your Monday', '“You have power over your mind, not over your inbox. Open it anyway.”', 'Marcus Aurelius coaches me through Mondays now.'],
+    ['skincare', 'Cleopatra on your routine', '“You wash your face with water? Darling, I bathed in milk.”', 'Cleopatra reviewed my skincare routine.'],
+    ['productivity', 'Napoleon on your to-do list', '“Twelve tasks and none done. I took Europe with less.”', 'Napoleon roasted my to-do list.'],
+    ['dating', 'Shakespeare writes your opener', 'The user’s boring opener, rewritten by Shakespeare.', 'Shakespeare wrote my Hinge opener and I got a reply.'],
+    ['study', 'Einstein explains your homework', 'The homework problem, explained by Einstein in two lines.', 'Einstein helped me with my homework.'],
+    ['fitness', 'A Spartan on your workout', '“This is your warm-up? In Sparta this was a nap.”', 'A Spartan judged my workout.'],
+  ]),
+];
+
 /** The four checks a feature has to pass before it is worth building for views. */
 export const FEATURE_TESTS = [
   { title: 'The moment fits in three seconds', text: 'A voice line, a score, a reveal or a punishment going off: something a screen recording catches right away.' },
@@ -439,7 +672,7 @@ export const FEATURE_TESTS = [
 
 /** What to keep out of these features, whatever the views. */
 export const FEATURE_LINES = [
-  { title: 'A famous voice or face needs its owner’s licence', text: 'Calm, Hallow and Waze paid for the famous voices they use. An unlicensed clone breaks personality rights, gets apps rejected in review and videos taken down. Use an original character voice or a licensed one.' },
+  { title: 'A famous voice or face needs its owner’s licence', text: 'Calm, Hallow and Waze paid for the famous voices they use. Shipping an unlicensed clone in the app, on its store page or in paid ads breaks personality rights and gets apps rejected and videos taken down. To test the idea, post organic videos with the voice labelled “AI parody voice”, and keep a sound-alike character voice ready.' },
   { title: 'No fake social proof', text: 'No invented reviews, user counts or “someone sent you a message”. NGL settled with the FTC in 2024 for $5 million over fake anonymous messages.' },
   { title: 'Health and money verdicts are entertainment', text: 'A “skin age” or “death date” is built from the user’s real inputs and labeled as fun, not medical or financial advice.' },
   { title: 'Only the user is the target', text: 'Roasts, scores and scans apply to the user’s own data, photos and things, or to friends who opted in. Never strangers or exes.' },
@@ -463,9 +696,11 @@ export function findViralFeatures(angle?: string, niche?: string, query?: string
   const url = 'https://gimmethesauce.com/viral-features';
   return {
     page: url, updated: VIRAL_FEATURES_UPDATED,
-    note: 'Sauce’s idea library: features to test as content, not measured results. Proof lines name real apps that shipped an angle. Test before building (testSteps).',
+    note: 'Sauce’s idea library: features to test as content, not measured results. Start with concepts (cross-niche viral features, each shown in 6-7 niches), then ideas (by angle and niche). Proof lines name real apps that shipped a mechanic. Keep every care rule. Test before building (testSteps).',
     angles: FEATURE_ANGLES.map(a => ({ id: a.id, title: a.title, promise: a.promise, formula: a.formula, proof: a.proof, ideas: a.ideas.length, url: `${url}#${a.id}` })),
     niches: FEATURE_NICHES.map(n => n.id),
+    concepts: FEATURE_CONCEPTS.map(c => ({ ...c, examples: c.examples.filter(e => (!niche || e.niche === niche) && (!q || [c.title, c.pitch, e.name, e.moment, e.hook].join(' ').toLowerCase().includes(q))) }))
+      .filter(c => c.examples.length > 0).map(({ id, title, pitch, why, care, proof, examples }) => ({ id, title, pitch, why, ...(care ? { care } : {}), proof, examples, url: `${url}#${id}` })),
     matches: ideas.length,
     ideas: ideas.slice(0, limit).map(i => ({ name: i.name, angle: i.angle, niche: i.niche, moment: i.moment, hook: i.hook, risk: i.risk, ...(i.care ? { care: i.care } : {}), url: `${url}#${i.slug}` })),
     checks: FEATURE_TESTS.map(t => t.title), lines: FEATURE_LINES, testSteps: FEATURE_TEST_STEPS,
