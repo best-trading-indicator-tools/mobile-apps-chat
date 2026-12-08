@@ -6,8 +6,10 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction } from '@/components/seo/PageParts';
 import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, VIRAL_FEATURES_UPDATED } from '@/lib/seo/viral-features';
 import { FeatureLibrary } from './FeatureLibrary';
+import { Face } from './FeatureFace';
 
 const total = ALL_FEATURE_IDEAS.length;
+const HERO = ['alive-passive-aggressive-plant', 'voice-narrator-alarm', 'score-room-mess-score'].map(slug => ALL_FEATURE_IDEAS.find(i => i.slug === slug)!);
 const title = `${total} App Feature Ideas Built to Go Viral, Sorted by ${FEATURE_ANGLES.length} Angles`;
 const description = `Features users screen-record and post for you: roasts, scores, talking plants, alarms that won't stop, recaps and more. ${total} ideas across ${FEATURE_NICHES.length} app niches, each with its 3-second moment and a hook.`;
 export const metadata: Metadata = { title, description, alternates: { canonical: '/viral-features' }, openGraph: { title, description, url: '/viral-features' } };
@@ -22,20 +24,31 @@ export default function ViralFeaturesPage() {
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Viral features', path: '/viral-features' }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Viral features' }]} />
 
-    <header className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-end">
+    <header className="mt-6 grid grid-cols-[minmax(0,1fr)] items-center gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]">
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">Organic growth · Idea library</p>
         <h1 className="mt-3 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">Features that make the ad for you</h1>
-        <p className="mt-5 max-w-2xl text-lg leading-8 text-[#d8d7d5]">The cheapest app video is the one your user films. Build a feature people want to screen-record (an alarm that roasts them, a plant that texts them, a score they can’t help posting) and every clip is an ad with your app on screen. {total} ideas, sorted by the {FEATURE_ANGLES.length} angles that make people film, across {FEATURE_NICHES.length} niches.</p>
+        <p className="mt-5 max-w-2xl text-lg leading-8 text-[#d8d7d5]">The cheapest app video is the one your user films. Build a feature people want to screen-record (an alarm that roasts them, a plant that texts them, a score they can’t help posting) and every clip is an ad with your app on screen.</p>
+        <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+          <a href="#library" className="inline-flex min-h-12 items-center rounded-full bg-sauce px-6 text-[0.975rem] font-semibold text-bg hover:bg-[#ff824d]">Browse the {total} ideas ↓</a>
+          <p className="text-sm text-muted">{FEATURE_ANGLES.length} angles · {FEATURE_NICHES.length} niches · each with its 3-second moment and a hook</p>
+        </div>
       </div>
-      <ol className="grid grid-cols-2 gap-2.5">
-        {FEATURE_TESTS.map((t, i) => <li key={t.title} className="rounded-xl border border-line bg-panel p-3.5">
-          <p className="font-mono text-xs text-sauce">Test {i + 1}</p>
-          <p className="mt-1 text-sm font-semibold leading-5">{t.title}</p>
-          <p className="mt-1 text-[13px] leading-5 text-muted">{t.text}</p>
-        </li>)}
-      </ol>
+      <div aria-label="Three ideas from the library" className="relative mx-auto flex w-full max-w-[26rem] justify-center py-2 sm:max-w-[30rem]">
+        {HERO.map((idea, i) => <a key={idea.slug} href={'#' + idea.slug} aria-label={`${idea.name}: open`}
+          className={`relative w-[46%] shrink-0 sm:w-[38%] rounded-2xl shadow-[0_18px_40px_rgba(0,0,0,0.55)] transition duration-200 hover:z-20 hover:-translate-y-2 focus-visible:z-20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce motion-reduce:transition-none ${i === 0 ? 'block -rotate-6 translate-y-4' : i === 1 ? 'z-10 -ml-[6%] block rotate-3 sm:-mx-[5%] sm:rotate-0' : 'hidden rotate-6 translate-y-4 sm:block'}`}>
+          <Face idea={idea} />
+        </a>)}
+      </div>
     </header>
+
+    <ol className="mt-10 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+      {FEATURE_TESTS.map((t, i) => <li key={t.title} className="rounded-xl border border-line bg-panel p-3.5">
+        <p className="font-mono text-xs text-sauce">Test {i + 1} of a feature worth filming</p>
+        <p className="mt-1 text-sm font-semibold leading-5">{t.title}</p>
+        <p className="mt-1 text-[13px] leading-5 text-muted">{t.text}</p>
+      </li>)}
+    </ol>
 
     <FeatureLibrary />
 
