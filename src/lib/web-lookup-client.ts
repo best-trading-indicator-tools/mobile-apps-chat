@@ -1,5 +1,5 @@
 import type { HistoryMessage } from './chat-history';
-import { artifactLinks, cleanLinkedPages, type LinkedPage } from './linked-pages';
+import { cleanLinkedPages, readableLinks as linksIn, unreadableNote, type LinkedPage } from './linked-pages';
 import { cleanWebLookup, type LookupQuestion, type WebConnection, type WebLookup, type WebMode } from './web-lookup';
 
 // Only recent user text and public product identifiers go to the search provider.
@@ -16,10 +16,10 @@ export function lookupQuestion(history: HistoryMessage[]): LookupQuestion {
   };
 }
 
-/** Links in the latest user message that only a direct read can open (shared Claude artifacts). */
+/** Links in the latest user message that only a direct read can open (artifacts, shared AI chats). */
 export function readableLinks(history: HistoryMessage[]) {
   const current = history.findLast(m => m.role === 'user');
-  return current ? artifactLinks(current.content) : [];
+  return current ? linksIn(current.content) : [];
 }
 
 async function readLinkedPages(urls: string[], signal: AbortSignal, request: typeof fetch): Promise<{ pages: LinkedPage[]; failed: string[] }> {
@@ -45,7 +45,7 @@ export async function prepareWebLookup(history: HistoryMessage[], mode: WebMode,
   ]);
   signal.throwIfAborted();
   if (!linked.pages.length && !linked.failed.length) return lookup;
-  const failedNote = linked.failed.length ? `Couldn’t open ${linked.failed.length === 1 ? 'the linked Claude artifact' : 'some linked Claude artifacts'}: make sure it is shared publicly, or paste its text.` : '';
+  const failedNote = unreadableNote(linked.failed);
   return { ...lookup, ...(linked.pages.length ? { pages: linked.pages } : {}),
     ...(failedNote ? { note: [lookup.note, failedNote].filter(Boolean).join(' ').slice(0, 300) } : {}) };
 }

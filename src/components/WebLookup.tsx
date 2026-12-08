@@ -57,5 +57,5 @@ export function WebLookupSources({ lookup, expanded = false }: { lookup?: WebLoo
       <a className="text-sauce underline underline-offset-4 break-words" href={source.url} target="_blank" rel="noreferrer">{source.title} ↗</a>
       <span className="ml-2 text-dim">{new URL(source.url).hostname}</span>
     </li>)}</ul>
-  </details>{lookup.note && lookup.pages === undefined && /Claude artifact/.test(lookup.note) ? <p role="status" className="mt-3 text-xs text-muted">{lookup.note}</p> : null}</>;
+  </details>{lookup.note && lookup.pages === undefined && /linked page|shared Claude chats/.test(lookup.note) ? <p role="status" className="mt-3 text-xs text-muted">{lookup.note}</p> : null}</>;
 }
