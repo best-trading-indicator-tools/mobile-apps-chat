@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { existsSync } from 'node:fs';
-import { ALL_FEATURE_IDEAS, ideaPhoto, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures } from '../src/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, ideaPhoto, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures, conceptPrompt, ideaPrompt } from '../src/lib/seo/viral-features';
 import { NAV_GROUPS } from '../src/lib/site-nav';
 
 test('the viral features library is sorted by angle, each idea complete and unique', () => {
@@ -81,4 +81,22 @@ test('every angle has its look on the cards', () => {
 test('every idea card has its own photo', () => {
   const missing = ALL_FEATURE_IDEAS.filter(i => !existsSync(`public${ideaPhoto(i.slug)}`)).map(i => i.slug);
   assert.deepEqual(missing, []);
+});
+
+test('every idea and concept example has a build prompt with its moment, hook and care rule, and the tool returns it', () => {
+  for (const i of ALL_FEATURE_IDEAS) {
+    const p = ideaPrompt(i);
+    assert.ok(p.includes(i.moment) && p.includes(i.hook) && p.includes(i.name), i.slug);
+    if (i.care) assert.ok(p.includes(i.care), i.slug);
+    assert.ok(p.includes('[describe your app'), i.slug);
+  }
+  for (const c of FEATURE_CONCEPTS) for (const e of c.examples) {
+    const p = conceptPrompt(c, e);
+    assert.ok(p.includes(e.moment) && p.includes(e.hook), `${c.id} ${e.name}`);
+    if (c.care) assert.ok(p.includes(c.care), c.id);
+  }
+  const r = findViralFeatures(undefined, 'ai-companion');
+  assert.ok(r.ideas.every(i => i.buildPrompt.includes(i.hook)));
+  assert.ok(r.concepts.flatMap(c => c.examples).every(e => 'buildPrompt' in e));
+  assert.ok(findViralFeatures().concepts.flatMap(c => c.examples).every(e => !('buildPrompt' in e)), 'no prompts without a filter');
 });

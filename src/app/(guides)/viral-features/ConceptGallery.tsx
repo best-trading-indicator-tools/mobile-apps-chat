@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { FEATURE_CONCEPTS, nicheLabel, type FeatureConcept } from '@/lib/seo/viral-features';
+import { FEATURE_CONCEPTS, conceptPrompt, nicheLabel, type FeatureConcept } from '@/lib/seo/viral-features';
+import { CopyPrompt } from './CopyPrompt';
 import { ConceptFace } from './FeatureFace';
 
 function ConceptDetail({ concept, onClose }: { concept: FeatureConcept; onClose: () => void }) {
@@ -36,6 +37,7 @@ function ConceptDetail({ concept, onClose }: { concept: FeatureConcept; onClose:
             </div>
             <p className="mt-1 text-[0.95rem] leading-7 text-[#d8d7d5]">{ex.moment}</p>
             <p className="text-[0.95rem] font-semibold leading-7 text-sauce">“{ex.hook}”</p>
+            <CopyPrompt prompt={conceptPrompt(concept, ex)} hook={ex.hook} compact />
           </li>)}
         </ul>
         {concept.proof.length > 0 && <div className="mt-4">

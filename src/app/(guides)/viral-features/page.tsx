@@ -12,7 +12,7 @@ import { ConceptGallery } from './ConceptGallery';
 const total = ALL_FEATURE_IDEAS.length;
 const HERO = ['incoming-call', 'famous-voice', 'scan-what-if'].map(id => FEATURE_CONCEPTS.find(c => c.id === id)!);
 const title = `${FEATURE_CONCEPTS.length} Viral App Features That Work in Any Niche, and ${total} More Ideas`;
-const description = `Features users film and post for you: a famous voice in your app, an incoming call from your future self, a scan that shows the stock you could have bought. ${FEATURE_CONCEPTS.length} cross-niche features and ${total} more ideas across ${FEATURE_NICHES.length} app niches, each with its 3-second moment and a hook.`;
+const description = `Features users film and post for you: a famous voice in your app, an incoming call from your future self, a scan that shows the stock you could have bought. ${FEATURE_CONCEPTS.length} cross-niche features and ${total} more ideas across ${FEATURE_NICHES.length} app niches, each with its 3-second moment, a hook and the prompt to build it.`;
 export const metadata: Metadata = { title, description, alternates: { canonical: '/viral-features' }, openGraph: { title, description, url: '/viral-features' } };
 
 export default function ViralFeaturesPage() {
@@ -45,7 +45,7 @@ export default function ViralFeaturesPage() {
 
     <section id="features" aria-labelledby="features-title" className="mt-14 scroll-mt-20">
       <h2 id="features-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">{FEATURE_CONCEPTS.length} viral features that work in any app</h2>
-      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">Each one passes the same bar: anyone gets it in one second, nobody has seen it in their app yet, and it is fun to watch or hear. Open one to see it in six to eight niches, with the hook to post over it.</p>
+      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">Each one passes the same bar: anyone gets it in one second, nobody has seen it in their app yet, and it is fun to watch or hear. Open one to see it in six to eight niches, with the hook to post over it and a prompt to paste into your AI coding tool to build it.</p>
       <ConceptGallery />
     </section>
 

@@ -884,9 +884,39 @@ export function findViralFeatures(angle?: string, niche?: string, query?: string
     angles: FEATURE_ANGLES.map(a => ({ id: a.id, title: a.title, promise: a.promise, formula: a.formula, proof: a.proof, ideas: a.ideas.length, url: `${url}#${a.id}` })),
     niches: FEATURE_NICHES.map(n => n.id),
     concepts: FEATURE_CONCEPTS.map(c => ({ ...c, examples: c.examples.filter(e => (!niche || e.niche === niche) && (!q || [c.title, c.pitch, e.name, e.moment, e.hook].join(' ').toLowerCase().includes(q))) }))
-      .filter(c => c.examples.length > 0).map(({ id, title, pitch, why, care, proof, examples }) => ({ id, title, pitch, why, ...(care ? { care } : {}), proof, examples, url: `${url}#${id}` })),
+      .filter(c => c.examples.length > 0).map(c => ({ id: c.id, title: c.title, pitch: c.pitch, why: c.why, ...(c.care ? { care: c.care } : {}), proof: c.proof, examples: niche || q ? c.examples.map(e => ({ ...e, buildPrompt: conceptPrompt(c, e) })) : c.examples, url: `${url}#${c.id}` })),
     matches: ideas.length,
-    ideas: ideas.slice(0, limit).map(i => ({ name: i.name, angle: i.angle, niche: i.niche, moment: i.moment, hook: i.hook, risk: i.risk, ...(i.care ? { care: i.care } : {}), url: `${url}#${i.slug}` })),
+    ideas: ideas.slice(0, limit).map(i => ({ name: i.name, angle: i.angle, niche: i.niche, moment: i.moment, hook: i.hook, risk: i.risk, ...(i.care ? { care: i.care } : {}), url: `${url}#${i.slug}`, buildPrompt: ideaPrompt(i) })),
     checks: FEATURE_TESTS.map(t => t.title), lines: FEATURE_LINES, testSteps: FEATURE_TEST_STEPS,
   };
 }
+
+/**
+ * A prompt to paste into an AI coding assistant (Claude Code, Cursor, Lovable, Rork…) that builds one feature in the visitor's app.
+ * Shown behind “Copy the build prompt” on every idea and concept example, and returned by find_viral_features.
+ */
+export function buildPrompt(f: { name: string; niche: string; moment: string; hook: string; pattern: string; formula?: string; care?: string }): string {
+  return [
+    `Build a feature in my app that users will want to screen-record and post: “${f.name}”.`,
+    '',
+    'My app: [describe your app in one line, its platform and its stack].',
+    `The niche this idea comes from: ${nicheLabel(f.niche)}. Adapt it to my app if mine is different.`,
+    '',
+    `The pattern (${f.pattern}): ${f.formula ?? 'the app does something a viewer understands in one second and wants on themselves.'}`,
+    `The 3-second moment to build: ${f.moment}`,
+    `What a user would post over the recording: “${f.hook}”`,
+    '',
+    'Requirements:',
+    '1. The moment happens within three seconds of opening the feature, full screen, big enough to read in a phone recording, and it plays a sound or a voice when there is one.',
+    '2. It runs on the user’s own data, photos or inputs. No fake reviews, fake user counts, or messages that pretend to come from a real person.',
+    '3. A one-tap Share button exports the moment as a vertical 9:16 clip or image with my app’s name on it, ready for TikTok, Reels and Stories.',
+    '4. The user turns it on themselves, and can turn it off. Health, money or looks verdicts are labelled as entertainment. Adults only for any face, body or looks rating.',
+    ...(f.care ? [`5. Ship it with care: ${f.care}`] : []),
+    `${f.care ? 6 : 5}. Log one event when the moment is shown and one when it is shared, so I can measure the share rate.`,
+    '',
+    'First ask me what you need to know about my app and the data it already has. Then propose the screens and the data model in a short plan, and wait for my OK before writing the code.',
+  ].join('\n');
+}
+
+export const ideaPrompt = (i: FeatureIdea) => { const a = angleOf(i.angle); return buildPrompt({ ...i, pattern: a.title, formula: a.formula }); };
+export const conceptPrompt = (c: FeatureConcept, ex: FeatureConcept['examples'][number]) => buildPrompt({ ...ex, pattern: c.title, formula: c.pitch, care: c.care });

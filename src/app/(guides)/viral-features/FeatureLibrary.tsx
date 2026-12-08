@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_NICHES, angleOf, nicheLabel, type FeatureIdea } from '@/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, FEATURE_ANGLES, FEATURE_NICHES, angleOf, ideaPrompt, nicheLabel, type FeatureIdea } from '@/lib/seo/viral-features';
+import { CopyPrompt } from './CopyPrompt';
 import { Face, LOOK } from './FeatureFace';
 
 // With no angle picked, deal the cards one angle at a time so the grid mixes angles instead of opening on nine roasts.
@@ -36,6 +37,7 @@ function Detail({ idea, onClose, onAngle }: { idea: FeatureIdea; onClose: () => 
         </div>
         <h2 id="feature-title" className="mt-3 text-2xl font-semibold tracking-tight">{idea.name}</h2>
         <p className="mt-1 text-sm text-muted">{nicheLabel(idea.niche)}</p>
+        <CopyPrompt prompt={ideaPrompt(idea)} hook={idea.hook} />
         <dl className="mt-5 space-y-4 text-[0.95rem] leading-7">
           {row('The 3-second moment', <span className="text-text">{idea.moment}</span>)}
           {row('Hook to post over it', <span className="font-semibold text-sauce">“{idea.hook}”</span>)}
@@ -44,7 +46,7 @@ function Detail({ idea, onClose, onAngle }: { idea: FeatureIdea; onClose: () => 
           {idea.care && <div className="rounded-xl border border-[#a16207] bg-[#1f1705] p-3"><dt className="text-[12px] font-semibold uppercase tracking-[0.14em] text-[#fbbf24]">⚠︎ Ship it with care</dt><dd className="mt-1 text-text">{idea.care}</dd></div>}
           {a.proof.length > 0 && row('Apps that shipped this angle', <span className="block space-y-1 text-sm text-muted">{a.proof.map(p => <span key={p} className="block">{p}</span>)}</span>)}
         </dl>
-        <button type="button" onClick={() => onAngle(a.id)} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-sauce px-5 text-sm font-semibold text-bg hover:bg-[#ff824d]">See all {a.ideas.length} “{a.short}” ideas</button>
+        <button type="button" onClick={() => onAngle(a.id)} className="mt-5 text-sm font-semibold text-text underline decoration-line-strong underline-offset-4 hover:decoration-text">See all {a.ideas.length} “{a.short}” ideas</button>
       </div>
     </div>
   </div>;
