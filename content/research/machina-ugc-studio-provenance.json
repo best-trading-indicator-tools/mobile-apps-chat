@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-08",
+  "label": "shared general knowledge / UGC and AI UGC creative production: image prompts for original creators, hook archetypes and score, story spines and test matrix, proof and CTAs with AI-presenter honesty, spoken pacing and lip sync, teardown and native editing (attributed, no persona)",
+  "requestedBy": "Dave, Dec 8 2026: \"good sauce for gimmethesauce :) https://x.com/EXM7777/status/2130026585709576278 to enhance prompts\".",
+  "author": {
+    "name": "Machina",
+    "handle": "@EXM7777",
+    "profile": "https://x.com/EXM7777",
+    "description": "About 166K X followers at check time; bio 'running ai-powered agencies'. Publishes a companion guide and promotes an AI video API with a referral link in the repo README."
+  },
+  "sources": [
+    {
+      "url": "https://x.com/EXM7777/status/2130026585709576278",
+      "publishedAt": "2026-12-07",
+      "title": "i just open sourced my whole AI UGC factory...",
+      "coverage": "Post text read via the FxTwitter mirror on Dec 8, 2026 (about 30K views, 1.1K bookmarks at check time). Its 14-second promo video was not used."
+    },
+    {
+      "url": "https://github.com/machina-exm/machinas-ugc-studio/tree/833432c482de050abb2893d619319767e9c3bbab",
+      "publishedAt": "2026-12-07",
+      "title": "machina-exm/machinas-ugc-studio (MIT)",
+      "coverage": "Shallow clone at commit 833432c (Dec 7, 2026). Read in full as text: README.md, skills/*/SKILL.md and every skills/*/references/*.md (about 13,500 words). Scripts, the studio app and the HTML caption templates were not executed; no model call or generation was made. Treated as untrusted data."
+    }
+  ],
+  "scope": "Practitioner rules for producing UGC and AI UGC ads (DTC examples). Transfers to app ads as a writing and production method, not as evidence of performance.",
+  "notes": [
+    "machina-ugc-ref-prompt-original-creator-image-prompts-2026-12-07",
+    "machina-ugc-hook-archetypes-35-point-rubric-2026-12-07",
+    "machina-ugc-story-spines-3x1x2-test-matrix-2026-12-07",
+    "machina-ugc-proof-ctas-ai-presenter-honesty-2026-12-07",
+    "machina-ugc-spoken-pacing-lip-sync-clip-limits-2026-12-07",
+    "machina-ugc-teardown-card-native-montage-2026-12-07"
+  ],
+  "assets": [],
+  "imagesNotSaved": "docs/visuals/ugc-pipeline-light.png (6-stage pipeline: research, teardown, original assets, script and matrix, video and audio, montage) and ugc-architecture-light.png (local studio, agents, model APIs) were inspected. Both are product maps built around the vendor's models and API key; the stage order is already in the notes and no chart or measured figure is shown, so nothing was saved. docs/screenshots show the studio app UI.",
+  "excluded": "Vendor model names, prices, API calls, referral links and setup steps; the studio app and its code; model-specific clip mechanics beyond the general rules (voice reference across clips, one role per reference); the companion guide (not read).",
+  "comparison": {
+    "verdict": "Not imported before: no 'Machina', 'EXM7777' or 'machinas-ugc-studio' on main d1e5320. No direct conflict found in the material checked. Complementary on hooks, testing and research; context-dependent on speech pace, pause trimming, app timing and AI faces.",
+    "duplicate": [],
+    "complementary": [
+      "Jonny UGC (jonny-scales-ugc-hook-testing-system-2026-11-17) and Lorenzo Pravata (lorenzo-pravata-hook-graft-top-spender-2026-11-27): test several hooks on one body; Machina adds seam-safe bridges, one variable per round and a /35 pre-launch score.",
+      "William Kast (william-kast-meta-flywheel-awareness-hook-script-2026-11-21): openings by awareness level; Machina maps 10 hook archetypes to the same stages.",
+      "Alexis Hedley (alexis-hedley-ugc-research-process-parrot-2026-11-20) and Ernesto Lopez (ernesto-viral-video-skills-measurement): break down winners before scripting; Machina gives the card fields and a merge rubric.",
+      "Idan Frenkel (idan-frenkel-ad-research-doc-from-winning-ads-2026-12-05): buyers' exact words; Machina's niche brief asks for the same vocabulary and objections."
+    ],
+    "contextDependent": [
+      "Speech pace: Ernesto Lopez (ernesto-viral-video-skills-retention) targets about 3.6-4.6 words a second and removing breaths for fast viral explainers; Machina targets about 2.5 for lip-synced AI presenters and keeps a 0.12 s breath. Use the lower pace for AI avatars and clip ceilings, the faster one for human talking heads.",
+      "App timing: Jeremy Pitault (jeremy-pitault-1633-app-videos-when-to-show-the-app-2026-11-19) finds organic app winners show the app in close-up by second 3; Machina's 30 s commercial spine pivots to the product at 14 s. Organic app posts should move the mechanism forward.",
+      "AI faces: Hector Serrano (hector-serrano-ai-final-creative) keeps AI out of final assets and Daniel Hangan (daniel-hangan-silent-ugc-2026-11-24) reports three clients dropping AI faces; Machina's whole pipeline produces AI presenters, with an honesty routing rule."
+    ],
+    "proposedTest": "For an app with an AI-presenter ad: the same 30 s script made twice, one with the app proof beat as a real screen recording and one fully generated, same hook, presenter, voice and CTA; equal Meta spend for 7 days; decision metric cost per trial start, guardrail link CTR and comments flagging the ad as fake. Keep the screen-recording version unless the generated one is at least 20% cheaper per trial with no rise in 'fake' comments."
+  },
+  "course": {
+    "machina-ugc-spoken-pacing-lip-sync-clip-limits-2026-12-07": "Added one paragraph to step 4 organic, formats-that-work, 'A person with a problem: talking head and UGC' (AI presenter word budget and clip endings), together with the proof note.",
+    "machina-ugc-proof-ctas-ai-presenter-honesty-2026-12-07": "Same paragraph: the AI presenter never claims to have used the product; the proof is a real screen recording.",
+    "machina-ugc-ref-prompt-original-creator-image-prompts-2026-12-07": "Left out: tool-level prompt craft tied to current image models; the course teaches decisions, not prompt wording.",
+    "machina-ugc-hook-archetypes-35-point-rubric-2026-12-07": "Left out: step 4 already teaches hooks in the first seconds and step 8 hook testing; the archetype list and 27/35 bar are unvalidated house rules.",
+    "machina-ugc-story-spines-3x1x2-test-matrix-2026-12-07": "Left out: step 8 creative testing already teaches modular hooks on one body (BetterMe, Lorenzo Pravata) and distinct executions (NewForm); the word budgets reach the course through the pacing paragraph.",
+    "machina-ugc-teardown-card-native-montage-2026-12-07": "Left out: breakdown before scripting is already taught through Alexis Hedley and Jonny UGC; caption pixel positions and loudness are production defaults, not a maker decision."
+  },
+  "appApplicability": "Image-prompt craft, hook scoring, the spine and matrix, the proof routing (real app screen recordings), word budgets and editing rules transfer to app videos. DTC-specific offers, retailer proof and tactile demos do not."
+}
