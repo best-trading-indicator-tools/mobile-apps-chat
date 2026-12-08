@@ -1,0 +1,70 @@
+{
+  "source": "https://x.com/consumerxai/status/2130011366241054945",
+  "author": "An Nayal (@consumerxai), Handler and Agniverse",
+  "publishedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
+  "scope": "Shared organic acquisition knowledge. Full article and five charts reviewed.",
+  "evidenceLimits": "Vendor-reported observational study promoting Handler’s diagnostics. The public web field is undocumented, may vary by context or change, and does not provide TikTok’s reason for a decision. The account heuristic, 15.5% rate and view thresholds are sample-specific. The copyright and promotional observations do not establish causal effects. This supports David Attias’s eligibility-and-traffic-first diagnosis and Karol Zdebel’s in-app notice check. It qualifies the November operator’s zero-views-as-a-ban shorthand and provides a different result from Alexis Hedley’s copyrighted-audio suspicion. Alexis’s August checklist covers support escalation and remains a separate set of field signals. Shared third-party research.",
+  "relatedEvidence": [
+    {
+      "label": "Alexis Hedley’s in-app checklist",
+      "url": "https://x.com/alexishedley_/status/2092269481296867545"
+    },
+    {
+      "label": "Nayal’s earlier observations quoted in the article",
+      "url": "https://x.com/consumerxai/status/2129622830023127279"
+    }
+  ],
+  "visuals": [
+    {
+      "path": "public/research/an-nayal-tiktok-distribution/accounts.webp",
+      "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993072574398464",
+      "capture": "Publisher’s English chart displayed in Chrome, cropped to remove X’s surrounding interface and encoded losslessly as WebP. Original binary was not acquired.",
+      "review": "Checked chart title, data labels, values and publisher credit.",
+      "captureSha256": "fd011eace9b64c362dd50fa9164163c0cddb71cc61563ad485a630d4e8ee0c13",
+      "savedSha256": "c3a0b35f93e57d26024e2ae29fc10afa22718b56340decc3caf4b6aaf10c2154",
+      "width": 1784,
+      "height": 1007
+    },
+    {
+      "path": "public/research/an-nayal-tiktok-distribution/views.webp",
+      "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993144959635456",
+      "capture": "Publisher’s English chart displayed in Chrome, cropped to remove X’s surrounding interface and encoded losslessly as WebP. Original binary was not acquired.",
+      "review": "Checked chart title, data labels, values and publisher credit.",
+      "captureSha256": "a148a5b1cae0939d8f93a30a2e08f58a67b216538b1d3f7c1f6caea508680fc3",
+      "savedSha256": "fcc1251648a5de658b6fd969713313c78c4b9459d0828e6057e1a92f9c762a75",
+      "width": 1784,
+      "height": 1007
+    },
+    {
+      "path": "public/research/an-nayal-tiktok-distribution/factors.webp",
+      "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993206192275456",
+      "capture": "Publisher’s English chart displayed in Chrome, cropped to remove X’s surrounding interface and encoded losslessly as WebP. Original binary was not acquired.",
+      "review": "Checked chart title, data labels, values and publisher credit.",
+      "captureSha256": "c6c8eccdf2232fb4e8651761b6abb7e37a3b317588546a0b8d1c84f6cd357352",
+      "savedSha256": "d3dae33337dd376992930d00cc02c8bd27d15475ffc8bdc838e502971ac02f9a",
+      "width": 1784,
+      "height": 1007
+    },
+    {
+      "path": "public/research/an-nayal-tiktok-distribution/removals.webp",
+      "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993281337462784",
+      "capture": "Publisher’s English chart displayed in Chrome, cropped to remove X’s surrounding interface and encoded losslessly as WebP. Original binary was not acquired.",
+      "review": "Checked chart title, data labels, values and publisher credit.",
+      "captureSha256": "90579066ecbd2f1505702be420bc3278f040a00cd52340b7ba0f25ded9e0dd30",
+      "savedSha256": "6ce5c0b750fd1f78b7c73d3358550cb9342a2ef307525d52cd791dd571f0bfa7",
+      "width": 1784,
+      "height": 1007
+    },
+    {
+      "path": "public/research/an-nayal-tiktok-distribution/codes.webp",
+      "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993324392013824",
+      "capture": "Publisher’s English chart displayed in Chrome, cropped to remove X’s surrounding interface and encoded losslessly as WebP. Original binary was not acquired.",
+      "review": "Checked chart title, data labels, values and publisher credit.",
+      "captureSha256": "be180f13d0698b4c6986881abfaa3e1ecdfd7d365241be02b71048b84a886c67",
+      "savedSha256": "b79d5f5e60d7ad00446f22a14b685294ae34089cb67a3917f24f217c54084d6c",
+      "width": 1604,
+      "height": 1007
+    }
+  ]
+}

@@ -445,15 +445,16 @@ export const chapters: Chapter[] = [
         fig: { visual: '/research/instagram-mosseri/trial-reels-posting-flow.webp' },
       },
       {
-        h: 'New accounts and the shadowban myth',
+        h: 'New accounts and recommendation eligibility',
         p: [
           'Most operators warm up a new account before posting. Alexis Hedley’s routine: no posts for the first days, scroll the niche, like, comment and follow a little, then one broad niche video, then one campaign video a day. Karol Zdebel checks readiness by sampling the For You feed: after three to five days, roughly 70–80% of it was about his viewer’s problem. yanme says three days has worked for him. No warm-up schedule is a platform rule [alexis-shadow][karol-warm][yanme-cadence].',
           'When a post dies, do not jump to “shadowban”. Alexis expects 200+ views per video in 24 hours and calls most suppression recoverable; she appeals only when all three signs appear: For You traffic near zero on every new video, no Add to Story button, and Promote rejected instantly. Karol says to look for an actual notice on the post in the app, and to appeal it if it is wrong [alexis-shadow][karol-notice].',
           'David Attias’s answer to a TikTok that dies at 200 views: check eligibility and traffic sources, then the opening and the payoff, and compare several original videos before blaming the account. Matheus Gobbi reads a carousel’s views the same way: under 300 points to the account, 300 to 1K to the content, and from 5K up the hook is working [attias-shadow][matheus].',
           'Plan around your median, not your best post. Karol Zdebel reports a TikTok first-post median of 574 views against a mean more than twenty times higher, pulled up by a few outliers. Budget around the middle of your own results [karol-median].',
           'An operator David Attias interviewed in November 2026, who runs a self-hosted iPhone farm, reads zero views as a ban and a plateau at 300 to 700 views as videos not eligible for the For You feed, which is common early and often broken by steady posting and good engagement. Posting too much can cause it: another operator got zero views at 10 videos a day per account, and 300 to 700 again after dropping to 5 [farm-shadow].',
+          'In An Nayal’s study, 172 of the 271 playable TikToks classified as held from recommendations had a normal first day. Recheck For You traffic and the in-app eligibility notice over time. If the same issue appears across recent originals, look at account status before rewriting the hooks. The team’s findings describe its own accounts and client work [nayal-reach].',
         ],
-        fig: { visual: '/research/matheus-gobbi-carousel-distribution/how-to-read-carousel-views.webp' },
+        fig: { visual: '/research/an-nayal-tiktok-distribution/views.webp' },
       },
       {
         h: 'Several accounts: phones, accounts per phone and cost',
@@ -485,6 +486,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Post often enough to buy real tests at a cadence you can hold, read low views with checks rather than shadowban myths, and repeat winners with new videos, never copies.',
     sources: {
+      'nayal-reach': note('an-nayal-tiktok-recommendation-eligibility-2026-12-07'),
       'julia-rollout': note('julia-pintar-ugc-hit-rollout-ladder-2026-12-02'),
       'eglitis-pay': note('eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26'),
       'park-series': note('david-park-creator-playbook-series-scale-commit-2026-11-27'), 'park-find': note('david-park-creator-playbook-find-bet-convert-2026-11-27'),
@@ -512,7 +514,7 @@ export const chapters: Chapter[] = [
     quiz: [
       { q: 'Why does yanme call every TikTok post “a free lottery ticket”?', options: ['TikTok pays creators per post', 'Every new video gets a cold-start test whatever the account size', 'Followers see every post', 'Old posts are pushed again every week'], answer: 1, why: 'TikTok gives every new video cold-start traffic whether the account has no followers or millions, so more distinct posts mean more chances [yanme-cold].' },
       { q: 'yanme’s new users grew fast while paid conversion stayed weak. What does that teach?', options: ['More posts always raise conversion', 'Slideshows never convert', 'Stop posting entirely', 'Volume buys tests, but the paywall and onboarding still decide who pays'], answer: 3, why: 'Treat volume as a way to buy more tests, not a fix for the funnel; when users grow much faster than payers, look at the paywall or onboarding [yanme-volume].' },
-      { q: 'Your new TikTok account gets about 200 views per post. What should you do first?', options: ['Check eligibility, traffic sources and the opening before blaming a shadowban', 'Delete the account and buy a new phone', 'Post ten times a day', 'Buy views to restart it'], answer: 0, why: 'Low views alone do not establish a shadowban: check eligibility and traffic, then the hook and payoff, across several original videos [attias-shadow].' },
+      { q: 'Your new TikTok account gets about 200 views per post. What should you do first?', options: ['Check eligibility, traffic sources and the opening before blaming a shadowban', 'Delete the account and buy a new phone', 'Post ten times a day', 'Buy views to restart it'], answer: 0, why: 'Check eligibility and For You traffic across recent original posts. Review the hook and payoff when the posts were eligible. Recheck if reach stalls later, since Nayal saw eligibility change after a normal first day [attias-shadow][nayal-reach].' },
       { q: 'What does Instagram’s help page say about Trial Reels?', options: ['Post the same reel with different text overlays', 'Trials change how your standard reels rank', 'Create a new reel for each trial; reused content may get limited reach', 'Trials are shown only to followers'], answer: 2, why: 'Instagram says to create a new reel for each trial, and that a trial may get limited reach if it repeats content you already shared [ig-trials].' },
       { q: 'A video does about 10x your average. What does Briar Cochran recommend?', options: ['Post ten versions the same day', 'Return to the topic weekly with a new format or hook', 'Stop posting so it keeps spreading', 'Repost the same file on the same account'], answer: 1, why: 'Space the outlier out: hit the topic again about once a week with a new format or hook, so you do not tire the audience [briar-outlier].' },
       { q: 'When does Holly Frick call a format proven?', options: ['After one video above 1M views', 'After 30 days of posting', 'When the creator likes it', 'After 5 separate videos above 100K views'], answer: 3, why: 'A format is proven after 5 separate 100K+ videos; then she makes 3 versions of each [holly].' },

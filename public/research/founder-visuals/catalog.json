@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-07",
-  "count": 419,
+  "reviewedAt": "2026-12-08",
+  "count": 424,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -20031,6 +20031,158 @@
           "kind": "framework",
           "sourceUrl": "https://x.com/gregisenberg/status/2128546860163879229",
           "metrics": []
+        }
+      ]
+    },
+    {
+      "id": "an-nayal-tiktok-recommendation-eligibility-2026-12-07",
+      "title": "An Nayal (Handler): diagnose TikTok recommendation eligibility across posts before blaming the creative",
+      "author": "An Nayal (@consumerxai), Handler and Agniverse",
+      "url": "https://x.com/consumerxai/status/2130011366241054945",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
+      "topics": [
+        "TikTok shadowban",
+        "recommendation eligibility",
+        "zero views",
+        "For You traffic",
+        "account restriction",
+        "reach drop",
+        "organic UGC",
+        "public post visibility",
+        "TikTok profile visibility",
+        "viewer in target market",
+        "account-wide shadowban",
+        "post unavailable",
+        "TikTok analytics"
+      ],
+      "activationTopics": [
+        "TikTok",
+        "shadowban",
+        "shadowbanned",
+        "eligibility",
+        "ineligible",
+        "recommendation",
+        "distribution",
+        "restricted",
+        "flatline",
+        "Nayal",
+        "indexEnabled",
+        "Handler"
+      ],
+      "activationPhrases": [
+        "zero views",
+        "0 views",
+        "two views",
+        "2 views",
+        "day one views",
+        "normal first day",
+        "views dropped",
+        "lost reach",
+        "reach stalled",
+        "for you traffic",
+        "for you eligibility",
+        "not eligible for recommendation",
+        "tiktok shadowban",
+        "account restriction",
+        "account-wide shadowban",
+        "viewer in my target market",
+        "shows on my own profile",
+        "post unavailable",
+        "still visible",
+        "weak hook"
+      ],
+      "coverage": "Full original X article and its five substantive charts read in Chrome on December 8, 2026. Handler reports a logged-out snapshot of 2,368 posts from 107 accounts across 17 brands, joined to views at 24 hours, 72 hours and seven days. The authors report hand-checking 100 live posts. Raw posts, account classifications and platform internals were not independently audited.",
+      "summary": "Of 1,750 playable posts, Handler classified 271 (15.5%) as held from recommendations based on the absence of the public web field indexEnabled. Of those, 257 (95%) were on accounts the authors classified as already held. In their sample, 172 of the 271 had a normal first day and lost the field later. Median day-one views were 0 for held posts and 271.5 for the comparison group. At two views or fewer on day one, their screen caught 70% of held fresh posts with a reported 1.2% false-alarm rate. They used at least three of the most recent five posts classified as held as an account-level triage heuristic, excluding isolated posts with a specific promotional verdict. The public page response varied by viewer market. In their regrouped breakdown of 507 unavailable posts, 250 were owner-hidden, 202 were on private or unavailable accounts, and one was removed for a rule. The promotional verdict was associated with 10 held posts. The copyrighted audio, photos, paid labels and AI labels they checked did not show an elevated held rate compared with the overall sample.",
+      "application": "Start with TikTok’s in-app eligibility notices and post traffic sources. Check several originals and confirm that the public link plays for a viewer in the intended market. An isolated post issue calls for reviewing its notice, visibility and creative. Repeated eligibility losses across recent posts call for reviewing account status and appealing wrong notices through TikTok. Track eligibility and For You traffic again at 24 hours, 72 hours and seven days. Compare hooks and payoff among eligible posts of similar age. Use low first-day views only to prioritize checking. Keeping the post and account status history makes a later change visible.",
+      "limits": "Vendor-reported observational study promoting Handler’s diagnostics. The public web field is undocumented, may vary by context or change, and does not provide TikTok’s reason for a decision. The account heuristic, 15.5% rate and view thresholds are sample-specific. The copyright and promotional observations do not establish causal effects. This supports David Attias’s eligibility-and-traffic-first diagnosis and Karol Zdebel’s in-app notice check. It qualifies the November operator’s zero-views-as-a-ban shorthand and provides a different result from Alexis Hedley’s copyrighted-audio suspicion. Alexis’s August checklist covers support escalation and remains a separate set of field signals. Shared third-party research.",
+      "visuals": [
+        {
+          "id": "nayal-tiktok-accounts",
+          "title": "Where the 271 held posts sat",
+          "url": "https://gimmethesauce.com/research/an-nayal-tiktok-distribution/accounts.webp",
+          "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993072574398464",
+          "basis": "self-reported",
+          "topics": [
+            "account distribution",
+            "recommendation eligibility",
+            "shadowban"
+          ],
+          "caption": "Nayal reports that 257 of 271 held posts clustered on accounts already classified as held in Handler’s study.",
+          "publisher": "Handler",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "chart"
+        },
+        {
+          "id": "nayal-tiktok-views",
+          "title": "Median TikTok views by post age and recommendation status",
+          "url": "https://gimmethesauce.com/research/an-nayal-tiktok-distribution/views.webp",
+          "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993144959635456",
+          "basis": "self-reported",
+          "topics": [
+            "zero views",
+            "reach drop",
+            "For You traffic"
+          ],
+          "caption": "Handler’s sample had day-one median views of 0 for held posts and 271.5 for posts classified as pushed.",
+          "publisher": "Handler",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "chart"
+        },
+        {
+          "id": "nayal-tiktok-factors",
+          "title": "Share of TikToks classified as held by post attribute",
+          "url": "https://gimmethesauce.com/research/an-nayal-tiktok-distribution/factors.webp",
+          "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993206192275456",
+          "basis": "self-reported",
+          "topics": [
+            "promo scripts",
+            "organic UGC",
+            "AI label"
+          ],
+          "caption": "Handler’s comparisons are descriptive. The promotional verdict group has only 10 posts.",
+          "publisher": "Handler",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "chart"
+        },
+        {
+          "id": "nayal-tiktok-removals",
+          "title": "Why 507 TikTok posts were unavailable",
+          "url": "https://gimmethesauce.com/research/an-nayal-tiktok-distribution/removals.webp",
+          "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993281337462784",
+          "basis": "self-reported",
+          "topics": [
+            "unavailable video",
+            "post visibility",
+            "moderation"
+          ],
+          "caption": "Handler groups unavailable posts into creator-hidden, account down or private, deleted, under review, and removed for a rule.",
+          "publisher": "Handler",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "chart"
+        },
+        {
+          "id": "nayal-tiktok-codes",
+          "title": "Handler’s diagnostic labels for stalled posts",
+          "url": "https://gimmethesauce.com/research/an-nayal-tiktok-distribution/codes.webp",
+          "sourceUrl": "https://x.com/consumerxai/article/2130011366241054945/media/2129993324392013824",
+          "basis": "self-reported",
+          "topics": [
+            "shadowban",
+            "post diagnostics",
+            "account restriction"
+          ],
+          "caption": "Handler’s own classification codes for post visibility, account reach, low views and related observations.",
+          "publisher": "Handler",
+          "speaker": "An Nayal",
+          "stage": "acquisition",
+          "kind": "chart"
         }
       ]
     },
