@@ -48,6 +48,10 @@ export default function ConnectPage() {
           <AssistantSetup />
           <dl className="mt-5 space-y-2 text-xs"><div className="flex justify-between gap-3"><dt className="text-dim">Transport</dt><dd>Streamable HTTP</dd></div><div className="flex justify-between gap-3"><dt className="text-dim">Authentication</dt><dd>None</dd></div></dl>
           <p className="mt-5 text-xs leading-relaxed text-muted">Save the connection, enable its tools, then ask your assistant to use Sauce. Availability depends on your AI app’s connector support.</p>
+          <a href="https://mcprush.com/to/gimmethesauce-mcp?ref=badge" target="_blank" rel="noopener noreferrer" className="mt-5 block w-full max-w-[380px] rounded-xl opacity-90 transition-opacity hover:opacity-100" aria-label="Independent mcprush grade for the GimmeTheSauce MCP server">
+            {/* eslint-disable-next-line @next/next/no-img-element -- third-party badge that updates itself */}
+            <img src="https://mcprush.com/badge/gimmethesauce-mcp/card.svg" alt="GimmeTheSauce MCP server: tool-list grade A on mcprush" width={380} height={200} loading="lazy" className="h-auto w-full" />
+          </a>
         </section>
         <section aria-labelledby="skill-heading" className="rounded-3xl border border-line-strong bg-panel p-6 sm:p-7">
           <div className="flex items-center justify-between"><span className="font-mono text-xs text-dim">02 / INSTALL</span><span className="rounded-full border border-line px-3 py-1 text-[10px] uppercase tracking-wider text-muted bg-panel">Agent Skill</span></div>
