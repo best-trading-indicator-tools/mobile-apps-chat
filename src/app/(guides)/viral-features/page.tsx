@@ -45,7 +45,7 @@ export default function ViralFeaturesPage() {
 
     <section id="features" aria-labelledby="features-title" className="mt-14 scroll-mt-20">
       <h2 id="features-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">{FEATURE_CONCEPTS.length} viral features that work in any app</h2>
-      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">One feature, the same moment, a different app each time. Open one to see it in six or seven niches, with the hook to post over it.</p>
+      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">Each one passes the same bar: anyone gets it in one second, nobody has seen it in their app yet, and it is fun to watch or hear. Open one to see it in six or seven niches, with the hook to post over it.</p>
       <ConceptGallery />
     </section>
 

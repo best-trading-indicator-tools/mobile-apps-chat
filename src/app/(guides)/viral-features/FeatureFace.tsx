@@ -164,7 +164,7 @@ export function Face({ idea, phone = false }: { idea: FeatureIdea; phone?: boole
   </span>;
 }
 
-/** The mock screen drawn over a concept's photo: a news banner, a timer or a notification. */
+/** The mock screen drawn over a concept's photo: a news banner, a game banner, a receipt or a notification. */
 function ConceptScreen({ concept, big }: { concept: FeatureConcept; big: boolean }) {
   const { label, line } = concept.screen;
   const text = big ? 'text-[15px]' : 'text-[12px] sm:text-[13px]';
@@ -172,9 +172,13 @@ function ConceptScreen({ concept, big }: { concept: FeatureConcept; big: boolean
     <span className="flex items-center gap-1.5 bg-[#dc2626] px-2.5 py-1 text-[12px] font-black uppercase tracking-wider text-white"><span className="size-1.5 rounded-full bg-white motion-safe:animate-pulse" />{label}</span>
     <span className={`block bg-white px-2.5 py-1.5 font-extrabold uppercase leading-tight text-black ${text}`}>{line}</span>
   </span>;
-  if (concept.id === 'countdown') return <span className={`block rounded-2xl p-3 text-center ${DARK}`}>
-    <span className="block text-[12px] text-[#a1a1aa]">{label}</span>
-    <span className={`mt-0.5 block font-mono font-black tabular-nums text-[#f87171] ${big ? 'text-3xl' : 'text-xl'}`}>{line}</span>
+  if (concept.id === 'level-up') return <span className="block text-center [text-shadow:0_2px_8px_rgba(0,0,0,0.85)]">
+    <span className={`block font-black uppercase italic tracking-wide text-[#facc15] ${big ? 'text-3xl' : 'text-xl'}`}>{label}</span>
+    <span className={`mt-1 block font-bold text-white ${text}`}>{line}</span>
+  </span>;
+  if (concept.id === 'receipt') return <span className="block border-y-2 border-dashed border-[#a1a1aa] bg-[#fafaf9] px-3 py-2 font-mono text-black shadow-[0_6px_18px_rgba(0,0,0,0.45)]">
+    <span className="block text-center text-[12px] font-bold uppercase tracking-widest">{label}</span>
+    <span className={`mt-1 block leading-snug ${text} ${big ? '' : 'line-clamp-3'}`}>{line}</span>
   </span>;
   return <span className="block rounded-2xl bg-white p-3 text-black shadow-[0_6px_18px_rgba(0,0,0,0.45)]">
     <span className="flex items-center gap-1.5 text-[12px] text-[#52525b]"><span aria-hidden="true">{concept.mark}</span><span className="truncate font-semibold">{label}</span></span>
