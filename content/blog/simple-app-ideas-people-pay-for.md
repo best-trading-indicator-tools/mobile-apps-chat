@@ -2,6 +2,7 @@
 title: "Simple App Ideas People Pay For: How to Pick One"
 summary: "The simple app ideas people pay for do one recurring job on data the phone already holds, in a category where apps already earn, like the storage cleaners that held four of the top 18 Top Grossing spots in US Utilities on November 21, 2026; a plain timer or flashlight is simple too, but Apple no longer accepts those."
 date: '2026-12-05'
+updated: '2026-12-08'
 keyword: simple app ideas
 audience: App makers
 topic: Choosing an app idea
@@ -68,7 +69,7 @@ If you want to shrink the list further, the course chapter on [scoping a first v
 
 ## Check that the job comes back
 
-A simple job done once is hard to charge for every month. A phone fills up again and a tradesperson invoices every week, so those jobs recur. If yours happens once, like converting one file, expect people to subscribe, finish and cancel: your [churn rate](/glossary/churn-rate) will say so within the first month, and [MRR](/glossary/mrr) will stall however many installs you get. In that case price it as a one-time purchase, or find the version of the job that returns.
+A simple job done once is hard to charge for every month. A phone fills up again and a tradesperson invoices every week, so those jobs recur. If yours happens once, like converting one file, expect people to subscribe, finish and cancel: your [churn rate](/glossary/churn-rate) will say so within the first month, and [MRR](/glossary/mrr) will stall however many installs you get. In that case price it as a one-time purchase, or find the version of the job that returns. [Comparing the monetization models on your own numbers](/blog/mobile-app-monetization-strategies) shows which one nets more per active user.
 
 Then name the app for the job. People search for what they want done, so put the job’s words in the title and subtitle and use the [keyword field](/glossary/app-store-keyword-field) for the terms the big apps leave uncovered.
 
