@@ -37243,5 +37243,1014 @@
         "kind": "chart"
       }
     ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-ua-spend",
+    "title": "AppsFlyer Top 5 trends 2026: app install (UA) ad spend $102B (+20%), CPI up 26%, by category and country",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+    "topics": [
+      "user acquisition",
+      "UA spend",
+      "app install ads",
+      "ad spend",
+      "cost per install",
+      "CPI inflation",
+      "media costs",
+      "non-gaming apps",
+      "Health & Wellness",
+      "Generative AI apps",
+      "Software apps",
+      "AppsFlyer",
+      "2027 outlook"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "ua market",
+      "ad spend growth",
+      "app install ad spend",
+      "user acquisition spend",
+      "mobile ad spend",
+      "app marketing spend",
+      "cpi rising",
+      "cpi increase",
+      "cpi going up",
+      "cost per install rising",
+      "media costs",
+      "installs getting more expensive",
+      "ua budget 2027",
+      "ua in 2027",
+      "cpi went up",
+      "cost per install went up",
+      "cpi is up",
+      "installs more expensive",
+      "market more expensive",
+      "ua more expensive"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Trend 1, app install (UA) ad spend. Global UA spend: $102.0B in 2026, +20% year over year; iOS $51.5B (+31%), Android $50.6B (+14%). Gaming $41B (+32%), non-gaming $61.1B (+12%); AppsFlyer's text names iOS gaming (+36%) as the driving force. Like-for-like reported cost per install rose 26% ($1.12 to $1.41): iOS +33%, Android +17%, gaming +37%, non-gaming +4%, with Android non-gaming CPI flat. AppsFlyer also cites Sensor Tower: new App Store apps roughly doubled in the first half of 2026 to about 560,000 while downloads grew 2%, adding demand for users. Category text: Media & Entertainment +32% (Movies & TV +66%, Social Media +18%); Gaming +32% (Casino +37%, Lifestyle & Puzzle +46%, Action & Strategy -4%); Software +43% (Multimedia & Design +88%, Generative AI +51% to $1.7B). Countries (text): United States $41.4B (+32%), Japan $6.1B; Mexico +57% and Brazil +56% fastest; Canada -14% and India -6% weakest.\n\nChart data, 2026 spend by category with platform year-over-year change:\n\n| Category | Total $B (iOS share) | iOS YoY | Android YoY |\n|---|---|---|---|\n| Gaming | 40.96 (55% iOS) | +31.5% | +32.5% |\n| Media & Entertainment | 16.49 (34% iOS) | +76.9% | +15.8% |\n| Finance | 13.58 (39% iOS) | +14.4% | -5.7% |\n| Software | 7.46 (52% iOS) | +30.3% | +58.8% |\n| Shopping | 6.25 (55% iOS) | -26.4% | -7.4% |\n| Travel & Tourism | 2.25 (54% iOS) | +44.2% | +4.5% |\n| Health & Wellness | 1.48 (68% iOS) | +43.1% | +10.1% |\n| Food & Drink | 1.21 (44% iOS) | +41.6% | -6.8% |\n| Jobs & Education | 1.01 (54% iOS) | +4.3% | -6.5% |\n| Lifestyle & Services | 0.86 (63% iOS) | +7.9% | +11.7% |\n\n(Country charts below; full country rows are in the AppsFlyer analyst library.)\n\n2027 outlook (AppsFlyer prediction): UA spend keeps growing at a more measured pace; rising media costs push spend up even where installs are flat; AI bidding and targeting draw budget to AI-driven platforms; ads inside LLM chatbots (ChatGPT Ads since February 2026, Google AI Mode) may take budget, though it is unclear how much is new money. Spend method: a new ad-spend model and new Sensor Tower categories; full-year 2026 is a projection (actuals January 1-November 20, the rest projected from the same days of 2025); the market total scales AppsFlyer-measured spend by AppsFlyer's market share estimated from Sensor Tower data. Discrepancies kept: the text says iOS gaming grew 36% but the iOS category chart shows Gaming +31.5%; country totals in the text (US +32%, Mexico +57%, Brazil +56%, Canada -14%, India -6%) cannot be reproduced from the per-platform charts, which imply about +29%, +50%, +50%, -16% and -10%. Use the text for totals and the charts for platform direction.",
+    "application": "Sauce synthesis: Budget for rising media costs in gaming and on iOS, but check your own segment first: non-gaming CPI rose only 4% like-for-like and Android non-gaming CPI was flat, so a non-gaming app whose CPI jumped should look at its own creative, targeting or store page before blaming the market. Plan spend on your own cost per payer at a matched cohort age, and treat category totals as context for competition, not a forecast for your app.",
+    "limits": "AppsFlyer-measured spend scaled to a market estimate with Sensor Tower market share; full-year 2026 is projected from January 1-November 20 actuals; new methodology and categories, so it is not comparable with AppsFlyer's January 2026 State of Gaming figure ($25B gaming UA for 2025). Spend, not return: no ROAS, payer cost or retention. Subscription apps are not split out; Health & Wellness, Software, Lifestyle and Jobs & Education are mixed business models. 2027 statements are AppsFlyer predictions.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-ua-spend-by-category",
+        "title": "AppsFlyer 2026 app install (UA) ad spend by category and platform",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-spend-by-category.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "category",
+          "iOS",
+          "Android"
+        ],
+        "caption": "AppsFlyer 2026 UA ad spend by category, Android and iOS stacked: Gaming $40.96B, Media & Entertainment $16.49B, Finance $13.58B, Software $7.46B, Shopping $6.25B; Health & Wellness $1.48B. Full year 2026 is a projection from January 1-November 20 actuals, scaled to a market estimate.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Size your category's paid competition before planning UA budget."
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-spend-by-country",
+        "title": "AppsFlyer 2026 app install (UA) ad spend by country and platform",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-spend-by-country.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "country",
+          "United States",
+          "iOS",
+          "Android"
+        ],
+        "caption": "AppsFlyer 2026 UA ad spend by country: United States $41.37B ($26.96B iOS, $14.41B Android), Japan $6.06B, Germany $4.27B, Brazil $4.05B, India $3.65B. Projection from January 1-November 20 actuals, scaled to a market estimate.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "See where UA budgets concentrate before choosing launch markets."
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-yoy-ios--countries",
+        "title": "AppsFlyer 2026 vs 2025 iOS UA ad spend change by country",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-yoy-ios--countries.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "year over year",
+          "iOS",
+          "country"
+        ],
+        "caption": "AppsFlyer, year-over-year change in iOS app install ad spend, 2026 vs 2025, by country: Mexico +91.4%, Brazil +83.8%, Philippines +60.9%, United States +39.3%; United Kingdom -2.0%, Canada -29.4%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read where iOS acquisition competition grew fastest."
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-yoy-ios--categories",
+        "title": "AppsFlyer 2026 vs 2025 iOS UA ad spend change by category",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-yoy-ios--categories.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "year over year",
+          "iOS",
+          "category",
+          "Health & Wellness"
+        ],
+        "caption": "AppsFlyer, year-over-year change in iOS app install ad spend, 2026 vs 2025, by category: Media & Entertainment +76.9%, Travel & Tourism +44.2%, Health & Wellness +43.1%, Gaming +31.5%, Software +30.3%; Shopping -26.4%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read whether iOS competition in your category is rising."
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-yoy-android--countries",
+        "title": "AppsFlyer 2026 vs 2025 Android UA ad spend change by country",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-yoy-android--countries.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "year over year",
+          "Android",
+          "country"
+        ],
+        "caption": "AppsFlyer, year-over-year change in Android app install ad spend, 2026 vs 2025, by country: Mexico +41.6%, Brazil +41.5%, Australia +23.7%, United States +12.4%; India -12.8%, Philippines -12.5%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read where Android acquisition competition grew fastest."
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-yoy-android--categories",
+        "title": "AppsFlyer 2026 vs 2025 Android UA ad spend change by category",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/ua-yoy-android--categories.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "UA spend",
+          "year over year",
+          "Android",
+          "category"
+        ],
+        "caption": "AppsFlyer, year-over-year change in Android app install ad spend, 2026 vs 2025, by category: Software +58.8%, Gaming +32.5%, Media & Entertainment +15.8%, Health & Wellness +10.1%; Finance -5.7%, Shopping -7.4%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read whether Android competition in your category is rising."
+      }
+    ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-retargeting",
+    "title": "AppsFlyer Top 5 trends 2026: retargeting ad spend $40.3B (+51%), iOS +98%, led by Shopping and Meta",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+    "topics": [
+      "retargeting",
+      "re-engagement ads",
+      "remarketing",
+      "win-back campaigns",
+      "iOS retargeting",
+      "Meta",
+      "Shopping apps",
+      "Finance apps",
+      "ad spend",
+      "AppsFlyer",
+      "2027 outlook"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "retargeting",
+      "retarget",
+      "re engagement ads",
+      "re engagement campaigns",
+      "reengagement campaigns",
+      "remarketing",
+      "win back lapsed users with ads",
+      "ads to existing users",
+      "retargeting spend",
+      "retargeting budget"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Trend 2, retargeting (re-engagement ads to existing users). Global retargeting spend: $40.3B in 2026, +51% year over year; iOS $24.7B (+98%), Android $15.7B (-6%). Non-gaming $37.7B (+48%), gaming $2.4B (+83%); iOS non-gaming +97%, Android non-gaming -11%. The iOS growth is broad: 70% of accounts that advertised in both years grew, and almost half of accounts that spent over $1M in 2025 more than doubled. AppsFlyer says Meta drives most of the growth and ranks #1 for iOS retargeting in its Performance Index. Shopping is $20.4B, more than half of the eight categories charted (iOS +92%, Android -35%). Countries (text): United States $18.8B, Brazil $3.3B, India $2.2B; on Android spend grew in only six of 15 markets.\n\nChart data, 2026 retargeting spend by category with platform year-over-year change:\n\n| Category | Total $B (iOS share) | iOS YoY | Android YoY |\n|---|---|---|---|\n| Shopping | 20.45 (83% iOS) | +91.7% | -35.5% |\n| Media & Entertainment | 8.39 (15% iOS) | +182.8% | +4.4% |\n| Finance | 3.34 (35% iOS) | +635.5% | +41.4% |\n| Gaming | 2.41 (53% iOS) | +122.6% | +52.3% |\n| Travel & Tourism | 0.80 (44% iOS) | -32.6% | +13.7% |\n| Software | 0.67 (19% iOS) | +83.5% | +521.0% |\n| Food & Drink | 0.65 (43% iOS) | +80.3% | -2.4% |\n| Health & Wellness | 0.09 (56% iOS) | +184.7% | +92.8% |\n\n(Country charts below; full country rows are in the AppsFlyer analyst library.)\n\n2027 outlook (AppsFlyer prediction): retargeting keeps growing more steadily; with acquisition costs rising, brands lean on users they already have; Meta's iOS strength continues as iOS re-engagement measurement matures; Shopping stays the engine, so totals depend on a few large advertisers; assistants and generative search could open new re-engagement formats. Spend method: a new ad-spend model and new Sensor Tower categories; full-year 2026 is a projection (actuals January 1-November 20, the rest projected from the same days of 2025); the market total scales AppsFlyer-measured spend by AppsFlyer's market share estimated from Sensor Tower data. Global retargeting conversions in the sample: 108 billion.",
+    "application": "Sauce synthesis: The jump is driven by Shopping on iOS and a few large Meta advertisers, so it is not evidence that retargeting pays for a subscription app. If you test it, use a holdout or geo split so you only count users the ads actually brought back, and compare the cost per reactivated paying user with what push, email and win-back offers already get you for free.",
+    "limits": "AppsFlyer-measured spend scaled to a market estimate; full-year 2026 projected from January 1-November 20 actuals; new methodology. Spend, not incrementality or return. Health & Wellness retargeting is only about $0.09B, so its triple-digit growth is from a small base. No subscription-app split. The Meta attribution of growth is AppsFlyer's reading.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-retargeting-spend-by-category",
+        "title": "AppsFlyer 2026 retargeting ad spend by category and platform",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-spend-by-category.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "category",
+          "iOS",
+          "Android"
+        ],
+        "caption": "AppsFlyer 2026 retargeting ad spend by category: Shopping $20.45B ($17.07B on iOS), Media & Entertainment $8.39B, Finance $3.34B, Gaming $2.41B; Health & Wellness $0.09B. Projection from January 1-November 20 actuals, scaled to a market estimate.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Check whether your category actually spends on retargeting before testing it."
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting-spend-by-country",
+        "title": "AppsFlyer 2026 retargeting ad spend by country and platform",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-spend-by-country.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "country",
+          "United States"
+        ],
+        "caption": "AppsFlyer 2026 retargeting ad spend by country: United States $18.83B ($14.97B iOS), Brazil $3.26B, India $2.21B, Mexico $1.88B. Projection from January 1-November 20 actuals, scaled to a market estimate.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "See where retargeting budgets concentrate."
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting-yoy-ios--countries",
+        "title": "AppsFlyer 2026 vs 2025 iOS retargeting spend change by country",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-yoy-ios--countries.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "year over year",
+          "iOS",
+          "country"
+        ],
+        "caption": "AppsFlyer, year-over-year change in iOS retargeting spend, 2026 vs 2025: India +190.5%, Brazil +181.0%, Canada +157.9%, United States +151.8%; Indonesia -49.7%, Philippines -51.9%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read where iOS re-engagement spend grew."
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting-yoy-ios--categories",
+        "title": "AppsFlyer 2026 vs 2025 iOS retargeting spend change by category",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-yoy-ios--categories.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "year over year",
+          "iOS",
+          "category"
+        ],
+        "caption": "AppsFlyer, year-over-year change in iOS retargeting spend, 2026 vs 2025: Finance +635.5%, Health & Wellness +184.7%, Media & Entertainment +182.8%, Gaming +122.6%, Shopping +91.7%; Travel & Tourism -32.6%. Health & Wellness grew from a very small base.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read whether iOS re-engagement spend is rising in your category."
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting-yoy-android--countries",
+        "title": "AppsFlyer 2026 vs 2025 Android retargeting spend change by country",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-yoy-android--countries.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "year over year",
+          "Android",
+          "country"
+        ],
+        "caption": "AppsFlyer, year-over-year change in Android retargeting spend, 2026 vs 2025: Indonesia +59.0%, South Korea +53.2%, United States +8.5%; France -49.8%, Spain -73.7%. Spend grew in only six of 15 markets.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read where Android re-engagement spend grew or fell."
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting-yoy-android--categories",
+        "title": "AppsFlyer 2026 vs 2025 Android retargeting spend change by category",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/retargeting-yoy-android--categories.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "retargeting",
+          "year over year",
+          "Android",
+          "category"
+        ],
+        "caption": "AppsFlyer, year-over-year change in Android retargeting spend, 2026 vs 2025: Software +521.0% from a small base, Health & Wellness +92.9%, Gaming +52.3%, Finance +41.4%; Shopping -35.5%.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "retention",
+        "kind": "comparison",
+        "metrics": [
+          "ad spend"
+        ],
+        "decision": "Read whether Android re-engagement spend is rising in your category."
+      }
+    ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-chatgpt-ads",
+    "title": "AppsFlyer Top 5 trends 2026: ChatGPT ads installs, Software 42%, US 27%, organic ChatGPT 91% vs paid 9%",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-chatgpt-ads-take-off-software-takes-42-of-non-organic-installs",
+    "topics": [
+      "ChatGPT ads",
+      "ads in AI assistants",
+      "LLM ads",
+      "AI assistant app discovery",
+      "new ad channel",
+      "intent-based ads",
+      "Software apps",
+      "AI apps",
+      "Jobs & Education",
+      "Finance apps",
+      "AppsFlyer",
+      "2027 outlook"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "chatgpt ads",
+      "chatgpt ad",
+      "ads in chatgpt",
+      "advertise on chatgpt",
+      "advertising on chatgpt",
+      "openai ads",
+      "llm ads",
+      "ads in ai assistants",
+      "ai assistant ads",
+      "chatbot ads",
+      "chatgpt as a channel",
+      "installs from chatgpt",
+      "users from chatgpt",
+      "chatgpt traffic",
+      "chatgpt referrals"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Trend 3, ChatGPT ads as an app install channel. ChatGPT ads opened to advertisers in February 2026; AppsFlyer's integration went live in July 2026, when this data starts. Non-organic (paid) installs from ChatGPT ads grew 182% in October versus September and 2,095% versus August, from a small base. Preliminary split for ChatGPT as a source: ChatGPT ads (non-organic) are about 9% of installs and organic ChatGPT about 91%. AppsFlyer's reading: people asking for help with video editing, budgeting or a job are in problem-solving mode, so software and AI, jobs and education, and finance apps fit; fintechs test new channels early. Software leads at 42% of these installs, Jobs & Education and Finance follow at 10% each and Lifestyle & Services at 7%. Shopping (2%) and Gaming (1%) are smallest, likely because shopping apps spend mostly on retargeting and games rely on video and playable ads that ChatGPT ads do not offer yet. The US leads as the first market; India's share fits the rollout to India, Europe, the Middle East and North Africa.\n\nChart data, share of non-organic installs driven by ChatGPT ads, by category:\n\n| Category | Share of ChatGPT-ads installs |\n|---|---|\n| Software | 42.2% |\n| Jobs & Education | 9.8% |\n| Finance | 9.8% |\n| Lifestyle & Services | 6.7% |\n| Health & Wellness | 4.0% |\n| Media & Entertainment | 3.9% |\n| Travel & Tourism | 3.7% |\n| Shopping | 2.3% |\n| Gaming | 1.1% |\n| Other | 16.5% |\n\nBy country:\n\n| Country | Share of ChatGPT-ads installs |\n|---|---|\n| United States | 27.2% |\n| India | 24.2% |\n| Brazil | 10.1% |\n| France | 4.6% |\n| United Kingdom | 4.1% |\n| Mexico | 3.0% |\n| Japan | 2.4% |\n| Germany | 2.3% |\n| Saudi Arabia | 2.3% |\n| Canada | 2.0% |\n| Other | 17.8% |\n\n2027 outlook (AppsFlyer prediction): fast growth that settles as the base grows; more markets, formats beyond text (branded conversational ads) and easier measurement; Shopping and Gaming join as formats improve; rival assistants launch ads; trust, privacy rules and rollout pace are the risks; efficiency on LTV and ROAS is still unknown.",
+    "application": "Sauce synthesis: For a software, AI, education, finance or lifestyle app, first measure what ChatGPT already sends you for free, for example by asking new users how they found you, since organic ChatGPT is about 91% of the installs AppsFlyer attributes to it. Then run a capped ChatGPT ads test and judge it on cost per paying user once the cohort has matured, not on install growth. Games and shopping apps can wait for video and shopping formats.",
+    "limits": "Installs attributed by AppsFlyer to ChatGPT ads between July and October 2026, among apps measured by AppsFlyer; shares, not volumes or costs. No CPI, retention, LTV or ROAS. Growth percentages come from a tiny early base. The 91/9 organic split is preliminary and covers installs attributed to ChatGPT as a source only. Reasons for category ranks are AppsFlyer's interpretation.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-chatgpt-ads-by-category",
+        "title": "AppsFlyer: ChatGPT ads installs by app category",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/chatgpt-ads-by-category.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-chatgpt-ads-take-off-software-takes-42-of-non-organic-installs",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "ChatGPT ads",
+          "category",
+          "installs",
+          "AI assistant ads"
+        ],
+        "caption": "AppsFlyer, share of non-organic installs driven by ChatGPT ads by category, July-October 2026: Software 42%, Jobs & Education 10%, Finance 10%, Lifestyle & Services 7%, Health & Wellness 4%; Shopping 2%, Gaming 1%. Shares of installs, not cost or return.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · July-October 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "installs"
+        ],
+        "decision": "Judge whether your category is an early fit for ChatGPT ads."
+      },
+      {
+        "id": "appsflyer-top5-2026-chatgpt-ads-by-country",
+        "title": "AppsFlyer: ChatGPT ads installs by country",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/chatgpt-ads-by-country.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-chatgpt-ads-take-off-software-takes-42-of-non-organic-installs",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "ChatGPT ads",
+          "country",
+          "installs",
+          "AI assistant ads"
+        ],
+        "caption": "AppsFlyer, share of non-organic installs driven by ChatGPT ads by country, July-October 2026: United States 27%, India 24%, Brazil 10%, France 5%, United Kingdom 4%. Shares of installs, not cost or return.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · July-October 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "installs"
+        ],
+        "decision": "Pick a market where ChatGPT ads already deliver installs for a first test."
+      }
+    ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-cross-platform-users",
+    "title": "AppsFlyer Top 5 trends 2026: cross-platform users are 7.8% of users and 24% of revenue",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+    "topics": [
+      "cross-platform users",
+      "web and app users",
+      "multi-platform",
+      "connected TV",
+      "PC and console",
+      "revenue concentration",
+      "first-party data",
+      "login",
+      "user identity",
+      "AppsFlyer",
+      "2027 outlook"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "cross platform users",
+      "cross platform user",
+      "cross platform revenue",
+      "cross device",
+      "users on web and app",
+      "web and app users",
+      "app and web users",
+      "same user on web",
+      "second platform",
+      "connected tv",
+      "ctv users",
+      "one customer across devices",
+      "web version and our app",
+      "web version and app",
+      "both web and app",
+      "shared login",
+      "login across platforms",
+      "on web and in the app"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Trend 4, cross-platform users: users active on more than one platform among mobile apps, web, connected TV, PC or console. Globally they are 7.8% of users and generate 24% of revenue (23.7% in the chart data), 3.0 times their user share. Gaming: 9.2% of users, 32.2% of revenue (3.5 times). Non-gaming: 6.9% of users, 18.5% of revenue (2.7 times). Relative to user share, revenue is highest in EMEA (3.5 times) and lowest in LATAM (2.0 times). AppsFlyer's explanation: these users are likely among the most engaged, have more touchpoints and moments to spend, and following a brand to a second platform signals intent.\n\nChart data, cross-platform share of users / share of revenue:\n\n| Region | All apps: users / revenue | Gaming: users / revenue | Non-gaming: users / revenue |\n|---|---|---|---|\n| Global | 7.8% / 23.7% | 9.2% / 32.2% | 6.9% / 18.5% |\n| APAC | 9.3% / 29.3% | 11.4% / 37.7% | 7.6% / 22.5% |\n| EMEA | 5.0% / 17.5% | 6.5% / 25.6% | 4.2% / 13.4% |\n| North America | 6.4% / 19.2% | 6.0% / 25.7% | 6.6% / 15.9% |\n| LATAM | 4.1% / 8.3% | not shown | not shown |\n\n2027 outlook (AppsFlyer prediction): brands invest in getting engaged users onto a second or third platform and measure them as one customer instead of separate devices; gaming leads, non-gaming follows as connected TV and retail media mature; privacy and measurement are the hurdles, since stitching users across devices depends on logins and first-party data.",
+    "application": "Sauce synthesis: If your app also has a web version or web checkout, let users sign in on both and count them as one customer, so you can see how many use both and what they pay. AppsFlyer's numbers show that people on several platforms are worth more, not that moving users to a second platform makes them pay more; test it, for example by inviting one random half of app users to the web version and comparing paid conversion and retention.",
+    "limits": "Correlation in AppsFlyer-measured apps whose users can be linked across platforms; the revenue definition and period are not stated. Engaged users are more likely to use several platforms, so the revenue gap does not show that moving users causes more revenue. LATAM shows only the all-apps value. No subscription-app split.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users--global",
+        "title": "AppsFlyer: cross-platform users' share of users and revenue, global",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/cross-platform-users--global.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "cross-platform users",
+          "revenue share",
+          "global"
+        ],
+        "caption": "AppsFlyer, cross-platform users (active on two or more of mobile app, web, connected TV, PC or console), global: 7.8% of users and 23.7% of revenue for all apps; gaming 9.2% and 32.2%; non-gaming 6.9% and 18.5%. Correlation, not proof that adding a platform raises revenue.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "users",
+          "revenue"
+        ],
+        "decision": "Decide whether linking web and app users into one account is worth building."
+      },
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users--apac",
+        "title": "AppsFlyer: cross-platform users' share of users and revenue, APAC",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/cross-platform-users--apac.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "cross-platform users",
+          "revenue share",
+          "APAC"
+        ],
+        "caption": "AppsFlyer, cross-platform users in APAC: 9.3% of users and 29.3% of revenue for all apps; gaming 11.4% and 37.7%; non-gaming 7.6% and 22.5%. Correlation, not causation.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "users",
+          "revenue"
+        ],
+        "decision": "Compare the cross-platform revenue premium in your region."
+      },
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users--emea",
+        "title": "AppsFlyer: cross-platform users' share of users and revenue, EMEA",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/cross-platform-users--emea.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "cross-platform users",
+          "revenue share",
+          "EMEA"
+        ],
+        "caption": "AppsFlyer, cross-platform users in EMEA: 5.0% of users and 17.5% of revenue for all apps (3.5 times); gaming 6.5% and 25.6%; non-gaming 4.2% and 13.4%. Correlation, not causation.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "users",
+          "revenue"
+        ],
+        "decision": "Compare the cross-platform revenue premium in your region."
+      },
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users--north-america",
+        "title": "AppsFlyer: cross-platform users' share of users and revenue, North America",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/cross-platform-users--north-america.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "cross-platform users",
+          "revenue share",
+          "North America"
+        ],
+        "caption": "AppsFlyer, cross-platform users in North America: 6.4% of users and 19.2% of revenue for all apps; gaming 6.0% and 25.7%; non-gaming 6.6% and 15.9%. Correlation, not causation.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "users",
+          "revenue"
+        ],
+        "decision": "Compare the cross-platform revenue premium in your region."
+      },
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users--latam",
+        "title": "AppsFlyer: cross-platform users' share of users and revenue, LATAM",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/cross-platform-users--latam.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "cross-platform users",
+          "revenue share",
+          "LATAM"
+        ],
+        "caption": "AppsFlyer, cross-platform users in LATAM: 4.1% of users and 8.3% of revenue for all apps (2.0 times); no gaming or non-gaming split shown. Correlation, not causation.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · 2026",
+        "publisher": "AppsFlyer",
+        "stage": "monetization",
+        "kind": "comparison",
+        "metrics": [
+          "users",
+          "revenue"
+        ],
+        "decision": "Compare the cross-platform revenue premium in your region."
+      }
+    ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-custom-agents",
+    "title": "AppsFlyer Top 5 trends 2026: what marketers build AI agents for (retention and funnel 18%, reports 16%, alerts 13%)",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-5-retention-and-funnel-analysis-leads-custom-agents-at-18",
+    "topics": [
+      "AI agents",
+      "marketing agents",
+      "UA automation",
+      "Agent Hub",
+      "anomaly alerts",
+      "retention analysis",
+      "funnel analysis",
+      "executive reporting",
+      "agentic media buying",
+      "AppsFlyer",
+      "2027 outlook"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "ai agent for ua",
+      "ai agents for ua",
+      "ai agents for marketing",
+      "marketing agent",
+      "marketing agents",
+      "agent hub",
+      "agentic media buying",
+      "automate ua reporting",
+      "ua reporting agent",
+      "anomaly alerts",
+      "spend drop alert",
+      "install drop alert",
+      "automate my marketing reports",
+      "ai to monitor campaigns",
+      "ai agent should i set up",
+      "agent to watch",
+      "agent to monitor",
+      "ai agent to watch",
+      "watch our ua",
+      "monitor our ua",
+      "ua and marketing data",
+      "agent for my marketing data"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Trend 5, the AI agents marketers build themselves with the \"Create an agent\" builder in AppsFlyer's Agent Hub. No group is above 18% and the smallest is 8%; the top three make up less than half (47%). About 21% of prompts start by giving the agent a job role (such as UA manager or fraud analyst) and 33% set their own thresholds or time windows. About 32% of agents are watchdogs that run on a schedule (anomaly alerts, campaign health reviews, fraud or measurement checks); 12% ask for a decision such as which media sources to scale or cut.\n\nChart data, share of custom agents created by type:\n\n| Agent group | Share | What marketers ask for |\n|---|---|---|\n| Retention and funnel analysis | 18.4% | D1 to D7 retention; funnel steps; registration to first deposit; in-app event reports; which in-app event to optimize on |\n| Reports and executive summaries | 15.8% | weekly leadership updates; daily or weekly email reports; week-over-week comparisons |\n| Geo and market analysis | 13.2% | city or country performance; install timing; UA-only vs total traffic; Apple Ads share of voice |\n| Anomaly detection and alerts | 13.2% | alerts for spend drops, install drops, spikes in clicks or events |\n| Channel scale or cut recommendations | 11.8% | rank media sources by retention and ROAS; say which channels to scale and which to cut |\n| Campaign and channel health reviews | 10.5% | scan top campaigns to catch problems early; track retargeting performance |\n| Campaign and creative analysis | 9.2% | ad performance by media source; new creatives picking up; early winners among new launches |\n| Fraud and measurement integrity | 7.9% | fraud patterns; unusual attribution links; tracking problems |\n\n2027 outlook (AppsFlyer prediction): agents move from watching to acting (changing bids, editing configurations with media and data partners); eMarketer forecasts US agentic media buying above $5B in 2027; chat becomes the main way to brief agents and approve their actions; trust, permissions and oversight are the risks, and advertisers need clear data governance first.",
+    "application": "Sauce synthesis: A small team can start with one scheduled watchdog (an alert when spend, installs or trials drop) and one weekly retention and funnel report, briefed like a teammate: give the agent a role, your thresholds and a time window. Keep a person approving any change to bids or budgets until the agent's recommendations have been checked against what actually happened.",
+    "limits": "Usage shares of one vendor's agent builder among its customers, period and sample size not stated; describes what people build, not whether the agents improved results. The agentic media buying figure is an eMarketer forecast quoted by AppsFlyer.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-custom-agents",
+        "title": "AppsFlyer Agent Hub: share of custom agents created by type",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/custom-agents.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-5-retention-and-funnel-analysis-leads-custom-agents-at-18",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "AI agents",
+          "Agent Hub",
+          "marketing automation"
+        ],
+        "caption": "AppsFlyer, share of custom agents created in Agent Hub by type: retention and funnel analysis 18.4%, reports and executive summaries 15.8%, geo and market analysis 13.2%, anomaly detection and alerts 13.2%, channel scale or cut recommendations 11.8%, campaign and channel health reviews 10.5%, campaign and creative analysis 9.2%, fraud and measurement integrity 7.9%. What people build, not results.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · Agent Hub usage, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "measurement",
+        "kind": "comparison",
+        "metrics": [
+          "agent share"
+        ],
+        "decision": "Choose the first analytics agent to set up for UA."
+      }
+    ]
+  },
+  {
+    "author": "Shani Rosenfelder (AppsFlyer)",
+    "type": "article",
+    "evidence": "verified",
+    "publishedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
+    "id": "appsflyer-top5-2026-web-vs-app-conversions",
+    "title": "AppsFlyer Top 5 trends 2026: web vs mobile app conversions, organic 62% of web new users vs 46% on apps",
+    "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+    "topics": [
+      "web vs app",
+      "mobile web",
+      "organic vs paid",
+      "organic share",
+      "new users",
+      "retargeting share",
+      "web conversions",
+      "eCommerce",
+      "Finance apps",
+      "Gaming",
+      "regional mix",
+      "AppsFlyer"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "appsflyer",
+      "web vs app",
+      "web versus app",
+      "web vs mobile",
+      "web versus mobile",
+      "mobile web vs app",
+      "organic share of new users",
+      "share of organic users",
+      "organic vs paid users",
+      "organic versus paid users",
+      "web conversions",
+      "app conversions",
+      "is web more organic"
+    ],
+    "coverage": "Full public report page read on December 8, 2026, including the introduction, the five trend sections, the bonus section, every 2027 outlook and the footnotes; the 14 Infogram charts were rendered and their underlying data read. No gated PDF or form exists on the page and no form was submitted. See appsflyer-top-5-trends-2026-provenance.json.",
+    "summary": "AppsFlyer, \"Top 5 data trends of 2026 and predictions for 2027\" (public report page by Shani Rosenfelder, AppsFlyer, published December 7, 2026). Sample: 67 billion paid installs (January-October 2025 and January-October 2026), 45,000 apps and 108 billion retargeting conversions; fully anonymous, aggregated AppsFlyer data shown only above volume thresholds. Bonus trend, web (desktop and mobile web) versus mobile apps: share of all conversions by source, October 6-November 4, 2026; a cell is shown only with 8 or more apps and 1,000 or more conversions in every source. Among new users, organic is 62% on web versus 46% on mobile apps (34.6% vs 19.0% of all conversions); paid new users are almost the same share on both (21.3% web, 22.1% mobile). Retargeting is 58.8% of mobile app conversions versus 44.1% on web. eCommerce has the biggest gap: 88.8% of app conversions are retargeting versus 35.3% on web, where 50.0% are organic new users. Gaming flips: on mobile it is acquisition-led (59.0% paid new users, 4.9% retargeting) while 58.2% of web gaming conversions are retargeting, in every region with enough data. North America has almost the same mix on both; LATAM mobile is 82.9% retargeting; EMEA is the only region where web is more retargeting-heavy than mobile. AppsFlyer's explanation: shoppers find brands on the web through search and direct visits while apps bring existing customers back; web may be where existing players return through web stores, CRM and login links.\n\nChart data by vertical:\n\n| Vertical | Mobile app: organic new / paid new / retargeting | Web: organic new / paid new / retargeting |\n|---|---|---|\n| Overall | 19.0% / 22.1% / 58.8% | 34.6% / 21.3% / 44.1% |\n| eCommerce | 5.0% / 6.2% / 88.8% | 50.0% / 14.7% / 35.3% |\n| Finance | 19.3% / 21.9% / 58.8% | 27.4% / 24.2% / 48.5% |\n| Gaming | 36.0% / 59.0% / 4.9% | 27.8% / 14.0% / 58.2% |\n| Media & Entertainment | 10.6% / 14.4% / 75.0% | 21.0% / 35.1% / 44.0% |\n| Other | 39.0% / 30.4% / 30.6% | 33.4% / 25.0% / 41.6% |\n\nChart data by region (all verticals):\n\n| Region | Mobile app: organic new / paid new / retargeting | Web: organic new / paid new / retargeting |\n|---|---|---|\n| North America | 51.4% / 15.6% / 33.0% | 53.6% / 15.3% / 31.1% |\n| APAC | 13.3% / 22.5% / 64.2% | 21.1% / 26.3% / 52.6% |\n| EMEA | 33.3% / 31.3% / 35.4% | 25.9% / 20.3% / 53.8% |\n| LATAM | 8.1% / 9.0% / 82.9% | 35.4% / 24.5% / 40.1% |\n",
+    "application": "Sauce synthesis: The web gets a larger organic share of new users than apps, mostly because people find brands through search and direct visits. For an app maker this supports keeping an indexable website as a free acquisition path; it says nothing yet about whether paid web-to-app funnels or web checkout convert better, which other Sauce notes measure. Compare your own organic, paid and returning-user mix with the vertical row that matches you.",
+    "limits": "One 30-day window (October 6-November 4, 2026) of AppsFlyer-measured conversions; a conversion can be a new user or a retargeting conversion, so shares are of all conversions, not of users or revenue. Web data is eCommerce-heavy and has no subscription or web-funnel slice; \"Other\" mixes all remaining verticals. The organic 62% vs 46% figures are shares of new users computed from the chart.",
+    "visuals": [
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--overall",
+        "title": "AppsFlyer: web vs mobile app conversions by source, all verticals",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--overall.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "all verticals"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, all verticals: mobile apps 19.0% organic new users, 22.1% paid new users, 58.8% retargeting; web 34.6%, 21.3%, 44.1%. October 6-November 4, 2026; shares of all conversions.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--ecommerce",
+        "title": "AppsFlyer: web vs mobile app conversions by source, eCommerce",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--ecommerce.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "eCommerce"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, eCommerce: mobile apps 5.0% organic new, 6.2% paid new, 88.8% retargeting; web 50.0%, 14.7%, 35.3%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--finance",
+        "title": "AppsFlyer: web vs mobile app conversions by source, Finance",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--finance.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "Finance"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, Finance: mobile apps 19.3% organic new, 21.9% paid new, 58.8% retargeting; web 27.4%, 24.2%, 48.5%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--gaming",
+        "title": "AppsFlyer: web vs mobile app conversions by source, Gaming",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--gaming.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "Gaming"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, Gaming: mobile apps 36.0% organic new, 59.0% paid new, 4.9% retargeting; web 27.8%, 14.0%, 58.2%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--media-and-entertainment",
+        "title": "AppsFlyer: web vs mobile app conversions by source, Media & Entertainment",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--media-and-entertainment.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "Media & Entertainment"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, Media & Entertainment: mobile apps 10.6% organic new, 14.4% paid new, 75.0% retargeting; web 21.0%, 35.1%, 44.0%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-vertical--other",
+        "title": "AppsFlyer: web vs mobile app conversions by source, other verticals",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-vertical--other.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "other verticals"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, other verticals: mobile apps 39.0% organic new, 30.4% paid new, 30.6% retargeting; web 33.4%, 25.0%, 41.6%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your vertical on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-region--north-america",
+        "title": "AppsFlyer: web vs mobile app conversions by source, North America",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-region--north-america.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "North America"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, North America, all verticals: mobile apps 51.4% organic new users, 15.6% paid new, 33.0% retargeting; web 53.6%, 15.3%, 31.1%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your region on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-region--apac",
+        "title": "AppsFlyer: web vs mobile app conversions by source, APAC",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-region--apac.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "APAC"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, APAC, all verticals: mobile apps 13.3% organic new, 22.5% paid new, 64.2% retargeting; web 21.1%, 26.3%, 52.6%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your region on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-region--emea",
+        "title": "AppsFlyer: web vs mobile app conversions by source, EMEA",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-region--emea.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "EMEA"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, EMEA, all verticals: mobile apps 33.3% organic new, 31.3% paid new, 35.4% retargeting; web 25.9%, 20.3%, 53.8%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your region on web and app."
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-mobile-by-region--latam",
+        "title": "AppsFlyer: web vs mobile app conversions by source, LATAM",
+        "url": "https://gimmethesauce.com/research/appsflyer-top-5-trends-2026/web-vs-mobile-by-region--latam.webp",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "basis": "observed",
+        "topics": [
+          "AppsFlyer",
+          "Top 5 data trends 2026",
+          "web vs app",
+          "conversions by source",
+          "LATAM"
+        ],
+        "caption": "AppsFlyer, share of conversions by source, LATAM, all verticals: mobile apps 8.1% organic new, 9.0% paid new, 82.9% retargeting; web 35.4%, 24.5%, 40.1%. October 6-November 4, 2026.",
+        "credit": "AppsFlyer, Top 5 data trends of 2026 · October 6-November 4, 2026",
+        "publisher": "AppsFlyer",
+        "stage": "acquisition",
+        "kind": "comparison",
+        "metrics": [
+          "conversions"
+        ],
+        "decision": "Compare your organic, paid and retargeting mix with your region on web and app."
+      }
+    ]
   }
 ]

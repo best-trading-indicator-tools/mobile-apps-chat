@@ -10,6 +10,10 @@
     {
       "name": "AppsFlyer gaming benchmarks Q3 2026",
       "note": "9 genres · CPI, D1/D7 retention, payers, UA spend by country"
+    },
+    {
+      "name": "AppsFlyer Top 5 data trends of 2026",
+      "note": "UA $102B · retargeting $40.3B · ChatGPT ads · cross-platform users · agents · web vs app"
     }
   ],
   "mrr": null,
@@ -42,6 +46,11 @@
     {
       "title": "Gaming app market benchmarks for Q3 2026",
       "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/",
+      "type": "article"
+    },
+    {
+      "title": "Top 5 data trends of 2026 and predictions for 2027",
+      "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/",
       "type": "article"
     },
     {

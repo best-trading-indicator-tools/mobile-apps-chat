@@ -4850,6 +4850,38 @@
         "question": "Can my AI avatar give a testimonial for my app, and what call to action should end the ad?",
         "guidance": "Cite Machina: the AI presenter can explain the problem and compare options but must not fake lived experience; the app proof beat is a real screen recording, and the ad ends on one first credible win plus one action, testing one soft and one direct CTA.",
         "answerBoundary": "An honesty guideline from a practitioner, not legal advice or a measured CTA result."
+      },
+      {
+        "sourceId": "appsflyer-top5-2026-retargeting",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "sourceTitle": "AppsFlyer Top 5 trends 2026: retargeting ad spend $40.3B (+51%), iOS +98%, led by Shopping and Meta",
+        "question": "Retargeting spend jumped 51% this year. Should my subscription app start running retargeting ads to win back lapsed users?",
+        "guidance": "Cite AppsFlyer's Top 5 data trends of 2026: the growth is mostly Shopping on iOS through Meta, so it does not show retargeting pays for a subscription app; test it with a holdout and compare the cost per reactivated paying user with push, email and win-back offers.",
+        "answerBoundary": "Spend totals scaled to a market estimate, not incrementality or return, and no subscription-app split."
+      },
+      {
+        "sourceId": "appsflyer-top5-2026-cross-platform-users",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "sourceTitle": "AppsFlyer Top 5 trends 2026: cross-platform users are 7.8% of users and 24% of revenue",
+        "question": "Are users who use both our web version and our app worth more, and should we build a shared login across platforms?",
+        "guidance": "Cite AppsFlyer: cross-platform users are 7.8% of users and about 24% of revenue (non-gaming 6.9% and 18.5%); link accounts so they are measured as one customer, and test whether inviting users to a second platform raises paid conversion before assuming it does.",
+        "answerBoundary": "A correlation in AppsFlyer-measured apps; engaged users are more likely to use several platforms, so it does not prove a second platform causes more revenue."
+      },
+      {
+        "sourceId": "appsflyer-top5-2026-custom-agents",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-5-retention-and-funnel-analysis-leads-custom-agents-at-18",
+        "sourceTitle": "AppsFlyer Top 5 trends 2026: what marketers build AI agents for (retention and funnel 18%, reports 16%, alerts 13%)",
+        "question": "What AI agent should I set up first to watch our UA and marketing data?",
+        "guidance": "Cite AppsFlyer's Agent Hub data: retention and funnel analysis is the most common custom agent (18%) and about a third are scheduled watchdogs; start with a spend, install or trial drop alert plus a weekly funnel report, briefed with a role, thresholds and a time window, and keep a person approving bid or budget changes.",
+        "answerBoundary": "Usage shares of one vendor's agent builder among its customers, not evidence that the agents improved results."
+      },
+      {
+        "sourceId": "appsflyer-top5-2026-web-vs-app-conversions",
+        "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "sourceTitle": "AppsFlyer Top 5 trends 2026: web vs mobile app conversions, organic 62% of web new users vs 46% on apps",
+        "question": "Is the web more organic than the app? What share of new users comes from organic on web versus mobile apps?",
+        "guidance": "Cite AppsFlyer: organic is 62% of web new users versus 46% on mobile apps, and retargeting is 58.8% of app conversions versus 44.1% on web, with eCommerce and gaming going in opposite directions; compare your own mix with the matching vertical row.",
+        "answerBoundary": "One 30-day window of AppsFlyer-measured conversions, eCommerce-heavy, with no subscription or web-funnel slice."
       }
     ]
   },
@@ -13452,11 +13484,12 @@
     {
       "slug": "appsflyer",
       "reviewedAt": "2026-11-10",
-      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation. Second pass November 10, 2026: full text and all six tables of the Q3 2026 gaming benchmarks post read; 44 per-genre Infogram charts rendered and inspected; benchmarks FAQ and metric definitions read; landing pages of the Performance Index, State of Gaming and State of Subscriptions reports read. The full reports and interactive benchmarks tool require a contact form and were not used. Third pass November 10, 2026: the AppsFlyer newsroom release for State of Gaming (January 14), the German gaming release PDF, GameDev Reports' report summary and PPC Land's Performance Index analysis were read in full. No forms were submitted.",
+      "reviewBasis": "Complete article text read on November 10, 2026, including all four ranking tables, takeaways and FAQ; the four inline ranking images were visually inspected and saved. The full Performance Index report was not reviewed. No raw-data audit, causal validation or generated-answer evaluation. Second pass November 10, 2026: full text and all six tables of the Q3 2026 gaming benchmarks post read; 44 per-genre Infogram charts rendered and inspected; benchmarks FAQ and metric definitions read; landing pages of the Performance Index, State of Gaming and State of Subscriptions reports read. The full reports and interactive benchmarks tool require a contact form and were not used. Third pass November 10, 2026: the AppsFlyer newsroom release for State of Gaming (January 14), the German gaming release PDF, GameDev Reports' report summary and PPC Land's Performance Index analysis were read in full. No forms were submitted. Fourth pass December 8, 2026: the public Top 5 data trends of 2026 report page read in full (no gate); its 14 Infogram charts rendered in every tab state (30 images saved and inspected) and their underlying data read.",
       "gaps": [
         "Gated and unread: the full Performance Index and State of Gaming reports and all non-gaming benchmark data; figures come from AppsFlyer's press release and labeled secondary summaries. AppsFlyer's State of Subscriptions report is deliberately excluded in favour of Adapty's subscription benchmarks.",
         "The 2026 power rank uses quarter-over-quarter ad-spend change as its quality signal, an advertiser-behaviour proxy that is not comparable with earlier retention-based editions or with measured return.",
-        "Q3 2026 gaming benchmarks are descriptive Q3 values for nine genres in selected countries; the published payer table includes Hypercasual rows that the text says are excluded, and per-app versus aggregated weighting for this post is not stated."
+        "Q3 2026 gaming benchmarks are descriptive Q3 values for nine genres in selected countries; the published payer table includes Hypercasual rows that the text says are excluded, and per-app versus aggregated weighting for this post is not stated.",
+        "Top 5 data trends of 2026 spend totals use a new ad-spend model scaled to a market estimate and a projected full year, so they are not comparable with the January 2026 State of Gaming figures; ChatGPT ads data covers installs only from July to October 2026."
       ],
       "decisions": [
         {
@@ -13530,6 +13563,22 @@
           "question": "Top gaming advertisers make thousands of AI creatives per quarter. Should our small studio match that creative volume?",
           "guidance": "Treat the 2,400-2,600 creative variants per quarter as the output of the largest gaming spenders, not a target; size creative testing to the budget, test fewer distinct concepts and judge them on payer cost.",
           "answerBoundary": "AppsFlyer reports rising creative volume alongside AI use, not that more variants caused better returns."
+        },
+        {
+          "sourceId": "appsflyer-top5-2026-chatgpt-ads",
+          "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-chatgpt-ads-take-off-software-takes-42-of-non-organic-installs",
+          "sourceTitle": "Top 5 data trends of 2026: ChatGPT ads",
+          "question": "Should my AI writing app start buying ChatGPT ads now, or is it too early?",
+          "guidance": "Measure the installs ChatGPT already sends for free first, since organic ChatGPT is about 91% of the installs AppsFlyer attributes to it, then run a capped ChatGPT ads test judged on cost per paying user at a matured cohort, not on install growth.",
+          "answerBoundary": "AppsFlyer reports install shares from July to October 2026 only, with no CPI, retention, LTV or ROAS, so it cannot say whether the channel is profitable."
+        },
+        {
+          "sourceId": "appsflyer-top5-2026-ua-spend",
+          "sourceUrl": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+          "sourceTitle": "Top 5 data trends of 2026: UA ad spend",
+          "question": "Our cost per install went up a lot this year. Is the whole app market getting more expensive, or is it us?",
+          "guidance": "Compare your segment, not the headline: AppsFlyer reports like-for-like CPI up 26% overall but only 4% for non-gaming apps, with Android non-gaming flat, so a non-gaming app whose CPI jumped should check its own creative, targeting and store page before blaming the market.",
+          "answerBoundary": "These are AppsFlyer-measured 2026 averages under a new spend model, not a forecast of any app's CPI or a measure of return."
         }
       ],
       "supplementalEvidence": [

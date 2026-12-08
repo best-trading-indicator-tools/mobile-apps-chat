@@ -10,6 +10,7 @@ import { buildChatPrompt } from '../src/lib/chat-prompt';
 import { selectAnswerVisuals, searchVisualKnowledge, retrieveMarketingKnowledge } from '../src/lib/marketing-knowledge';
 import provenance from '../content/research/appsflyer-performance-index-2026-provenance.json';
 import gamingProvenance from '../content/research/appsflyer-gaming-q3-2026-provenance.json';
+import top5Provenance from '../content/research/appsflyer-top-5-trends-2026-provenance.json';
 import { KNOWLEDGE } from '../src/data/knowledge.generated';
 import { retrieveKnowledge } from '../src/lib/knowledge';
 
@@ -110,4 +111,28 @@ test('AppsFlyer gaming market findings reach other mentors only for game questio
   assert.ok(!retrieveMarketingKnowledge('How should I write my onboarding copy?').some(n => n.id.startsWith('appsflyer-')));
   assert.ok(!retrieveMarketingKnowledge('How much UA spend should my SaaS put into LinkedIn?').some(n => n.id === 'appsflyer-gaming-2026-market'));
   assert.ok(!retrieveMarketingKnowledge('How fast is the Short Drama subscription app category growing in India?').some(n => n.id.startsWith('appsflyer-')));
+});
+
+test('Top 5 data trends 2026: chart renders match provenance, notes answer their questions and stay phrase-gated', async () => {
+  assert.equal(top5Provenance.assets.length, 30);
+  for (const asset of top5Provenance.assets) {
+    const bytes = readFileSync(new URL('../' + asset.path, import.meta.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), asset.savedSha256);
+    const decoded = await sharp(bytes).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    assert.equal(decoded.info.width, asset.width);
+    assert.equal(createHash('sha256').update(decoded.data).digest('hex'), asset.decodedPixelsSha256);
+    assert.ok(asset.sourceUrl.startsWith(top5Provenance.sourceUrl + '#'));
+    assert.doesNotMatch(asset.sourceUrl, /utm_|mkt_tok|afc_/);
+  }
+  assert.ok(retrieveMarketingKnowledge('Should my AI writing app start buying ChatGPT ads now?').some(n => n.id === 'appsflyer-top5-2026-chatgpt-ads'));
+  assert.ok(selectAnswerVisuals({ focus: 'Which app categories get installs from ChatGPT ads?', previous: '', app: '' }).some(v => v.id.startsWith('appsflyer-top5-2026-chatgpt-ads')));
+  const web = retrieveMarketingKnowledge('What share of conversions are retargeting on web vs app for ecommerce?').find(n => n.id === 'appsflyer-top5-2026-web-vs-app-conversions');
+  assert.match(web!.summary, /\| eCommerce \| 5\.0% \/ 6\.2% \/ 88\.8% \| 50\.0% \/ 14\.7% \/ 35\.3% \|/);
+  const ua = KNOWLEDGE[slug].find(n => n.id === 'appsflyer-top5-2026-ua-spend')!;
+  assert.match(ua.summary, /iOS gaming \(\+36%\)/);
+  assert.match(ua.summary, /Gaming \+31\.5%/);
+  for (const question of ['I use ChatGPT to write my paywall copy, is that fine?', 'How do I build an AI agent app for travel planning?', 'Should I post the same video across platforms like TikTok and Reels?', 'How much UA spend should my SaaS put into LinkedIn?']) {
+    assert.ok(!retrieveMarketingKnowledge(question).some(n => n.id.startsWith('appsflyer-top5')), question);
+    assert.ok(!selectAnswerVisuals({ focus: question, previous: '', app: '' }).some(v => v.id.startsWith('appsflyer-top5')), question);
+  }
 });

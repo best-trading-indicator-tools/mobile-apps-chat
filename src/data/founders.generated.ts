@@ -58695,6 +58695,10 @@ export const FOUNDERS: Founder[] = [
       {
         "name": "AppsFlyer gaming benchmarks Q3 2026",
         "note": "9 genres · CPI, D1/D7 retention, payers, UA spend by country"
+      },
+      {
+        "name": "AppsFlyer Top 5 data trends of 2026",
+        "note": "UA $102B · retargeting $40.3B · ChatGPT ads · cross-platform users · agents · web vs app"
       }
     ],
     "mrr": null,
@@ -58727,6 +58731,11 @@ export const FOUNDERS: Founder[] = [
       {
         "title": "Gaming app market benchmarks for Q3 2026",
         "url": "https://www.appsflyer.com/blog/measurement-analytics/gaming-app-market-benchmarks-q3/",
+        "type": "article"
+      },
+      {
+        "title": "Top 5 data trends of 2026 and predictions for 2027",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/",
         "type": "article"
       },
       {
@@ -59268,6 +59277,158 @@ export const FOUNDERS: Founder[] = [
           "paid UA workflows",
           "ai",
           "onboarding"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-ua-spend",
+        "title": "AppsFlyer Top 5 trends 2026: app install (UA) ad spend $102B (+20%), CPI up 26%, by category and country",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-ua-ad-spend-rises-20-yoy-to-hit-102b-in-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "user acquisition",
+          "UA spend",
+          "app install ads",
+          "ad spend",
+          "cost per install",
+          "CPI inflation",
+          "media costs",
+          "non-gaming apps",
+          "Health & Wellness",
+          "Generative AI apps",
+          "Software apps",
+          "AppsFlyer",
+          "2027 outlook",
+          "ai",
+          "ads",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-retargeting",
+        "title": "AppsFlyer Top 5 trends 2026: retargeting ad spend $40.3B (+51%), iOS +98%, led by Shopping and Meta",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-retargeting-ad-spend-up-51-yoy-totalling-40-3b-in-2026",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "retargeting",
+          "re-engagement ads",
+          "remarketing",
+          "win-back campaigns",
+          "iOS retargeting",
+          "Meta",
+          "Shopping apps",
+          "Finance apps",
+          "ad spend",
+          "AppsFlyer",
+          "2027 outlook",
+          "ads",
+          "acquisition"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-chatgpt-ads",
+        "title": "AppsFlyer Top 5 trends 2026: ChatGPT ads installs, Software 42%, US 27%, organic ChatGPT 91% vs paid 9%",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-chatgpt-ads-take-off-software-takes-42-of-non-organic-installs",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "ChatGPT ads",
+          "ads in AI assistants",
+          "LLM ads",
+          "AI assistant app discovery",
+          "new ad channel",
+          "intent-based ads",
+          "Software apps",
+          "AI apps",
+          "Jobs & Education",
+          "Finance apps",
+          "AppsFlyer",
+          "2027 outlook",
+          "ads",
+          "ai",
+          "launch",
+          "retention"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-cross-platform-users",
+        "title": "AppsFlyer Top 5 trends 2026: cross-platform users are 7.8% of users and 24% of revenue",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-4-cross-platform-users-drive-24-of-revenue-from-7-8-of-users",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "cross-platform users",
+          "web and app users",
+          "multi-platform",
+          "connected TV",
+          "PC and console",
+          "revenue concentration",
+          "first-party data",
+          "login",
+          "user identity",
+          "AppsFlyer",
+          "2027 outlook",
+          "revenue",
+          "brand"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-custom-agents",
+        "title": "AppsFlyer Top 5 trends 2026: what marketers build AI agents for (retention and funnel 18%, reports 16%, alerts 13%)",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-5-retention-and-funnel-analysis-leads-custom-agents-at-18",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "AI agents",
+          "marketing agents",
+          "UA automation",
+          "Agent Hub",
+          "anomaly alerts",
+          "retention analysis",
+          "funnel analysis",
+          "executive reporting",
+          "agentic media buying",
+          "AppsFlyer",
+          "2027 outlook",
+          "ai",
+          "retention",
+          "ads"
+        ]
+      },
+      {
+        "id": "appsflyer-top5-2026-web-vs-app-conversions",
+        "title": "AppsFlyer Top 5 trends 2026: web vs mobile app conversions, organic 62% of web new users vs 46% on apps",
+        "url": "https://www.appsflyer.com/resources/reports/top-5-data-trends-report/#h-bonus-organic-is-62-of-web-new-users-versus-46-on-mobile",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-08",
+        "publishedAt": "2026-12-07",
+        "topics": [
+          "web vs app",
+          "mobile web",
+          "organic vs paid",
+          "organic share",
+          "new users",
+          "retargeting share",
+          "web conversions",
+          "eCommerce",
+          "Finance apps",
+          "Gaming",
+          "regional mix",
+          "AppsFlyer",
+          "acquisition",
+          "revenue"
         ]
       }
     ]
