@@ -28,6 +28,23 @@ export const MODEL = 'deepseek-flash', MODEL_VERSION = 'DeepSeek-V4.1-Flash-1017
 export const DEEPSEEK_BASE_URL = 'https://api.deepseek.com';
 export const INPUT_RATE = 300, OUTPUT_RATE = 1200, SEARCH_RATE = 750_000;
 export const MAX_INPUT = 272_000, MAX_OUTPUT = 6000, MAX_SEARCHES = 2;
+// Fallback when the DeepSeek balance is empty (HTTP 402, David, 9 December 2026): the rest
+// of the run answers on OpenAI GPT-6 Luna with the OpenAI key. Its rates ($0.10 input,
+// $0.50 output per 1M) are below DeepSeek's peak rates, so the ledger, which keeps
+// counting at DeepSeek rates, overcounts; the same monthly cap gates every call.
+// OpenAI's web search is not used (its price could not be verified), so a fallback
+// web step records a search gap and the Grok-supplied links are still verified.
+export const FALLBACK_MODEL = 'gpt-6-luna', FALLBACK_INPUT_RATE = 100, FALLBACK_OUTPUT_RATE = 500;
+export async function assertFallbackPrices(request = fetch) {
+  // Checked when the fallback first engages; a change or outage keeps the run stopped.
+  const r = await request(`https://developers.openai.com/api/docs/models/${FALLBACK_MODEL}.md`, { signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error('Fallback model pricing unavailable');
+  const page = await r.text();
+  if (!page.includes(`Model ID: \`${FALLBACK_MODEL}\``) || !/\|\s*Input\s*\|\s*\$0\.1\s*\|\s*1M tokens\s*\|/.test(page)
+    || !/\|\s*Output\s*\|\s*\$0\.5\s*\|\s*1M tokens\s*\|/.test(page) || !/- structured_outputs/.test(page) || !/- image_input/.test(page)
+    || !/`reasoning\.effort` supports `none`/.test(page)) throw new Error('Fallback model/pricing changed; review required before spending');
+  if (FALLBACK_INPUT_RATE > INPUT_RATE || FALLBACK_OUTPUT_RATE > OUTPUT_RATE) throw new Error('Fallback rates exceed the ledger rates');
+}
 export const digest = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 export const monthAt = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit' }).format(now);
 export type Store = { read(path: string): Promise<{ value: unknown; etag: string } | null>; write(path: string, value: unknown, etag?: string): Promise<boolean> };

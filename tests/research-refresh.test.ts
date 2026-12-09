@@ -4,7 +4,7 @@ import { discoverWatchedBlog, pendingBlogUrls } from '../scripts/research/blog-w
 import { grokQuestion, grokTopicQuestion, parseGrokTopic, parseGrokWeek, pendingGrokUrls } from '../scripts/research/grok-news.mjs';
 import assert from 'node:assert/strict';
 import { BlobError } from '@vercel/blob';
-import { CAP, MAX_CHARGES, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
+import { CAP, MAX_CHARGES, FALLBACK_MODEL, assertFallbackPrices, monthlyCap, BudgetExhausted, MAX_OUTPUT, MAX_SEARCHES, MODEL, digest, ledger, spent, reserve, settle, reservation, measuredCost, assertPrices, monthAt, readResearchBlob, type Store } from '../scripts/research/budget.mjs';
 import { canonical, publicAddress, extractPage, extractPostEmbed, extractSitemap } from '../scripts/research/sources.mjs';
 import { verificationSchema, extractionSchema, discoverySchema, LIMITS, SCOPE_LIMIT, REASON_LIMIT, claimPeriod, publicationDay, revenueUpdate, checkedDocument, realPeople, type Meta, type Extraction, type Verification } from '../scripts/research/evidence.mjs';
 import { addDocument, cycleAt } from '../scripts/refresh-founders.mjs';
@@ -200,6 +200,38 @@ test('DeepSeek web research plans queries, searches once per query and keeps onl
   // A rerun in the same cycle reuses the checkpoint without buying anything.
   const again = await createResearchClient(store, '2026-11-09', 'knowledge', { responses: fakeResponses([]), search: async () => { throw new Error('no paid search'); } })('discover', 'Find Marc Lou news', schema, true);
   assert.deepEqual(again, result);
+});
+test('an empty DeepSeek balance (402) switches the rest of the run to the OpenAI fallback, without web search', async () => {
+  // 7 December 2026: DeepSeek answered 402 at founder 69/93 and the whole run stopped (David, 9 December: keep going on OpenAI).
+  const OpenAI = (await import('openai')).default;
+  const empty = { create: async () => { throw new OpenAI.APIError(402, {}, 'Insufficient Balance', new Headers()); } } as never;
+  const schema = z.object({ ok: z.boolean() }).strict(), state = { active: false }, seen: Record<string, unknown>[] = [];
+  let checked = 0, searched = 0;
+  const call = createResearchClient(memoryStore(), '2026-12-07', 'knowledge', { responses: empty, fallback: fakeResponses([{ ok: true }, { queries: ['x'] }, { ok: true }], seen),
+    checkFallback: async () => { checked++; }, state, search: async () => { searched++; return []; } });
+  assert.deepEqual((await call('extract', 'text', schema)).data, { ok: true });
+  assert.equal(state.active, true); assert.equal(checked, 1);
+  assert.equal(seen[0].model, FALLBACK_MODEL); assert.deepEqual(seen[0].reasoning, { effort: 'none' });
+  assert.equal((seen[0].text as { format: { strict: boolean } }).format.strict, false);
+  // Later web steps stay on OpenAI and skip the DeepSeek Search API: a coverage gap, not a paid call.
+  const web = await call('discover', 'Find news', schema, true);
+  assert.deepEqual(web.sources, []); assert.equal(searched, 0); assert.equal(checked, 1);
+  // A changed fallback price keeps the run stopped, as before.
+  const stopped = createResearchClient(memoryStore(), '2026-12-07', 'knowledge', { responses: empty, fallback: fakeResponses([{ ok: true }]),
+    checkFallback: async () => { throw new Error('changed'); }, state: { active: false } });
+  await assert.rejects(stopped('extract', 'text', schema), /Research provider failed \(402\)/);
+  // Other DeepSeek failures never fall back.
+  const down = { create: async () => { throw new OpenAI.APIError(500, {}, 'down', new Headers()); } } as never;
+  const other = createResearchClient(memoryStore(), '2026-12-07', 'knowledge', { responses: down, fallback: fakeResponses([{ ok: true }]), checkFallback: async () => {}, state: { active: false } });
+  await assert.rejects(other('extract', 'text', schema), /Research provider failed \(500\)/);
+});
+test('the OpenAI fallback price check requires the pinned model, rates and features', async () => {
+  const page = '# GPT-6 Luna\nModel ID: `gpt-6-luna`\n`reasoning.effort` supports `none`, `low`\n| Input | $0.1 | 1M tokens |\n| Cached input | $0.01 | 1M tokens |\n| Output | $0.5 | 1M tokens |\n- structured_outputs\n- image_input\n';
+  await assertFallbackPrices(async () => new Response(page));
+  for (const changed of [page.replace('$0.1 |', '$0.2 |'), page.replace('$0.5 |', '$1 |'), page.replace('- image_input', ''), page.replace('supports `none`', 'supports `low`')]) {
+    await assert.rejects(assertFallbackPrices(async () => new Response(changed)), /changed/);
+  }
+  await assert.rejects(assertFallbackPrices(async () => new Response('x', { status: 503 })), /unavailable/);
 });
 test('DeepSeek provider failures retain the full reservation and never retry', async () => {
   const store = memoryStore(), schema = z.object({ ok: z.boolean() }).strict();
