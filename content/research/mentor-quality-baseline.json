@@ -4946,6 +4946,38 @@
         "question": "We tried a new angle in 3 Meta ads and it got almost no spend. Is the angle dead?",
         "guidance": "Cite All in one (@Allinone_ecom): 2-3 videos or 3 hook changes are not enough to invalidate a concept; send volume and quality together and track how much of each concept you actually shipped. If spend is stuck despite many creatives, look at the offer and upsells, not the ads.",
         "answerBoundary": "Self-reported ecommerce practice with 300+ creatives on some days across several products."
+      },
+      {
+        "sourceId": "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09",
+        "sourceUrl": "https://x.com/eglitisX/status/2130556077834113114",
+        "sourceTitle": "Eglitis: reply to \"what's the app?\" with an App Store screenshot",
+        "question": "My app videos get views but people can't click a link. How do I get viewers from the comments to the App Store?",
+        "guidance": "Cite Eglitis: reply to \"what's the app?\" from the creator account with a screenshot of the App Store page, right after posting. Say Sauce recommends doing it openly (a friend should not pose as a stranger) and that a planted question does not count as purchase intent; Holly Frick's reply-on-video to the top \"what app\" comment is the complementary tactic.",
+        "answerBoundary": "Self-reported tip with no figures and no attribution method; seeding a comment through a friend can count as undisclosed promotion."
+      },
+      {
+        "sourceId": "denis-kim-more-ads-vs-fix-process-2026-12-08",
+        "sourceUrl": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+        "sourceTitle": "Denis Kim: fix win and ascension rate before launching more ads",
+        "question": "We launch about 100 Meta ads a month and the few winners die after a couple of thousand dollars. Should we double the number of ads?",
+        "guidance": "Cite Denis Kim: first count how many of each month's ads climb past each spend step and keep spending; if winners stall soon after the first threshold, more volume doubles the waste, so change what you test. When one ad wins, keep about 25% of concepts on it in new visual styles or with new creators and 75% on formats you have not unlocked.",
+        "answerBoundary": "Self-reported from supplement brands at very large budgets (IM8 results not shown); the spend steps must be scaled to an app's budget; 25/75 is his rule of thumb."
+      },
+      {
+        "sourceId": "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08",
+        "sourceUrl": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+        "sourceTitle": "Denis Kim: a hygiene brand's format-gap sprint, and the crash of one-format brands",
+        "question": "Almost all our ad spend runs on one ad format that works. Is that a problem, and what should we test next?",
+        "guidance": "Cite Denis Kim: concentration is fine while it works, but brands that reached $100K a day on one format held 6-8 months and then crashed when it faded; test the market's proven formats you lack, several concepts per format per week (his example: 5 movie skits and 5 Pixar-style song ads) so each week gives a clear answer.",
+        "answerBoundary": "Unnamed brands and self-reported numbers ($3K-$5K a day to about $50K a day in 6-7 weeks); the crash curve is an illustration, not data; DTC format names may not map one to one to app ads."
+      },
+      {
+        "sourceId": "denis-kim-strategist-environment-data-access-2026-12-08",
+        "sourceUrl": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+        "sourceTitle": "Denis Kim: build the setup so average strategists perform",
+        "question": "Should we hire a creative strategist from a big brand to fix our ads, and should they see our ad data?",
+        "guidance": "Cite Denis Kim: a star strategist often fails in a new brand without the setup; tag every ad by angle, format and creator, give strategists spend, efficiency and new-customer data, brief them with challenges from that data, and route winning scripts to the creators who bring the most new customers.",
+        "answerBoundary": "His view from large DTC brands, not a measured comparison; the host sells strategist recruiting and Denis sells audits."
       }
     ]
   },

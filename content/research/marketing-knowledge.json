@@ -38636,5 +38636,239 @@
     "application": "Sauce synthesis for apps: at low spend a single campaign is already the common advice; his specific claim is to keep one CBO even at large scale. Track how many creatives each concept got before calling it dead. Proposal.",
     "limits": "Self-reported ecommerce (French then US), revenue not profit, no ROAS or CPA; he credits a paid community. Complementary with Gessica Bicego's one campaign at low spend (https://www.figma.com/deck/BXVZadnxi8WDsizDnV06b5/Gessica-Bicego--Meta-UA-in-2026), context-dependent at scale where she adds campaign types near $100K a month and Johnny Kam runs one CBO per market (https://x.com/johnnykam20/status/2129168372915204096). Differs from Guilherme Franklim, who runs one campaign but every ad under a bid cap (https://x.com/franklimgui/status/2129345109988610109): different goals (profit per day vs finding the spend ceiling), both kept. Test: for 3 weeks put new concepts into the main CBO vs a separate testing campaign at equal total budget; keep the single CBO if blended cost per payer is equal or lower and new concepts still get 15%+ of spend.",
     "visuals": []
+  },
+  {
+    "id": "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09",
+    "title": "Eglitis (mobile apps): right after posting, have a friend comment \"what's the app?\" and reply from the creator account with an App Store screenshot; he says it spikes downloads (no figures)",
+    "author": "Eglitis (@eglitisX), runs mobile apps and makes UGC creatives for app clients",
+    "url": "https://x.com/eglitisX/status/2130556077834113114",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "coverage": "Text post and its one screenshot read via the FxTwitter mirror on 2026-12-09 (about 1,155 views, 36 bookmarks); the two replies were read (one asks whether to reply from another account, one how to attribute it); the author did not answer them when read.",
+    "topics": [
+      "comment seeding",
+      "what's the app comment",
+      "app store screenshot reply",
+      "creator reply in comments",
+      "organic short-form",
+      "tiktok comments",
+      "instagram reels comments",
+      "no link in video",
+      "app downloads from organic video",
+      "eglitis",
+      "pinned comment"
+    ],
+    "activationTopics": [
+      "eglitis",
+      "eglitisx",
+      "seeding",
+      "comments"
+    ],
+    "activationPhrases": [
+      "what's the app",
+      "what app is this",
+      "seed your comment section",
+      "seed comments",
+      "reply with app store screenshot",
+      "app name comment",
+      "how do people find my app from a tiktok",
+      "comment section downloads",
+      "first comment on my post"
+    ],
+    "summary": "Self-reported tip (X post, 9 Dec 2026): seed your own comment section. Right after you post, get a friend to comment \"what's the app?\", then reply from the creator account with a screenshot of the App Store listing. He says he has run it for a while and that it spikes downloads; he gives no numbers. His screenshot shows the pattern on a post with 154 comments and 10.9K likes: a comment \"App name\" and the creator's reply showing the store page (4.5 rating, Open button), names blurred.",
+    "application": "Sauce synthesis: the useful part is putting the store page one tap from the comment people already read, since short videos rarely carry a clickable link. Prefer the honest version: reply openly from the creator or brand account to real \"what app?\" comments (or pin a first comment naming the app), and if a friend or team member asks the first question, they should not pose as a stranger. Proposal.",
+    "limits": "No figures, no attribution method (a reply asks how he attributes it, unanswered), no app or platform named. The planted question comes from someone the poster knows, which can count as undisclosed promotion under endorsement rules such as the FTC's and platform policies; Sauce already declines to coach fake third-party praise (carl-open-book-tiktok-ads-guide-2026-06-20). He sells creative work. Complementary to Holly Frick (reply on video to the top \"what app\" comment once a post passes about 50K views, holly-frick-ugc-campaign-rules-2026-11-19) and An Nayal's Sweatmates comments (an-nayal-sweatmates-comment-seeding-2026-11-19); this note adds the screenshot reply and posting it right away. No conflict found. Test: on alternate posts of one account, an immediate open creator comment with the store screenshot vs none; metric store page views or installs per 1,000 video views (App Store Connect web referrer or a per-account link), guardrail comment removals or account warnings. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "eglitis-what-app-reply-store-screenshot",
+        "title": "\"App name\" comment answered by the creator with an App Store screenshot",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-09/eglitis-what-app-reply.webp",
+        "basis": "observed",
+        "topics": [
+          "comment seeding",
+          "what's the app comment",
+          "app store screenshot reply",
+          "tiktok comments"
+        ],
+        "caption": "Screenshot shared by Eglitis: a comment asking \"App name\" on a post with 154 comments and 10.9K likes, and the creator's reply showing the app's store page. Names and app blurred in the original.",
+        "publisher": "Eglitis",
+        "speaker": "Eglitis",
+        "stage": "acquisition",
+        "kind": "example",
+        "metrics": [
+          "154 comments",
+          "10.9K likes"
+        ],
+        "decision": "How do viewers of my organic video find the app when there is no link?"
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-more-ads-vs-fix-process-2026-12-08",
+    "title": "Denis Kim: before launching more ads, fix what you test; at IM8 fewer, more intentional ads came with doubled spend, and a winner gets 25% horizontal scaling, 75% new unlocks",
+    "author": "Denis Kim (@_deniskim), interviewed by Matthew Volkwyn (@matthewvolkwyn, Copy Dojo)",
+    "url": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "98-min video interview posted by Matthew Volkwyn on 2026-12-08 (23,913 views when read 2026-12-09), transcribed locally with mlx-whisper (2,492 segments) and read in full; 49 on-screen graphics inspected.",
+    "topics": [
+      "creative volume",
+      "how many ads to launch",
+      "long-running winners",
+      "horizontal scaling",
+      "iterating on a winner",
+      "creative testing budget",
+      "meta ads creative",
+      "test or learn"
+    ],
+    "activationTopics": [
+      "denis",
+      "deniskim",
+      "im8",
+      "volume"
+    ],
+    "activationPhrases": [
+      "should we launch more ads",
+      "double the number of ads",
+      "more creative volume",
+      "launch more creatives",
+      "winners die after a couple of thousand dollars",
+      "ads die after 5k",
+      "iterate on our winning ad",
+      "scale a winning ad horizontally",
+      "how many ads should we launch"
+    ],
+    "summary": "Interview (8 Dec 2026). If 3 strategists ship about 480 assets a month and the winners stall soon after a $2K-$5K threshold, doubling volume doubles testing spend and waste ('multiplying zero by zero'); fix the process first, checking how many of each month's ads reach $5K, $15K, $25K, $50K, $100K and more. The ads that matter are the 1 to 5 long-running winners: one IM8 ad spent $2M-$4M, about $30K-$40K a day at peak, and carried top-of-funnel work for 8 to 12 months. At IM8 (joined after its $100M run rate) he says spend almost doubled in 2-3 months and new-customer revenue almost tripled while the team launched fewer ads with more intention, after moving work in-house; he was the only strategist for months. Don't hyper-fixate on a winner: hook and copy iterations rarely beat it and cost weeks. His split: about 25% of concepts scale the winner horizontally (same script in Pixar, claymation or with a whitelisted creator), 75% unlock formats the account lacks. Every testing dollar must buy either return or a learning.",
+    "application": "Sauce synthesis for apps: before asking for more creatives, count how many of last month's ads reached spend steps scaled to your budget and kept spending. If almost none did, change what you test, not how much; when one wins, put about a quarter of new concepts on it in new styles or creators. Proposal.",
+    "limits": "DTC brands selling physical products on Meta at very large budgets, not apps; self-reported in a promotional interview (the host sells a mastermind and recruiting, Denis sells audits); no account data shown. IM8 results are his account, not shown; 25/75 is his rule of thumb. Extends denis-kim-ascension-rate-creative-intelligence-2026-11-30. Context-dependent difference with alex-iterate-winning-ads-high-beta-variables-2026-11-23 on how much to iterate a winner. Test: 25/75 vs 75/25 for 4 weeks, metric ads reaching your second spend step, guardrail blended cost per trial. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08",
+    "title": "Denis Kim: a hygiene brand stuck at $3K-$5K a day reached about $50K a day in 6-7 weeks by testing proven formats it lacked; brands built on one ad format crash",
+    "author": "Denis Kim (@_deniskim), interviewed by Matthew Volkwyn (@matthewvolkwyn, Copy Dojo)",
+    "url": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "98-min video interview posted by Matthew Volkwyn on 2026-12-08 (23,913 views when read 2026-12-09), transcribed locally with mlx-whisper (2,492 segments) and read in full; 49 on-screen graphics inspected.",
+    "topics": [
+      "format gap analysis",
+      "proven ad formats",
+      "movie skit ads",
+      "pixar song ads",
+      "creative testing design",
+      "spend ceiling",
+      "one ad format",
+      "format concentration risk",
+      "creative diversification"
+    ],
+    "activationTopics": [
+      "denis",
+      "deniskim",
+      "skits",
+      "pixar",
+      "format"
+    ],
+    "activationPhrases": [
+      "one ad format",
+      "all our spend on one format",
+      "one format carries our account",
+      "our winning format is dying",
+      "stuck at a few thousand a day on meta",
+      "break through a spend ceiling",
+      "which ad formats should we test",
+      "what should we test next",
+      "spend crashed after months"
+    ],
+    "summary": "Interview (8 Dec 2026). A friend's personal-hygiene brand was stuck at $3K-$5K a day on Meta with a few volatile UGC ads. In an 8-week sprint it reached about $50K a day by week 6 or 7 (from about $120K-$150K a month to a $1.2M-$1.4M monthly pace) with two junior strategists at 10 concepts a week. The method: list what works across DTC (movie skits, Pixar-style song ads, timelines, reverse-psychology ads), compare with what the account had unlocked, and test the gap with proven script structures and new stories, not invented formats. One week was 5 movie skits and 5 Pixar song ads, so each format got a clear answer; skits picked up. He says many brands reached $100K a day on one format, held 6 to 8 months, then crashed and could not come back: 'your entire business is just one ad format away from crashing'. Concentration is fine while it works; the risk is being unable to branch out.",
+    "application": "Sauce synthesis for apps: list the 4 to 6 ad formats carrying the big apps in your category, mark which ones you have a winner in, and spend each week's tests on 1 or 2 missing formats with several concepts each. Start the next format before the main one fades. Proposal.",
+    "limits": "DTC brands selling physical products on Meta at very large budgets, not apps; self-reported in a promotional interview (the host sells a mastermind and recruiting, Denis sells audits); no account data shown. The brand is unnamed; the crash curve is an illustration. DTC format names may not map one to one to app ads. Complements denis-kim-opportunity-map-format-gap-analysis-2026-12-03, denis-kim-new-visitor-share-concentration-mix-2026-12-03 and jamil-rashid-format-fatigue-research-engine-2026-11-22. No conflict found. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "denis-kim-one-week-test-5-skits-5-songs",
+        "title": "One week of testing: 5 movie skits and 5 Pixar-style song ads, one answer per format",
+        "url": "https://gimmethesauce.com/research/denis-kim-nine-figure-podcast/one-week-test-5-skits-5-songs.webp",
+        "basis": "conceptual",
+        "topics": [
+          "creative testing design",
+          "movie skit ads",
+          "pixar song ads",
+          "format gap analysis"
+        ],
+        "caption": "On-screen graphic from Matthew Volkwyn's interview with Denis Kim: a week's test plan of 5 movie skits and 5 Pixar-style song ads, built so the week ends with an answer for each format.",
+        "publisher": "Matthew Volkwyn",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "How should I plan a week of ad tests so it gives a clear answer?"
+      },
+      {
+        "id": "denis-kim-single-format-brand-crash",
+        "title": "Brands that reached $100K a day on one format held 6-8 months, then spend stopped",
+        "url": "https://gimmethesauce.com/research/denis-kim-nine-figure-podcast/single-format-brand-crash-after-peak.webp",
+        "basis": "conceptual",
+        "topics": [
+          "format concentration risk",
+          "spend ceiling",
+          "creative diversification"
+        ],
+        "caption": "On-screen illustration from Matthew Volkwyn's interview with Denis Kim: daily spend rising to $100K, holding 6 to 8 months, then stopping; the brands struggled to get back to $100K a day. An illustration of his account, not data.",
+        "publisher": "Matthew Volkwyn",
+        "speaker": "Denis Kim",
+        "stage": "acquisition",
+        "kind": "diagram",
+        "decision": "Is it risky that one ad format carries most of my spend?"
+      }
+    ]
+  },
+  {
+    "id": "denis-kim-strategist-environment-data-access-2026-12-08",
+    "title": "Denis Kim: don't count on poaching a star strategist; build the setup (tagging, data access, challenges from data) so average strategists perform, and let the whole team use the data",
+    "author": "Denis Kim (@_deniskim), interviewed by Matthew Volkwyn (@matthewvolkwyn, Copy Dojo)",
+    "url": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "98-min video interview posted by Matthew Volkwyn on 2026-12-08 (23,913 views when read 2026-12-09), transcribed locally with mlx-whisper (2,492 segments) and read in full; 49 on-screen graphics inspected.",
+    "topics": [
+      "hiring creative strategists",
+      "hire a strategist",
+      "data access for strategists",
+      "ad naming convention",
+      "creative tagging",
+      "influencer manager",
+      "incremental creators",
+      "in-house vs agency"
+    ],
+    "activationTopics": [
+      "denis",
+      "deniskim",
+      "strategist",
+      "naming",
+      "tagging"
+    ],
+    "activationPhrases": [
+      "should i hire a top creative strategist",
+      "hire a strategist from a big brand",
+      "our new strategist is not performing",
+      "should strategists see the ad data",
+      "ad naming convention",
+      "rename all our ads",
+      "tag our ads by angle and format",
+      "which creators should get our winning scripts",
+      "creators with good roas but no new customers",
+      "in-house or agency for creatives"
+    ],
+    "summary": "Interview (8 Dec 2026). Should you poach a star strategist from a top brand? 'Yes and no': the same strategist often performs at one brand and not the next, so build a setup where a B-level strategist performs like an A. Stars are often 'overworked but underutilized' (briefs dictated) or left with no direction; give them a challenge from the data ('we have not unlocked movie ads') and debate it. Strategists should see spend, efficiency and incrementality. Rollout: define the markets, mechanisms and audiences the product can claim, then a mechanical naming convention; with an AI workflow and a junior media buyer, renaming thousands of active ads takes 3 to 4 days. Dashboards are 20% of the job, team adoption 80%: a weekly review with strategists, growth and the influencer manager. Once data was shared, an influencer manager found an under-used creator with a high new-visitor share, and such initiatives produced winners spending $50K-$100K. Send winning scripts to the 3 to 5 most incremental creators, not the high-ROAS ones who mostly retarget.",
+    "application": "Sauce synthesis for apps: before hiring, share spend and cost per trial by angle, format and creator with whoever makes your ads, name every ad with the same fields, brief with challenges from that sheet, and send winning scripts first to the creators who bring the most new users. Proposal.",
+    "limits": "DTC brands selling physical products on Meta at very large budgets, not apps; self-reported in a promotional interview (the host sells a mastermind and recruiting, Denis sells audits); no account data shown. The figures are his statements; 'B talent performs like A' is a view, not a measured comparison. Complements denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03 and jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22. No conflict found. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

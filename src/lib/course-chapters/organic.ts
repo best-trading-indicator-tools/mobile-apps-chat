@@ -745,6 +745,7 @@ export const chapters: Chapter[] = [
           'Holly Frick ranks videos by purchase-intent comments, not views: 40K views with 100 “what app is this?” comments beats 250K views with none. One self-care carousel got millions of views and barely moved downloads, while a creator talking into a mic got 200K and downloads rose [holly].',
           'Julia Pintar separates product and download questions from generic reactions and uses them to choose the next video, then checks installs, activation and payment separately. Comments and shares show intent; they are not purchases [julia-intent].',
           'Be careful with comment-keyword posts (“comment a word to get the link”). The mechanic inflates comment counts by design, and a comment is not a lead; Adam Mosseri calls these posts an engagement hack that works “right now”. Rob Hallam’s meme with millions of views and no SaaS customers is the reminder that the audience’s intent matters more than reach [martin-funnel][rob].',
+          'Answer the question where people ask it. Eglitis, who runs mobile apps, replies to “what’s the app?” from the creator account with a screenshot of the App Store page, and seeds that first question with a friend right after posting; he says it spikes downloads but gives no figures. Do it openly: a question you planted is not intent, so leave it out when you count purchase-intent comments, and a friend should not pose as a stranger [eglitis-seed].',
         ],
       },
       {
@@ -782,6 +783,7 @@ export const chapters: Chapter[] = [
       'ernesto-channels': d('ernesto-lopez', 'Should organic creators, influencers'), 'organic-debate': note('growth-gems-organic-validation-vs-organic-scale'),
       'abehsera-camps': note('joseph-abehsera-two-ugc-camps-2026-11-24'),
       'vadim-funnel': note('vadim-savin-per-post-funnel-2026-11-25'),
+      'eglitis-seed': note('eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09'),
       'wyatt-90': doc('wyatt-feaster', 'wyatt-feaster-90-day-organic-content-experiment-blockwalk-2026'), 'wyatt-launch': doc('wyatt-feaster', 'wyatt-feaster-blockwalk-launch-mistakes-30-days-2026'),
     },
     quiz: [

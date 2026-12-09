@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-08",
-  "count": 455,
+  "reviewedAt": "2026-12-09",
+  "count": 458,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -21269,6 +21269,154 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "How to open a UGC ad so fewer viewers scroll past."
+        }
+      ]
+    },
+    {
+      "id": "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09",
+      "title": "Eglitis (mobile apps): right after posting, have a friend comment \"what's the app?\" and reply from the creator account with an App Store screenshot; he says it spikes downloads (no figures)",
+      "author": "Eglitis (@eglitisX), runs mobile apps and makes UGC creatives for app clients",
+      "url": "https://x.com/eglitisX/status/2130556077834113114",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "coverage": "Text post and its one screenshot read via the FxTwitter mirror on 2026-12-09 (about 1,155 views, 36 bookmarks); the two replies were read (one asks whether to reply from another account, one how to attribute it); the author did not answer them when read.",
+      "topics": [
+        "comment seeding",
+        "what's the app comment",
+        "app store screenshot reply",
+        "creator reply in comments",
+        "organic short-form",
+        "tiktok comments",
+        "instagram reels comments",
+        "no link in video",
+        "app downloads from organic video",
+        "eglitis",
+        "pinned comment"
+      ],
+      "activationTopics": [
+        "eglitis",
+        "eglitisx",
+        "seeding",
+        "comments"
+      ],
+      "activationPhrases": [
+        "what's the app",
+        "what app is this",
+        "seed your comment section",
+        "seed comments",
+        "reply with app store screenshot",
+        "app name comment",
+        "how do people find my app from a tiktok",
+        "comment section downloads",
+        "first comment on my post"
+      ],
+      "summary": "Self-reported tip (X post, 9 Dec 2026): seed your own comment section. Right after you post, get a friend to comment \"what's the app?\", then reply from the creator account with a screenshot of the App Store listing. He says he has run it for a while and that it spikes downloads; he gives no numbers. His screenshot shows the pattern on a post with 154 comments and 10.9K likes: a comment \"App name\" and the creator's reply showing the store page (4.5 rating, Open button), names blurred.",
+      "application": "Sauce synthesis: the useful part is putting the store page one tap from the comment people already read, since short videos rarely carry a clickable link. Prefer the honest version: reply openly from the creator or brand account to real \"what app?\" comments (or pin a first comment naming the app), and if a friend or team member asks the first question, they should not pose as a stranger. Proposal.",
+      "limits": "No figures, no attribution method (a reply asks how he attributes it, unanswered), no app or platform named. The planted question comes from someone the poster knows, which can count as undisclosed promotion under endorsement rules such as the FTC's and platform policies; Sauce already declines to coach fake third-party praise (carl-open-book-tiktok-ads-guide-2026-06-20). He sells creative work. Complementary to Holly Frick (reply on video to the top \"what app\" comment once a post passes about 50K views, holly-frick-ugc-campaign-rules-2026-11-19) and An Nayal's Sweatmates comments (an-nayal-sweatmates-comment-seeding-2026-11-19); this note adds the screenshot reply and posting it right away. No conflict found. Test: on alternate posts of one account, an immediate open creator comment with the store screenshot vs none; metric store page views or installs per 1,000 video views (App Store Connect web referrer or a per-account link), guardrail comment removals or account warnings. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "eglitis-what-app-reply-store-screenshot",
+          "title": "\"App name\" comment answered by the creator with an App Store screenshot",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-09/eglitis-what-app-reply.webp",
+          "basis": "observed",
+          "topics": [
+            "comment seeding",
+            "what's the app comment",
+            "app store screenshot reply",
+            "tiktok comments"
+          ],
+          "caption": "Screenshot shared by Eglitis: a comment asking \"App name\" on a post with 154 comments and 10.9K likes, and the creator's reply showing the app's store page. Names and app blurred in the original.",
+          "publisher": "Eglitis",
+          "speaker": "Eglitis",
+          "stage": "acquisition",
+          "kind": "example",
+          "metrics": [
+            "154 comments",
+            "10.9K likes"
+          ],
+          "decision": "How do viewers of my organic video find the app when there is no link?"
+        }
+      ]
+    },
+    {
+      "id": "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08",
+      "title": "Denis Kim: a hygiene brand stuck at $3K-$5K a day reached about $50K a day in 6-7 weeks by testing proven formats it lacked; brands built on one ad format crash",
+      "author": "Denis Kim (@_deniskim), interviewed by Matthew Volkwyn (@matthewvolkwyn, Copy Dojo)",
+      "url": "https://x.com/matthewvolkwyn/status/2130317683451392366",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
+      "coverage": "98-min video interview posted by Matthew Volkwyn on 2026-12-08 (23,913 views when read 2026-12-09), transcribed locally with mlx-whisper (2,492 segments) and read in full; 49 on-screen graphics inspected.",
+      "topics": [
+        "format gap analysis",
+        "proven ad formats",
+        "movie skit ads",
+        "pixar song ads",
+        "creative testing design",
+        "spend ceiling",
+        "one ad format",
+        "format concentration risk",
+        "creative diversification"
+      ],
+      "activationTopics": [
+        "denis",
+        "deniskim",
+        "skits",
+        "pixar",
+        "format"
+      ],
+      "activationPhrases": [
+        "one ad format",
+        "all our spend on one format",
+        "one format carries our account",
+        "our winning format is dying",
+        "stuck at a few thousand a day on meta",
+        "break through a spend ceiling",
+        "which ad formats should we test",
+        "what should we test next",
+        "spend crashed after months"
+      ],
+      "summary": "Interview (8 Dec 2026). A friend's personal-hygiene brand was stuck at $3K-$5K a day on Meta with a few volatile UGC ads. In an 8-week sprint it reached about $50K a day by week 6 or 7 (from about $120K-$150K a month to a $1.2M-$1.4M monthly pace) with two junior strategists at 10 concepts a week. The method: list what works across DTC (movie skits, Pixar-style song ads, timelines, reverse-psychology ads), compare with what the account had unlocked, and test the gap with proven script structures and new stories, not invented formats. One week was 5 movie skits and 5 Pixar song ads, so each format got a clear answer; skits picked up. He says many brands reached $100K a day on one format, held 6 to 8 months, then crashed and could not come back: 'your entire business is just one ad format away from crashing'. Concentration is fine while it works; the risk is being unable to branch out.",
+      "application": "Sauce synthesis for apps: list the 4 to 6 ad formats carrying the big apps in your category, mark which ones you have a winner in, and spend each week's tests on 1 or 2 missing formats with several concepts each. Start the next format before the main one fades. Proposal.",
+      "limits": "DTC brands selling physical products on Meta at very large budgets, not apps; self-reported in a promotional interview (the host sells a mastermind and recruiting, Denis sells audits); no account data shown. The brand is unnamed; the crash curve is an illustration. DTC format names may not map one to one to app ads. Complements denis-kim-opportunity-map-format-gap-analysis-2026-12-03, denis-kim-new-visitor-share-concentration-mix-2026-12-03 and jamil-rashid-format-fatigue-research-engine-2026-11-22. No conflict found. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "denis-kim-one-week-test-5-skits-5-songs",
+          "title": "One week of testing: 5 movie skits and 5 Pixar-style song ads, one answer per format",
+          "url": "https://gimmethesauce.com/research/denis-kim-nine-figure-podcast/one-week-test-5-skits-5-songs.webp",
+          "basis": "conceptual",
+          "topics": [
+            "creative testing design",
+            "movie skit ads",
+            "pixar song ads",
+            "format gap analysis"
+          ],
+          "caption": "On-screen graphic from Matthew Volkwyn's interview with Denis Kim: a week's test plan of 5 movie skits and 5 Pixar-style song ads, built so the week ends with an answer for each format.",
+          "publisher": "Matthew Volkwyn",
+          "speaker": "Denis Kim",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "How should I plan a week of ad tests so it gives a clear answer?"
+        },
+        {
+          "id": "denis-kim-single-format-brand-crash",
+          "title": "Brands that reached $100K a day on one format held 6-8 months, then spend stopped",
+          "url": "https://gimmethesauce.com/research/denis-kim-nine-figure-podcast/single-format-brand-crash-after-peak.webp",
+          "basis": "conceptual",
+          "topics": [
+            "format concentration risk",
+            "spend ceiling",
+            "creative diversification"
+          ],
+          "caption": "On-screen illustration from Matthew Volkwyn's interview with Denis Kim: daily spend rising to $100K, holding 6 to 8 months, then stopping; the brands struggled to get back to $100K a day. An illustration of his account, not data.",
+          "publisher": "Matthew Volkwyn",
+          "speaker": "Denis Kim",
+          "stage": "acquisition",
+          "kind": "diagram",
+          "decision": "Is it risky that one ad format carries most of my spend?"
         }
       ]
     },
