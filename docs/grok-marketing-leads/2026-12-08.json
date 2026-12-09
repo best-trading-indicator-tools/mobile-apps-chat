@@ -1,0 +1,157 @@
+{
+  "day": "2026-12-08",
+  "askedAt": "2026-12-09T07:40:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/Allinone_ecom/status/2130389063031206325",
+      "author": "@Allinone_ecom",
+      "verdict": "filed",
+      "reason": "Long French post: one single CBO for everything (new offers, pages, duplicated winners), 300+ creatives some days, volume and quality together, bid caps and parallel campaigns called bandages, look at offer/upsell when spend stalls. Complementary with Gessica Bicego, context-dependent with Johnny Kam (one CBO per market); differs from Guilherme Franklim on bid caps, both positions kept; no direct conflict; test proposed. Shopify screenshot is proof only, not saved. Course: paragraph in step 8 paid > meta-ads > 'Structure the account for your budget'.",
+      "gate": "revenue:0 to $190K/day in one year, ~$7M revenue in 2026, Shopify screenshot $192,443 in one day, in this post; self-reported",
+      "noteIds": [
+        "allinone-ecom-one-cbo-volume-190k-day-2026-12-08"
+      ]
+    },
+    {
+      "url": "https://x.com/MattOrlic/status/2130369370362728838",
+      "author": "@MattOrlic",
+      "verdict": "filed",
+      "reason": "5-step Google second channel at $5K/day all-Meta: tracking first, exact/phrase/broad split, standard Shopping not PMax, YouTube with proven Meta UGC/VSLs, lower ROAS bar for YouTube. Complementary with Jeremy Haynes (which-paid-channel-next); context-dependent with the Adapty Google Search playbook (one non-brand campaign for small accounts); no conflict found; test proposed. No image. Course: paragraph in step 8 paid > scale-and-diversify > 'Choose the next network'.",
+      "gate": "revenue:bio 'how I got my brand to $90M a year'; self-reported",
+      "noteIds": [
+        "matt-orlic-google-second-channel-after-meta-5k-day-2026-12-08"
+      ]
+    },
+    {
+      "url": "https://x.com/eglitisX/status/2130285192707465235",
+      "author": "@eglitisX",
+      "verdict": "filed",
+      "reason": "Pick the Meta ad from your own organic Instagram videos by bio-link taps per view, cut, add a CTA, run the exact video. Complementary with Thomas Petit (organic UGC as paid creative) and Carl (Spark Ads); no conflict found; test proposed. Screenshots (client chat with 2.36x ROAS, cost per initial conversion $1.66-$3.98) are proof only, not saved. Course: left out, the course already teaches organic-first then paid (Mau Baron, Carl in 'TikTok Spark Ads') and this rests on one client message with a projected ROAS.",
+      "gate": "revenue:client message in this post, 2.36x ROAS after 2 weeks on Meta with 4 creatives, projected ~3.03 as trials convert; bio 'i run mobile apps'; self-reported",
+      "noteIds": [
+        "eglitis-organic-video-as-meta-ad-bio-link-ratio-2026-12-08"
+      ]
+    },
+    {
+      "url": "https://x.com/KianKhosravi4/status/2130434714221633835",
+      "author": "@KianKhosravi4",
+      "verdict": "lead",
+      "reason": "Google Search: AI Max final URL expansion silently swaps pages and pinned assets, so pinned H1/H2 headline tests are invalid; turn it off (via text customization) during copy tests and test AI Max separately. New for the library but narrow, ecommerce search copy testing; kept as lead over the three filed. Revisit if a SaaS/web2app search question needs it.",
+      "gate": "revenue:bio '$800M+ in google ad spend'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/BenHolding32/status/2130398623691120645",
+      "author": "@BenHolding32",
+      "verdict": "lead",
+      "reason": "B2B SaaS Meta demo funnels: call out one industry or pain, call leads within 5 minutes, book demos max 2 days out, 20-50% no-shows, don't send only 'qualified' events back to Meta. Useful for sales-led SaaS but the only result is a relative '5xing ROAS' after two failed launches, with no spend.",
+      "gate": "revenue:'now 5xing ROAS' on Bevado in this post, Head of Growth at Frontdesk AI; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/roshanp/status/2130427200294035739",
+      "author": "@roshanp",
+      "verdict": "lead",
+      "reason": "Offer articulation in the ICP's words beats improving the offer for cold Meta traffic to call funnels (broaden from in-market to needs-convinced). Agency/B2B call funnels, one example, no figures.",
+      "gate": "revenue:bio 'spending $1M/mo+ on meta ads'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/evodawson/status/2130433203546574920",
+      "author": "@evodawson",
+      "verdict": "lead",
+      "reason": "Roster mentor (dawson-gibbs): 3 questions before signing a UGC agency (revenue not views, test volume, who works the account). Short, '100-200 means they're guessing' is ambiguous, and he runs a competing UGC agency. Not added to his library; revisit if he expands it.",
+      "gate": "mentor:dawson-gibbs",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/swerikcodes/status/2130332324093132822",
+      "author": "@swerikcodes",
+      "verdict": "lead",
+      "reason": "Full cost breakdown of a 23-day web app: $32,363.57 revenue, 21k users, Meta $1,199 + TikTok $862 ads, Stripe, AI, hosting, email, $813.83 refunds, $20,935.50 profit before tax. Candidate product case if he shares acquisition details; no reusable tactic yet.",
+      "gate": "revenue:$32,363.57 revenue and $20,935.50 profit in this post; bio prev CTO at $9M ARR company, sold resumax.ai for $60,913.57; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/zzeemmppyy/status/2130395310908444856",
+      "author": "@zzeemmppyy",
+      "verdict": "lead",
+      "reason": "First $1K day on a new affiliate offer after one creative batch, credited to 3 days of avatar and gap research with Claude; the research process is promised for his next post. Revisit then.",
+      "gate": "revenue:'$0-$10K per day in ad spend on Meta in ~90 days' as an affiliate, in this post; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/eCom_Amin/status/2130388099008025008",
+      "author": "@eCom_Amin",
+      "verdict": "lead",
+      "reason": "Competitor research for Google Ads with Claude plus the TrendTrack MCP. Tool workflow for ecommerce; overlaps the creative research engine already filed (jamil-rashid-creative-research-engine-2026-11-22) and reads as a tool endorsement.",
+      "gate": "revenue:bio 'scaling dtc brands past 7 figures a month with google & yt ads'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Cedric_Roberge/status/2130435752467333332",
+      "author": "@Cedric_Roberge",
+      "verdict": "duplicate",
+      "reason": "Meta ad to web quiz to web paywall to keep ~95% of revenue: already covered by the web checkout and journey notes (monetization-ladder-2026-web-checkout, thomas-petit-x-app-journey-matrix https://x.com/Thomasbcn/status/2117657243197776159). The '82% of top grossing apps' figure is unsourced and the post promotes FunnelFox.",
+      "gate": "revenue:bio '200k+ downloads' for Pep AI; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jinlikethedrink/status/2130424184643661930",
+      "author": "@Jinlikethedrink",
+      "verdict": "rejected",
+      "reason": "no own results: Apple Ads creative counts vs third-party revenue estimates from his employer's (Airbridge) app teardowns, correlation only; bio line is not a result of his own.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/onlinedopamine/status/2130228137501798824",
+      "author": "@onlinedopamine",
+      "verdict": "rejected",
+      "reason": "no own results: summary of 20 other founders' Starter Story interviews (quotes @gus_tiffer).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/MenachemAni/status/2130408355957002407",
+      "author": "@MenachemAni",
+      "verdict": "rejected",
+      "reason": "no own results: Meta prospecting vs retargeting split with no figures of his own; bio states no result.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/googlewaqas/status/2130435204791796083",
+      "author": "@googlewaqas",
+      "verdict": "rejected",
+      "reason": "Engagement bait: checklist giveaway 'disabling this post in 72 hrs'; the tactics are behind the giveaway.",
+      "gate": "revenue:bio '$35M+ in ad spend'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Nate_Google_/status/2130435899561226418",
+      "author": "@Nate_Google_",
+      "verdict": "rejected",
+      "reason": "Quote of Kian Cameron's post with commentary, no tactic or result of his own in it.",
+      "gate": "revenue:bio '$350M+/yr Google & YouTube spend'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/rodrigueswizx/status/2130431964738199612",
+      "author": "@rodrigueswizx",
+      "verdict": "rejected",
+      "reason": "Results screenshot with no tactic ('Ticket: 49$').",
+      "gate": "revenue:bio '7 figs running tik tok ads'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/TIKTOKADSGUY/status/2130414889776620028",
+      "author": "@TIKTOKADSGUY",
+      "verdict": "rejected",
+      "reason": "One-day result ($75 CPA, $250 commission) with no tactic.",
+      "gate": "revenue:bio '7Figs in meta'; self-reported",
+      "noteIds": []
+    }
+  ]
+}
