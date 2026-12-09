@@ -22,7 +22,7 @@
     {"keyword": "saas ideas", "volume": 390, "difficulty": 8, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open", "note": "Also answers saas business ideas (110 a month)."},
     {"keyword": "cac calculator", "volume": 320, "difficulty": 13, "google": "100-1K", "measured": "2026-12-04", "kind": "tool", "status": "open", "note": "Same page as \"customer acquisition cost calculator\"."},
     {"keyword": "how to launch an app", "volume": 320, "difficulty": 15, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
-    {"keyword": "micro saas ideas", "volume": 320, "difficulty": 4, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
+    {"keyword": "micro saas ideas", "volume": 320, "difficulty": 4, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "target": "/blog/micro-saas-ideas", "status": "live"},
     {"keyword": "product hunt launch", "volume": 320, "difficulty": 16, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
     {"keyword": "saas pricing models", "volume": 320, "difficulty": 13, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "target": "/blog/saas-pricing-models", "status": "live"},
     {"keyword": "ai startup ideas", "volume": 260, "difficulty": 12, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},

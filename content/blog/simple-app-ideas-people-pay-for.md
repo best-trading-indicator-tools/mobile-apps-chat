@@ -2,7 +2,7 @@
 title: "Simple App Ideas People Pay For: How to Pick One"
 summary: "The simple app ideas people pay for do one recurring job on data the phone already holds, in a category where apps already earn, like the storage cleaners that held four of the top 18 Top Grossing spots in US Utilities on November 21, 2026; a plain timer or flashlight is simple too, but Apple no longer accepts those."
 date: '2026-12-05'
-updated: '2026-12-08'
+updated: '2026-12-09'
 keyword: simple app ideas
 audience: App makers
 topic: Choosing an app idea
@@ -24,7 +24,7 @@ Simple is about what you have to build before the first user gets a result, and 
 
 1. **One job.** One input, one output: photos in, space freed; a job description in, an invoice out.
 2. **The phone already has the data.** Photos, the camera, files, the clipboard. You don’t need a content library, and you don’t need other users to show up first.
-3. **Money already flows.** Apps doing this job sit in the Top Grossing chart of their category. That is the same test as in [building where competitors already make money](/blog/app-idea-competitors-making-money).
+3. **Money already flows.** Apps doing this job sit in the Top Grossing chart of their category. That is the same test as in [building where competitors already make money](/blog/app-idea-competitors-making-money). If your idea is a web product rather than an app, the same test reads verified revenue instead of chart ranks, as in [micro SaaS ideas that earn](/blog/micro-saas-ideas).
 4. **Apple still accepts it.** Some simple apps are closed to newcomers, as the next section shows.
 
 ## Simple apps Apple no longer accepts
