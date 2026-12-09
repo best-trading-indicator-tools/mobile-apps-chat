@@ -3,7 +3,7 @@
  "url": "https://themobiletakeaway.com/",
  "archive": "https://themobiletakeaway.com/archive",
  "policy": "Daily public issues of The Mobile Takeaway (themobiletakeaway.com), ingested automatically every weekday. Each video or podcast summary and each news item is one shared-knowledge note labeled curated: the newsletter’s condensation, attributed to the original speaker or publisher with the original link. The linked videos, episodes and articles were not reviewed by Sauce, so figures and quotes are unaudited claims. News notes are only offered for questions about recent developments and carry their issue date. Earlier persona-specific notes from the October 28, 2026 snapshot remain in content/research/mobile-takeaway.json.",
- "coverage": "83 issues from 2026-08-13 to 2026-12-08; 675 notes (247 video/podcast summaries, 428 news items). Last archive check 2026-12-08.",
+ "coverage": "84 issues from 2026-08-13 to 2026-12-09; 682 notes (248 video/podcast summaries, 434 news items). Last archive check 2026-12-09.",
  "issues": [
   {
    "date": "2026-08-13",
@@ -584,6 +584,13 @@
    "url": "https://themobiletakeaway.com/i/2026-12-08-the-mobile-takeaway",
    "subject": "NYT buys Letterboxd · Apple adds seat-based pricing",
    "checkedAt": "2026-12-08",
+   "notes": 7
+  },
+  {
+   "date": "2026-12-09",
+   "url": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "subject": "OpenAI launched Dotmail · How Cal AI scaled to $30.9M revenue",
+   "checkedAt": "2026-12-09",
    "notes": 7
   }
  ],
@@ -25731,6 +25738,248 @@
    "visuals": [],
    "issueUrl": "https://themobiletakeaway.com/i/2026-12-08-the-mobile-takeaway",
    "section": "Watch and listen"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-dissecting-cal-ai-scaling-tactics-and-competitor-benchmarks",
+   "title": "App Masters: Dissecting Cal AI: Scaling Tactics and Competitor Benchmarks (YouTube video, via The Mobile Takeaway 2026-12-09)",
+   "author": "App Masters; summarized by The Mobile Takeaway",
+   "url": "https://www.youtube.com/watch?v=HvLQphoCqDI",
+   "type": "youtube",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "video interview",
+    "App Masters",
+    "cal",
+    "arpu",
+    "myfitnesspal",
+    "masters",
+    "retention",
+    "app store optimization",
+    "AI",
+    "privacy and attribution",
+    "app revenue",
+    "founders and indie developers",
+    "growth and distribution"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "cal",
+    "arpu",
+    "myfitnesspal",
+    "masters"
+   ],
+   "summary": "18 min YouTube video by App Masters, summarized December 9, 2026.\nKey takeaway: Scaling a mobile app via paid ads typically requires an ARPU near $3.00, a benchmark Cal AI approached during its peak growth periods before its sale to MyFitnessPal.\n- Cal AI generated $30.9 million in total revenue over 25 months, averaging $1.7 million monthly with a $1.91 ARPU.\n- The app's tech stack shifted attribution providers from Adjust to AppsFlyer while relying on Firebase for analytics, messaging, and cloud storage.\n- Retention drops sharply from 23.2% on Day 1 to 3.1% by Day 30, making \"Day 0\" conversion during the first-time user experience critical for revenue.\n- Launching \"Public Groups\" in early 2026 served as a significant growth lever, increasing Monthly Active Users from 1.2 million to 1.5 million within three months.\n- Audience demographics for the calorie tracker are 61% male and heavily skewed toward the 18–24 age bracket at 45%.\n- Localization remains a major opportunity in high-paying Asian markets; one Korean user specifically requested a version tailored to local food types.\n- For ASO, if a primary keyword like \"calorie tracker\" is dominated by a market leader, founders should pivot metadata to target secondary high-traffic terms like \"calorie counter\" to win rankings.\nNewsletter's view: Founders can use these specific ARPU benchmarks and feature-led growth signals to validate their own scaling plans and technical stacks.",
+   "coverage": "Newsletter summary from https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway; Sauce did not watch or hear the YouTube video. publishedAt is the newsletter date.",
+   "application": "Attributed lead: name the speaker, link the original, adapt only what fits the user; open the original before quoting a number.",
+   "limits": "Speakers’ unaudited claims, condensed by a newsletter; may omit context or promote their product.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Watch and listen"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-70-android-devices-gain-airdrop-support-via-google-s-quick-s",
+   "title": "70 Android devices gain AirDrop support via Google’s Quick Share (Platform, December 9, 2026)",
+   "author": "9to5Google via The Mobile Takeaway",
+   "url": "https://9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "platform news",
+    "9to5Google",
+    "macs",
+    "Google and Android"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "google",
+    "android",
+    "macs"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (9to5Google): 70 Android devices gain AirDrop support via Google’s Quick Share. Google confirmed the expansion allows wireless file sharing between iPhones, Macs, and Android hardware, enabling direct transfers between the two primary mobile platforms.",
+   "coverage": "Platform item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked 9to5Google page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Platform"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-apple-s-strategy-for-monetizing-ai-through-siri-and-app-inte",
+   "title": "Apple’s strategy for monetizing AI through Siri and App Intents (Monetization, December 9, 2026)",
+   "author": "Mobile Dev Memo via The Mobile Takeaway",
+   "url": "https://mdm.co/apples-agent-opportunity-and-dilemma/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "Mobile Dev Memo",
+    "siri",
+    "intents",
+    "AI",
+    "Apple and iOS",
+    "monetization"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "apple",
+    "monetize",
+    "siri",
+    "intents"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (Mobile Dev Memo): Apple’s strategy for monetizing AI through Siri and App Intents. Apple plans to monetize AI by positioning Siri as a gateway for third-party models, using App Intents to control high-margin advertising and strategic partnerships.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked Mobile Dev Memo page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-flo-s-growth-playbook-for-web-onboarding-and-validating-user",
+   "title": "Flo’s growth playbook for web onboarding and validating user segments (Monetization, December 9, 2026)",
+   "author": "Growth Gems via The Mobile Takeaway",
+   "url": "https://growthgems.substack.com/p/growth-gems-153-the-flo-playbook",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "Growth Gems",
+    "onboarding",
+    "acquisitions and exits",
+    "growth and distribution"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "onboarding",
+    "acquisition"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (Growth Gems): Flo’s growth playbook for web onboarding and validating user segments. Flo’s growth lead suggests using web funnels to lower acquisition costs and bypass store fees, while validating new segments via onboarding tests before building core features.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked Growth Gems page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-indian-shopping-apps-double-android-ua-spend-despite-falling",
+   "title": "Indian shopping apps double Android UA spend despite falling remarketing conversions (Monetization, December 9, 2026)",
+   "author": "AppsFlyer Blog via The Mobile Takeaway",
+   "url": "https://www.appsflyer.com/resources/reports/app-marketing-india-report/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "AppsFlyer Blog",
+    "indian",
+    "Google and Android",
+    "downloads and charts"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "android",
+    "installs",
+    "indian"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (AppsFlyer Blog): Indian shopping apps double Android UA spend despite falling remarketing conversions. AppsFlyer reports a 102% rise in Indian shopping UA spend on Android, even as remarketing conversions dropped 53% and organic installs fell 12%.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked AppsFlyer Blog page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-openai-launches-dotmail-to-give-chatgpt-dots-unique-email-ad",
+   "title": "OpenAI launches Dotmail to give ChatGPT Dots unique email addresses (Platform, December 9, 2026)",
+   "author": "9to5Mac via The Mobile Takeaway",
+   "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "platform news",
+    "9to5Mac",
+    "dotmail",
+    "chatgpt",
+    "dots",
+    "AI",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "chatgpt",
+    "openai",
+    "dotmail",
+    "dots"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (9to5Mac): OpenAI launches Dotmail to give ChatGPT Dots unique email addresses. Founders can now forward threads or CC their AI assistant on emails to trigger tasks without granting ChatGPT full access to their inbox.",
+   "coverage": "Platform item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked 9to5Mac page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Platform"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-09-news-why-unpolished-ads-are-outperforming-high-production-creativ",
+   "title": "Why unpolished ads are outperforming high-production creatives (Monetization, December 9, 2026)",
+   "author": "App Growth Summit via The Mobile Takeaway",
+   "url": "https://appgrowthsummit.com/mobile-app-growth-articles/what-makes-an-app-ad-work/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-09",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "App Growth Summit",
+    "summit",
+    "growth and distribution"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "summit"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 9, 2026 (App Growth Summit): Why unpolished ads are outperforming high-production creatives. Messy, pattern-breaking ads are outperforming high-production creatives by stopping scrolls in 0.2 seconds and clarifying the product within three, per App Growth Summit.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway. Sauce did not read the linked App Growth Summit page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-09; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-09-the-mobile-takeaway",
+   "section": "Monetization"
   }
  ]
 }
