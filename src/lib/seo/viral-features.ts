@@ -59,6 +59,8 @@ export type FeatureIdea = {
   risk: 'green' | 'orange';
   /** For orange ideas: what makes it safe to ship. */
   care?: string;
+  /** Another idea’s slug whose photo this card reuses (it has none of its own). */
+  photo?: string;
 };
 
 export type FeatureAngle = {
@@ -80,6 +82,42 @@ function angle(a: Omit<FeatureAngle, 'ideas'>, rows: Row[]): FeatureAngle {
   return { ...a, ideas: rows.map(([niche, name, moment, hook, care]) => ({ slug: `${a.id}-${slugify(name)}`, angle: a.id, niche, name, moment, hook, risk: care ? 'orange' : 'green', ...(care ? { care } : {}) })) };
 }
 
+const NOT_JUST_CARE = 'Adults only, aimed at the viewer and never at a real person, and the next screen is the fix (a deficit, a routine, a plan), never more shame.';
+/** The photo each “not X, just Y” idea reuses: a woman from another idea in the same niche. */
+const NOT_JUST_PHOTOS: Record<string, string> = {
+  'diet': 'reveal-hidden-sugar-scan',
+  'fitness': 'score-body-age',
+  'running': 'compete-ghost-race',
+  'drinks': 'compete-water-league',
+  'alarm': 'voice-narrator-alarm',
+  'sleep': 'brutal-truth-your-sleep-debt-in-days',
+  'skincare': 'reveal-ingredient-scan',
+  'fashion': 'score-outfit-score',
+  'quit': 'future-future-smoker-face',
+  'mind': 'main-character-journal-documentary',
+  'faith': 'fate-verse-for-this-moment',
+  'astrology': 'fate-tarot-for-petty-decisions',
+  'affirmations': 'voice-aggressive-affirmations',
+  'budget': 'roast-roast-my-bank-statement',
+  'investing': 'roast-portfolio-roast',
+  'career': 'roast-resume-roast',
+  'dating': 'roast-roast-my-profile',
+  'couples': 'brutal-truth-visits-left-with-your-parents',
+  'parenting': 'main-character-tantrum-commentary',
+  'pets': 'reveal-dog-food-scan',
+  'plants': 'reveal-plant-id-with-a-warning',
+  'language': 'toxic-the-lesson-reminder-from-your-ex',
+  'study': 'main-character-exam-trailer',
+  'music': 'roast-playlist-roast',
+  'screen-time': 'roast-screen-time-roast',
+  'productivity': 'brutal-truth-mondays-left',
+  'home': 'score-room-mess-score',
+  'travel': 'real-cost-hours-in-airports',
+  'car': 'reveal-engine-noise-check',
+  'photo': 'transform-makeup-try-on',
+  'ai-chat': 'roast-roast-my-prompts',
+};
+
 export const FEATURE_ANGLES: FeatureAngle[] = [
   angle({
     id: 'roast', title: 'Roast me', short: 'Roast',
@@ -99,6 +137,45 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
     ['investing', 'Portfolio roast', 'The portfolio, then a grade: “21/100. Vibes-based investing.”', 'I showed an AI my portfolio and it laughed.'],
     ['ai-chat', 'Roast my prompts', 'A year of the user’s prompts, then: “You typed ‘make it better’ 212 times. Better how?”', 'I asked my AI to roast my prompts and it was personal.'],
     ['ai-drama', 'Roast my watch history', '“You watched 61 episodes of ‘The CEO’s Secret Wife’ in one night. Twice.”', 'My drama app roasted my watch history.'],
+  ]),
+  angle({
+    id: 'not-just', title: 'You’re not X. You’re just Y.', short: 'Not X, just Y',
+    promise: 'The app clears the label the user fears about themselves, then names the blunt cause it can fix.',
+    why: ['“You’re not ugly. You’re just fat.” works for calorie trackers because the first half takes away a verdict the viewer secretly fears, so they stay, and the second half stings, so they comment. The cause is something they can change today.', 'Every niche has a fear and a fixable habit, so the line travels: “You’re not broke. You’re just subscribed to everything.” The app’s next screen is the fix, which puts the product in the clip.'],
+    formula: 'Read the user’s own data and answer in two lines: “You’re not [the label they fear]. You’re just [the habit the app fixes].” Then show the fix.',
+    proof: [],
+  }, [
+    ['diet', 'Not ugly, just fat', 'The app reads the user’s own data and answers: “You’re not ugly. You’re just fat.” Then the calorie log with the day’s total in red, then the deficit the app sets for tomorrow.', 'You’re not ugly. You’re just fat.', NOT_JUST_CARE],
+    ['fitness', 'Not weak, just untrained', 'The app reads the user’s own data and answers: “You’re not weak. You’re just untrained.” Then today’s three exercises on one screen, sets and weights filled in.', 'You’re not weak. You’re just untrained.'],
+    ['running', 'Not slow, just starting too fast', 'The app reads the user’s own data and answers: “You’re not slow. You’re just starting too fast.” Then the pace chart with the first kilometre in red, then the even-pace plan.', 'You’re not slow. You’re just starting too fast.'],
+    ['drinks', 'Not tired, just dehydrated', 'The app reads the user’s own data and answers: “You’re not tired. You’re just dehydrated.” Then the water counter at two glasses by 4 p.m., then the reminder buzzing.', 'You’re not tired. You’re just dehydrated.'],
+    ['alarm', 'Not a night owl, just addicted to snooze', 'The app reads the user’s own data and answers: “You’re not a night owl. You’re just addicted to snooze.” Then the snooze log: 6:00, 6:09, 6:18… then the alarm that only stops when you scan the bathroom sink.', 'You’re not a night owl. You’re just addicted to snooze.'],
+    ['sleep', 'Not an insomniac, just on your phone until 2 a.m', 'The app reads the user’s own data and answers: “You’re not an insomniac. You’re just on your phone until 2 a.m.” Then last night’s chart with “phone down 1:54 a.m.” marked, then the wind-down mode.', 'You’re not an insomniac. You’re just on your phone until 2 a.m.'],
+    ['skincare', 'Not ugly, just sleeping in your makeup', 'The app reads the user’s own data and answers: “You’re not ugly. You’re just sleeping in your makeup.” Then the routine streak with three missed nights, then the 30-day before-and-after selfies.', 'You’re not ugly. You’re just sleeping in your makeup.', NOT_JUST_CARE],
+    ['fashion', 'Not ugly, just wearing the wrong colours', 'The app reads the user’s own data and answers: “You’re not ugly. You’re just wearing the wrong colours.” Then the colour analysis on the user’s selfie: the shades that wash them out, then the ones that work.', 'You’re not ugly. You’re just wearing the wrong colours.', NOT_JUST_CARE],
+    ['quit', 'Not a smoker, just bored at 3 p.m', 'The app reads the user’s own data and answers: “You’re not a smoker. You’re just bored at 3 p.m.” Then the craving log with every cigarette around the same hour, then the five-minute craving break.', 'You’re not a smoker. You’re just bored at 3 p.m.'],
+    ['mind', 'Not broken, just overloaded', 'The app reads the user’s own data and answers: “You’re not broken. You’re just overloaded.” Then the two-minute brain dump filling the screen, then “saved, you can stop holding it”.', 'You’re not broken. You’re just overloaded.'],
+    ['faith', 'Not far from God, just far from your Bible', 'The app reads the user’s own data and answers: “You’re not far from God. You’re just far from your Bible.” Then the five-minute daily verse with its audio, then the prayer streak.', 'You’re not far from God. You’re just far from your Bible.'],
+    ['astrology', 'Not cursed, just in your Saturn return', 'The app reads the user’s own data and answers: “You’re not cursed. You’re just in your Saturn return.” Then the user’s chart with the transit dates, and the day it ends.', 'You’re not cursed. You’re just in your Saturn return.'],
+    ['affirmations', 'Not unlucky, just expecting the worst', 'The app reads the user’s own data and answers: “You’re not unlucky. You’re just expecting the worst.” Then the morning affirmation playing in the user’s own voice.', 'You’re not unlucky. You’re just expecting the worst.'],
+    ['budget', 'Not broke, just subscribed to everything', 'The app reads the user’s own data and answers: “You’re not broke. You’re just subscribed to everything.” Then every subscription in a list, with the yearly total at the bottom.', 'You’re not broke. You’re just subscribed to everything.'],
+    ['investing', 'Not unlucky, just buying the top', 'The app reads the user’s own data and answers: “You’re not unlucky. You’re just buying the top.” Then the price chart with each of the user’s buys marked near the top.', 'You’re not unlucky. You’re just buying the top.'],
+    ['career', 'Not unemployable, just sending a bad resume', 'The app reads the user’s own data and answers: “You’re not unemployable. You’re just sending a bad resume.” Then the resume shrinking to one page, cut lines struck through.', 'You’re not unemployable. You’re just sending a bad resume.'],
+    ['dating', 'Not ugly, just using the wrong photos', 'The app reads the user’s own data and answers: “You’re not ugly. You’re just using the wrong photos.” Then the user’s own photos ranked, the first one swapped for the best.', 'You’re not ugly. You’re just using the wrong photos.', NOT_JUST_CARE],
+    ['couples', 'Not incompatible, just avoiding the money talk', 'The app reads the user’s own data and answers: “You’re not incompatible. You’re just avoiding the money talk.” Then the weekly check-in: three questions to answer together.', 'You’re not incompatible. You’re just avoiding the money talk.'],
+    ['parenting', 'Not a bad parent, just exhausted', 'The app reads the user’s own data and answers: “You’re not a bad parent. You’re just exhausted.” Then the night shifts split between both parents, and tonight’s nap plan.', 'You’re not a bad parent. You’re just exhausted.'],
+    ['pets', 'Not a bad owner, just walking him too little', 'The app reads the user’s own data and answers: “You’re not a bad owner. You’re just walking him too little.” Then the ten-minute daily game plan for the dog’s breed.', 'You’re not a bad owner. You’re just walking him too little.'],
+    ['plants', 'Not a plant killer, just overwatering', 'The app reads the user’s own data and answers: “You’re not a plant killer. You’re just overwatering.” Then each plant with its own watering date, the drowned one in red.', 'You’re not a plant killer. You’re just overwatering.'],
+    ['language', 'Not bad at languages, just too scared to speak', 'The app reads the user’s own data and answers: “You’re not bad at languages. You’re just too scared to speak.” Then a two-minute speaking drill, the mic picking up the user’s answer.', 'You’re not bad at languages. You’re just too scared to speak.'],
+    ['study', 'Not stupid, just rereading instead of testing yourself', 'The app reads the user’s own data and answers: “You’re not stupid. You’re just rereading instead of testing yourself.” Then the chapter turned into a ten-question quiz.', 'You’re not stupid. You’re just rereading instead of testing yourself.'],
+    ['music', 'Not tone-deaf, just skipping your warm-up', 'The app reads the user’s own data and answers: “You’re not tone-deaf. You’re just skipping your warm-up.” Then the pitch meter going from red to green after a one-minute warm-up.', 'You’re not tone-deaf. You’re just skipping your warm-up.'],
+    ['screen-time', 'Not lazy, just on your phone 7 hours a day', 'The app reads the user’s own data and answers: “You’re not lazy. You’re just on your phone 7 hours a day.” Then today’s screen time by app, then the lock that kicks in at 2 hours.', 'You’re not lazy. You’re just on your phone 7 hours a day.'],
+    ['productivity', 'Not lazy, just doing 41 things at once', 'The app reads the user’s own data and answers: “You’re not lazy. You’re just doing 41 things at once.” Then the list cut to the three tasks for today.', 'You’re not lazy. You’re just doing 41 things at once.'],
+    ['home', 'Not messy, just drowning in stuff', 'The app reads the user’s own data and answers: “You’re not messy. You’re just drowning in stuff.” Then the 15-minute declutter timer, one shelf at a time.', 'You’re not messy. You’re just drowning in stuff.'],
+    ['travel', 'Not unlucky with flights, just booking too late', 'The app reads the user’s own data and answers: “You’re not unlucky with flights. You’re just booking too late.” Then the fare chart with the cheapest booking week marked.', 'You’re not unlucky with flights. You’re just booking too late.'],
+    ['car', 'Not a bad driver, just braking late', 'The app reads the user’s own data and answers: “You’re not a bad driver. You’re just braking late.” Then the trip score with every hard brake on the map.', 'You’re not a bad driver. You’re just braking late.'],
+    ['photo', 'Not unphotogenic, just shooting from below', 'The app reads the user’s own data and answers: “You’re not unphotogenic. You’re just shooting from below.” Then the camera’s angle guide, then the same selfie from eye level.', 'You’re not unphotogenic. You’re just shooting from below.', NOT_JUST_CARE],
+    ['ai-chat', 'Not bad at AI, just writing one-line prompts', 'The app reads the user’s own data and answers: “You’re not bad at AI. You’re just writing one-line prompts.” Then the one-line prompt rewritten in full, and the better answer.', 'You’re not bad at AI. You’re just writing one-line prompts.'],
   ]),
   angle({
     id: 'toxic', title: 'Toxic mode', short: 'Toxic',
@@ -483,6 +560,8 @@ export const FEATURE_ANGLES: FeatureAngle[] = [
   ]),
 ];
 
+for (const i of FEATURE_ANGLES.find(a => a.id === 'not-just')!.ideas) i.photo = NOT_JUST_PHOTOS[i.niche];
+
 export const ALL_FEATURE_IDEAS: FeatureIdea[] = FEATURE_ANGLES.flatMap(a => a.ideas);
 
 /** Where each photo's faces are, in percent of its height (scripts/viral-feature-faces.swift writes it). */
@@ -504,6 +583,8 @@ export function captionTop(photo: string, phone = false): number {
 
 /** Sauce's own AI photo of an idea (GPT Image via Sume), 9:16, in public/viral-features/ideas/. */
 export const ideaPhoto = (slug: string) => `/viral-features/ideas/${slug}.webp`;
+/** The photo on an idea's card: its own, or the one it reuses. */
+export const cardPhoto = (i: FeatureIdea) => ideaPhoto(i.photo ?? i.slug);
 
 export const nicheLabel = (id: string) => FEATURE_NICHES.find(n => n.id === id)?.label ?? id;
 export const angleOf = (id: string) => FEATURE_ANGLES.find(a => a.id === id)!;
@@ -846,58 +927,6 @@ export const FEATURE_CONCEPTS: FeatureConcept[] = [
   ]),
 ];
 
-/**
- * One hook that crosses niches: “You’re not ugly. You’re just fat.” (a health hook Dave spotted working, December 2026).
- * Every row keeps the exact shape “You’re not X. You’re just Y.”: X is the label the viewer fears, Y the blunt cause the app fixes.
- * Each row: the line for that niche, then what the video shows right after it. Sauce’s rewrites, not measured hooks.
- */
-/** `photo` reuses an idea card’s photo from the same niche as the video’s background. */
-export type HookFlipRow = { niche: FeatureNicheId; hook: string; then: string; photo: string };
-type FlipRow = [niche: FeatureNicheId, hook: string, then: string, idea: string];
-
-export const HOOK_FLIP = {
-  id: 'youre-not-youre-just',
-  title: 'You’re not X. You’re just Y.',
-  original: { niche: 'diet' as FeatureNicheId, hook: 'You’re not ugly. You’re just fat.' },
-  formula: 'You’re not [the label they fear about themselves]. You’re just [the blunt, fixable cause your app deals with].',
-  why: 'The first half clears a verdict the viewer secretly fears (ugly, broke, far from God), so they stay. The second half stings, so they comment, and it names a cause they can fix today. Every niche has a fear and a fixable habit, so the line travels everywhere: the app is the fix that follows.',
-  how: 'Put the line on screen in the first second, then show the habit in the app (the user’s own number), then the fix.',
-  care: 'Speak to the viewer, never about a real person or a group. Looks and weight lines are for adults only, and the next shot is the fix in the app (a deficit, a routine, a plan), never more shame.',
-  rows: ([
-    ['diet', 'You’re not ugly. You’re just fat.', 'The calorie log with the day’s total in red, then the deficit the app sets for tomorrow.', 'reveal-hidden-sugar-scan'],
-    ['fitness', 'You’re not weak. You’re just untrained.', 'Today’s three exercises on one screen, sets and weights filled in.', 'score-body-age'],
-    ['running', 'You’re not slow. You’re just starting too fast.', 'The pace chart with the first kilometre in red, then the even-pace plan.', 'compete-ghost-race'],
-    ['drinks', 'You’re not tired. You’re just dehydrated.', 'The water counter at two glasses by 4 p.m., then the reminder buzzing.', 'compete-water-league'],
-    ['alarm', 'You’re not a night owl. You’re just addicted to snooze.', 'The snooze log: 6:00, 6:09, 6:18… then the alarm that only stops when you scan the bathroom sink.', 'voice-narrator-alarm'],
-    ['sleep', 'You’re not an insomniac. You’re just on your phone until 2 a.m.', 'Last night’s chart with “phone down 1:54 a.m.” marked, then the wind-down mode.', 'brutal-truth-your-sleep-debt-in-days'],
-    ['skincare', 'You’re not ugly. You’re just sleeping in your makeup.', 'The routine streak with three missed nights, then the 30-day before-and-after selfies.', 'reveal-ingredient-scan'],
-    ['fashion', 'You’re not ugly. You’re just wearing the wrong colours.', 'The colour analysis on the user’s selfie: the shades that wash them out, then the ones that work.', 'score-outfit-score'],
-    ['quit', 'You’re not a smoker. You’re just bored at 3 p.m.', 'The craving log with every cigarette around the same hour, then the five-minute craving break.', 'future-future-smoker-face'],
-    ['mind', 'You’re not broken. You’re just overloaded.', 'The two-minute brain dump filling the screen, then “saved, you can stop holding it”.', 'main-character-journal-documentary'],
-    ['faith', 'You’re not far from God. You’re just far from your Bible.', 'The five-minute daily verse with its audio, then the prayer streak.', 'fate-verse-for-this-moment'],
-    ['astrology', 'You’re not cursed. You’re just in your Saturn return.', 'The user’s chart with the transit dates, and the day it ends.', 'fate-tarot-for-petty-decisions'],
-    ['affirmations', 'You’re not unlucky. You’re just expecting the worst.', 'The morning affirmation playing in the user’s own voice.', 'voice-aggressive-affirmations'],
-    ['budget', 'You’re not broke. You’re just subscribed to everything.', 'Every subscription in a list, with the yearly total at the bottom.', 'roast-roast-my-bank-statement'],
-    ['investing', 'You’re not unlucky. You’re just buying the top.', 'The price chart with each of the user’s buys marked near the top.', 'roast-portfolio-roast'],
-    ['career', 'You’re not unemployable. You’re just sending a bad resume.', 'The resume shrinking to one page, cut lines struck through.', 'roast-resume-roast'],
-    ['dating', 'You’re not ugly. You’re just using the wrong photos.', 'The user’s own photos ranked, the first one swapped for the best.', 'roast-roast-my-profile'],
-    ['couples', 'You’re not incompatible. You’re just avoiding the money talk.', 'The weekly check-in: three questions to answer together.', 'brutal-truth-visits-left-with-your-parents'],
-    ['parenting', 'You’re not a bad parent. You’re just exhausted.', 'The night shifts split between both parents, and tonight’s nap plan.', 'main-character-tantrum-commentary'],
-    ['pets', 'You’re not a bad owner. You’re just walking him too little.', 'The ten-minute daily game plan for the dog’s breed.', 'reveal-dog-food-scan'],
-    ['plants', 'You’re not a plant killer. You’re just overwatering.', 'Each plant with its own watering date, the drowned one in red.', 'reveal-plant-id-with-a-warning'],
-    ['language', 'You’re not bad at languages. You’re just too scared to speak.', 'A two-minute speaking drill, the mic picking up the user’s answer.', 'toxic-the-lesson-reminder-from-your-ex'],
-    ['study', 'You’re not stupid. You’re just rereading instead of testing yourself.', 'The chapter turned into a ten-question quiz.', 'main-character-exam-trailer'],
-    ['music', 'You’re not tone-deaf. You’re just skipping your warm-up.', 'The pitch meter going from red to green after a one-minute warm-up.', 'roast-playlist-roast'],
-    ['screen-time', 'You’re not lazy. You’re just on your phone 7 hours a day.', 'Today’s screen time by app, then the lock that kicks in at 2 hours.', 'roast-screen-time-roast'],
-    ['productivity', 'You’re not lazy. You’re just doing 41 things at once.', 'The list cut to the three tasks for today.', 'brutal-truth-mondays-left'],
-    ['home', 'You’re not messy. You’re just drowning in stuff.', 'The 15-minute declutter timer, one shelf at a time.', 'score-room-mess-score'],
-    ['travel', 'You’re not unlucky with flights. You’re just booking too late.', 'The fare chart with the cheapest booking week marked.', 'real-cost-hours-in-airports'],
-    ['car', 'You’re not a bad driver. You’re just braking late.', 'The trip score with every hard brake on the map.', 'reveal-engine-noise-check'],
-    ['photo', 'You’re not unphotogenic. You’re just shooting from below.', 'The camera’s angle guide, then the same selfie from eye level.', 'transform-makeup-try-on'],
-    ['ai-chat', 'You’re not bad at AI. You’re just writing one-line prompts.', 'The one-line prompt rewritten in full, and the better answer.', 'roast-roast-my-prompts'],
-  ] as FlipRow[]).map(([niche, hook, then, idea]): HookFlipRow => ({ niche, hook, then, photo: ideaPhoto(idea) })),
-};
-
 /** The four checks a feature has to pass before it is worth building for views. */
 export const FEATURE_TESTS = [
   { title: 'The moment fits in three seconds', text: 'A voice line, a score, a reveal or a punishment going off: something a screen recording catches right away.' },
@@ -932,15 +961,13 @@ export function findViralFeatures(angle?: string, niche?: string, query?: string
   const url = 'https://gimmethesauce.com/viral-features';
   return {
     page: url, updated: VIRAL_FEATURES_UPDATED,
-    note: 'Sauce’s idea library: features to test as content, not measured results. Start with concepts (cross-niche viral features, each shown in 6 to 8 niches), then ideas (by angle and niche). hookFlip is one cross-niche hook (“You’re not ugly. You’re just fat.”) rewritten per niche, each with the shot that follows it. Proof lines name real apps that shipped a mechanic. Keep every care rule. Test before building (testSteps).',
+    note: 'Sauce’s idea library: features to test as content, not measured results. Start with concepts (cross-niche viral features, each shown in 6 to 8 niches), then ideas (by angle and niche). Proof lines name real apps that shipped a mechanic. Keep every care rule. Test before building (testSteps).',
     angles: FEATURE_ANGLES.map(a => ({ id: a.id, title: a.title, promise: a.promise, formula: a.formula, proof: a.proof, ideas: a.ideas.length, url: `${url}#${a.id}` })),
     niches: FEATURE_NICHES.map(n => n.id),
     concepts: FEATURE_CONCEPTS.map(c => ({ ...c, examples: c.examples.filter(e => (!niche || e.niche === niche) && (!q || [c.title, c.pitch, e.name, e.moment, e.hook].join(' ').toLowerCase().includes(q))) }))
       .filter(c => c.examples.length > 0).map(c => ({ id: c.id, title: c.title, pitch: c.pitch, why: c.why, ...(c.care ? { care: c.care } : {}), proof: c.proof, examples: niche || q ? c.examples.map(e => ({ ...e, buildPrompt: conceptPrompt(c, e) })) : c.examples, url: `${url}#${c.id}` })),
     matches: ideas.length,
     ideas: ideas.slice(0, limit).map(i => ({ name: i.name, angle: i.angle, niche: i.niche, moment: i.moment, hook: i.hook, risk: i.risk, ...(i.care ? { care: i.care } : {}), url: `${url}#${i.slug}`, buildPrompt: ideaPrompt(i) })),
-    hookFlip: { title: HOOK_FLIP.title, original: HOOK_FLIP.original.hook, formula: HOOK_FLIP.formula, why: HOOK_FLIP.why, how: HOOK_FLIP.how, care: HOOK_FLIP.care, url: `${url}#${HOOK_FLIP.id}`,
-      rows: HOOK_FLIP.rows.filter(r => !niche || r.niche === niche).map(r => ({ ...r, photo: `https://gimmethesauce.com${r.photo}` })) },
     checks: FEATURE_TESTS.map(t => t.title), lines: FEATURE_LINES, testSteps: FEATURE_TEST_STEPS,
   };
 }

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { existsSync } from 'node:fs';
-import { ALL_FEATURE_IDEAS, HOOK_FLIP, ideaPhoto, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures, conceptPrompt, ideaPrompt } from '../src/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, cardPhoto, FEATURE_ANGLES, FEATURE_CONCEPTS, FEATURE_LINES, FEATURE_NICHES, FEATURE_TEST_STEPS, FEATURE_TESTS, findViralFeatures, conceptPrompt, ideaPrompt } from '../src/lib/seo/viral-features';
 import { NAV_GROUPS } from '../src/lib/site-nav';
 
 test('the viral features library is sorted by angle, each idea complete and unique', () => {
@@ -79,7 +79,7 @@ test('every angle has its look on the cards', () => {
 });
 
 test('every idea card has its own photo', () => {
-  const missing = ALL_FEATURE_IDEAS.filter(i => !existsSync(`public${ideaPhoto(i.slug)}`)).map(i => i.slug);
+  const missing = ALL_FEATURE_IDEAS.filter(i => !existsSync(`public${cardPhoto(i)}`)).map(i => i.slug);
   assert.deepEqual(missing, []);
 });
 
@@ -101,21 +101,17 @@ test('every idea and concept example has a build prompt with its moment, hook an
   assert.ok(findViralFeatures().concepts.flatMap(c => c.examples).every(e => !('buildPrompt' in e)), 'no prompts without a filter');
 });
 
-test('the cross-niche hook keeps the exact “You’re not X. You’re just Y.” shape in every niche, and the tool returns it', () => {
-  assert.equal(HOOK_FLIP.rows[0].niche, 'diet');
-  assert.equal(HOOK_FLIP.rows[0].hook, 'You’re not ugly. You’re just fat.');
-  assert.equal(HOOK_FLIP.original.hook, HOOK_FLIP.rows[0].hook);
-  assert.ok(HOOK_FLIP.rows.length >= 25);
-  const nicheIds = new Set<string>(FEATURE_NICHES.map(n => n.id));
-  assert.equal(new Set(HOOK_FLIP.rows.map(r => r.niche)).size, HOOK_FLIP.rows.length, 'one line per niche');
-  for (const r of HOOK_FLIP.rows) {
-    assert.ok(nicheIds.has(r.niche), r.niche);
-    assert.match(r.hook, /^You’re not [^.]+\. You’re just .+\.$/, r.hook);
-    assert.ok(r.then.length > 20, r.niche);
-    assert.ok(existsSync('public' + r.photo), `${r.niche} photo missing`);
+test('the “not X, just Y” ideas keep the exact “You’re not X. You’re just Y.” hook in every niche', () => {
+  const ideas = FEATURE_ANGLES.find(a => a.id === 'not-just')!.ideas;
+  assert.equal(ideas[0].niche, 'diet');
+  assert.equal(ideas[0].hook, 'You’re not ugly. You’re just fat.');
+  assert.ok(ideas.length >= 25);
+  assert.equal(new Set(ideas.map(i => i.niche)).size, ideas.length, 'one idea per niche');
+  for (const i of ideas) {
+    assert.match(i.hook, /^You’re not [^.]+\. You’re just .+\.$/, i.hook);
+    assert.ok(i.moment.includes(i.hook), i.slug);
+    assert.ok(i.photo, `${i.slug} reuses a photo`);
   }
-  for (const id of ['faith', 'alarm', 'quit', 'budget']) assert.ok(HOOK_FLIP.rows.some(r => r.niche === id), id);
-  const faith = findViralFeatures(undefined, 'faith').hookFlip;
-  assert.ok(faith.rows.length === 1 && faith.rows[0].niche === 'faith' && faith.url.endsWith('#youre-not-youre-just'));
-  assert.equal(findViralFeatures().hookFlip.rows.length, HOOK_FLIP.rows.length);
+  for (const id of ['faith', 'alarm', 'quit', 'budget']) assert.ok(ideas.some(i => i.niche === id), id);
+  assert.ok(findViralFeatures('not-just', 'faith').ideas[0].hook.includes('far from your Bible'));
 });

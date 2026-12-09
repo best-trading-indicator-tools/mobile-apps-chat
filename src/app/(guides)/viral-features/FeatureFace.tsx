@@ -3,7 +3,7 @@
 // so the server-rendered hero and the client library both use it. Solid surfaces only (AGENTS.md: no glass,
 // no translucent panels, no blur); every label is at least 12 px.
 import Image from 'next/image';
-import { angleOf, captionTop, ideaPhoto, nicheLabel, type FeatureConcept, type FeatureIdea } from '@/lib/seo/viral-features';
+import { angleOf, captionTop, cardPhoto, nicheLabel, type FeatureConcept, type FeatureIdea } from '@/lib/seo/viral-features';
 
 type Kind = 'verdict' | 'stat' | 'badge' | 'split' | 'scan' | 'voice' | 'call' | 'notification' | 'tarot' | 'doc' | 'live' | 'soft' | 'burst';
 
@@ -34,6 +34,7 @@ export const LOOK: Record<string, { mark: string; color: string; kind: Kind }> =
   tears: { mark: '🥹', color: '#9f1239', kind: 'soft' },
   prank: { mark: '🃏', color: '#a21caf', kind: 'notification' },
   satisfying: { mark: '🫧', color: '#0d9488', kind: 'burst' },
+  'not-just': { mark: '🪞', color: '#334155', kind: 'notification' },
 };
 
 export function look(idea: FeatureIdea) {
@@ -147,14 +148,14 @@ export function Face({ idea, phone = false }: { idea: FeatureIdea; phone?: boole
   const a = angleOf(idea.angle);
   return <span className={`relative flex aspect-[9/16] w-full flex-col overflow-hidden ${phone ? 'rounded-[1.75rem] ring-4 ring-black' : 'rounded-2xl ring-1 ring-[#2c2c30]'} bg-[#0d0d0f] text-left`}>
     <span className="relative min-h-0 flex-1" style={{ background: l.color }}>
-      <Image src={ideaPhoto(idea.slug)} alt="" fill sizes={phone ? '300px' : '(min-width: 1280px) 20vw, (min-width: 640px) 33vw, 50vw'} className="object-cover" />
+      <Image src={cardPhoto(idea)} alt="" fill sizes={phone ? '300px' : '(min-width: 1280px) 20vw, (min-width: 640px) 33vw, 50vw'} className="object-cover" />
       {phone && <span aria-hidden="true" className="absolute left-1/2 top-2 z-10 h-4 w-16 -translate-x-1/2 rounded-full bg-black" />}
       <span className={`absolute inset-x-2.5 ${phone ? 'top-8' : 'top-2.5'} flex items-start justify-between gap-2`}>
         <span className="inline-flex min-w-0 items-center gap-1 truncate whitespace-nowrap rounded-full bg-black px-2 py-0.5 text-[12px] font-semibold text-white">{l.mark} {a.short}</span>
         {idea.risk === 'orange' && <span className="rounded-full bg-[#fbbf24] px-1.5 py-0.5 text-[12px] font-bold text-black" title="Ship it with care">⚠︎</span>}
       </span>
       {/* The caption sits above or below the face (captionTop), never on it, and always below the angle tag (the px floor for narrow cards). */}
-      <span className="absolute inset-x-3 block px-1.5 text-center" style={{ top: `max(${captionTop(ideaPhoto(idea.slug), phone)}%, ${phone ? 62 : 40}px)` }}>
+      <span className="absolute inset-x-3 block px-1.5 text-center" style={{ top: `max(${captionTop(cardPhoto(idea), phone)}%, ${phone ? 62 : 40}px)` }}>
         <span className={`${phone ? 'text-[16px]' : 'line-clamp-3 text-[13px] sm:text-[15px]'} font-extrabold leading-[1.45] text-white`}>
           <span className="rounded bg-black box-decoration-clone px-1.5 py-0.5">{idea.hook}</span>
         </span>
