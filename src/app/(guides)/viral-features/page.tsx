@@ -4,10 +4,11 @@ import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { PLAYBOOKS, playbookMentors } from '@/lib/seo/playbooks';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Breadcrumb, MentorAction } from '@/components/seo/PageParts';
-import { ALL_FEATURE_IDEAS, FEATURE_LINES, FEATURE_NICHES, FEATURE_CONCEPTS, FEATURE_TEST_STEPS, VIRAL_FEATURES_UPDATED } from '@/lib/seo/viral-features';
+import { ALL_FEATURE_IDEAS, HOOK_FLIP, FEATURE_LINES, FEATURE_NICHES, FEATURE_CONCEPTS, FEATURE_TEST_STEPS, VIRAL_FEATURES_UPDATED } from '@/lib/seo/viral-features';
 import { FeatureLibrary } from './FeatureLibrary';
 import { ConceptFace } from './FeatureFace';
 import { ConceptGallery } from './ConceptGallery';
+import { HookFlip } from './HookFlip';
 
 const total = ALL_FEATURE_IDEAS.length;
 const HERO = ['incoming-call', 'famous-voice', 'scan-what-if'].map(id => FEATURE_CONCEPTS.find(c => c.id === id)!);
@@ -47,6 +48,15 @@ export default function ViralFeaturesPage() {
       <h2 id="features-title" className="text-2xl font-semibold tracking-tight sm:text-3xl">{FEATURE_CONCEPTS.length} viral features that work in any app</h2>
       <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">Each one passes the same bar: anyone gets it in one second, nobody has seen it in their app yet, and it is fun to watch or hear. Open one to see it in six to eight niches, with the hook to post over it and a prompt to paste into your AI coding tool to build it.</p>
       <ConceptGallery />
+    </section>
+
+    <section id={HOOK_FLIP.id} aria-labelledby="hook-flip-title" className="mt-20 scroll-mt-20 border-t border-line pt-8">
+      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-sauce">One hook, every niche</p>
+      <h2 id="hook-flip-title" className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">“{HOOK_FLIP.original.hook}”</h2>
+      <p className="mt-3 max-w-3xl text-[0.975rem] leading-7 text-[#d8d7d5]">A hook that works for calorie trackers, and the shape travels to every niche: <span className="font-semibold text-text">{HOOK_FLIP.formula}</span></p>
+      <p className="mt-2 max-w-3xl text-[0.975rem] leading-7 text-muted">{HOOK_FLIP.why} {HOOK_FLIP.how}</p>
+      <HookFlip />
+      <p className="mt-6 max-w-3xl text-sm leading-6 text-muted"><span className="font-semibold text-[#fbbf24]">⚠︎ </span>{HOOK_FLIP.care}</p>
     </section>
 
     <section aria-labelledby="library-title" className="mt-20 border-t border-line pt-8">
