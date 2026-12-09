@@ -2492,7 +2492,7 @@ test('Dec 8 X scout notes answer their scenarios, stay credited, keep their comp
 test('Dec 9 X scout notes (Eglitis comment reply, Denis Kim interview) answer their scenarios, stay credited and keep their saved images intact', async () => {
   const ids: string[] = xScoutDec09Provenance.notes;
   const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
-  assert.equal(scenarios.length, 4);
+  assert.equal(scenarios.length, 5);
   for (const scenario of scenarios) {
     const notes = retrieveMarketingKnowledge(scenario.question);
     assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
@@ -2503,13 +2503,14 @@ test('Dec 9 X scout notes (Eglitis comment reply, Denis Kim interview) answer th
     assert.match(note.application, /^Sauce synthesis/);
     assert.match(note.limits, /Not a Sauce mentor's own experience\.$/);
   }
-  const [eglitis, volume, sprint, setup] = ids.map(id => sources.find(n => n.id === id)!);
+  const [eglitis, volume, sprint, setup, schwartz] = ids.map(id => sources.find(n => n.id === id)!);
   assert.match(eglitis.limits, /undisclosed promotion/);
   assert.match(volume.summary, /\$2M-\$4M/);
   assert.match(volume.limits, /alex-iterate-winning-ads-high-beta-variables-2026-11-23/);
   assert.match(sprint.summary, /\$3K-\$5K a day/);
   assert.match(setup.limits, /Denis sells audits/);
   for (const note of [volume, sprint, setup]) assert.match(note.author, /^Denis Kim/);
+  assert.match(schwartz.limits, /not Schwartz's words/);
   const visuals = sources.flatMap(n => n.visuals);
   for (const asset of xScoutDec09Provenance.assets) {
     const visual = visuals.find(v => v.id === asset.visualId)!;

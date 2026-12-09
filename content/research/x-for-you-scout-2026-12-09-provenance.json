@@ -2,14 +2,15 @@
   "version": 1,
   "checkedAt": "2026-12-09",
   "label": "shared general knowledge / organic short-form (comment seeding with an App Store screenshot, Eglitis) and paid ads creative strategy (creative volume vs ascension, format-gap sprint and one-format concentration risk, strategist setup and data access; Denis Kim interviewed by Matthew Volkwyn) (X For You scout 2026-12-09 morning)",
-  "requestedBy": "The X For You scout report of 2026-12-09 morning (output/x-for-you-scout/2026-12-09.md) advised ingesting items 1 and 2. David then said 'on a déjà discuté que tu fais tout, no need de me demander, je te fais confiance', so both were ingested in the same session. Items 3 and 4 were advised as leads to keep and are not ingested.",
+  "requestedBy": "The X For You scout report of 2026-12-09 morning (output/x-for-you-scout/2026-12-09.md) advised ingesting items 1 and 2. David then said 'on a déjà discuté que tu fais tout, no need de me demander, je te fais confiance', so both were ingested in the same session. Items 3 and 4 were advised as leads to keep and are not ingested. Later the same day David asked about https://x.com/ecombreaker/status/2130402787834089809, which the scout had missed; it was read and ingested in the same session under his standing rule.",
   "coverage": "Eglitis: X post and its one screenshot read via the FxTwitter mirror on 2026-12-09, with its two replies. Volkwyn interview: X post with a 5,888.9 s video (1920x1080), downloaded at 640x360, audio transcribed locally with mlx-whisper large-v3-turbo (2,492 segments) and the transcript read in full; a 1-frame-per-2-seconds scan found 49 on-screen graphic segments, all inspected on a contact sheet. Publication times from FxTwitter: Eglitis 2026-12-09T06:52:07Z, Volkwyn 2026-12-08T15:04:49Z. The guest is Denis Kim: the host names him at 0:51 and Denis gives his X handle (@_deniskim) at 97:15.",
   "authorGate": "Eglitis: 'I run mobile apps' (bio), no verified results; sells UGC creative work. Denis Kim: self-reported creative lead at IM8 and AlphaLion, managed up to $450K-$500K a day of Meta spend (interview), not verified; sells audits (ninefigureinfrastructure.com). Host Matthew Volkwyn runs Copy Dojo, a creative-strategy mastermind and recruiting service, and promotes his email list inside the video. Already 10 Denis Kim notes in the library from his own posts and a 26-minute video (denis-kim-creative-system-provenance.json).",
   "notes": [
     "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09",
     "denis-kim-more-ads-vs-fix-process-2026-12-08",
     "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08",
-    "denis-kim-strategist-environment-data-access-2026-12-08"
+    "denis-kim-strategist-environment-data-access-2026-12-08",
+    "ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08"
   ],
   "updatedNotes": [],
   "assets": [
@@ -59,6 +60,21 @@
       "transformation": "Full 1920x1080 frame decoded with ffmpeg from the source stream at that timestamp, no crop, losslessly encoded to WebP; decoded pixels verified identical. Nothing added or cleaned.",
       "visualReview": "Complete curve: ad spend per day from $0 to $100K, a '$100K a day' plateau of '6-8 months', a red fall to 'spend stopped', 'former level' line and the caption 'the brands struggled to get back to $100K a day'. Illustration of his account (91:50-92:44), not data.",
       "reviewed": "2026-12-09"
+    },
+    {
+      "visualId": "ecombreaker-schwartz-saturated-niches-card",
+      "sourcePost": "https://x.com/ecombreaker/status/2130402787834089809",
+      "originalFile": "https://pbs.twimg.com/media/HZCNcG1W4AA4iQE.png?name=orig",
+      "originalSha256": "8b9641ad727d85112bcd462e14b2ec7791c63a7ee6af2d516c04879763dc5ef4",
+      "path": "public/research/x-for-you-scout-2026-12-09/ecombreaker-schwartz-saturated-niches.webp",
+      "width": 1638,
+      "height": 2048,
+      "savedSha256": "3441626f2b608db22ab1888c17c488914332b3bf949899d351b10baf4e847f05",
+      "decodedPixelsSha256": "dfa74bbc483597160b84cc40de50349d090583e1aead09b0328d5f63c39d823d",
+      "originalLanguage": "English",
+      "transformation": "Full original palette PNG converted to RGB and losslessly encoded to WebP; decoded pixels verified identical to the RGB conversion. No crop, no cleanup.",
+      "visualReview": "Inspected: title 'Eugene Schwartz on writing ads for supplements, skincare and weight loss', seven numbered points, a footer saying it paraphrases Breakthrough Advertising (1966) and is not his exact words, and the @ecombreaker handle kept as part of the original. All text legible, in English.",
+      "reviewed": "2026-12-09"
     }
   ],
   "excluded": [
@@ -70,18 +86,25 @@
     {
       "sourcePost": "https://x.com/matthewvolkwyn/status/2130317683451392366",
       "reason": "The other 46 on-screen graphics are conceptual illustrations of points already in the text (icons, abstract curves), a signature card and email-list promos; not saved."
+    },
+    {
+      "sourcePost": "https://x.com/ecombreaker/status/2130402787834089809",
+      "originalFile": "https://pbs.twimg.com/media/HZCM391WwAAW_Jv.png?name=orig",
+      "reason": "Portrait photo of Eugene Schwartz: author photo, no data or framework."
     }
   ],
   "comparison": {
     "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09": "Complementary to holly-frick-ugc-campaign-rules-2026-11-19 (reply on video to the top 'what app' comment at about 50K views) and an-nayal-sweatmates-comment-seeding-2026-11-19 (seeded comments naming the app); the honest-disclosure position follows carl-open-book-tiktok-ads-guide-2026-06-20. No conflict found.",
     "denis-kim-more-ads-vs-fix-process-2026-12-08": "Extends denis-kim-ascension-rate-creative-intelligence-2026-11-30 (same author, same metric; adds the volume rule, IM8 outcomes and the 25/75 split). Context-dependent difference with alex-iterate-winning-ads-high-beta-variables-2026-11-23 on how much effort goes to iterating a winner. Complementary to the course's Hamza Alsamraee volume model and Gessica Bicego's test budget.",
     "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08": "Case for denis-kim-opportunity-map-format-gap-analysis-2026-12-03; the crash pattern supports denis-kim-new-visitor-share-concentration-mix-2026-12-03 and jamil-rashid-format-fatigue-research-engine-2026-11-22. No conflict found.",
-    "denis-kim-strategist-environment-data-access-2026-12-08": "Complements denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03 and jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22. No conflict found."
+    "denis-kim-strategist-environment-data-access-2026-12-08": "Complements denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03 and jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22. No conflict found.",
+    "ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08": "Complementary to jamil-rashid-hero-unique-mechanism-angles-2026-11-22 and idan-frenkel-mechanism-sophistication-oracle-2026-12-05 (mechanism, sophistication, failed alternatives as a research heading) and derick-carneiro-cold-ads-four-sales-17-elements. No conflict found."
   },
   "course": {
     "eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09": "Updated organic › Read intent in the comments: one paragraph (answer the question openly; a planted question is not intent).",
     "denis-kim-more-ads-vs-fix-process-2026-12-08": "Updated paid › creative-testing › Budget the testing, not just the media: one paragraph.",
     "denis-kim-hygiene-brand-format-gap-sprint-2026-12-08": "Updated paid › creative-testing › Test concepts, not tiny variations: one paragraph.",
-    "denis-kim-strategist-environment-data-access-2026-12-08": "Left out of the course: hiring and org design at large DTC brands, not a decision a solo app maker faces; it stays in the chat's knowledge."
+    "denis-kim-strategist-environment-data-access-2026-12-08": "Left out of the course: hiring and org design at large DTC brands, not a decision a solo app maker faces; it stays in the chat's knowledge.",
+    "ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08": "Updated paid › creative-testing › Find angles cheaply and keep the promise: one paragraph."
   }
 }

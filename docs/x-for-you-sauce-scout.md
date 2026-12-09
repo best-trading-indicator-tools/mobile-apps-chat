@@ -31,7 +31,7 @@ How it differs from the other X intakes:
    ({tabs:[...document.querySelectorAll('[role="tab"]')].map(t=>t.innerText.trim()+':'+t.getAttribute('aria-selected')).slice(0,3), login: !!document.querySelector('a[href="/login"]')})
    ```
 
-   If "For you" is not `true`, click it (find "For you tab"). David's pinned lists (Indiemakers and SaaS founders, GO VIRAL OR DIE, OMEGA SAUCE…) are out of scope unless the feed is thin: then read up to 30 posts of "OMEGA SAUCE" as a bonus and say so in the report.
+   If "For you" is not `true`, click it (find "For you tab"). Of David's pinned lists, "OMEGA SAUCE" is read every pass (step 3); the others (Indiemakers and SaaS founders, GO VIRAL OR DIE…) only when the feed is thin.
 3. Install the collector, then scroll. **Keep each call under 40 seconds** (the extension times out at 45 s; the loop keeps running in the page if it does, so just wait and read the count again):
 
    ```js
@@ -51,12 +51,17 @@ How it differs from the other X intakes:
    window.__collect(); window.__scout.size
    ```
 
-   Repeat the loop (without redefining) until 60 to 100 posts are collected. Skip ads (`ad: true`).
+   Repeat the loop (without redefining) until 150 to 200 posts are collected (a single load is only a sample of the feed: on 9 December 2026 the 69-post morning read missed ecombreaker's 292-bookmark Schwartz card that David saw). Skip ads (`ad: true`).
+
+   Then add three more sources to the same `window.__scout` map, every pass, before the read-back:
+   - **David's bookmarks**: open `https://x.com/i/bookmarks` and run the collector for 3 to 5 scrolls. David bookmarks the sauce he sees on his phone; every bookmark newer than the last pass is a candidate even if its first lines look weak. Reading is fine; never add or remove a bookmark.
+   - **The watchlist** in `docs/x-for-you-scout-watchlist.json` (ecom and app paid-ads operators already sourced in the library): open `https://x.com/<handle>` for each, run the collector for 1 to 2 scrolls, and keep only posts from the last 36 hours (replies and reposts out). Add every author whose post gets ingested; drop one after 4 weeks with nothing useful.
+   - **The "OMEGA SAUCE" list** (David's pinned list): up to 40 posts.
 4. Read the collected posts back **as an array of short strings, 25 at a time** (a single long string gets truncated, and text that looks like URLs with query strings is blocked by the extension's filter, so strip links and `?&=;`):
 
    ```js
    window.__clean=s=>(s||'').replace(/https?:\/\/\S+/g,'[link]').replace(/[?&=;]/g,' ').replace(/\n+/g,' ');
-   window.__fmt=(p,i)=>`#${i} ${p.ad?'[AD] ':''}${p.url.replace('https://x.com/','')} | ${__clean(p.who).slice(0,45)} | ${(p.time||'').slice(0,10)} | ${__clean(p.metrics).slice(0,70)} | v${+p.video}a${+p.article}m${+p.showMore}\n  ${__clean(p.text).slice(0,200)}${p.quoted?' || QT: '+__clean(p.quoted).slice(0,80):''}`;
+   window.__fmt=(p,i)=>`#${i} ${p.ad?'[AD] ':''}${p.url.replace('https://x.com/','')} | ${__clean(p.who).slice(0,45)} | ${(p.time||'').slice(0,10)} | ${__clean(p.metrics).slice(0,70)} | v${+p.video}a${+p.article}m${+p.showMore}\n  ${__clean(p.text).slice(0,350)}${p.quoted?' || QT: '+__clean(p.quoted).slice(0,80):''}`;
    [...window.__scout.values()].map(__fmt).slice(0,25)
    ```
 
@@ -64,11 +69,13 @@ How it differs from the other X intakes:
 
 ## 2. Shortlist
 
-Keep a post for a closer look only if it is useful to app and SaaS makers (the Sauce audience): paid acquisition and creatives, UGC and creator programs, organic short-form, hooks and formats, ASO and App Store rules, onboarding, paywalls and pricing, retention, launches and distribution, indie-founder results. Ecom and info-product posts qualify when the tactic transfers (creative strategy, ad iteration, UGC operations); say what transfers.
+Keep a post for a closer look only if it is useful to app and SaaS makers (the Sauce audience): paid acquisition and creatives, UGC and creator programs, organic short-form, hooks and formats, ASO and App Store rules, onboarding, paywalls and pricing, retention, launches and distribution, indie-founder results. **Ecommerce paid-ads sauce is a first-class target, not an exception** (David, 9 December 2026: "ça peut être très, très, très valuable pour les app makers"): creative strategy, ad formats and scripts, testing and scaling rules, account structure, creative team operations, copy frameworks, UGC and creator operations. Say what transfers to apps in the report, but do not drop an ecom ad post because its examples are physical products. Info-product posts qualify when the tactic transfers.
 
 Drop: news, politics, memes, motivation, fundraising announcements, pure product promos, engagement bait ("comment X and I'll DM you"), lists without content, and anything already reported (see `seen.json` below).
 
 **Views don't decide** (David, December 5, 2026): founders, media buyers and operators who built or scaled big brands, apps or SaaS and share their playbook are good sauce even at a few hundred views. Example: Johnny Kam (@johnnykam20), "$5.5k/day to $50k/day spend in 90 days", 867 views, DTC (https://x.com/johnnykam20/status/2129168372915204096). When a post claims operator-scale results, or the author is unknown, check the author's bio and pinned post (FxTwitter `https://api.fxtwitter.com/<handle>`) for their track record and write it in the report.
+
+**Never judge a post on its preview.** The read-back shows 350 characters, and many of the best ecom posts open with a hook that reads like motivation or a brag. Before rejecting, read the full text through FxTwitter for every post that has any of: `m1` (show more), `a1` (article), a thread or video, 30 or more bookmarks, bookmarks at 0.5% of views or more, an author on the watchlist, or an ad-related bio (ad spend, creative strategist, media buyer, DTC, 7-9 figures). On 9 December 2026 a 772-bookmark ecom ad playbook was dismissed on its first lines; it turned out to be bait with a rip-and-AI-faces method Sauce does not coach, but that verdict must come from reading it.
 
 Prefer, in this order: a concrete tactic with numbers or a case, from someone who did the work, ranked by the size of the author's own results (revenue, spend scaled, brands grown), not by the post's views; a roster mentor's post; substance (thread, long post, X article, video) over a one-liner; strong bookmarks-to-views ratio (bookmarks signal reference value).
 

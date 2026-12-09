@@ -38870,5 +38870,72 @@
     "application": "Sauce synthesis for apps: before hiring, share spend and cost per trial by angle, format and creator with whoever makes your ads, name every ad with the same fields, brief with challenges from that sheet, and send winning scripts first to the creators who bring the most new users. Proposal.",
     "limits": "DTC brands selling physical products on Meta at very large budgets, not apps; self-reported in a promotional interview (the host sells a mastermind and recruiting, Denis sells audits); no account data shown. The figures are his statements; 'B talent performs like A' is a view, not a measured comparison. Complements denis-kim-creative-team-pods-qc-weekly-cadence-2026-12-03 and jamil-rashid-creative-team-pipeline-daily-updates-2026-11-22. No conflict found. Not a Sauce mentor's own experience.",
     "visuals": []
+  },
+  {
+    "id": "ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08",
+    "title": "ecombreaker: Eugene Schwartz's advice for saturated niches, paraphrased — don't create desire, start from what already failed the buyer, sell the reason it failed, and show people like them",
+    "author": "ecombreaker (@ecombreaker), creative strategist ('$12.5M+ in ad spend on my ads', bio), paraphrasing Eugene Schwartz's Breakthrough Advertising (1966)",
+    "url": "https://x.com/ecombreaker/status/2130402787834089809",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "X post read via the FxTwitter mirror on 2026-12-09 (9,440 views, 292 bookmarks): a title and two images, a photo of Eugene Schwartz (not saved) and a seven-point card (saved). The card states it paraphrases Breakthrough Advertising 'with supplement, skincare and weight-loss examples, not his exact words'; the book itself was not checked.",
+    "topics": [
+      "saturated market",
+      "market sophistication",
+      "unique mechanism",
+      "why other solutions failed",
+      "ad copy for crowded categories",
+      "claims fatigue",
+      "identification in ads",
+      "eugene schwartz",
+      "breakthrough advertising",
+      "weight loss ads",
+      "fitness app ads",
+      "diet app ads"
+    ],
+    "activationTopics": [
+      "schwartz",
+      "ecombreaker",
+      "saturated",
+      "sophistication",
+      "mechanism"
+    ],
+    "activationPhrases": [
+      "saturated niche",
+      "crowded category",
+      "everyone makes the same claim",
+      "people don't believe our claims",
+      "nobody believes ads anymore",
+      "how to write ads in a saturated market",
+      "my users already tried every app",
+      "why every other app failed",
+      "eugene schwartz",
+      "market sophistication"
+    ],
+    "summary": "A seven-point card posted 8 Dec 2026 by @ecombreaker, paraphrasing Eugene Schwartz (1966) for saturated niches such as supplements, skincare and weight loss. 1) Don't try to create desire: buyers have wanted the result for years; the ad channels that desire into your product. 2) These niches are saturated: the buyer has seen every claim, every 'doctor-approved', every before/after, and anything that smells like an ad gets scrolled. 3) They already tried everything (his example: 4 diets, 3 collagen powders, a $90 serum), so start with what failed them, not with your product. 4) The plain claim is dead: 'lose weight' became 'lose 30 lbs in 30 days' and now any claim sounds like the last lie they bought. 5) Sell the reason everything else failed (his example: belly fat held because of cortisol from bad sleep), so you are the fix for a cause they never heard of, not another diet. 6) New to them beats new to science: you need an explanation they have never heard, not a new ingredient. 7) Make them see themselves: when nobody believes claims, they believe people like them (the woman who hides from photos, the man who restarts his diet every Monday).",
+    "application": "Sauce synthesis for apps in crowded categories (calorie counting, fitness, habits, language learning): open the ad with the apps and methods your user already tried and why they stopped, give a true reason they failed that your app actually addresses, and cast someone the viewer recognises instead of stacking bigger claims. The reason must be real and shown in the product. Proposal.",
+    "limits": "A secondary paraphrase, explicitly not Schwartz's words, with the poster's own examples; the book was not checked here. No test data or results; the poster's ad-spend figure is self-reported in his bio. His examples are health claims (cortisol and belly fat) that Sauce does not endorse: a 'reason everything failed' must be true, and health or weight claims carry legal risk. Complements jamil-rashid-hero-unique-mechanism-angles-2026-11-22 (one root-cause mechanism) and idan-frenkel-mechanism-sophistication-oracle-2026-12-05 (mechanism and market sophistication); point 7 matches the identification advice in Derick Carneiro's cold-ads note (derick-carneiro-cold-ads-four-sales-17-elements). No conflict found. Test: for one app in a crowded category, an ad opening on failed alternatives plus the reason they fail vs your current benefit-claim ad, on cost per trial and trial-to-paid. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "ecombreaker-schwartz-saturated-niches-card",
+        "title": "Eugene Schwartz on writing ads for saturated niches: seven points (paraphrase)",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-09/ecombreaker-schwartz-saturated-niches.webp",
+        "basis": "conceptual",
+        "topics": [
+          "saturated market",
+          "unique mechanism",
+          "why other solutions failed",
+          "identification in ads"
+        ],
+        "caption": "Card posted by @ecombreaker: seven points paraphrased from Eugene Schwartz's Breakthrough Advertising (1966) for supplements, skincare and weight loss, with his own examples; the card says it is not Schwartz's exact words.",
+        "publisher": "ecombreaker",
+        "speaker": "ecombreaker",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "How do I write ads when every competitor makes the same promise?"
+      }
+    ]
   }
 ]
