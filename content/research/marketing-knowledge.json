@@ -38937,5 +38937,215 @@
         "decision": "How do I write ads when every competitor makes the same promise?"
       }
     ]
+  },
+  {
+    "id": "mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08",
+    "title": "Mark Builds Brands: on Meta in 2026, creative volume, AI creative and swiped ads are not a moat — fewer, better-thought concepts with 8-10 ads each, your own data over swipes, bigger swings than micro-variations",
+    "author": "Mark (Mark Builds Brands, @markbuildsbrands), ecommerce brand owner and Meta advertiser; runs the paid mentorships Brand Builders Academy and Ecommerce Scaling Secrets (self-reported)",
+    "url": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "YouTube video 'everything i learned running meta ads in 2026 (in 21 minutes)', published 2026-12-08 (18,869 views when read). Captions were blocked (HTTP 429), so the audio was transcribed locally with mlx-whisper large-v3-turbo on 2026-12-09 and read in full; the whiteboard was inspected on contact sheets every 10 s. This note: 0:00-5:35 (lessons 1-2) and 7:56-11:55 (lessons 4-5).",
+    "topics": [
+      "creative volume",
+      "concept testing",
+      "concept hit rate",
+      "ads per concept",
+      "AI ad creative",
+      "format lifespan",
+      "swiping competitor ads",
+      "micro-variations",
+      "andromeda",
+      "meta ads"
+    ],
+    "activationTopics": [
+      "moat",
+      "swipe",
+      "swipes",
+      "micro-variations"
+    ],
+    "activationPhrases": [
+      "creative volume is not a moat",
+      "creative volume not a moat",
+      "not a moat",
+      "more ads to scale",
+      "make way more ads",
+      "how many ads should I test",
+      "more ads or better concepts",
+      "how many creatives per ad set",
+      "I copied a competitor ad and it flopped",
+      "stop micro variations"
+    ],
+    "summary": "Mark (8 Dec 2026 video) says he tested 11,000+ creatives and 250+ funnels in one brand in 2026. 1) Creative volume is not a moat: ROAS does not rise with ad count, even with diverse concepts; he thinks about 30 net-new concepts a week can take a brand to $1M-$5M a month, and some students' concept tests win 25-40% of the time. He has cut volume and moved from 3-6 ads per concept ad set to 8-10 or more, with more spend per concept; this needs strong concept thinking, otherwise copying ads is the better bet. 2) AI creative is not a moat: models get better and cheaper, so the edge is competed away, and a format found early (native statics) now lasts maybe a few weeks instead of months. 4) Swipes are never his number one ads, usually B tier: running ads is buying data about your own market and product, and what wins for others often fails for you; his win rates rose when he built from his own winners' variables. 5) After a winner, stop micro-variations (a small hook or scroll-stopper change): Andromeda groups them with the original, so take bigger swings.",
+    "application": "Sauce synthesis for apps on Meta: count your concept hit rate before adding volume; give each concept 8-10 different ads and enough spend, build new concepts from your own winners, treat a competitor's ad as a hypothesis, and vary messenger, format or angle rather than one word of the hook. Proposal.",
+    "limits": "Ecommerce on Meta, not apps; all figures self-reported with no account data; he sells a mentorship. Agrees with denis-kim-more-ads-vs-fix-process-2026-12-08 and hamza-newform-ad-variations-per-concept-2026-01-26. Context-dependent with johnny-kam-iteration-framework-net-new-detrimental-2026-12-05 and shortformsavage-2113936537624719692 (new first line or hook on a winner) and with growth-gems-creative-testing-volume-and-hit-rate (Pok Pok's tenfold volume). Test: 4 weeks, half the concepts with 3-4 ads and half with 8-10, equal spend; compare the share reaching target cost per trial. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "mark-builds-brands-day-one-pity-traffic-media-buying-backups-2026-12-08",
+    "title": "Mark Builds Brands: day-one results on Meta are misleading ('pity traffic') — wait at least three days, don't touch what works, keep testing media buying, and keep live backup ad accounts",
+    "author": "Mark (Mark Builds Brands, @markbuildsbrands), ecommerce brand owner and Meta advertiser; runs the paid mentorships Brand Builders Academy and Ecommerce Scaling Secrets (self-reported)",
+    "url": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "YouTube video 'everything i learned running meta ads in 2026 (in 21 minutes)', published 2026-12-08 (18,869 views when read). Captions were blocked (HTTP 429), so the audio was transcribed locally with mlx-whisper large-v3-turbo on 2026-12-09 and read in full; the whiteboard was inspected on contact sheets every 10 s. This note: 5:35-7:56 (lesson 3) and 14:19-16:05, 18:27-20:45 (lessons 7, 9, 10).",
+    "topics": [
+      "day one performance",
+      "first day results",
+      "how many days to judge an ad",
+      "pity traffic",
+      "media buying",
+      "bid caps",
+      "cost caps",
+      "don't touch winning ads",
+      "ad account bans",
+      "backup ad accounts",
+      "meta ads"
+    ],
+    "activationTopics": [
+      "pity",
+      "backups",
+      "zucked"
+    ],
+    "activationPhrases": [
+      "great first day then it died",
+      "amazing first day",
+      "first day and then died",
+      "day one performance",
+      "first day roas",
+      "how many days before i judge",
+      "how many days before I judge an ad",
+      "pity traffic",
+      "is media buying dead",
+      "should I touch a winning ad set",
+      "backup ad account",
+      "business manager restricted"
+    ],
+    "summary": "Mark (8 Dec 2026 video). 3) Day-one performance is misleading: when you launch something new, Meta often sends what he calls 'pity traffic', buyers more likely to convert, so a 10x first day is followed by a collapse and panicked decisions. He sees it at $50 a day and at about $1,000 a day per funnel test, and in brands with many past customers new launches pick up warm buyers even with customer exclusions. Earlier in 2026 day one predicted days 3-7; now it often does not. Give anything at least three days before calling it a winner (unless you deliberately scale hard on day one), while still wanting signs of life. 7) Media buying is not dead: it will not turn a loser into a winner unless it fixes a mistake, but he says it moves ROAS 20-30% day to day, for example from 2x to 2.2-2.6x, and extends a winner's life (bid caps, cost caps, aggressive volume scaling); keep testing it like creatives and funnels. 9) Don't touch what's working. 10) Meta doesn't play by the rules: 2026 was a brutal year for disabled ad accounts, business managers, pages, pixels and profiles, and he says every agency-account provider he knows had business managers restricted. Keep backups that already spend (at least low-level retargeting), across account types, business managers, pages and profiles; for ecommerce also backup stores, payment processors and funnels: never depend on one of anything.",
+    "application": "Sauce synthesis for apps on Meta: judge a new ad or funnel on at least three days of data, not the launch day, and leave a working campaign alone. Keep a second ad account and business manager spending a small budget so a ban does not stop acquisition. Proposal.",
+    "limits": "Ecommerce brands on Meta, not apps; 'pity traffic' is his name for an observed pattern, not Meta documentation, and the ROAS figures are self-reported without data. Part of his backup advice (foreign business managers and profiles, virtual profiles behind proxies) may breach Meta's terms on multiple or inauthentic accounts; Sauce does not recommend it and limits the application to legitimate second accounts. Complements Gessica Bicego's three-day tests (gessica-meta-2026-creative-testing) and growth-gems-meta-campaign-structure-and-diversification; context-dependent with William Kast's hands-off 7 days (william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21), a longer window for budget pushes. No conflict found. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "mark-builds-brands-creative-spend-cap-tiers-funnel-economics-2026-12-08",
+    "title": "Mark Builds Brands: winning ads die when they hit a spend cap (S over $1M down to D around $10K), and you can raise the cap with a new funnel, better unit economics or media buying — so spend $3-5K per funnel test instead of testing many funnels fast",
+    "author": "Mark (Mark Builds Brands, @markbuildsbrands), ecommerce brand owner and Meta advertiser; runs the paid mentorships Brand Builders Academy and Ecommerce Scaling Secrets (self-reported)",
+    "url": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+    "type": "youtube",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
+    "coverage": "YouTube video 'everything i learned running meta ads in 2026 (in 21 minutes)', published 2026-12-08 (18,869 views when read). Captions were blocked (HTTP 429), so the audio was transcribed locally with mlx-whisper large-v3-turbo on 2026-12-09 and read in full; the whiteboard was inspected on contact sheets every 10 s. This note: 11:55-14:19 (lesson 6) and 16:05-18:27 (lesson 8).",
+    "topics": [
+      "creative tiers",
+      "spend ceiling",
+      "ad fatigue",
+      "scaling a winning ad",
+      "funnel testing",
+      "quiz funnel",
+      "advertorial",
+      "unit economics",
+      "affordable CAC",
+      "offer",
+      "meta ads",
+      "dtc"
+    ],
+    "activationTopics": [
+      "ceiling"
+    ],
+    "activationPhrases": [
+      "winning ad stopped scaling",
+      "ad gets worse when I raise the budget",
+      "how much can one ad spend",
+      "creative tier list",
+      "raise the spend cap of an ad",
+      "test the ad on a new funnel",
+      "quiz funnel",
+      "afford a higher CAC",
+      "how much to spend on a funnel test",
+      "funnel volume"
+    ],
+    "summary": "Mark (8 Dec 2026 video). 8) Every creative has a cap on how much spend it can hold before it drops below target; his tiers: S over $1M profitable, A $500K-$1M, B $100K-$500K, C $10K-$100K, D around $10K. The tier is not fixed: you can move an ad up. Ways: media buying (hardest); a new funnel (an ad that has spent $100K to a plain product page and gets worse with more spend can unlock much more on a quiz or advertorial funnel); new economics (a different offer, for example in a subscription brand, that lets you afford a higher CAC unlocks spend on the same ad). Higher conversion and lower CAC from a funnel do the same. 6) Funnel volume is not a moat: early in 2026 he tested up to eight new funnels a day and multiplied winners (one winning ad on 10 funnels, 8 working), but quick funnel tests now rarely beat his control; he spends about $3K-$5K per funnel test and puts more ads behind it, because a new funnel often sells to a different buyer and Meta needs time to find them.",
+    "application": "Sauce synthesis for apps: when a winning ad stops scaling, test it on a new path (a web onboarding quiz, a different App Store page or onboarding) and raise what you can pay per user (annual plans, price, upsells) before replacing the ad; give a funnel test enough spend and several ads to judge it. Proposal.",
+    "limits": "Ecommerce brands on Meta, not apps; the tier dollar ranges are his rule of thumb for his own accounts, and every figure is self-reported with no data shown. One phrase in the transcript ('a quick 500,000 bucks on a new funnel test') is likely misspoken and is not used. Complements Jeremy Haynes (jeremy-haynes-upfront-cash-payback: a higher upfront order value to afford acquisition) and growth-gems-web-to-app-when-and-how (web funnels for apps that need explaining); for apps, store rules on external purchase links apply. No conflict found. Test: run your top ad to the App Store and to a web onboarding funnel at equal spend for 7 days; compare cost per paying user. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09",
+    "title": "The Offer guy: tier list of ecommerce offer tactics for scaling a store fast — S: bundle with a reason, free gift kit with a dollar value, post-purchase upsell, big price per unit, preselected bundle, subscription first; D: fake timer, 50% off everything, 10% off pop-up, linear bundle pricing",
+    "author": "The Offer guy (@the_offerguy), ecommerce offer specialist; bio: 'Did over 2000 A/B tests and worked for 8-9 figure brands' (self-reported)",
+    "url": "https://x.com/the_offerguy/status/2130644837896786029",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "coverage": "X post read via the FxTwitter mirror on 2026-12-09 (posted 12:44 UTC; 968 views, 36 bookmarks, 25 likes when read): one line of text and one tier-list image (saved). No replies or thread with data.",
+    "topics": [
+      "offer design",
+      "ecommerce offers",
+      "bundles",
+      "free gift",
+      "post-purchase upsell",
+      "price anchoring",
+      "price per unit",
+      "default plan",
+      "preselected plan",
+      "subscription first",
+      "fake countdown timer",
+      "discounts",
+      "strikethrough prices",
+      "free shipping threshold",
+      "pricing page",
+      "paywall offers"
+    ],
+    "activationTopics": [
+      "bundle",
+      "bundles",
+      "upsell",
+      "offerguy"
+    ],
+    "activationPhrases": [
+      "best offer tactics",
+      "which offers work",
+      "offer tier list",
+      "bundle pricing",
+      "free gift with purchase",
+      "post purchase upsell",
+      "does a countdown timer work",
+      "50% off sale",
+      "should I show price per day",
+      "preselect the plan",
+      "strikethrough price",
+      "10% off popup"
+    ],
+    "summary": "A tier list posted 9 Dec 2026 by @the_offerguy, titled 'ranking OFFER tactics if you only had 30 days to scale your store to $1M/mo', with ecommerce mockups (blankets, socks, a drink powder). S: bundle with a reason ('2 bags, 2 cups a day for faster results'); free gift kit with a dollar value ('FREE, $19 value'); post-purchase upsell ('Wait! Add 1 more at 40% off?'); price per unit big ('$37/unit', '$149 total' small); preselect the bundle you want (2 units preselected, 'most popular'); subscription-first offer ('Subscribe & save, refill every 30 days' above 'One time $50'). A: 3-month plan in checkout (upgrade swap), customer picks the gifts, a new gift every refill, arrival date under the button ('Order today, arrives Wed, Dec 16'), upgrade in the cart ('Make it 2 for +$22.50'), buy 1 gift 1 in December. B: what-to-expect timeline (week 1, month 1, month 3), mystery gift in the big bundle, price per day ('$0.58 a day', '$17.50 per bottle'), free-shipping progress bar in the cart, free gift for the buyer when buying a gift. C: button text tests ('Add to cart' vs 'Get my kit'), loyalty points, trust badges, strikethrough prices. D: 10-minute fake timer, 50% off everything, free shipping presented as a gift, random free ebook, 10% off pop-up, linear bundle pricing (1 for $50, 2 for $100, 3 for $150).",
+    "application": "Sauce synthesis for app paywalls: give the plan you want a reason and preselect it, show what the user gets by week 1, month 1 and month 3, and price longer plans so they are a better deal than the monthly plan multiplied (the 'linear bundle' problem). On web checkouts, test a post-purchase upsell. In an App Store paywall the billed amount must stay clear, so a per-week or per-day breakdown can only be secondary, and timers and crossed-out prices must be real. Proposal.",
+    "limits": "An opinion ranking for physical-product ecommerce stores, not apps, with no test results, sample or method shown; the 2,000+ A/B tests are self-reported in his bio and he sells offer consulting. Agrees with Max Hirsch (max-hirsch-paywall-playbook-2026-11-24: preselect the yearly plan, no fake urgency) and with the fake-timer and fake-discount risks in burak-apple-developer-account-termination-risks-2026-11-23 and adapty-paywall-compliance-2026-consumer-law. Context-dependent difference: 'price per unit big' with the total small suits a store but not an App Store paywall, where Burak lists a weekly breakdown without the full charge as a review risk. Complements Derick Carneiro's per-day anchoring (derick-carneiro-cold-ads-offer-close-risk-mix, ranked B here) and the post-purchase upsells in growth-gems-web-to-app-when-and-how. subscription-playbook-holiday-paywall-patterns-2026 shows crossed-out prices, 50%+ discounts and countdowns are common on holiday paywalls, but that counts what apps show, not what converts, so it does not contradict the low ranks here. Test: on a web paywall, a preselected yearly plan with a stated reason vs no preselection, on paid conversion and 7-day refunds. Not a Sauce mentor's own experience.",
+    "visuals": [
+      {
+        "id": "the-offerguy-offer-tactics-tier-list",
+        "title": "Offer tactics ranked S to D for scaling an ecommerce store to $1M a month in 30 days",
+        "url": "https://gimmethesauce.com/research/the-offerguy-offer-tiers/offer-tactics-tier-list.webp",
+        "basis": "conceptual",
+        "topics": [
+          "offer design",
+          "bundles",
+          "post-purchase upsell",
+          "preselected plan",
+          "fake countdown timer",
+          "discounts"
+        ],
+        "caption": "Tier list posted by @the_offerguy: 27 ecommerce offer tactics ranked S (bundle with a reason, free gift kit with $ value, post-purchase upsell, price per unit big, preselect the bundle, subscription first) to D (10-minute fake timer, 50% off everything, free shipping as a gift, random free ebook, 10% off pop-up, linear bundle pricing). An opinion ranking with no test data.",
+        "publisher": "The Offer guy",
+        "speaker": "The Offer guy",
+        "stage": "monetization",
+        "kind": "comparison",
+        "decision": "Which offer tactics should I use, and which should I drop?"
+      }
+    ]
   }
 ]

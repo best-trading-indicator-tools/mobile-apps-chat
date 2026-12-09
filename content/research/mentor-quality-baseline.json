@@ -4986,6 +4986,30 @@
         "question": "My calorie-counting app is in a saturated category and nobody believes our claims anymore. How should our ads be written?",
         "guidance": "Cite ecombreaker's paraphrase of Eugene Schwartz: don't try to create desire, start from the apps and methods the user already tried and quit, give a true reason they failed that the app addresses, and show someone the viewer recognises instead of a bigger claim.",
         "answerBoundary": "A secondary paraphrase, not Schwartz's words, with no results; health and weight claims must be true and carry legal risk."
+      },
+      {
+        "sourceId": "mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08",
+        "sourceUrl": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+        "sourceTitle": "Mark Builds Brands: everything I learned running Meta ads in 2026",
+        "question": "Should I make way more ads to scale Meta, or is creative volume not a moat anymore?",
+        "guidance": "Cite Mark (Mark Builds Brands): ROAS does not rise with ad count; test fewer, better-researched concepts with 8-10 ads and more spend each, build concepts from your own winners' variables rather than swipes, and make variations bigger swings than a small hook change.",
+        "answerBoundary": "Self-reported from ecommerce brands, no account data; he sells a mentorship."
+      },
+      {
+        "sourceId": "mark-builds-brands-day-one-pity-traffic-media-buying-backups-2026-12-08",
+        "sourceUrl": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+        "sourceTitle": "Mark Builds Brands: day-one pity traffic and backups",
+        "question": "My new Meta ad had an amazing first day and then died. How many days before I judge it?",
+        "guidance": "Cite Mark: day one often gets 'pity traffic' from buyers likely to convert anyway; give a new ad or funnel at least three days before calling it a winner, and don't touch what is working.",
+        "answerBoundary": "His observation and name for it, not Meta documentation; ecommerce, not apps."
+      },
+      {
+        "sourceId": "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09",
+        "sourceUrl": "https://x.com/the_offerguy/status/2130644837896786029",
+        "sourceTitle": "The Offer guy: offer tactics tier list",
+        "question": "Which offer tactics actually work: bundles, free gifts, countdown timers or 50% off?",
+        "guidance": "Cite The Offer guy's tier list: S tier is a bundle with a reason, a free gift with a dollar value, a post-purchase upsell, a preselected bundle and subscription first; D tier is a fake timer, 50% off everything, a 10% off pop-up and linear bundle pricing. For an app paywall, keep the billed price clear and any timer or discount real.",
+        "answerBoundary": "An opinion ranking for ecommerce stores with no test data; his A/B test count is self-reported."
       }
     ]
   },

@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-09",
-  "count": 459,
+  "count": 460,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -21484,6 +21484,80 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "How do I write ads when every competitor makes the same promise?"
+        }
+      ]
+    },
+    {
+      "id": "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09",
+      "title": "The Offer guy: tier list of ecommerce offer tactics for scaling a store fast — S: bundle with a reason, free gift kit with a dollar value, post-purchase upsell, big price per unit, preselected bundle, subscription first; D: fake timer, 50% off everything, 10% off pop-up, linear bundle pricing",
+      "author": "The Offer guy (@the_offerguy), ecommerce offer specialist; bio: 'Did over 2000 A/B tests and worked for 8-9 figure brands' (self-reported)",
+      "url": "https://x.com/the_offerguy/status/2130644837896786029",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-09",
+      "coverage": "X post read via the FxTwitter mirror on 2026-12-09 (posted 12:44 UTC; 968 views, 36 bookmarks, 25 likes when read): one line of text and one tier-list image (saved). No replies or thread with data.",
+      "topics": [
+        "offer design",
+        "ecommerce offers",
+        "bundles",
+        "free gift",
+        "post-purchase upsell",
+        "price anchoring",
+        "price per unit",
+        "default plan",
+        "preselected plan",
+        "subscription first",
+        "fake countdown timer",
+        "discounts",
+        "strikethrough prices",
+        "free shipping threshold",
+        "pricing page",
+        "paywall offers"
+      ],
+      "activationTopics": [
+        "bundle",
+        "bundles",
+        "upsell",
+        "offerguy"
+      ],
+      "activationPhrases": [
+        "best offer tactics",
+        "which offers work",
+        "offer tier list",
+        "bundle pricing",
+        "free gift with purchase",
+        "post purchase upsell",
+        "does a countdown timer work",
+        "50% off sale",
+        "should I show price per day",
+        "preselect the plan",
+        "strikethrough price",
+        "10% off popup"
+      ],
+      "summary": "A tier list posted 9 Dec 2026 by @the_offerguy, titled 'ranking OFFER tactics if you only had 30 days to scale your store to $1M/mo', with ecommerce mockups (blankets, socks, a drink powder). S: bundle with a reason ('2 bags, 2 cups a day for faster results'); free gift kit with a dollar value ('FREE, $19 value'); post-purchase upsell ('Wait! Add 1 more at 40% off?'); price per unit big ('$37/unit', '$149 total' small); preselect the bundle you want (2 units preselected, 'most popular'); subscription-first offer ('Subscribe & save, refill every 30 days' above 'One time $50'). A: 3-month plan in checkout (upgrade swap), customer picks the gifts, a new gift every refill, arrival date under the button ('Order today, arrives Wed, Dec 16'), upgrade in the cart ('Make it 2 for +$22.50'), buy 1 gift 1 in December. B: what-to-expect timeline (week 1, month 1, month 3), mystery gift in the big bundle, price per day ('$0.58 a day', '$17.50 per bottle'), free-shipping progress bar in the cart, free gift for the buyer when buying a gift. C: button text tests ('Add to cart' vs 'Get my kit'), loyalty points, trust badges, strikethrough prices. D: 10-minute fake timer, 50% off everything, free shipping presented as a gift, random free ebook, 10% off pop-up, linear bundle pricing (1 for $50, 2 for $100, 3 for $150).",
+      "application": "Sauce synthesis for app paywalls: give the plan you want a reason and preselect it, show what the user gets by week 1, month 1 and month 3, and price longer plans so they are a better deal than the monthly plan multiplied (the 'linear bundle' problem). On web checkouts, test a post-purchase upsell. In an App Store paywall the billed amount must stay clear, so a per-week or per-day breakdown can only be secondary, and timers and crossed-out prices must be real. Proposal.",
+      "limits": "An opinion ranking for physical-product ecommerce stores, not apps, with no test results, sample or method shown; the 2,000+ A/B tests are self-reported in his bio and he sells offer consulting. Agrees with Max Hirsch (max-hirsch-paywall-playbook-2026-11-24: preselect the yearly plan, no fake urgency) and with the fake-timer and fake-discount risks in burak-apple-developer-account-termination-risks-2026-11-23 and adapty-paywall-compliance-2026-consumer-law. Context-dependent difference: 'price per unit big' with the total small suits a store but not an App Store paywall, where Burak lists a weekly breakdown without the full charge as a review risk. Complements Derick Carneiro's per-day anchoring (derick-carneiro-cold-ads-offer-close-risk-mix, ranked B here) and the post-purchase upsells in growth-gems-web-to-app-when-and-how. subscription-playbook-holiday-paywall-patterns-2026 shows crossed-out prices, 50%+ discounts and countdowns are common on holiday paywalls, but that counts what apps show, not what converts, so it does not contradict the low ranks here. Test: on a web paywall, a preselected yearly plan with a stated reason vs no preselection, on paid conversion and 7-day refunds. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "the-offerguy-offer-tactics-tier-list",
+          "title": "Offer tactics ranked S to D for scaling an ecommerce store to $1M a month in 30 days",
+          "url": "https://gimmethesauce.com/research/the-offerguy-offer-tiers/offer-tactics-tier-list.webp",
+          "basis": "conceptual",
+          "topics": [
+            "offer design",
+            "bundles",
+            "post-purchase upsell",
+            "preselected plan",
+            "fake countdown timer",
+            "discounts"
+          ],
+          "caption": "Tier list posted by @the_offerguy: 27 ecommerce offer tactics ranked S (bundle with a reason, free gift kit with $ value, post-purchase upsell, price per unit big, preselect the bundle, subscription first) to D (10-minute fake timer, 50% off everything, free shipping as a gift, random free ebook, 10% off pop-up, linear bundle pricing). An opinion ranking with no test data.",
+          "publisher": "The Offer guy",
+          "speaker": "The Offer guy",
+          "stage": "monetization",
+          "kind": "comparison",
+          "decision": "Which offer tactics should I use, and which should I drop?"
         }
       ]
     },

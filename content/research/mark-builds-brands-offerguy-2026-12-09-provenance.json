@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-09",
+  "label": "shared general knowledge / paid ads (Meta) for ecommerce brands: concept testing vs creative volume, day-one 'pity traffic', creative spend caps and funnels, ad-account backups (Mark Builds Brands); offer design and pricing display: ecommerce offer tactics tier list (The Offer guy)",
+  "requestedBy": "David sent both links in chat on 2026-12-09 ('sauce for gimmethesauce').",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+      "author": "Mark Builds Brands (channel UCkRbLkvUX5zuwnKOBwFHOjg)",
+      "publishedAt": "2026-12-08",
+      "what": "YouTube video 'everything i learned running meta ads in 2026 (in 21 minutes)', 1260 s, 1920x1080",
+      "counters": "18,869 views when read"
+    },
+    {
+      "url": "https://x.com/the_offerguy/status/2130644837896786029",
+      "author": "The Offer guy (@the_offerguy)",
+      "publishedAt": "2026-12-09T12:44:49Z",
+      "what": "X post 'ranking OFFER tactics if you only had 30 days to scale your store to $1M/mo' with one tier-list image",
+      "counters": "968 views, 36 bookmarks, 25 likes when read"
+    }
+  ],
+  "coverage": "Video: YouTube captions returned HTTP 429, so the audio was downloaded and transcribed locally with mlx-whisper large-v3-turbo; the transcript was read in full (0:00-20:59). The whiteboard was inspected on two contact sheets at one frame every 10 s. Post: read through the FxTwitter mirror on 2026-12-09; the original image was downloaded at name=orig and inspected in full.",
+  "authorGate": "Mark: self-reported ecommerce brand owner (11,000+ creatives and 250+ funnels tested in one brand in 2026), no account data shown; the video promotes his paid mentorship (Brand Builders Academy) and a free 'skill' sent by Instagram DM. The Offer guy: bio says 'Did over 2000 A/B tests and worked for 8-9 figure brands' and offers paid help, not verified; the ranking has no data. Neither author was already in the library.",
+  "notes": [
+    "mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08",
+    "mark-builds-brands-day-one-pity-traffic-media-buying-backups-2026-12-08",
+    "mark-builds-brands-creative-spend-cap-tiers-funnel-economics-2026-12-08",
+    "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09"
+  ],
+  "updatedNotes": [],
+  "persona": "None created: filed as shared knowledge credited to each author.",
+  "assets": [
+    {
+      "visualId": "the-offerguy-offer-tactics-tier-list",
+      "sourcePost": "https://x.com/the_offerguy/status/2130644837896786029",
+      "originalFile": "https://pbs.twimg.com/media/HZGSL1TWoAAOUXG.jpg?name=orig",
+      "originalSha256": "98f8f3fb0db8d058dcceb2ff48eaa9d561652e94fdb909148aa75fbe0d57ba99",
+      "path": "public/research/the-offerguy-offer-tiers/offer-tactics-tier-list.webp",
+      "width": 1960,
+      "height": 1748,
+      "savedSha256": "8d6a513ea987aaeb8e716f2fee717d3655d9d4a74056417e5ec0bbd3c36862b2",
+      "decodedPixelsSha256": "1c9ac25a187ae53e3881d484dbcf897a88eac29345f3f28b349f49c509c85893",
+      "originalLanguage": "English",
+      "transformation": "Full original JPEG decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical to the decoded JPEG. No crop, no cleanup.",
+      "visualReview": "Inspected: five rows S, A, B, C, D with 6, 6, 5, 4 and 6 tactics, each a product mockup with a caption; all labels legible and in English; the 'The Offer guy' credit in the bottom-left corner is part of the original and kept. No presenter panel.",
+      "reviewed": "2026-12-09"
+    }
+  ],
+  "excluded": [
+    {
+      "sourceVideo": "https://www.youtube.com/watch?v=xXEjRe1F9Ak",
+      "reason": "No visual saved: the whiteboard holds hand-drawn sketches (titles, arrows, an unfinished S-D tier axis with only '$1m+' written) that repeat what is said, with the presenter's webcam in the corner of every frame. The tier dollar ranges are spoken, not drawn."
+    }
+  ],
+  "comparison": {
+    "mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08": "Complementary to denis-kim-more-ads-vs-fix-process-2026-12-08 (hook and copy iterations rarely beat a winner; fewer ads with more intention) and hamza-newform-ad-variations-per-concept-2026-01-26 (about 10 variations per concept). Context-dependent difference with johnny-kam-iteration-framework-net-new-detrimental-2026-12-05 and shortformsavage-2113936537624719692 (iterate a winner with a new first line or hook) and with growth-gems-creative-testing-volume-and-hit-rate (Pok Pok's tenfold volume). On swipes, complements the course's Tom Gorecki and Alex Fedotoff paragraph. No direct conflict found.",
+    "mark-builds-brands-day-one-pity-traffic-media-buying-backups-2026-12-08": "Complementary to gessica-meta-2026-creative-testing (three-day tests) and growth-gems-meta-campaign-structure-and-diversification; context-dependent with william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21 (hands off 7 days). Backups complement the course's Alex Vech and Marcus Burke paragraphs. No conflict found.",
+    "mark-builds-brands-creative-spend-cap-tiers-funnel-economics-2026-12-08": "Complementary to jeremy-haynes-upfront-cash-payback (raise what you can pay per customer) and growth-gems-web-to-app-when-and-how. No conflict found.",
+    "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09": "Agrees with max-hirsch-paywall-playbook-2026-11-24 (preselect yearly, no fake urgency), burak-apple-developer-account-termination-risks-2026-11-23 and adapty-paywall-compliance-2026-consumer-law (fake timers and discounts). Context-dependent difference: a big per-unit price with the total small suits a store but Burak lists a weekly breakdown without the full charge as an App Store risk. Complements derick-carneiro-cold-ads-offer-close-risk-mix (per-day anchoring, ranked B here). subscription-playbook-holiday-paywall-patterns-2026 counts how often apps show discounts and countdowns, not what converts, so it does not contradict the low ranks."
+  },
+  "course": {
+    "mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08": "Updated paid › creative-testing › Test concepts, not tiny variations (one paragraph: swipes and bigger swings) and cited in Budget the testing, not just the media.",
+    "mark-builds-brands-day-one-pity-traffic-media-buying-backups-2026-12-08": "Updated paid › creative-testing › Budget the testing, not just the media (one paragraph: three days, ads per concept) and paid › scale-and-diversify › Don’t build on one ad account (one paragraph: live backups).",
+    "mark-builds-brands-creative-spend-cap-tiers-funnel-economics-2026-12-08": "Updated paid › scale-and-diversify › Raise spend in steps: one paragraph.",
+    "the-offerguy-ecom-offer-tactics-tier-list-2026-12-09": "Updated paywall › plans-and-default › Anchors, decoys and a reason to go yearly: one paragraph."
+  }
+}

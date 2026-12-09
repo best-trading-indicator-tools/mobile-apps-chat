@@ -200,6 +200,7 @@ export const chapters: Chapter[] = [
           'Some plans exist mostly to make another look cheap. Bon Goo reports that his weekly plan made 3% of his revenue and exists to make the yearly plan look cheap [bongoo]. Alex Vech calls this the anchor and decoy: a pricey monthly plan beside a highlighted annual plan with the saving shown [vech-patterns].',
           'At the top end, Andy Carvell suggests a platinum option, such as an expensive lifetime plan, for users willing to pay a lot; it also makes the other plans look cheaper, and Headspace once offered one at about $400. Price it with care: Jake Mor warns that lifetime can lower lifetime value [planmix].',
           'Give the yearly plan more than a lower price. In 4 of his 20 roasts David asks for extra features on the yearly plan, shown side by side with the shorter one [house-yearly]. He endorses a comparison of what each plan actually includes, with clear billed prices and genuine savings, and warns never to invent annual benefits [plan-table].',
+          'Ecommerce offer specialists rank the same ideas for stores. The Offer guy’s tier list puts a bundle with a reason, a preselected bundle and a subscription-first offer at the top, and a fake 10-minute timer, 50% off everything and linear bundle pricing (1 for $50, 2 for $100) at the bottom. For a paywall that means the yearly plan needs a stated reason and a real saving over the monthly price times twelve. Unlike his big per-unit price with the total small, an App Store paywall must keep the billed amount clear. It is an opinion ranking for physical products with no test data [offer-tiers].',
         ],
       },
       {
@@ -230,6 +231,7 @@ export const chapters: Chapter[] = [
       'gabe-clarity': doc('tim-gabe', 'tim-gabe-paywall-clarity'),
       exit: doc('alex-slater', 'slater-blueprint-exit-discount'),
       'house-local': house('local-currency'),
+      'offer-tiers': note('the-offerguy-ecom-offer-tactics-tier-list-2026-12-09'),
       intl: note('growth-gems-international-pricing-and-localization'),
     },
     quiz: [
