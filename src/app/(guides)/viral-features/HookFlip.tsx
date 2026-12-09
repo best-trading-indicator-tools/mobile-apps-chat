@@ -1,7 +1,8 @@
 'use client';
 
+import Image from 'next/image';
 import { useState } from 'react';
-import { HOOK_FLIP, nicheLabel } from '@/lib/seo/viral-features';
+import { HOOK_FLIP, captionTop, nicheLabel } from '@/lib/seo/viral-features';
 
 /** Splits “You’re not X. You’re just Y.” into its two beats. */
 const beats = (hook: string) => { const i = hook.indexOf('. '); return i < 0 ? [hook, ''] : [hook.slice(0, i + 1), hook.slice(i + 2)]; };
@@ -17,21 +18,26 @@ export function HookFlip() {
   };
   return <div className="mt-7 grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
     <div className="lg:sticky lg:top-24 lg:self-start">
-      <figure aria-label={`${nicheLabel(row.niche)}: ${row.hook}`} className="mx-auto flex aspect-[9/13] w-full max-w-[22rem] flex-col overflow-hidden rounded-[1.75rem] border border-line-strong bg-[#141416] shadow-[0_24px_60px_rgba(0,0,0,0.55)]">
-        <div className="flex items-center justify-between px-5 pt-4 text-[12px] font-semibold text-dim">
-          <span className="font-mono">0:01</span>
-          <span className="rounded-full border border-line bg-bg px-2.5 py-0.5 text-[#bdbcba]">{nicheLabel(row.niche)}</span>
+      <figure aria-label={`${nicheLabel(row.niche)}: ${row.hook}`} className="mx-auto w-full max-w-[20rem] overflow-hidden rounded-[1.75rem] border border-line-strong bg-panel shadow-[0_24px_60px_rgba(0,0,0,0.55)]">
+        <div className="relative aspect-[9/16] bg-[#141416]">
+          {/* Sauce’s idea photo from the same niche, reused as the video’s background. */}
+          <Image key={row.photo} src={row.photo} alt="" fill sizes="320px" className="preview-swap object-cover" />
+          <div className="absolute inset-x-4 top-4 flex items-center justify-between text-[12px] font-semibold">
+            <span className="rounded-full bg-[#0b0b0c] px-2.5 py-0.5 font-mono text-[#bdbcba]">0:01</span>
+            <span className="rounded-full bg-[#0b0b0c] px-2.5 py-0.5 text-[#e8e7e5]">{nicheLabel(row.niche)}</span>
+          </div>
+          {/* The line sits above or below the face (captionTop), never on it, and below the top row. */}
+          <div key={pick} className="preview-swap absolute inset-x-4 flex flex-col items-center gap-1.5 text-center" style={{ top: `max(${captionTop(row.photo, true)}%, 52px)` }}>
+            <p className="rounded-lg bg-white px-2.5 py-1 text-xl font-extrabold leading-tight text-[#0b0b0c]">{first}</p>
+            <p className="rounded-lg bg-sauce px-2.5 py-1 text-xl font-extrabold leading-tight text-bg">{second}</p>
+          </div>
         </div>
-        <div key={pick} className="preview-swap flex flex-1 flex-col items-center justify-center gap-2 px-6 text-center">
-          <p className="rounded-lg bg-white px-3 py-1.5 text-[1.35rem] font-extrabold leading-tight text-[#0b0b0c] sm:text-2xl">{first}</p>
-          <p className="rounded-lg bg-sauce px-3 py-1.5 text-[1.35rem] font-extrabold leading-tight text-bg sm:text-2xl">{second}</p>
-        </div>
-        <figcaption className="border-t border-line bg-panel px-5 py-4">
+        <figcaption className="border-t border-line px-5 py-4">
           <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-dim">Next shot · in the app</p>
           <p key={pick} className="preview-swap mt-1 text-[0.95rem] leading-6 text-[#d8d7d5]">{row.then}</p>
         </figcaption>
       </figure>
-      <div className="mx-auto mt-3 flex max-w-[22rem] justify-center">
+      <div className="mx-auto mt-3 flex max-w-[20rem] justify-center">
         <button type="button" onClick={copy} className="inline-flex min-h-10 items-center rounded-full border border-line-strong bg-bg px-4 text-[13px] font-semibold text-text hover:border-text">
           {copied ? 'Copied ✓' : 'Copy this line'}
         </button>

@@ -112,6 +112,7 @@ test('the cross-niche hook keeps the exact “You’re not X. You’re just Y.�
     assert.ok(nicheIds.has(r.niche), r.niche);
     assert.match(r.hook, /^You’re not [^.]+\. You’re just .+\.$/, r.hook);
     assert.ok(r.then.length > 20, r.niche);
+    assert.ok(existsSync('public' + r.photo), `${r.niche} photo missing`);
   }
   for (const id of ['faith', 'alarm', 'quit', 'budget']) assert.ok(HOOK_FLIP.rows.some(r => r.niche === id), id);
   const faith = findViralFeatures(undefined, 'faith').hookFlip;
