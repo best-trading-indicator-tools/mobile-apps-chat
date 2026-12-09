@@ -20,6 +20,16 @@ export function sentIssue(number: number, now = Date.now()) {
   return sentIssues(now).find(issue => issue.number === number);
 }
 
+// The sent issues just before and after this one, so each issue links to its neighbours
+// (without them an issue is reachable only from /newsletter, and search engines leave it unindexed).
+export function adjacentIssues(number: number, now = Date.now()) {
+  const sent = sentIssues(now);
+  return {
+    older: sent.filter(issue => issue.number < number)[0],
+    newer: sent.filter(issue => issue.number > number).at(-1),
+  };
+}
+
 const unescapeHtml = (text: string) => text
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 

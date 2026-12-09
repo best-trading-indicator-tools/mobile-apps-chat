@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import archive from '../content/newsletter/issues.json';
 import { NextRequest } from 'next/server';
-import { issueWebHtml, sentIssues } from '../src/lib/newsletter-issues';
+import { adjacentIssues, issueWebHtml, sentIssues } from '../src/lib/newsletter-issues';
 import { proxy } from '../src/proxy';
 
 const file = (number: number) => `content/newsletter/issues/${String(number).padStart(3, '0')}.html`;
@@ -47,4 +47,21 @@ test('unsent or unknown issue URLs get a real 404 before Next streams a page', (
   }
   for (const issue of sentIssues()) assert.equal(visit('/newsletter/' + issue.number).headers.get('x-middleware-next'), '1');
   assert.equal(visit('/newsletter').headers.get('x-middleware-next'), '1');
+});
+
+test('every sent issue links to a neighbour, so no issue is reachable only from /newsletter', () => {
+  const now = Date.now();
+  const sent = sentIssues(now);
+  for (const issue of sent) {
+    const { older, newer } = adjacentIssues(issue.number, now);
+    if (sent.length > 1) assert.ok(older || newer, `issue ${issue.number} has no neighbour`);
+    if (older) assert.ok(older.number < issue.number && sent.includes(older));
+    if (newer) assert.ok(newer.number > issue.number && sent.includes(newer));
+  }
+  const all = sentIssues(Number.MAX_SAFE_INTEGER);
+  if (all.length > 1) {
+    const [newest, next] = all;
+    assert.equal(adjacentIssues(newest.number, Number.MAX_SAFE_INTEGER).older?.number, next.number);
+    assert.equal(adjacentIssues(next.number, Number.MAX_SAFE_INTEGER).newer?.number, newest.number);
+  }
 });
