@@ -55,7 +55,7 @@ How it differs from the other X intakes:
 
    Then add three more sources to the same `window.__scout` map, every pass, before the read-back:
    - **David's bookmarks**: open `https://x.com/i/bookmarks` and run the collector for 3 to 5 scrolls. David bookmarks the sauce he sees on his phone; every bookmark newer than the last pass is a candidate even if its first lines look weak. Reading is fine; never add or remove a bookmark.
-   - **The watchlist** in `docs/x-for-you-scout-watchlist.json` (ecom and app paid-ads operators already sourced in the library): open `https://x.com/<handle>` for each, run the collector for 1 to 2 scrolls, and keep only posts from the last 36 hours (replies and reposts out). Add every author whose post gets ingested; drop one after 4 weeks with nothing useful.
+   - **The watchlist** in `docs/x-for-you-scout-watchlist.json`: paid-ads operators who make or directly drive at least several hundred thousand dollars a month (David, 9 December 2026; the file says why each one qualifies). Open `https://x.com/<handle>` for each, run the collector for 1 to 2 scrolls, and keep only posts from the last 36 hours (replies and reposts out). Add an author only when a post of theirs is ingested and they meet the bar with a stated figure; drop one after 4 weeks with nothing useful.
    - **The "OMEGA SAUCE" list** (David's pinned list): up to 40 posts.
 4. Read the collected posts back **as an array of short strings, 25 at a time** (a single long string gets truncated, and text that looks like URLs with query strings is blocked by the extension's filter, so strip links and `?&=;`):
 
