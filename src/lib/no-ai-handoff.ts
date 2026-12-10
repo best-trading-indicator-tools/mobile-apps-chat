@@ -30,7 +30,7 @@ const FREE_TOOLS: FreeTool[] = [
   { href: '/tools/retention-doctor', label: 'Diagnose your retention', test: /retention|churn|cancel|\bd(?:ay)? ?\d+\b/i },
   { href: '/tools/subscription-pricing', label: 'Check your subscription pricing', test: /pric|annual|weekly|monthly plan|\$\d/i },
   { href: '/tools/trial-to-paid', label: 'Trial-to-paid calculator', test: /trial/i },
-  { href: '/benchmarks/check', label: 'Is your number good? Benchmark checker', test: /conver|rate|%|benchmark|cpi|cpa|roas|ltv|install/i },
+  { href: '/benchmarks/check', label: 'Check your number vs benchmarks', test: /conver|rate|%|benchmark|cpi|cpa|roas|ltv|install/i },
 ];
 
 /** Up to two free tools that fit the question; the benchmark checker when nothing does. */

@@ -13,21 +13,20 @@ type Mentor = { name: string; slug: string };
 export function NoAiHandoff({ mentors, question, hasMedia, onConnect, onClose }: { mentors: Mentor[]; question: string; hasMedia: boolean; onConnect: () => void; onClose: () => void }) {
   const prompt = handoffPrompt(mentors, question, hasMedia);
   const host = mentors[0]?.slug ?? '';
-  const tools = freeToolsFor(question);
-  const who = mentors.length > 1 ? 'all ' + mentors.length + ' mentors' : mentors[0]?.name ?? 'your mentor';
+  const tool = freeToolsFor(question)[0];
+  const who = mentors.length > 1 ? 'the team’s' : (mentors[0]?.name ?? 'your mentor') + '’s';
   const link = 'text-text underline underline-offset-4';
   return <section aria-labelledby="no-ai-title" className="mb-2 rounded-xl bg-panel px-4 py-3 text-left text-sm hairline">
     <div className="flex items-start justify-between gap-3">
-      <h2 id="no-ai-title" className="font-semibold text-text">Connect your AI to get the full answer</h2>
+      <h2 id="no-ai-title" className="font-semibold text-text">Connect your AI to get {who} answer</h2>
       <button type="button" onClick={onClose} aria-label="Close" className="text-muted hover:text-text">×</button>
     </div>
-    <p className="mt-1 text-muted">Replies from {who} with their sourced research and your product context. Free on your Claude, ChatGPT or Grok plan.</p>
-    <button type="button" onClick={() => { trackHandoff(host, 'connect'); onConnect(); }}
-      className="mt-3 inline-flex items-center gap-2 rounded-full bg-sauce px-4 py-2 text-sm font-medium text-bg hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2">Connect my AI</button>
-    <div className="mt-4 space-y-2 border-t border-line pt-3 text-muted">
-      <p>Just a quick take? Ask in{' '}{HANDOFF_ASSISTANTS.map((a, i) => <span key={a.id}>{i > 0 && ' or '}<a href={a.href(prompt)} target="_blank" rel="noopener nofollow" onClick={() => trackHandoff(host, a.id)} className={link}>{a.name} ↗</a></span>)}, prefilled with your question.</p>
-      <p>Free now, no AI needed: {tools.map((tool, i) => <span key={tool.href}>{i > 0 && ' · '}<Link href={tool.href} onClick={() => trackHandoff(host, 'tool')} className={link}>{tool.label}</Link></span>)}</p>
-      <p><Link href="/connect" onClick={() => trackHandoff(host, 'mcp')} className="underline underline-offset-4">Use Sauce inside Claude or ChatGPT every time</Link></p>
+    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+      <button type="button" onClick={() => { trackHandoff(host, 'connect'); onConnect(); }}
+        className="inline-flex items-center rounded-full bg-sauce px-4 py-2 text-sm font-medium text-bg hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2">Connect my AI</button>
+      <span className="text-xs text-muted">Free with your Claude, ChatGPT or Grok plan</span>
     </div>
+    <p className="mt-3 text-xs text-muted">Or ask {HANDOFF_ASSISTANTS.map((a, i) => <span key={a.id}>{i > 0 && ' · '}<a href={a.href(prompt)} target="_blank" rel="noopener nofollow" onClick={() => trackHandoff(host, a.id)} className={link}>{a.name} ↗</a></span>)}
+      {tool && <> · <Link href={tool.href} onClick={() => trackHandoff(host, 'tool')} className={link}>{tool.label}</Link></>}</p>
   </section>;
 }
