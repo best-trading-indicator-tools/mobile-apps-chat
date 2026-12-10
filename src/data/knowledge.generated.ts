@@ -7310,6 +7310,25 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
       "principle": true
     },
     {
+      "id": "0fbd6e651c495e4b",
+      "url": "https://prep-ai.typeform.com/to/X7g0nh6E#pages-17-34",
+      "title": "Sprout UGC Playbook, Part 1: outreach DM, contract, CPM ladder and hook details (re-read December 2026)",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-05-26",
+      "checkedAt": "2026-12-10",
+      "topics": [
+        "UGC",
+        "creator outreach DM",
+        "creator contract",
+        "CPM bonus tiers",
+        "hook testing",
+        "organic vs paid creative",
+        "brand-owned creator accounts"
+      ],
+      "summary": "Details from Aaron's May 2026 Part 1 guide, re-read in full on 10 Dec 2026, beyond the main summary. The cold DM opens with 'PAID COLLAB', says in half a sentence what the app does and asks for an email or phone; skip creators who answer through an agency. His 100-DM funnel: about 35 reply, 12 take it seriously, 6 try a test script, 3-5 are onboarded. Week one: contract on day 1, the creator opens the niche account on their own phone on day 2 and shares the login (the brand never logs in), scripts on day 3, approved cuts on days 4-7; replace anyone who has not posted by day 7. The contract covers account ownership, content and ad usage rights, pay terms with the bonus window, and termination and tax forms. No revenue share or affiliate links at Day 0: the link-in-bio CTA hurts the video. His later ladder pays about $3 per 1,000 views from 50K to 200K, $1.50 to 500K, $0.80 to 1M and $0.50 above, about $1,400-1,500 in total for a 1M-view video. Changing only the hook moved completion about 3-5x in Sprout's tests; hook styles go stale in 2-4 weeks; open mid-action, not on a talking head. Copy the structure of patterns seen in three or more unrelated videos, not their lines. A viral organic video is a signal to remix for paid ads, not an ad to boost as-is. Put the logo on the screens people screenshot. These are Sprout's working figures, not audited results."
+    },
+    {
       "id": "7bd259c24ae9e2e8",
       "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
       "title": "Aaron announces the first Sprout UGC playbook",

@@ -8932,6 +8932,28 @@ export const FOUNDERS: Founder[] = [
         ]
       },
       {
+        "id": "0fbd6e651c495e4b",
+        "title": "Sprout UGC Playbook, Part 1: outreach DM, contract, CPM ladder and hook details (re-read December 2026)",
+        "url": "https://prep-ai.typeform.com/to/X7g0nh6E#pages-17-34",
+        "type": "article",
+        "evidence": "verified",
+        "checkedAt": "2026-12-10",
+        "publishedAt": "2026-05-26",
+        "topics": [
+          "UGC",
+          "creator outreach DM",
+          "creator contract",
+          "CPM bonus tiers",
+          "hook testing",
+          "organic vs paid creative",
+          "brand-owned creator accounts",
+          "creator",
+          "brand",
+          "revenue",
+          "ads"
+        ]
+      },
+      {
         "id": "7bd259c24ae9e2e8",
         "title": "Aaron announces the first Sprout UGC playbook",
         "url": "https://x.com/_aaronpaul25/status/2059258328199418126",
