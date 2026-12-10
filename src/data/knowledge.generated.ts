@@ -17285,6 +17285,30 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "reaction clip library",
         "self-reported revenue"
       ]
+    },
+    {
+      "id": "mau-baron-remake-viral-videos-ai-guide-2026-12-10",
+      "url": "https://x.com/maubaron/status/2131057734518784088",
+      "title": "Mau Baron: how to remake a viral video for your app — keep the skeleton, replace every word, read views as hook, retention or conversion problems, and the fall 2026 originality rules",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X article of December 10, 2026, Mau Baron calls remaking proven formats the most underrated reach tactic; scaling Prayer Lock from $25k to $150k a month, his creators posted 80% proven formats and 20% tests. A remake keeps the hook mechanism of the first 3 seconds, the beat order, the shot types and the on-screen text style, and replaces every word, story, person, product, shot and sound. Pick a post that beat its own account by at least 10x plays per follower, under a month old, not an ad or a repost; for apps start with reaction plus demo, talking head, or a skit where the app is the joke. He dates the originality rules: TikTok since September 24, 2026 keeps reused material with nothing new out of For You; Instagram scans for copies from November 17 and from December 2 does not recommend unlabeled realistic AI. So write every word yourself and label realistic AI. Results by play count: under 1k is a hook problem, 1k-10k a retention problem, 100k+ with no downloads a conversion problem; retire a format after 5 tries under 10k. Each Monday ask for 10 variations of the week's top 3 posts, and run them all as TikTok Spark Ads, even organic flops.\nCoverage: Full X article read via the FxTwitter mirror on 2026-12-10; prompt images not reviewed. Limits: Sponsored by Enrich Labs, a paid remake tool Sauce does not repeat; play counts and revenue are self-reported; the rule dates are his summary, not checked against official posts. Complements 3742fd1170fc1f3f and 68e7fb5f360363fc.",
+      "checkedAt": "2026-12-10",
+      "publishedAt": "2026-12-10",
+      "topics": [
+        "viral video remakes",
+        "format copying",
+        "views per follower",
+        "hook",
+        "originality rules",
+        "TikTok reused content",
+        "Instagram content protection",
+        "AI labels",
+        "AI video production",
+        "Spark Ads",
+        "organic TikTok for apps"
+      ],
+      "principle": true
     }
   ],
   "ilias-ism": [

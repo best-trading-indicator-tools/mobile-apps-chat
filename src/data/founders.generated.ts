@@ -21426,6 +21426,33 @@ export const FOUNDERS: Founder[] = [
           "revenue",
           "product"
         ]
+      },
+      {
+        "id": "mau-baron-remake-viral-videos-ai-guide-2026-12-10",
+        "title": "Mau Baron: how to remake a viral video for your app — keep the skeleton, replace every word, read views as hook, retention or conversion problems, and the fall 2026 originality rules",
+        "url": "https://x.com/maubaron/status/2131057734518784088",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-10",
+        "publishedAt": "2026-12-10",
+        "topics": [
+          "viral video remakes",
+          "format copying",
+          "views per follower",
+          "hook",
+          "originality rules",
+          "TikTok reused content",
+          "Instagram content protection",
+          "AI labels",
+          "AI video production",
+          "Spark Ads",
+          "organic TikTok for apps",
+          "product",
+          "ai",
+          "retention",
+          "ads",
+          "revenue"
+        ]
       }
     ]
   },
