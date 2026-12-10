@@ -53,6 +53,7 @@ async function main() {
   try {
     const event = process.env.EVENT;
     const prod = await production();
+    console.error(`Event ${event}; production ${prod.sha?.slice(0, 7) ?? 'unknown commit'} created ${Number.isFinite(prod.createdAt) ? `${Math.round((Date.now() - prod.createdAt) / 60_000)} minutes ago` : 'at an unknown time'}.`);
     if (event === 'push') {
       skip = pushDecision({ productionCreatedAt: prod.createdAt, now: Date.now(), message: process.env.COMMIT_MESSAGE });
       if (skip) console.error(`Production was deployed less than ${COOLDOWN_MINUTES} minutes ago; the scheduled run deploys this push within two hours. Put [deploy now] in the commit message to skip the wait.`);
