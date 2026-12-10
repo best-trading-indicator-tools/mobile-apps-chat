@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { SauceLogo } from '@/components/SauceLogo';
 import { GROWTH_TOOLS, type GrowthTool } from '@/lib/growth-tools';
-import { COURSE_LINK, NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup, type NavLink } from '@/lib/site-nav';
+import { COURSE_LINK, NAV_GROUPS, TOOLS_GROUP_LABEL, menuSections, toolLinks, type NavGroup, type NavLink } from '@/lib/site-nav';
 
 type Props = {
   /** Same-page anchors: shown first in the Mentors menu, or as their own menu when pageLabel is set. */
@@ -50,15 +50,60 @@ function DesktopMenu({ group, pathname, openId, setOpenId }: { group: NavGroup; 
   const id = useId();
   const open = openId === group.id;
   const active = group.links.some(link => isActive(pathname, link.href));
-  return <div className="relative" onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpenId(null); }}>
-    <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpenId(open ? null : group.id)}
+  const { sections, rest } = menuSections(group.links);
+  const current = Math.max(0, sections.findIndex(section => section.links.some(link => isActive(pathname, link.href))));
+  // null = the submenu holding the current page (or the first); reset each time the menu opens.
+  const [picked, setShown] = useState<number | null>(null);
+  const shown = picked ?? current;
+  const close = () => setOpenId(null);
+  return <div className="relative" onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) close(); }}>
+    <button type="button" aria-expanded={open} aria-controls={id} onClick={() => { setShown(null); setOpenId(open ? null : group.id); }}
       className={`inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 py-2 text-sm hover:bg-panel-strong hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sauce ${open || active ? 'text-text' : 'text-muted'}`}>
       {group.label}<Chevron open={open} />
     </button>
-    <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[300px] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl">
-      {group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={() => setOpenId(null)} />)}
-    </div>
+    {sections.length < 2
+      ? <div id={id} hidden={!open} className="absolute left-0 top-full z-50 mt-2 w-[300px] rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl">
+        {group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={close} />)}
+      </div>
+      : <div id={id} hidden={!open} className="absolute left-1/2 top-full z-50 mt-2 w-[540px] -translate-x-1/2 rounded-2xl border border-[#38383e] bg-[#141418] p-2 shadow-xl">
+        <div className="grid grid-cols-[180px_1fr] gap-2">
+          <div className="border-e border-[#2a2a30] pe-2">
+            {sections.map((section, index) => {
+              const selected = index === shown;
+              const hasCurrent = section.links.some(link => isActive(pathname, link.href));
+              return <button key={section.label} type="button" aria-expanded={selected} aria-controls={id + '-panel'}
+                onMouseEnter={() => setShown(index)} onFocus={() => setShown(index)} onClick={() => setShown(index)}
+                className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm focus-visible:outline-2 focus-visible:outline-sauce ${selected ? 'bg-[#232329] text-text' : 'text-muted hover:bg-[#1c1c21] hover:text-text'}`}>
+                <span className={hasCurrent ? 'text-sauce' : undefined}>{section.label}</span>
+                <span className="text-xs text-dim">{section.links.length}<span aria-hidden="true" className="ms-1.5">›</span></span>
+              </button>;
+            })}
+          </div>
+          <div id={id + '-panel'} role="group" aria-label={sections[shown]?.label} className="max-h-[70vh] overflow-y-auto">
+            {sections[shown]?.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={close} />)}
+          </div>
+        </div>
+        {rest.length > 0 && <div className="mt-2 border-t border-[#2a2a30] pt-2">
+          {rest.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={close} />)}
+        </div>}
+      </div>}
   </div>;
+}
+
+/** Mobile menu body of one group: flat links, or one collapsible block per submenu. */
+function MobileGroupLinks({ group, pathname, onNavigate }: { group: NavGroup; pathname: string; onNavigate: () => void }) {
+  const { sections, rest } = menuSections(group.links);
+  if (sections.length < 2) return <>{group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={onNavigate} />)}</>;
+  return <>
+    {sections.map(section => <details key={section.label} open={section.links.some(link => isActive(pathname, link.href))} className="group/section">
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between rounded-xl px-3 py-2 text-sm font-medium text-text hover:bg-[#232329] focus-visible:outline-2 focus-visible:outline-sauce [&::-webkit-details-marker]:hidden">
+        {section.label}
+        <span className="flex items-center gap-1.5 text-xs text-dim">{section.links.length}<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" className="transition-transform group-open/section:rotate-180 motion-reduce:transition-none"><path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+      </summary>
+      <div className="ms-3 border-s border-line ps-1">{section.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={onNavigate} />)}</div>
+    </details>)}
+    {rest.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={onNavigate} />)}
+  </>;
 }
 
 export function SiteHeader({ pageLinks = [], pageLabel, actions, primary, width = 'max-w-6xl' }: Props) {
@@ -74,7 +119,7 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, primary, width 
   const groups: NavGroup[] = [
     ...(ownMenu ? [{ id: 'page', label: pageLabel, links: pageLinks }] : []),
     { ...NAV_GROUPS[0], links: [...NAV_GROUPS[0].links.filter(link => link.featured), ...(ownMenu ? [] : pageLinks), ...NAV_GROUPS[0].links.filter(link => !link.featured)] },
-    { id: 'tools', label: TOOLS_GROUP_LABEL, links: [...tools.map(t => ({ href: '/tools/' + t.slug, label: t.name, note: t.short })), { href: '/tools', label: 'All tools', note: 'Free calculators for makers' }] },
+    { id: 'tools', label: TOOLS_GROUP_LABEL, links: toolLinks(tools) },
     ...NAV_GROUPS.slice(1),
   ];
 
@@ -144,7 +189,7 @@ export function SiteHeader({ pageLinks = [], pageLabel, actions, primary, width 
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
           {groups.map(group => <section key={group.id} aria-labelledby={panelId + group.id}>
             <h2 id={panelId + group.id} className="px-3 text-xs font-semibold uppercase tracking-[0.16em] text-dim">{group.label}</h2>
-            <div className="mt-2">{group.links.map(link => <MenuLink key={link.href} link={link} active={isActive(pathname, link.href)} onNavigate={() => setMobileOpen(false)} />)}</div>
+            <div className="mt-2"><MobileGroupLinks group={group} pathname={pathname} onNavigate={() => setMobileOpen(false)} /></div>
           </section>)}
         </div>
       </div>
