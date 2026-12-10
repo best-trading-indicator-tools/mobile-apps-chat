@@ -1,7 +1,8 @@
 ---
 title: "Apple Search Ads: How to Run Your First Campaign"
-summary: "Apple Search Ads, now called Apple Ads, sells the top of App Store search results by the tap; for a new app, start in Advanced with exact-match brand, category and competitor campaigns plus one low-bid discovery campaign, and bid no more than a tap is worth to you, because in the US Adapty's 2025 data shows about $67 of spend per paying subscriber."
+summary: "Start Apple Search Ads in Advanced with exact-match brand, category and competitor campaigns plus one low-bid discovery campaign, and bid what a tap is worth."
 date: '2026-12-07'
+updated: '2026-12-10'
 keyword: apple search ads
 audience: App makers
 topic: Paid search on the App Store
@@ -91,7 +92,7 @@ The keywords you put in category campaigns are often the same words that belong 
 
 Look at each category and competitor keyword: taps, installs, trial starts and, once the cohort is a few weeks old, paying users. Compare its average cost per tap, not your bid, with its break-even. Raise bids a little on keywords that pay back and still get few impressions; lower or pause the ones that bring taps and no payers. Move search terms that convert in discovery into the exact match campaigns.
 
-Judge return on spend ([ROAS](/glossary/roas)) on cohorts old enough to have renewed, because young cohorts understate value. The [payback period](/glossary/payback-period) tells you how long that money is tied up. If your page converts poorly, the ad pays for it on every tap: the [App Store conversion benchmarks guide](/blog/app-store-conversion-rate-benchmark) shows how to tell whether the gap is the page.
+Judge return on spend ([ROAS](/glossary/roas)) on cohorts old enough to have renewed, because young cohorts understate value. The [guide to a good ROAS for an app](/blog/what-is-a-good-roas-app) turns your break-even after Apple's fee into the day-7 number to beat. The [payback period](/glossary/payback-period) tells you how long that money is tied up. If your page converts poorly, the ad pays for it on every tap: the [App Store conversion benchmarks guide](/blog/app-store-conversion-rate-benchmark) shows how to tell whether the gap is the page.
 
 Other makers' questions on bids, budgets and channels are in the [paid acquisition questions](/questions/topic/paid-acquisition), and the store side is in [SEO and ASO questions](/questions/topic/seo-and-aso).
 

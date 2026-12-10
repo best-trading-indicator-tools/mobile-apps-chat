@@ -14,7 +14,7 @@
     {"keyword": "net revenue retention", "volume": 1000, "difficulty": 12, "google": "1K-10K", "measured": "2026-12-04", "kind": "glossary", "target": "/glossary/net-revenue-retention", "status": "live", "note": "New glossary term; also answers \"nrr formula\"."},
     {"keyword": "app store optimization", "volume": 880, "difficulty": 26, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
     {"keyword": "aso tools", "volume": 880, "difficulty": 26, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
-    {"keyword": "what is a good roas", "volume": 880, "difficulty": 4, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
+    {"keyword": "what is a good roas", "volume": 880, "difficulty": 4, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "target": "/blog/what-is-a-good-roas-app", "status": "live"},
     {"keyword": "break even roas calculator", "volume": 590, "difficulty": 2, "google": "100-1K", "measured": "2026-12-04", "kind": "tool", "target": "/tools/roas-calculator", "status": "live", "note": "Same page as \"roas calculator\"."},
     {"keyword": "burn rate calculator", "volume": 590, "difficulty": 3, "google": "100-1K", "measured": "2026-12-04", "kind": "tool", "status": "open", "note": "Can share a page with \"runway calculator\"."},
     {"keyword": "nrr formula", "volume": 480, "difficulty": 26, "google": "100-1K", "measured": "2026-12-04", "kind": "glossary", "target": "/glossary/net-revenue-retention", "status": "live", "note": "Same term as \"net revenue retention\"."},

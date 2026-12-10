@@ -1,7 +1,8 @@
 ---
 title: "Mobile App Monetization Strategies: Ads, Subs or Both"
-summary: "The main mobile app monetization strategies are subscriptions, ads, one-time purchases and a hybrid of ads for free users plus a subscription; for 10,000 active users, a subscription beats ads only while each user's monthly ad views times eCPM stay under what the subscription nets per user, $8.85 eCPM at 16 views a month in the worked example."
+summary: "The main mobile app monetization strategies are subscriptions, ads, one-time purchases and a hybrid; ads win only while views times eCPM beat what a sub nets."
 date: '2026-12-09'
+updated: '2026-12-10'
 keyword: app monetization
 audience: App makers
 topic: Monetization models

@@ -1,6 +1,6 @@
 ---
 title: "Micro SaaS Ideas: 5 That Earn and the Pattern to Copy"
-summary: "The micro SaaS ideas that earn do one painful job for one group that already pays to get it done, like Conductor, a one-person QuickBooks Desktop API at $49 per company file with $54,598 in verified MRR on December 9, 2026; your price then decides whether $5,000 a month takes 36 customers or 649."
+summary: "Micro SaaS ideas that earn do one painful job for a group that already pays to get it done, like a solo QuickBooks Desktop API with $54,598 of verified MRR."
 date: '2026-12-10'
 keyword: micro saas ideas
 audience: SaaS makers
