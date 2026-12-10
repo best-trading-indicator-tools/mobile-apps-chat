@@ -89,6 +89,7 @@ import xScoutDec06Provenance from '../content/research/x-for-you-scout-2026-12-0
 import xScoutDec08Provenance from '../content/research/x-for-you-scout-2026-12-08-provenance.json';
 import xScoutDec09Provenance from '../content/research/x-for-you-scout-2026-12-09-provenance.json';
 import xScoutDec10Provenance from '../content/research/x-for-you-scout-2026-12-10-provenance.json';
+import xScoutDec10EveningProvenance from '../content/research/x-for-you-scout-2026-12-10-soir-provenance.json';
 import markOfferguyProvenance from '../content/research/mark-builds-brands-offerguy-2026-12-09-provenance.json';
 import ladderJobsProvenance from '../content/research/intelligent-artifice-marketingmax-sprout-2026-12-10-provenance.json';
 import gregAgentsGuideProvenance from '../content/research/greg-isenberg-ai-agents-guide-provenance.json';
@@ -2650,4 +2651,23 @@ test('Dec 10 LADDER deep dive and Steve Jobs launch notes answer their scenarios
   }
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How long should my app onboarding be?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('Dec 10 evening X scout notes (Perdriau budget winner, Lorenzo AI-first production) answer their scenarios and stay credited', async () => {
+  const ids: string[] = xScoutDec10EveningProvenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 2);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+  }
+  const [perdriau, lorenzo] = ids.map(id => sources.find(n => n.id === id)!);
+  for (const note of [perdriau, lorenzo]) {
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /Not a Sauce mentor's own experience\.$/);
+  }
+  assert.match(perdriau.summary, /creative testing feature/);
+  assert.match(lorenzo.limits, /8b5cf01c9c2da96a/);
+  assert.equal(xScoutDec10EveningProvenance.founderDocuments[0].slug, 'mau-baron');
+  assert.equal(xScoutDec10EveningProvenance.assets.length, 0);
 });

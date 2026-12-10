@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-10",
+ "label": "shared general knowledge / paid ads budget distribution (one ad takes the ad set's spend, Nathan Perdriau), paid ads production choice and animated ads (Lorenzo Pravata); mentor library / Mau Baron (remaking viral videos, fall 2026 originality rules) (X For You scout 2026-12-10 evening)",
+ "requestedBy": "The X For You scout report of 2026-12-10 evening (output/x-for-you-scout/2026-12-10-soir.md) marked items 1 to 3 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects in that report were not ingested.",
+ "coverage": "All read in full via the FxTwitter mirror on 2026-12-10. Nathan Perdriau: long post of 2026-12-10, no images. Lorenzo Pravata: two posts of 2026-12-10 (production choice with a 13.5 s video not reviewed; animated-ads list, text only). Mau Baron: X article of 2026-12-10, full text; the prompt images and linked kit were not reviewed.",
+ "authorGate": "Nathan Perdriau: bio '$1.2B+ generated for DTC brands', says his team manages $300-400M a year of Meta spend; on the scout watchlist; self-reported; sells audits. Lorenzo Pravata: bio '$100M+ revenue generated for clients', agency owner, on the watchlist; self-reported. Mau Baron: Sauce roster mentor; the article is sponsored by Enrich Labs (paid remake tool), which Sauce does not repeat.",
+ "notes": [
+  "nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10",
+  "lorenzo-pravata-ai-first-new-angles-real-actors-for-winners-animated-ads-2026-12-10"
+ ],
+ "founderDocuments": [
+  {
+   "slug": "mau-baron",
+   "id": "mau-baron-remake-viral-videos-ai-guide-2026-12-10",
+   "url": "https://x.com/maubaron/status/2131057734518784088"
+  }
+ ],
+ "updatedNotes": [],
+ "comparison": {
+  "nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10": "New angle on a known pattern: complements nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05, gessica-meta-2026-creative-testing and the spend-concentration notes in the paid course. No conflict found.",
+  "lorenzo-pravata-ai-first-new-angles-real-actors-for-winners-animated-ads-2026-12-10": "Complements lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08. Context-dependent difference with Mau Baron's 8b5cf01c9c2da96a (human winners before AI variations): both kept; proposed test is the same new angle as an AI and a creator version in one ad set, judged on cost per payer.",
+  "mau-baron-remake-viral-videos-ai-guide-2026-12-10": "Complements his own 3742fd1170fc1f3f and 68e7fb5f360363fc; consistent with zach-rance-remake-winners-three-versions-spider-web and jeremy-pitault-1633-app-videos-variance-repeat-formats-2026-11-19 (never republish the same file). The dated TikTok, YouTube and Instagram originality rules are his summary and were not checked against official announcements; next step: verify them against the platforms' own posts at the next knowledge pass."
+ },
+ "course": {
+  "nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10": "Updated paid > creative-testing > A few ads carry the account.",
+  "lorenzo-pravata-ai-first-new-angles-real-actors-for-winners-animated-ads-2026-12-10": "Updated paid > creative-testing > Test concepts, not tiny variations (with Mau Baron's opposite order cited).",
+  "mau-baron-remake-viral-videos-ai-guide-2026-12-10": "Updated organic > When something hits, repeat it the right way."
+ },
+ "assets": []
+}

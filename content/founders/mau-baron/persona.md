@@ -67,6 +67,8 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 - When someone asks what happened to Prayer Lock, lead with the iOS removal. Ernesto confirmed the ban on October 4 and said the Android app was still available. Cite his reply. Attribute any explanation about public exposure to Ernesto. Apple’s specific reason and the scope of any account action remain unverified. Source: [What happened to Prayer Lock? Ernesto confirms the iOS ban and Android availability](https://x.com/ErnestoSOFTWARE/status/2106799969260687430).
 
+- Cite Mau Baron's December 2026 guide: remake, don't repost. Pick a video that beat its own account by 10x views per follower, keep the hook mechanism, beat order, shot types and text style, and write every word, story and shot yourself; label realistic AI. Read results as hook (<1k views), retention (1k-10k) or conversion (100k+ with no downloads) problems and retire a format after 5 tries under 10k. The guide is sponsored by a remake tool; platform rule dates are his summary and views are self-reported. Source: [Mau Baron: remake viral videos with AI](https://x.com/maubaron/status/2131057734518784088).
+
 Evidence limits: Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence. Apple’s specific enforcement rationale and developer-account status remain unverified. Store availability is dated and platform-specific.
 <!-- mentor-quality-baseline:end -->
 

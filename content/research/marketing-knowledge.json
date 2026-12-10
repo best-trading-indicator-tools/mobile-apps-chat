@@ -39749,5 +39749,84 @@
         "decision": "How should I present and demo my product at launch?"
       }
     ]
+  },
+  {
+    "id": "nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10",
+    "title": "Nathan Perdriau: when one ad takes almost all of an ad set's Meta budget, make more ads like it; doing nothing is second; force spend only with Meta's creative testing tool; never relaunch the ad set without the winner",
+    "author": "Nathan Perdriau (@PerdriauNathan), DTC paid-ads operator ('$1.2B+ generated for DTC brands through paid ads', bio; says his team manages $300-400M a year of Meta spend)",
+    "url": "https://x.com/PerdriauNathan/status/2131037996669341831",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-10",
+    "coverage": "X long post (2026-12-10 14:47 UTC; about 1,257 views and 25 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-10. No images or thread.",
+    "topics": [
+      "Meta ads",
+      "budget distribution",
+      "ad set spend skew",
+      "forcing spend",
+      "creative testing tool",
+      "ad set relaunch"
+    ],
+    "activationTopics": [
+      "perdriau",
+      "relaunch"
+    ],
+    "activationPhrases": [
+      "one ad takes all the budget in my ad set",
+      "one ad eats all the spend",
+      "other ads in the ad set don't spend",
+      "force spend on my other ads",
+      "turn it off to test the others",
+      "meta creative testing tool",
+      "relaunch the ad set without the winner"
+    ],
+    "summary": "Nathan Perdriau (10 Dec 2026) answers a common Meta situation: a brand launches an ad set with 4 ads, 1 ad takes almost all the budget and the other 3 barely spend. Moving the spend is the wrong call about 95% of the time, he says. His four paths from best to worst: 1) Make more ads like the one taking the spend. Meta is telling you which message lands, so lock the angle, persona and offer and change one thing at a time: a new hook, a new format (for example a video version of a winning static) or a new creator reading the same script; each new ad gives the winner real competition instead of 3 ads Meta already passed on. 2) Do nothing: leave all 4 running; the ads Meta skips probably would not perform. The exception is when you need a read on one of them, such as a new offer. 3) When you must force spend, use Meta's newer creative testing feature in Ads Manager: pick the ads, set a test budget and Meta splits it evenly, while the winner keeps running and each ad gets clean numbers. 4) Worst: relaunch the ad set without the winner, which turns off the one ad that works and pays full price to test ads Meta already skipped.",
+    "application": "Sauce synthesis for app advertisers: when one video takes the spend in an ad set, brief 3 new ads on its angle, persona and offer that each change only the hook, the format or the creator, and launch them next to it. Leave the others alone unless one carries a new offer or paywall you must read, then use Meta's creative testing tool with a fixed budget and judge each ad on cost per trial and per payer, not on spend share. Proposal.",
+    "limits": "His agency practice on large ecommerce accounts; the 95% figure is his estimate, not published data, and his spend figures are self-reported; he sells audits. Meta's delivery favours ads with early signal, so an ad it skipped can still be good for a different audience: that is what the creative testing tool is for. Complements nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05 (test angle first) and gessica-meta-2026-creative-testing; consistent with the concentration data in the paid course (a few ads carry the account). Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "lorenzo-pravata-ai-first-new-angles-real-actors-for-winners-animated-ads-2026-12-10",
+    "title": "Lorenzo Pravata (Meta ads): ship a brand-new angle as an AI ad first, take the winning script to real actors, and past about $500K a month give proven winners a real-people version; ten rules for animated ads",
+    "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads and performance creative agency owner (Growthub; bio: '$100M+ revenue generated for clients', self-reported)",
+    "url": "https://x.com/lorenzo_pravata/status/2131080755233313024",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-10",
+    "coverage": "Two X posts of 2026-12-10 read in full via the FxTwitter mirror on 2026-12-10: the production-choice post (https://x.com/lorenzo_pravata/status/2131080755233313024, about 328 views, with a 13.5 s video not reviewed) and the animated-ads list (https://x.com/lorenzo_pravata/status/2131031769990169073, about 651 views, 9 bookmarks).",
+    "topics": [
+      "AI ads",
+      "AI UGC",
+      "production choice",
+      "real actors",
+      "creative testing",
+      "animated ads",
+      "cartoon ads",
+      "Pixar style",
+      "ad rejections",
+      "older audiences",
+      "iteration on winners"
+    ],
+    "activationTopics": [
+      "animated",
+      "actors",
+      "pravata"
+    ],
+    "activationPhrases": [
+      "should I make the ad with AI or real actors",
+      "AI ad or real shoot",
+      "when to use real actors in ads",
+      "animated ads on meta",
+      "cartoon ads for my app",
+      "pixar style ad",
+      "how to make animated ads",
+      "AI first then real actors"
+    ],
+    "summary": "Lorenzo Pravata (10 Dec 2026) on how his agency picks the production for a script: a brand-new angle can go out as an AI version first, because a real shoot takes 3 to 4 weeks and costs the client the same, so the AI version mostly buys time; for buyers over 60 they lean on AI because those buyers usually cannot tell and it allows more versions; once a script wins on Meta it goes into their studio with real actors and a new format; past about $500K a month in spend, the proven winners also get a real-people version. Real-people versions hit less often, but when they hit the winners can be huge. In a second post he lists rules for animated ads: animate what a camera cannot reach (bones, blood, the gut); give the problem a face and let it talk; one character for every alternative the buyer already tried and one for the product; get the selling details right (a senior dog has to look senior) while background props can be a bit off; Pixar style usually beats other styles for them, but pick the style that fits the angle; open on the trigger moment, the day it went wrong; keep the script that already sold and change only the look; pick a style her feed has not shown her (an old storybook look for women over 60); push the script further, since a brand told him animated ads get rejected far less.",
+    "application": "Sauce synthesis for app ads: test a new angle as an AI or animated version first to learn fast, then reshoot the winning script with real creators or users before scaling it hard; turn a proven script into an animated version to refresh a tired winner, and give the problem (the habit, the bill, the craving) a talking character. Label realistic AI as each platform requires and never present a synthetic person as a real customer or reviewer. Proposal.",
+    "limits": "Agency practice on ecommerce Meta accounts with no published hit rates; the $500K threshold and the 'animated ads get rejected far less' remark are his and a client's impressions; leaning on AI because older buyers 'can't tell' is not a reason Sauce coaches: disclose AI where required. Context-dependent difference with Mau Baron's 8b5cf01c9c2da96a (human creative winners before AI variations): Lorenzo starts new angles in AI for speed, Mau finds winners with humans first; a fair test is the same new angle as an AI and a creator version in one ad set, judged on cost per payer. Complements lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

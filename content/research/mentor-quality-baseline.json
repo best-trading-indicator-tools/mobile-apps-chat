@@ -5098,6 +5098,22 @@
         "question": "How should I present and demo my app at launch so people get it?",
         "guidance": "Cite MarketingMax's summary of Steve Jobs: describe it as things people already use (iPod, phone, Internet communicator), turn the big number into a daily one (20,000 iPhones a day), only demo what survived rehearsal, keep one surprise for the end, and launch one thing.",
         "answerBoundary": "A secondhand summary of keynote anecdotes, not measured launch results; in a short social video the strongest moment still comes first."
+      },
+      {
+        "sourceId": "nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2131037996669341831",
+        "sourceTitle": "Nathan Perdriau: one ad takes the whole ad set budget",
+        "question": "One ad in my Meta ad set takes almost all the budget and the other 3 barely spend. Should I turn it off to test the others?",
+        "guidance": "Cite Nathan Perdriau: no. Best is to make more ads like the winner (same angle, persona and offer, change only the hook, format or creator); second is to leave the others alone; if you must read one, such as a new offer, use Meta's creative testing tool with a fixed budget; relaunching the ad set without the winner is the most expensive way to learn.",
+        "answerBoundary": "His agency practice on ecommerce accounts; the 95% figure is his estimate. Judge app ads on cost per trial and payer."
+      },
+      {
+        "sourceId": "lorenzo-pravata-ai-first-new-angles-real-actors-for-winners-animated-ads-2026-12-10",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2131080755233313024",
+        "sourceTitle": "Lorenzo Pravata: AI first for new angles, real actors for winners",
+        "question": "Should I make my next app ad with AI or pay for a real shoot with actors?",
+        "guidance": "Cite Lorenzo Pravata: put a brand-new angle out as an AI version first because a shoot takes 3-4 weeks, then take the script that wins on Meta to real actors in a new format; past about $500K a month of spend, give proven winners a real-people version, which hits less often but can win big. Label realistic AI as the platform requires.",
+        "answerBoundary": "Agency practice without hit rates; Mau Baron prefers human winners before AI variations, so test both on one angle."
       }
     ]
   },
@@ -7331,6 +7347,14 @@
           "answerBoundary": "Attribute any explanation about public exposure to Ernesto. Apple’s specific reason and the scope of any account action remain unverified.",
           "sourceUrl": "https://x.com/ErnestoSOFTWARE/status/2106799969260687430",
           "sourceTitle": "What happened to Prayer Lock? Ernesto confirms the iOS ban and Android availability"
+        },
+        {
+          "sourceId": "mau-baron-remake-viral-videos-ai-guide-2026-12-10",
+          "question": "Can I copy a viral TikTok for my app, and how do I avoid being flagged as reused content?",
+          "guidance": "Cite Mau Baron's December 2026 guide: remake, don't repost. Pick a video that beat its own account by 10x views per follower, keep the hook mechanism, beat order, shot types and text style, and write every word, story and shot yourself; label realistic AI. Read results as hook (<1k views), retention (1k-10k) or conversion (100k+ with no downloads) problems and retire a format after 5 tries under 10k.",
+          "answerBoundary": "The guide is sponsored by a remake tool; platform rule dates are his summary and views are self-reported.",
+          "sourceUrl": "https://x.com/maubaron/status/2131057734518784088",
+          "sourceTitle": "Mau Baron: remake viral videos with AI"
         }
       ],
       "reviewedAt": "2026-11-03",
