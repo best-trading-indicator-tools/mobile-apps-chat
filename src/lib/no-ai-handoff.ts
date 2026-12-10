@@ -17,8 +17,8 @@ export function handoffPrompt(mentors: { name: string; slug: string }[], questio
 }
 
 export const HANDOFF_ASSISTANTS = [
-  { id: 'chatgpt', name: 'ChatGPT', href: (prompt: string) => 'https://chatgpt.com/?q=' + encodeURIComponent(prompt) },
   { id: 'claude', name: 'Claude', href: (prompt: string) => 'https://claude.ai/new?q=' + encodeURIComponent(prompt) },
+  { id: 'chatgpt', name: 'ChatGPT', href: (prompt: string) => 'https://chatgpt.com/?q=' + encodeURIComponent(prompt) },
 ] as const;
 
 type FreeTool = { href: string; label: string; test: RegExp };

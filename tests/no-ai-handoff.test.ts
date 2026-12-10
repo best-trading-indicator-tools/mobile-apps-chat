@@ -14,7 +14,7 @@ test('the handoff prompt names every mentor, links their research and carries th
 });
 
 test('assistant links open a prefilled chat', () => {
-  const [chatgpt, claude] = HANDOFF_ASSISTANTS;
+  const [claude, chatgpt] = HANDOFF_ASSISTANTS;
   assert.equal(chatgpt.href('a b&c'), 'https://chatgpt.com/?q=a%20b%26c');
   assert.equal(claude.href('hi'), 'https://claude.ai/new?q=hi');
 });
