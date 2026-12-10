@@ -42,6 +42,8 @@ export const DATA_SOURCES = [
     links: [{ name: 'Appfigures', url: 'https://help.appfigures.com/en/article/appfigures-for-ai-agents-1chf6wf/' }], caution: 'Competitor estimates need an Appfigures plan with public data access.' },
   { id: 'creators', label: 'Creators & viral posts', gives: 'Creators by niche, audience and average views, viral TikTok posts with their hooks, and any public account’s recent posts.', status: 'Official MCPs',
     links: [{ name: 'TopYappers', url: 'https://www.topyappers.com/tools/mcp' }, { name: 'Influencers Club', url: 'https://influencers.club/find-influencers-with-claude/' }] },
+  { id: 'ugc-examples', label: 'Real brand UGC', gives: 'About 17,000 real brand UGC posts from TikTok and Instagram with views, saves, hooks and transcripts, searchable by brand, hook type, style and creator size.', status: 'Official MCP',
+    links: [{ name: 'UGC Formats', url: 'https://www.ugcformats.com/mcp' }, { name: 'Setup steps', url: 'https://www.ugcformats.com/mcp/setup.md' }], caution: 'Each person connects their own free UGC Formats account (OAuth sign-in, no API key; about 100 posts a day per account). Sauce has no shared access. View counts are dated public counts, not downloads or sales.' },
   { id: 'youtube', label: 'YouTube', gives: 'Video search, views and public comments, plus retention and traffic sources for your own channel.', status: 'Official APIs',
     links: [{ name: 'Data API', url: 'https://developers.google.com/youtube/v3' }, { name: 'Analytics API', url: 'https://developers.google.com/youtube/analytics' }], caution: 'Google has no official YouTube MCP server. Community servers wrap these APIs with your own key, so review the code first.' },
   { id: 'meta-ads', label: 'Meta Ads', gives: 'Spend, installs, cost per result and ad-level results across Facebook and Instagram.', status: 'Official MCP',
@@ -184,6 +186,10 @@ export const PROMPT_EXAMPLES: PromptExample[] = [
   {
     id: 'viral-hooks-data', label: 'Hooks from what’s already viral', category: 'data', mentors: ['jacob-rodri', 'julia-pintar', 'david-attias'], sources: ['creators'],
     text: 'Use TopYappers to pull the 30 most viral TikTok posts in my category and country from the last 30 days: opening hook, views, creator followers and sound. Keep the list in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Jacob Rodri: what the patterns say about demand. Julia Pintar: which hook structures repeat and how to brief creators on them. David Attias: which feature of my app could carry the same format with the sound off. Finish with five hooks to test this week, each linked to the post that inspired it. My app, category and country: [add context].',
+  },
+  {
+    id: 'ugc-examples-data', label: 'Real UGC examples for my app', category: 'data', mentors: ['aaron-paul', 'julia-pintar', 'david-attias'], sources: ['ugc-examples'],
+    text: 'Use UGC Formats to find four real brand UGC posts I could adapt for my app: first a brand in my category, else the closest brands by the same on-screen payoff (scan and get an answer, before and after, a number going up), sorted by reach. Open each post for its hook and transcript, keep the links in this conversation and send Sauce only a short topic. Then use Sauce with three mentors. Aaron Paul: which one to script first for a small creator roster and how to tell, after 5-8 videos, whether the format works. Julia Pintar: the hook structure each one uses and a brief a creator could shoot. David Attias: which moment of my app carries the same payoff on screen. Finish with four first lines to test, each linked to the post it adapts. My app, audience and country: [add context].',
   },
   {
     id: 'meta-ads-creative-data', label: 'Which ads earn more budget?', category: 'data', mentors: ['alex-vech', 'mau-baron', 'julia-pintar'], sources: ['meta-ads'],

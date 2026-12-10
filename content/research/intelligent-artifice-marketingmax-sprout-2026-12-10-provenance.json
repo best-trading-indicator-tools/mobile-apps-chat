@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-10",
+  "label": "shared general knowledge / app growth case study (fitness apps): live-ops content cadence, premium pricing, no-card trial, web quiz, celebrity and Apple-feature lift, Meta partnership-ad machine, cohort-repaid ad financing (Shamanth Rao, Intelligent Artifice); launch presentation and demo craft (MarketingMax on Steve Jobs); Aaron Paul mentor library / UGC Day 0 playbook (re-read, record enriched)",
+  "requestedBy": "David's scheduled task 'sauce-add-3-sources-dec10' flagged three resources as good sauce for the shared marketing library.",
+  "sources": [
+    {
+      "url": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+      "author": "Shamanth Rao (Intelligent Artifice)",
+      "publishedAt": "2026-12-09",
+      "what": "Substack article 'How LADDER dethroned MyFitnessPal as the #1 top-grossing fitness app in the US', read in full in David's signed-in Chrome on 2026-12-10 down to the sources list",
+      "counters": "7 likes when read"
+    },
+    {
+      "url": "https://x.com/MarketingMax/status/2130746916170338338",
+      "author": "MarketingMax.com (@MarketingMax)",
+      "publishedAt": "2026-12-09T19:30:26Z",
+      "what": "X post 'Steve Jobs on how to launch anything:' with one text-card image; no thread (the author's only reply promotes his newsletter)",
+      "counters": "about 2,530 views, 63 bookmarks, 44 likes when read"
+    },
+    {
+      "url": "https://prep-ai.typeform.com/to/X7g0nh6E",
+      "author": "Aaron Paul (Sprout)",
+      "publishedAt": "2026-05-26",
+      "what": "Sprout UGC Playbook Part 1, 'Zero to One' (40-page PDF, v1.0). David supplied a copy by Dropbox link; it was downloaded to an isolated scratch folder and all 40 pages were read with pdftotext. The share link is not stored here; the public form URL stays the citation."
+    }
+  ],
+  "authorGate": "Shamanth Rao is not a Sauce persona; the newsletter launched two days before the post; data are third-party estimates (Appfigures, Ad Library) and public filings, named in the article. MarketingMax is a newsletter/media account, not a primary source on Jobs. Aaron Paul is an existing Sauce mentor (content/founders/aaron-paul), so his playbook stays in his library, not shared knowledge.",
+  "notes": [
+    "intelligent-artifice-ladder-live-ops-premium-price-no-card-trial-2026-12-09",
+    "intelligent-artifice-ladder-meta-ad-machine-partnership-ads-2026-12-09",
+    "intelligent-artifice-ladder-customer-value-fund-ad-financing-2026-12-09",
+    "marketingmax-steve-jobs-how-to-launch-anything-2026-12-09"
+  ],
+  "updatedNotes": [
+    "content/founders/aaron-paul/library.json: new document for the same PDF (duplicate source) with the DM template and funnel, week-one steps, contract clauses, CPM ladder, hook data, organic-vs-ad and logo details; the original record 5e359bad9b5ac063 is unchanged so it stays within the comparison budget"
+  ],
+  "persona": "None created.",
+  "assets": [
+    {
+      "visualId": "intelligent-artifice-ladder-weekly-revenue-race",
+      "originalFile": "https://substack-post-media.s3.amazonaws.com/public/images/3b842f10-3e4c-417f-95b2-f3679e1d43e1_3200x1720.png",
+      "originalSha256": "2c54e251d02baac95bbcb84dfaf14da1d57336732f6f5c8d178dd838d3eed12b",
+      "path": "public/research/intelligent-artifice-ladder/weekly-revenue-vs-myfitnesspal-strava.webp",
+      "width": 3200,
+      "height": 1720,
+      "savedSha256": "f9c30e15eb83ff2fcf5520cff9d8d100bb44ef41dbc9b5a9d6865808a7e63063",
+      "decodedPixelsSha256": "231be6868a9c8392c4eb9fd110178b5e212d46e87ee9ae0b5006ce936a8a3eb1",
+      "originalLanguage": "English",
+      "transformation": "Full original decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical. No crop, no cleanup.",
+      "visualReview": "Chart title, subtitle, three labelled lines, annotations (January 2.6x, August 17 weeks, Black Friday +19%), end values and the Appfigures source line all legible; English; no presenter panel.",
+      "reviewed": "2026-12-10"
+    },
+    {
+      "visualId": "intelligent-artifice-ladder-meta-ads-by-advertiser",
+      "originalFile": "https://substack-post-media.s3.amazonaws.com/public/images/221c1cd4-f803-49d2-9688-c0db536cb805_3200x1400.png",
+      "originalSha256": "7bba0cbb6d78c4f4cade123350361a8a9b99e18c692c292bb51afe8159c6902c",
+      "path": "public/research/intelligent-artifice-ladder/meta-ads-by-advertiser-name.webp",
+      "width": 3200,
+      "height": 1400,
+      "savedSha256": "cb95d44a73276c8d3fd8cc97d321e4843f5dab7bcfd8663c909eeaa39369983d",
+      "decodedPixelsSha256": "c519a1703f4ed9b6f9f6c73277b8c2dfe4120cf5e76afca21058d0dfaa1a09e6",
+      "originalLanguage": "English",
+      "transformation": "Full original decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical. No crop, no cleanup.",
+      "visualReview": "Six bars with names and counts (46, 35, 30, 26, 24, 70), legend note on partnership ads and the MyFitnessPal comparison, source line; English.",
+      "reviewed": "2026-12-10"
+    },
+    {
+      "visualId": "intelligent-artifice-ladder-ad-financing-100-dollars",
+      "originalFile": "https://substack-post-media.s3.amazonaws.com/public/images/898a4d5d-efd8-415f-a8a8-50ac0fd66cb3_1754x1064.png",
+      "originalSha256": "65c4d9e232b79c25fd679c615309283640da8dd26447a4091630263fb5f3aa40",
+      "path": "public/research/intelligent-artifice-ladder/ad-financing-100-dollars.webp",
+      "width": 1754,
+      "height": 1064,
+      "savedSha256": "2d3af94344fb82c50eff1d64f534d0eb193f73fdb1f4b96feb3d90d054e8358c",
+      "decodedPixelsSha256": "1a6fb8da40d28fabd911ec1bdf17db15bf858e10de3225020b5066a0a8391bd0",
+      "originalLanguage": "English",
+      "transformation": "Full original decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical. No crop, no cleanup.",
+      "visualReview": "Eight-row table, both columns complete; English.",
+      "reviewed": "2026-12-10"
+    },
+    {
+      "visualId": "intelligent-artifice-ladder-ad-financing-payback-scenarios",
+      "originalFile": "https://substack-post-media.s3.amazonaws.com/public/images/b253054b-25b7-439f-9305-91f6c98aedaf_2400x864.png",
+      "originalSha256": "19984590fe1b7971d134c1ef7f9d4738f955d112fecc621e6996a8a7620d2fba",
+      "path": "public/research/intelligent-artifice-ladder/ad-financing-payback-scenarios.webp",
+      "width": 2400,
+      "height": 864,
+      "savedSha256": "d3b1c1976563829eacd255d3d2854fe77c7e1b3502d0b9da83ac1d6e3764a3e4",
+      "decodedPixelsSha256": "d37050db60eec9007c1cc54c2d441d2ee748179640e7963d5c6532be39bf6c48",
+      "originalLanguage": "English",
+      "transformation": "Full original decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical. No crop, no cleanup.",
+      "visualReview": "Four scenario rows with ROAS, premium and both profit columns complete; English.",
+      "reviewed": "2026-12-10"
+    },
+    {
+      "visualId": "marketingmax-steve-jobs-launch-card",
+      "originalFile": "https://pbs.twimg.com/media/HZHvBlfWYAAJwkz.jpg?name=orig",
+      "originalSha256": "3f83d00cf1fe3ff7feb84aff196c8842f754e915ab57442de4e971393f7d9361",
+      "path": "public/research/marketingmax-jobs-launch/steve-jobs-how-to-launch-anything.webp",
+      "width": 1999,
+      "height": 1999,
+      "savedSha256": "7a98a5420b3a6f88e370ebfd36932514e46da02e07880ce4790ecd4e5626373e",
+      "decodedPixelsSha256": "c601695f6a8d9f08700449ce4b975eb5150552da3f17b80001840166a3c689c4",
+      "originalLanguage": "English",
+      "transformation": "Full original decoded to RGB and losslessly encoded to WebP; decoded pixels verified identical. No crop, no cleanup.",
+      "visualReview": "Five headed sections of three bullets each, all legible; English; no credit or presenter panel.",
+      "reviewed": "2026-12-10"
+    }
+  ],
+  "excluded": [
+    {
+      "sourceVideo": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+      "reason": "The price comparison chart (LADDER vs category median) was not saved: its printed source line names a publisher Sauce answers must never name, and the same prices are in the note text. Other charts (rank history, downloads, revenue per download, Duff and App of the Year daily plots, ad screenshots, onboarding captures) repeat numbers already in the notes or show third-party ad creatives and people; not saved."
+    },
+    {
+      "sourceVideo": "Sprout UGC Playbook Part 1 (PDF)",
+      "reason": "No new visuals: the PDF's figures (three-month arc, DM funnel, pay curve, cost tiers, skit beat table) are diagrams of numbers now in the library text, and two pages show screenshots of other people's accounts and DMs."
+    }
+  ],
+  "comparison": {
+    "intelligent-artifice-ladder-live-ops-premium-price-no-card-trial-2026-12-09": "Context-dependent with growth-gems-start-with-hard-paywall-and-trial and growth-gems-when-a-hard-paywall-fits (hard paywall / card-up-front): LADDER's no-card week fits value that builds over days, backed by financing for more trial starts. Complements growth-gems-web-to-app-when-and-how and the earlier LADDER founder-talk visuals (podcast-visual-ladder-workouts-retention, ladder-willingness-to-pay, ladder-pmf-survey: the 80% PMF score here is a later reading than the 50% 'very disappointed' in that chart, so the article supplies the newer figure). Celebrity: the author reverses his own April 2026 view; no other library note measured a celebrity lift. No conflict found.",
+    "intelligent-artifice-ladder-meta-ad-machine-partnership-ads-2026-12-09": "Complements gessica-meta-2026-account-structure, hector-serrano-creator-customer-fit and tom-gorecki-swipe-why-not-rip-top-library-ads-2026-12-06; agrees with mark-builds-brands-concept-thinking-over-creative-volume-2026-12-08 (several ads per concept). No conflict found.",
+    "intelligent-artifice-ladder-customer-value-fund-ad-financing-2026-12-09": "No existing note on cohort-repaid ad financing. Complements jeremy-haynes-upfront-cash-payback and growth-gems-plan-mix-and-premium-options. No conflict found in the material checked.",
+    "marketingmax-steve-jobs-how-to-launch-anything-2026-12-09": "Complements andrey-chernyshuk-launch-video-storyboards-2026-11-17 and the x-launch-top100-2026 notes. Context-dependent: 'save something for the end' vs the AGENTS.md / earned-attention rule of the strongest moment first in short launch videos; the note states when each applies.",
+    "aaron-paul 5e359bad9b5ac063": "Duplicate of the record filed on 2026-11-03; same author and version (v1.0, May 2026). Added detail only; no change of position, so the recency rule does not apply."
+  },
+  "course": {
+    "intelligent-artifice-ladder-customer-value-fund-ad-financing-2026-12-09": "Updated paid › ready-to-pay › Keep cash for the payback window: one paragraph on cohort-repaid ad financing.",
+    "intelligent-artifice-ladder-meta-ad-machine-partnership-ads-2026-12-09": "Updated paid › creative-testing › Find angles cheaply and keep the promise: one paragraph on searching a competitor's domain in the Ad Library.",
+    "intelligent-artifice-ladder-live-ops-premium-price-no-card-trial-2026-12-09": "Left out: a single-company case on third-party estimates; its pricing and trial points overlap what the price and paywall steps already teach, and no chapter covers live-ops cadence with enough sourced material yet. Stays in chat knowledge.",
+    "marketingmax-steve-jobs-how-to-launch-anything-2026-12-09": "Left out: secondhand keynote anecdotes with no app results; launch presentation is not a course step.",
+    "aaron-paul 5e359bad9b5ac063": "No change: organic › creators already cites Aaron's playbook; the added details are operational specifics, not a new decision."
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-09",
-  "count": 460,
+  "reviewedAt": "2026-12-10",
+  "count": 465,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -21558,6 +21558,298 @@
           "stage": "monetization",
           "kind": "comparison",
           "decision": "Which offer tactics should I use, and which should I drop?"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-artifice-ladder-live-ops-premium-price-no-card-trial-2026-12-09",
+      "title": "Shamanth Rao on LADDER: how a $29.99/month coach-led fitness app passed MyFitnessPal on Black Friday — a weekly 'Drop' and six-week seasons as live ops, a price sold against a personal trainer, and a web quiz into a 7-day no-card trial billed by Apple",
+      "author": "Shamanth Rao (Intelligent Artifice, Substack newsletter of consumer-app deep dives launched December 2026); app growth consultant who says he worked on a daily crossword game scaled to $1.5M a month of profitable spend and runs public ad roasts",
+      "url": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
+      "coverage": "Substack article by Shamanth Rao, 9 Dec 2026, read in full in David's Chrome on 10 Dec 2026 (data: Appfigures US App Store estimates, Meta Ad Library captures, joinladder.com, filings, founder talks; provenance file intelligent-artifice-marketingmax-sprout-2026-12-10). This note: product, price, onboarding, Duff, App of the Year, Black Friday.",
+      "topics": [
+        "LADDER",
+        "fitness apps",
+        "premium pricing",
+        "live ops",
+        "retention",
+        "content cadence",
+        "seasons",
+        "App Store in-app events",
+        "no-card free trial",
+        "web quiz",
+        "celebrity endorsement",
+        "App of the Year",
+        "Black Friday"
+      ],
+      "activationTopics": [
+        "ladder",
+        "myfitnesspal",
+        "strava",
+        "seasons",
+        "drop"
+      ],
+      "activationPhrases": [
+        "how did ladder grow",
+        "ladder fitness app",
+        "charge more than competitors",
+        "price higher than the category",
+        "should my trial ask for a card",
+        "free trial without a credit card",
+        "do celebrity endorsements work",
+        "does an apple feature move downloads",
+        "app of the year finalist",
+        "in-app events on the app store",
+        "black friday for subscription apps",
+        "give users a reason to come back every week",
+        "web quiz then app store"
+      ],
+      "summary": "Shamanth Rao's 9 Dec 2026 deep dive (Appfigures estimates, US App Store, after fees). On Black Friday 2026 LADDER made about $497K (+155% vs its normal day) while MyFitnessPal fell 4% to $219K, and it held #1 top-grossing in US Health & Fitness for six days before MyFitnessPal took it back; it has out-earned Strava every week since August. Launched in 2020 at $60/month with 1:1 coach chat, its paid ads failed; about 100 interviews and a 500-response survey showed people outside coaches' audiences compared it to Spotify and Netflix, so it moved to $29.99 and team programs. In 2023 coach videos run as TikTok ads took it from 9,000 to 50,000+ payers. 1) Live ops: every Sunday each coach 'drops' the next 7 days of workouts for the team, members post in team chat, and six-week named series start on Mondays every two months or so, listed as App Store 'NEW SEASON' events. That gives a reason to start now, something new each week and a next series when one ends. No churn figure is published; the founder showed six-month retention rising with workouts done in the trial and first paid week, and an 80% 'very disappointed' PMF score. 2) Price: $29.99/month or $179.99/year against a $9.99/$39.94 category median and MyFitnessPal's $19.99, sold against a personal trainer (17 of its newest 100 ads). 3) Onboarding: a ~15-question web quiz matches a coach and team, takes an email and hands off to the App Store (no web paywall; quiz answers fed ad platforms as conversion events), then 7 days free with no card and the paywall on day 7; 349 of 351 ads promise 'no credit card'. In 2023, 30% of paywall viewers chose the annual plan. 4) Hilary Duff (Apr 2026): downloads doubled in five days and tripled in the next ten, with MyFitnessPal and Strava as controls; Rao says he was wrong to doubt celebrities, adding that it works only if the brand keeps the celebrity in its ads (10 of the top 15 seven months later). 5) App of the Year finalist: no lift, but the line was in 258 of 263 ads. 6) Black Friday: no discount in the ads, a 50%-off-month-one site banner paid through Apple offer codes, trials timed to end that weekend. Risks: four coaches run over half the ads, little AI creative volume, January (MyFitnessPal $13.3M vs LADDER $5.2M in January 2026).",
+      "application": "Sauce synthesis: if your app is a tool that looks the same every week, add a dated content cadence (weekly drop, named multi-week season with a start date, App Store in-app event per season) and test it against plain feature releases on week-4 and week-12 retention. Price against the expensive human alternative, not against other apps, once interviews show who you replace. A no-card trial needs more trial starts and a strong first week, so measure workouts or core actions done in the trial. A celebrity is worth testing only if you can put them into most of your ads for months. Proposal.",
+      "limits": "Appfigures US App Store estimates only (web payments excluded); retention claims are the founder's, no churn published; Duff and award reads are before/after with two competitors as controls, not experiments. Context-dependent with growth-gems-start-with-hard-paywall-and-trial (card-up-front or hard paywall): LADDER's no-card week fits value built over days, with financing for more trial starts. Complements growth-gems-web-to-app-when-and-how and the LADDER founder-talk notes (podcast-visual-ladder-workouts-retention). Test: 8 weeks, half of new users get a dated 4-week program starting Monday; compare day-30 retention and trial-to-paid. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "intelligent-artifice-ladder-weekly-revenue-race",
+          "title": "LADDER passed Strava in August and MyFitnessPal in Black Friday week: estimated weekly US App Store revenue, Dec 2025-Nov 2026",
+          "url": "https://gimmethesauce.com/research/intelligent-artifice-ladder/weekly-revenue-vs-myfitnesspal-strava.webp",
+          "basis": "reported",
+          "topics": [
+            "LADDER",
+            "fitness apps",
+            "Black Friday",
+            "revenue",
+            "competitors"
+          ],
+          "caption": "Shamanth Rao's chart of Appfigures weekly estimates (US App Store, after fees): MyFitnessPal 2.6x LADDER in January; LADDER ahead of Strava every week from August (17 in a row) and ahead of MyFitnessPal in Black Friday week, 22-28 Nov ($1.85M vs $1.55M, +19%; Strava $798K).",
+          "publisher": "Intelligent Artifice",
+          "speaker": "Shamanth Rao",
+          "stage": "strategy",
+          "kind": "chart",
+          "decision": "How fast can a premium-priced challenger catch the category leader, and when?"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-artifice-ladder-meta-ad-machine-partnership-ads-2026-12-09",
+      "title": "Shamanth Rao on LADDER's Meta ads: 231 active ads under 35 names, mostly partnership ads from coaches and creators (a celebrity on top, coaches selling dated programs, creators testing tagged angles), and how to see a competitor's real ad volume",
+      "author": "Shamanth Rao (Intelligent Artifice, Substack newsletter of consumer-app deep dives launched December 2026); app growth consultant who says he worked on a daily crossword game scaled to $1.5M a month of profitable spend and runs public ad roasts",
+      "url": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
+      "coverage": "Substack article by Shamanth Rao, 9 Dec 2026, read in full in David's Chrome on 10 Dec 2026; sections on LADDER's Meta ads, from his Ad Library captures.",
+      "topics": [
+        "meta ads",
+        "partnership ads",
+        "creator ads",
+        "ad library research",
+        "competitor ad research",
+        "dated program hooks",
+        "celebrity ads",
+        "fitness apps",
+        "LADDER"
+      ],
+      "activationTopics": [
+        "ladder",
+        "partnership",
+        "coaches"
+      ],
+      "activationPhrases": [
+        "how many ads does my competitor run",
+        "find all of a competitor's ads",
+        "meta ad library competitor",
+        "partnership ads from creators",
+        "run ads from creator pages",
+        "we start monday hook",
+        "date based hook",
+        "how does ladder advertise",
+        "fitness app ads",
+        "celebrity in ads",
+        "how many meta ads",
+        "competitor really runs",
+        "competitor ad volume",
+        "who runs their ads",
+        "competitor's ads in the ad library",
+        "spy on competitor ads"
+      ],
+      "summary": "From a Meta Ad Library capture (30 Nov-1 Dec 2026; 508 ads). 1) Volume hides behind other names: LADDER's own page shows 26 active US ads; searching its web address joinladder.com as a keyword shows 231 under 35 advertiser names, mostly partnership ads from coaches' and creators' pages (MyFitnessPal searched the same way: about 12). Method: search the domain, not the page, sort by impressions, count advertiser names. 2) Three layers. Top: Hilary Duff in 10 of the top 15 ads, on LADDER's page and lent to coaches and creators who use her in their own voice. Middle: coaches selling a program with a start date ('Getting your body back in 40 days', '45 Days Hard... We start Monday May 18th', 'Give me 10 weeks... We start Mon, November 30th'); one coach holds three top-15 places with three openings of one video. Bottom: 79 of the newest 100 ads run under coach or creator names, each link tagged with creator, a Monday drop date, angle (results, real coach, all in one, cost) and hook. 3) Cadence: about 96 new ads in April around the Duff launch, almost none in summer, 185 in November; 43 on 22 Nov before Black Friday week, 47 coach ads on Black Friday. 4) Statics, skits and 'which team should you choose' ads arrived after his March 2026 roast. 5) Since October more ads skip the web quiz and go straight to the App Store. Every ad offers the no-card trial; none offered a Black Friday discount.",
+      "application": "Sauce synthesis: search a competitor's domain in the Ad Library and count partnership-ad names before judging its volume. If you have experts or creators with audiences, run ads from their pages with a dated program hook and tag each link with angle and hook. Proposal.",
+      "limits": "The author's captures; impressions order, no per-ad results; Meta can change partnership-ad reach. Complements gessica-meta-2026-account-structure and tom-gorecki-swipe-why-not-rip-top-library-ads-2026-12-06. No conflict found. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "intelligent-artifice-ladder-meta-ads-by-advertiser",
+          "title": "Search LADDER's page and you see 26 ads; search its web address and you see 231, mostly partnership ads from coaches and creators",
+          "url": "https://gimmethesauce.com/research/intelligent-artifice-ladder/meta-ads-by-advertiser-name.webp",
+          "basis": "observed",
+          "topics": [
+            "meta ads",
+            "partnership ads",
+            "ad library research",
+            "competitor ad research",
+            "LADDER"
+          ],
+          "caption": "Shamanth Rao's count of active US Meta ads linking to joinladder.com on 30 Nov 2026: Kelly Matthews 46, Maia Henry 35, Nicole Winter 30, LADDER's own page 26, Stevie 24, 28 others 70. MyFitnessPal searched the same way: about 12.",
+          "publisher": "Intelligent Artifice",
+          "speaker": "Shamanth Rao",
+          "stage": "acquisition",
+          "kind": "chart",
+          "decision": "How do I see a competitor's real ad volume and who runs its ads?"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-artifice-ladder-customer-value-fund-ad-financing-2026-12-09",
+      "title": "Shamanth Rao on LADDER's $90M ad financing: General Catalyst fronts 80% of monthly marketing spend and is repaid from the cohorts it bought — why fast payback and a high price make it work, and how it magnifies losses",
+      "author": "Shamanth Rao (Intelligent Artifice, Substack newsletter of consumer-app deep dives launched December 2026); app growth consultant who says he worked on a daily crossword game scaled to $1.5M a month of profitable spend and runs public ad roasts",
+      "url": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+      "type": "article",
+      "evidence": "verified",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
+      "coverage": "Substack article by Shamanth Rao, 9 Dec 2026, read in full in David's Chrome on 10 Dec 2026 (data: Appfigures US App Store estimates, Meta Ad Library captures, joinladder.com, filings, founder talks; provenance file intelligent-artifice-marketingmax-sprout-2026-12-10). This note: the financing sections and the author's model.",
+      "topics": [
+        "ad financing",
+        "marketing financing",
+        "revenue-based financing",
+        "customer value fund",
+        "General Catalyst",
+        "non-dilutive funding",
+        "payback period",
+        "CAC payback",
+        "ROAS",
+        "LTV",
+        "annual plan cash",
+        "fundraising",
+        "scaling paid ads",
+        "LADDER"
+      ],
+      "activationTopics": [
+        "financing",
+        "catalyst",
+        "non-dilutive"
+      ],
+      "activationPhrases": [
+        "finance my ad spend",
+        "non dilutive funding for ads",
+        "revenue based financing for apps",
+        "customer value fund",
+        "general catalyst ladder",
+        "borrow money for marketing",
+        "how fast should payback be",
+        "should I raise debt for ads",
+        "fund my paid acquisition"
+      ],
+      "summary": "In November 2024 LADDER announced a $15M Series B (equity; its Form D shows $19.0M sold to 22 investors) and $90M from General Catalyst's Customer Value Fund, which is not equity: each month the fund pays 80% of what LADDER expects to spend on sales and marketing, and LADDER repays it from the revenue of the customers that spending brings in, as they pay. LADDER's terms are private. Rao uses the published terms of IM8 (Prenetics), which signed with the same strategy in July 2026 (SEC 6-K): up to 70% of monthly spend; each month's new customers form a cohort that repays that month's money with no fixed schedule; premium 3.5% if a cohort pays back within 3 months, about 4.7% at 3-6 months, up to 17% at two years or more; repayment capped at 1.17x; no recourse to the company, the fund takes the loss on a cohort that never pays back. His model, assuming IM8-like terms, 3-month payback (the founder said 'low single digit months' in 2023) and 2.5x first-year ROAS after Apple's cut: $100 of LADDER's own cash buys $100 of ads without the fund ($150 profit, 150%) or $500 with it ($1,250 revenue, $414 repaid, $736 profit, 736%). Same ads, same ROAS; only the reach of the company's own money changes. It magnifies both ways: payback in about 9 months (1.5x, 7.6% premium) gives $50 vs $220; about a year (1.0x, 11.5%) gives $0 vs -$46; never (0.6x) gives -$40 vs -$100, the loss capped at the company's own cash. Without the fund a 3-month payback lets the same $100 be re-spent about four times a year; the fund's edge is five times the spend from month one. Two things make it work: the $29.99 price (at a $9.99 category price payback would take about three times as long and the premium climbs) and annual plans (30% chose the $179.99 annual plan at the paywall in 2023, cash that repays on day one). The ad engine was already growing before the money: revenue rose from about $0.86M a month (Dec 2023) to $1.65M (Oct 2024) after the Series A, then jumped after the $90M.",
+      "application": "Sauce synthesis: cohort-repaid marketing financing only pays when your measured payback is short and stable; check 3-, 6- and 12-month cohort ROAS on net revenue (after store fees and refunds) before taking it, and favour annual-plan cash and a higher price that shorten payback. Model the slow-payback rows, not just the base case. Proposal; Sauce gives no financial advice.",
+      "limits": "LADDER's actual cap, premium and term are undisclosed; the model borrows another company's terms (different business, 70% not 80%) and assumes 3-month payback and 2.5x 12-month ROAS that LADDER has not published. Fortune called it a debt deal; the 'no recourse' detail is from IM8's filing. Complements jeremy-haynes-upfront-cash-payback (raise what you can afford per customer with upfront cash) and growth-gems-plan-mix-and-premium-options. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "intelligent-artifice-ladder-ad-financing-100-dollars",
+          "title": "What $100 of LADDER's own cash does with and without the ad financing fund (author's model)",
+          "url": "https://gimmethesauce.com/research/intelligent-artifice-ladder/ad-financing-100-dollars.webp",
+          "basis": "illustrative",
+          "topics": [
+            "ad financing",
+            "payback period",
+            "ROAS",
+            "customer value fund"
+          ],
+          "caption": "Shamanth Rao's model assuming IM8-like terms: ad spend $100 vs $500 (fund adds $400); customer revenue $100 vs $500 by month 3 (1.0x) and $250 vs $1,250 by month 12 (2.5x); $414 repaid ($400 plus 3.5%); LADDER keeps $250 vs $836; profit $150 vs $736; ROI on LADDER's cash 150% vs 736%. Assumed terms, not LADDER's disclosed numbers.",
+          "publisher": "Intelligent Artifice",
+          "speaker": "Shamanth Rao",
+          "stage": "strategy",
+          "kind": "table",
+          "decision": "Should I finance my ad spend, and what does it do to my return?"
+        },
+        {
+          "id": "intelligent-artifice-ladder-ad-financing-payback-scenarios",
+          "title": "The same $100 under four payback speeds: the fund magnifies profit and loss",
+          "url": "https://gimmethesauce.com/research/intelligent-artifice-ladder/ad-financing-payback-scenarios.webp",
+          "basis": "illustrative",
+          "topics": [
+            "ad financing",
+            "payback period",
+            "risk",
+            "customer value fund"
+          ],
+          "caption": "Shamanth Rao's model, first 12 months, revenue after Apple's cut: pays back in 3 months (2.5x, 3.5% premium) $150 (150%) without the fund vs $736 (736%) with it; about 9 months (1.5x, 7.6%) $50 vs $220; about a year (1.0x, 11.5%) $0 vs -$46; never (0.6x, not repaid in full) -$40 vs -$100. Assumed terms, not LADDER's.",
+          "publisher": "Intelligent Artifice",
+          "speaker": "Shamanth Rao",
+          "stage": "strategy",
+          "kind": "table",
+          "decision": "What happens with financed ad spend if payback is slow?"
+        }
+      ]
+    },
+    {
+      "id": "marketingmax-steve-jobs-how-to-launch-anything-2026-12-09",
+      "title": "MarketingMax: Steve Jobs on how to launch anything — explain the new thing with things people know, turn big numbers into something they can picture, rehearse the demo until it can't fail, save 'one more thing' for the end, cut what you're unsure of",
+      "author": "MarketingMax.com (@MarketingMax), marketing newsletter and media account (bio claims 450,000 decision-makers in tech and ecommerce; self-reported); the anecdotes are about Steve Jobs",
+      "url": "https://x.com/MarketingMax/status/2130746916170338338",
+      "type": "x",
+      "evidence": "curated",
+      "publishedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
+      "coverage": "X post 'Steve Jobs on how to launch anything:' (posted 2026-12-09 19:30 UTC; about 2,530 views, 63 bookmarks, 44 likes when read) with one text-card image, read in full in David's Chrome and the original image downloaded at name=orig (saved). No thread; the author's only reply promotes his newsletter.",
+      "topics": [
+        "product launch",
+        "launch presentation",
+        "keynote",
+        "demo",
+        "positioning",
+        "explaining a new product",
+        "analogies",
+        "numbers storytelling",
+        "one more thing",
+        "focus",
+        "launch video",
+        "launch email",
+        "webinar"
+      ],
+      "activationTopics": [
+        "jobs",
+        "keynote",
+        "demo"
+      ],
+      "activationPhrases": [
+        "steve jobs launch",
+        "how to launch anything",
+        "how to present my product",
+        "how to explain a new product",
+        "launch demo tips",
+        "one more thing",
+        "how to present big numbers",
+        "launch one thing or many",
+        "launch email structure",
+        "webinar launch"
+      ],
+      "summary": "A one-card summary of five launch habits attributed to Steve Jobs. 1) Explain it with things people already know: he introduced the iPhone as 'an iPod, a phone, and an Internet communicator' and repeated the three until the audience realised they were one device; people grasp something new faster when it is built from things they already use. 2) Turn big numbers into something people can picture: 4 million iPhones sold in about 200 days by Macworld 2008 became '20,000 iPhones every day on average'; break your biggest number down until people can see it happening. 3) Practise the demo until it can't go wrong: he usually rehearsed for the two days before a keynote, and a demo not ready in rehearsal could be pulled; if a demo might break in front of a buyer, fix it or leave it out. 4) Save something for the end: he acted as if the keynote was over, then came back with 'one more thing', which fans waited for; keep one surprise for the end of a webinar or launch email. 5) Cut what you're not sure about: at WWDC 1997, asked about OpenDoc, a project Apple had just killed, he said 'focusing is about saying no'; launch the one thing you're sure about instead of five at once.",
+      "application": "Sauce synthesis for an app or SaaS launch post or video: describe the product as a combination of two or three things the viewer already uses, state your strongest number per day or per user, demo only a flow you have rehearsed end to end, keep one extra reveal for the last beat, and launch one feature, not a list. Proposal.",
+      "limits": "A secondhand summary by a newsletter account of widely reported Jobs keynotes; the quotes and figures were not checked against recordings here and the card cites no sources. Keynote craft for a famous company, not measured app launch results. Complements andrey-chernyshuk-launch-video-storyboards-2026-11-17 (plain-English problem first, bold promise) and the x-launch-top100-2026 notes (proof is the video, show the strongest moment early). Context-dependent: 'save something for the end' suits a live keynote, webinar or email that people already watch to the end; a short X or TikTok launch video needs its strongest moment in the first seconds, so keep the surprise as the last beat after an opening that already shows the payoff. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "marketingmax-steve-jobs-launch-card",
+          "title": "Steve Jobs on how to launch anything: five habits in one card",
+          "url": "https://gimmethesauce.com/research/marketingmax-jobs-launch/steve-jobs-how-to-launch-anything.webp",
+          "basis": "conceptual",
+          "topics": [
+            "product launch",
+            "demo",
+            "keynote",
+            "focus",
+            "positioning"
+          ],
+          "caption": "MarketingMax's text card: explain it with things people already know (iPod, phone, Internet communicator), turn big numbers into something people can picture (4M iPhones in about 200 days = 20,000 a day), practise the demo until it can't go wrong, save something for the end ('one more thing'), cut what you're not sure about ('focusing is about saying no').",
+          "publisher": "MarketingMax",
+          "speaker": "MarketingMax",
+          "stage": "strategy",
+          "kind": "framework",
+          "decision": "How should I present and demo my product at launch?"
         }
       ]
     },

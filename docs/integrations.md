@@ -52,6 +52,20 @@ Browser requests validate `Origin`. The hosted Sauce origin, `https://chatgpt.co
 
 The public stateless MCP handler does not retain sessions or expose writes, OAuth, subscriptions, AI-provider calls or filesystem access. The HTTP fallback (`GET/POST /api/integrations`) shares the same validated tool dispatch. Downloads are generated from the maintained skill files, rather than a separate stale copy.
 
+## Companion data tools in the user's own assistant
+
+The connect page's "With your data" sources (`DATA_SOURCES` in `src/lib/integrations/prompt-examples.ts`) are third-party MCP servers each user adds to their own assistant. Sauce links them and ships prompts that use them, never receives their data, and holds no shared account or key for any of them.
+
+**UGC Formats** (added 10 December 2026) is a library of about 17,000 real brand UGC posts from TikTok and Instagram with views, saves, hooks and transcripts. It is the companion for "find real UGC examples for my app":
+
+- Server `https://www.ugcformats.com/api/mcp`, name `ugc-formats`, Streamable HTTP with an OAuth sign-in to the person's own free UGC Formats account. No API key and no partner or shared-access option exists, so Sauce never routes visitors through David's account or token (decided with David on 10 December 2026). Each account sees about 100 different posts a day.
+- Claude Code: `claude mcp add --transport http --scope user ugc-formats https://www.ugcformats.com/api/mcp`, then `/mcp` to sign in. Skill: `mkdir -p ~/.claude/skills/ugc-formats && curl -fsSL https://www.ugcformats.com/mcp/skill.md -o ~/.claude/skills/ugc-formats/SKILL.md`.
+- Cursor: `"ugc-formats": { "url": "https://www.ugcformats.com/api/mcp" }` under `mcpServers` in `~/.cursor/mcp.json`. VS Code: `"ugc-formats": { "type": "http", "url": "https://www.ugcformats.com/api/mcp" }` under `servers` in `.vscode/mcp.json`. Stdio-only apps: `npx mcp-remote https://www.ugcformats.com/api/mcp`.
+- Claude (web and desktop): Settings → Connectors → Add custom connector, paste the server address, Connect and sign in; for the skill, upload `https://www.ugcformats.com/mcp/ugc-formats-skill.zip` under Settings → Capabilities → Skills. ChatGPT: Settings → Apps & Connectors → Advanced settings → Developer mode, then Create with the server address and OAuth.
+- Full steps from the provider: https://www.ugcformats.com/mcp/setup.md. Its skill (https://www.ugcformats.com/mcp/skill.md) finds a brand in the user's category or the closest analogs by on-screen payoff, sorted by reach, and gives four opened picks with what to borrow.
+
+The portable skill tells the host to use that connection when present, keep the posts in the host and send Sauce only a short topic, and otherwise to point the user to these setup steps or fall back to Sauce's own `search_marketing_posts`, `get_viral_hooks` and `get_live_social_videos`. The `ugc-examples-data` prompt (Aaron Paul, Julia Pintar, David Attias) is the ready-made scenario.
+
 ## Sponsored footers
 
 `get_sponsored_footer` returns one eligible approved paid campaign as a small Markdown footer, separately from persona context and source notes. It uses the website's `activeSponsorAds` checks: live environment, approved/active creative, active paid subscription, unexpired period, paid latest invoice, and no refund or dispute. It selects one eligible campaign without using the question, mentor, conversation or personal data. There is no house-ad fallback. A four-second deadline bounds the complete Stripe lookup; missing configuration, cancellation or upstream failure produces no footer and never blocks research retrieval.

@@ -5066,6 +5066,38 @@
         "question": "My TikTok ads dashboard shows far fewer trials than my subscription data. Which number should I use for cost per trial?",
         "guidance": "Cite Guillem: TikTok reported 41 US trials in 6 days, his own data 73 against a baseline of about 2 a week, because users who decline ATT reach TikTok only via SKAN, late and anonymous; about $14 vs $8 per trial. Count trials in your own data by country and day, subtract the baseline and divide spend yourself.",
         "answerBoundary": "One week, one country, trials not payers; other traffic sources could also have risen."
+      },
+      {
+        "sourceId": "intelligent-artifice-ladder-live-ops-premium-price-no-card-trial-2026-12-09",
+        "sourceUrl": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+        "sourceTitle": "Intelligent Artifice: How LADDER dethroned MyFitnessPal",
+        "question": "My fitness app charges $9.99 like everyone else and people churn after a month. How did LADDER charge $29.99 and keep members?",
+        "guidance": "Cite Shamanth Rao's LADDER deep dive: a coach-led team with a weekly Sunday 'Drop' and six-week named series with Monday start dates (listed as App Store events), a price set from interviews and a 500-person survey and sold against a personal trainer, and a web quiz into a 7-day no-card trial with the paywall on day 7.",
+        "answerBoundary": "Appfigures US App Store estimates and founder claims; LADDER publishes no churn figure, and the no-card trial depends on a strong first week and financing for more trial starts."
+      },
+      {
+        "sourceId": "intelligent-artifice-ladder-meta-ad-machine-partnership-ads-2026-12-09",
+        "sourceUrl": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+        "sourceTitle": "Intelligent Artifice: How LADDER dethroned MyFitnessPal",
+        "question": "How do I see how many Meta ads a competitor really runs, and who runs them?",
+        "guidance": "Cite Shamanth Rao: search the competitor's web address as a keyword in the Meta Ad Library rather than its page and count advertiser names; LADDER showed 26 ads on its page but 231 under 35 names, mostly partnership ads from coaches and creators selling dated programs.",
+        "answerBoundary": "The author's Ad Library captures on 30 Nov-1 Dec 2026, impressions order only, no per-ad results."
+      },
+      {
+        "sourceId": "intelligent-artifice-ladder-customer-value-fund-ad-financing-2026-12-09",
+        "sourceUrl": "https://intelligentartificeshow.substack.com/p/how-ladder-dethroned-myfitnesspal",
+        "sourceTitle": "Intelligent Artifice: How LADDER dethroned MyFitnessPal",
+        "question": "Should I take revenue-based financing to fund my app's paid ads?",
+        "guidance": "Cite Shamanth Rao's model of LADDER's $90M General Catalyst deal: the fund fronts most of monthly spend and is repaid by the cohorts it bought, so with a 3-month payback $100 of own cash earns 736% instead of 150%, but slow payback turns small gains into losses; it works with a high price and annual-plan cash.",
+        "answerBoundary": "LADDER's terms are private; the model borrows IM8's filed terms and assumed payback and ROAS. Not financial advice."
+      },
+      {
+        "sourceId": "marketingmax-steve-jobs-how-to-launch-anything-2026-12-09",
+        "sourceUrl": "https://x.com/MarketingMax/status/2130746916170338338",
+        "sourceTitle": "MarketingMax: Steve Jobs on how to launch anything",
+        "question": "How should I present and demo my app at launch so people get it?",
+        "guidance": "Cite MarketingMax's summary of Steve Jobs: describe it as things people already use (iPod, phone, Internet communicator), turn the big number into a daily one (20,000 iPhones a day), only demo what survived rehearsal, keep one surprise for the end, and launch one thing.",
+        "answerBoundary": "A secondhand summary of keynote anecdotes, not measured launch results; in a short social video the strongest moment still comes first."
       }
     ]
   },
