@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 import { getBrowserDataFast } from '@/lib/datafast-browser';
 import { analyticsUrl } from '@/lib/usage';
+import { isOwnerBrowser } from '@/lib/owner';
 
 export function SiteAnalytics() {
   const pathname = usePathname();
@@ -21,5 +22,5 @@ export function SiteAnalytics() {
     return () => { active = false; };
   }, [pathname]);
 
-  return <Analytics beforeSend={event => ({ ...event, url: analyticsUrl(event.url) })} />;
+  return <Analytics beforeSend={event => isOwnerBrowser() ? null : { ...event, url: analyticsUrl(event.url) }} />;
 }

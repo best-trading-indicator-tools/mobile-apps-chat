@@ -1,11 +1,12 @@
 import { contentGoalMetadata, type ContentAttribution } from './content-attribution';
 import { initDataFast } from 'datafast';
 import { datafastSite, isDatafastHost } from './datafast';
+import { isOwnerBrowser } from './owner';
 
 let client: ReturnType<typeof initDataFast> | undefined;
 
 export function getBrowserDataFast() {
-  if (typeof window === 'undefined' || !isDatafastHost(window.location.hostname)) return;
+  if (typeof window === 'undefined' || !isDatafastHost(window.location.hostname) || isOwnerBrowser()) return;
   // Supply sanitized page paths explicitly so private chat and checkout IDs stay local.
   return client ??= initDataFast({
     ...datafastSite,
@@ -65,4 +66,11 @@ export function trackHomeRoast(goal: HomeRoastGoal, metadata?: HomeRoastMetadata
   // Fixed metadata only: never the question, file names or pictures.
   void getBrowserDataFast()?.then(datafast => datafast.track(goal, metadata ?? {}))
     .catch(() => { /* Analytics must not interrupt the homepage. */ });
+}
+
+export type HandoffTarget = 'chatgpt' | 'claude' | 'tool' | 'connect' | 'mcp';
+/** No AI connected: which route the visitor took. Fixed labels only, never the question. */
+export function trackHandoff(persona: string, target: HandoffTarget) {
+  void getBrowserDataFast()?.then(datafast => datafast.track('chat_handoff', { persona, target }))
+    .catch(() => { /* Analytics must not interrupt a chat. */ });
 }

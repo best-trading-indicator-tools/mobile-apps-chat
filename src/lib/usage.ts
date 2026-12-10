@@ -1,4 +1,5 @@
 import { track } from '@vercel/analytics';
+import { isOwnerBrowser } from './owner';
 
 // Aggregate product counts in Vercel Web Analytics (cookieless). Properties are fixed
 // labels such as a persona slug, mode or provider: never message text, keys, app
@@ -19,6 +20,7 @@ export type UsageEvent =
   | { name: 'Reply Shared'; props: { persona: string; action: 'download' | 'share' | 'copy' | 'x' } };
 
 export function countUsage(event: UsageEvent) {
+  if (isOwnerBrowser()) return;
   try { track(event.name, event.props); } catch { /* Counting never interrupts the product. */ }
 }
 

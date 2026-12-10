@@ -74,6 +74,7 @@ import { useAccount } from './AccountState';
 import { currentWorkspaceId } from '@/lib/workspace/local-storage';
 import dynamic from 'next/dynamic';
 import { CallIcon } from './CallIcon';
+import { NoAiHandoff } from './NoAiHandoff';
 import { DictationButton, useDictation } from './Dictation';
 
 const ROAST_DRAFT_HINT = 'Fill in the brackets or replace the example with your own question.';
@@ -252,6 +253,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
   // A check-in's "Answer on a voice call" link opens the call with the same test and draft as the chat.
   const [callOpen, setCallOpen] = useState(!!startCall);
   const [error, setError] = useState<string | null>(null);
+  const [handoff, setHandoff] = useState<{ question: string; mentors: { name: string; slug: string }[]; media: boolean } | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const { scrollRef, contentRef, replySpaceRef, following, beginReply, jumpToLatest, scrollEvents } = useChatScroll(messages, error, streaming, linkedReply);
@@ -412,7 +414,8 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
       const connection = conn;
       if (!connection) {
         recordChatEngagement(thread.id, founder.slug, 'connection_needed', thread.entry || 'standard', 'connected', contentSource);
-        openSettings();
+        // Instead of a bare connection wall: the visitor's own ChatGPT/Claude, a free tool, or connecting here.
+        setHandoff({ question: content || text, mentors: [founder, ...invited].map(m => ({ name: m.name, slug: m.slug })), media: hasMedia });
         return;
       }
       if (hasMedia && !connectionHasImages(connection)) {
@@ -686,6 +689,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
             <div className="relative">
+            {handoff && !conn && <NoAiHandoff mentors={handoff.mentors} question={handoff.question} hasMedia={handoff.media} onConnect={() => openSettings()} onClose={() => setHandoff(null)} />}
             {error && (
               <div id="chat-composer-error" role="alert" className="mb-2 rounded-xl bg-[#361f24] px-3 py-2 text-sm text-red-200 hairline">
                 {error}{" "}

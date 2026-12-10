@@ -2,11 +2,12 @@ import 'server-only';
 import { after } from 'next/server';
 import { track } from '@vercel/analytics/server';
 import { sponsorDeliveryId } from './integrations/sponsor';
+import { isOwnerRequest } from './owner-server';
 
 // Server-side aggregate counts (tool names, download format), never arguments or
 // request bodies. Only Vercel deployments send them, after the response is finished.
 export function countServerUsage(request: Request, name: string, props: Record<string, string>) {
-  if (process.env.VERCEL !== '1') return;
+  if (process.env.VERCEL !== '1' || isOwnerRequest(request)) return;
   after(() => track(name, props, { request }).catch(() => {}));
 }
 
