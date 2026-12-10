@@ -14,6 +14,13 @@
       "summary": "Find the people who already want your app: Tibo Maker's daily Reddit routine, Sarah Perl's video-before-polish test and Matt Moss' six months of real use before Locket's launch.",
       "mentors": ["tibo-maker", "sarah-perl", "matt-moss"],
       "sentAt": "2026-12-08T14:00:00Z"
+    },
+    {
+      "number": 3,
+      "subject": "should your trial ask for a card?",
+      "summary": "Card or no card: Tibo Maker's card-required trials for setup-heavy B2B, Pieter Levels' free Nomad List (about 200 to 3,000 signups a month, and less money) and Marc Lou's volume-based MailCheap pricing.",
+      "mentors": ["tibo-maker", "pieter-levels", "marc-louvion"],
+      "sentAt": "2026-12-11T14:00:00Z"
     }
   ]
 }
