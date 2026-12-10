@@ -49,6 +49,29 @@ async function output(status) {
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `status=${status}\npublished=${status === 'published'}\n`);
 }
 
+// Every kept deployment is billed function and deployment storage (December 2026: 96 kept
+// deployments made storage over half the Vercel bill, and the project's retention policy never
+// removed the older ones). Keep the newest KEEP ready production deployments for rollback, plus the
+// live one, and delete the rest. Failures are only reported: pruning never fails a publication.
+const KEEP = 10;
+async function pruneOldDeployments(liveId) {
+  try {
+    const url = `https://api.vercel.com/v6/deployments?projectId=${process.env.VERCEL_PROJECT_ID}&teamId=${process.env.VERCEL_ORG_ID}&limit=100`;
+    const headers = { Authorization: `Bearer ${process.env.VERCEL_TOKEN}` };
+    const { deployments = [] } = await (await fetch(url, { headers })).json();
+    const keep = new Set([liveId, ...deployments.filter(d => d.state === 'READY').slice(0, KEEP).map(d => d.uid)]);
+    const old = deployments.filter(d => !keep.has(d.uid) && !['BUILDING', 'QUEUED', 'INITIALIZING'].includes(d.state));
+    let removed = 0;
+    for (const d of old) {
+      const response = await fetch(`https://api.vercel.com/v13/deployments/${d.uid}?teamId=${process.env.VERCEL_ORG_ID}`, { method: 'DELETE', headers });
+      if (response.ok) removed++;
+    }
+    if (old.length) console.log(`Pruned ${removed} of ${old.length} old deployments (keeping the newest ${KEEP}).`);
+  } catch (error) {
+    console.log(`::warning title=Deployment pruning skipped::${error.message}`);
+  }
+}
+
 async function publish() {
   // Blog editions use the same current-main check and guarded promotion.
   const siteOnly = process.argv.includes('--site-only');
@@ -93,6 +116,7 @@ async function publish() {
     if (attempt === 36) throw new Error('Promotion was requested but production did not switch within 3 minutes.');
     await new Promise((resolve) => setTimeout(resolve, 5000));
   }
+  await pruneOldDeployments(deployment.id);
   const publication = siteOnly ? 'Blog edition' : 'Knowledge and index';
   console.log(`Published ${publication} from ${sha.slice(0, 7)}.`);
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `## ${publication} published\n\nRevision: ${sha}\n`);
