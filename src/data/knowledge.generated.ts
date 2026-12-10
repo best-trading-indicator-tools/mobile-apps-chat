@@ -8302,6 +8302,26 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "X posting",
         "growth experiment"
       ]
+    },
+    {
+      "id": "ernesto-lopez-creator-voice-clones-dub-repurpose-2026-12-09",
+      "url": "https://x.com/ErnestoSOFTWARE/status/2130711814073692587",
+      "title": "Ernesto Lopez: 60 creators, 150M views in 3 months took his app from $25K to $150K a month; creator voice clones let him re-hook and dub winning videos into other languages",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In a five-post X thread dated December 9, 2026, Ernesto Lopez says a team of 60 creators produced 150 million views in three months and took his app from $25,000 to $150,000 a month, at what he calls 80% profit margins. His creator contract lets him repurpose what creators post, including translating it and changing words with AI. Each creator records a professional voice clone in ElevenLabs (he pays them $50 to $100; it takes about 10 minutes). He then has Claude, connected to ElevenLabs, change the voice on existing videos to try new hooks and repost proven videos, and dubs whole videos into other languages in the same voice to post in other countries; he reports 20 million views in Spanish this way. He adds that a script that works can be reused for months: three scripts posted over and over built what he calls the biggest UGC program in the Christian niche. Practical takeaway: put repurposing, translation and voice rights in the creator contract and pay for them, then multiply proven videos by re-hooking and dubbing before paying for new ones.\nCoverage: Main post and Ernesto's four replies in the thread read via the FxTwitter mirror on 2026-12-10; attached videos and images were not reviewed. Limits: Self-reported views, revenue and margin, not audited; the thread is sponsored by ElevenLabs (free-credit link), a conflict of interest. Re-voicing creators requires their written consent and contract rights. His reply about running AI-generated UGC through a voice changer so it 'looks 100% real' is not coached by Sauce: platforms require AI-content labels. Complements his 150M-view program post (d730b82450741e3c, Nov 25 2026) and his voice-swap ad variations (f2ed14cd3fd00dc3, Oct 20 2026).",
+      "checkedAt": "2026-12-10",
+      "publishedAt": "2026-12-09",
+      "topics": [
+        "UGC program",
+        "creator voice clones",
+        "dubbing",
+        "repurposing videos",
+        "creator contracts",
+        "international TikTok",
+        "hook testing",
+        "ElevenLabs"
+      ]
     }
   ],
   "jay-raavi": [

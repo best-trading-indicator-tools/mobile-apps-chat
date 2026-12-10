@@ -10180,6 +10180,29 @@ export const FOUNDERS: Founder[] = [
           "experiment",
           "revenue"
         ]
+      },
+      {
+        "id": "ernesto-lopez-creator-voice-clones-dub-repurpose-2026-12-09",
+        "title": "Ernesto Lopez: 60 creators, 150M views in 3 months took his app from $25K to $150K a month; creator voice clones let him re-hook and dub winning videos into other languages",
+        "url": "https://x.com/ErnestoSOFTWARE/status/2130711814073692587",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-10",
+        "publishedAt": "2026-12-09",
+        "topics": [
+          "UGC program",
+          "creator voice clones",
+          "dubbing",
+          "repurposing videos",
+          "creator contracts",
+          "international TikTok",
+          "hook testing",
+          "ElevenLabs",
+          "creator",
+          "ai",
+          "ugc",
+          "revenue"
+        ]
       }
     ]
   },
