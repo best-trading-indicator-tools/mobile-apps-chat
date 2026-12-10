@@ -159,7 +159,11 @@ export function subscriptionCases(scenario) {
     await s.chat(); const url=s.page.url();
     const draft='Jesse, which retention event should we measure next?';
     await s.composer.fill(draft); await s.button('Send').click();
+    // A keyless send shows the no-AI panel first; its main button opens the connection dialog.
+    await s.page.getByRole('heading',{name:/Connect your AI/}).waitFor();
+    await s.button('Connect my AI').click();
     await s.page.getByRole('dialog').waitFor(); await s.pair();
+    assert.equal(await s.page.getByRole('heading',{name:/Connect your AI/}).count(),0);
     await s.page.getByRole('dialog').waitFor({state:'hidden'});
     assert.equal(s.page.url(),url); assert.equal(await s.composer.inputValue(),draft);
     await s.page.reload(); await s.button('Product Workout tracker QA').waitFor();
