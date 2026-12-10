@@ -17,16 +17,41 @@ export function countSponsorDelivery(request: Request, tool: string, result: obj
   if (campaign) count(request, 'Sponsor Delivered to Host', { campaign, via });
 }
 
-// Reads tool names from an MCP JSON-RPC request (single or batch) without consuming it.
-export async function mcpToolNames(request: Request, known: Record<string, unknown>): Promise<string[]> {
+// The assistant that opened an MCP session, as one fixed label. The raw clientInfo
+// name never leaves this function. Order matters: "claude-code" before "claude".
+export const MCP_CLIENTS = ['claude-code', 'claude', 'codex', 'chatgpt', 'cursor', 'vscode', 'windsurf', 'gemini', 'zed', 'other'] as const;
+export type McpClient = typeof MCP_CLIENTS[number];
+export function mcpClientLabel(name: unknown): McpClient {
+  const n = typeof name === 'string' ? name.toLowerCase() : '';
+  if (/claude[\s_-]?code/.test(n)) return 'claude-code';
+  if (n.includes('claude') || n.includes('anthropic')) return 'claude';
+  if (n.includes('codex')) return 'codex';
+  if (n.includes('openai') || n.includes('chatgpt')) return 'chatgpt';
+  if (n.includes('cursor')) return 'cursor';
+  if (n.includes('visual studio') || n.includes('vscode') || n.includes('copilot')) return 'vscode';
+  if (n.includes('windsurf') || n.includes('codeium')) return 'windsurf';
+  if (n.includes('gemini')) return 'gemini';
+  if (n.includes('zed')) return 'zed';
+  return 'other';
+}
+
+// Reads tool names and, on `initialize`, the client label from an MCP JSON-RPC
+// request (single or batch) without consuming it.
+export async function mcpRequestInfo(request: Request, known: Record<string, unknown>): Promise<{ tools: string[]; client?: McpClient }> {
   const size = Number(request.headers.get('content-length'));
-  if (!size || size > 16_384) return [];
+  if (!size || size > 16_384) return { tools: [] };
   try {
     const body: unknown = await request.clone().json();
-    return (Array.isArray(body) ? body : [body]).flatMap(call => {
-      const name = (call as { method?: unknown; params?: { name?: unknown } })?.method === 'tools/call'
-        ? (call as { params?: { name?: unknown } }).params?.name : undefined;
+    const calls = (Array.isArray(body) ? body : [body]) as { method?: unknown; params?: { name?: unknown; clientInfo?: { name?: unknown } } }[];
+    const tools = calls.flatMap(call => {
+      const name = call?.method === 'tools/call' ? call.params?.name : undefined;
       return typeof name === 'string' && Object.hasOwn(known, name) ? [name] : [];
     });
-  } catch { return []; }
+    const init = calls.find(call => call?.method === 'initialize');
+    return init ? { tools, client: mcpClientLabel(init.params?.clientInfo?.name) } : { tools };
+  } catch { return { tools: [] }; }
+}
+
+export async function mcpToolNames(request: Request, known: Record<string, unknown>): Promise<string[]> {
+  return (await mcpRequestInfo(request, known)).tools;
 }

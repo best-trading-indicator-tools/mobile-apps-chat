@@ -35,6 +35,9 @@ const groups = {
     const [a,b,extra] = key.split('|');
     return extra === undefined && slugs.has(a) && slugs.has(b) && a < b;
   } },
+  // Tool names come from the server's own registry; host labels from mcpClientLabel's fixed list.
+  tools: { field: 'tools', property: 'tool', accepts: key => /^[a-z][a-z_]{2,48}$/.test(key) },
+  hosts: { field: 'hosts', property: 'client', accepts: key => /^[a-z][a-z-]{1,19}$/.test(key) },
 } satisfies Record<string, Group>;
 
 async function counts(event: string, from: string, until: string, group?: Group, firstMentor?: string) {
@@ -79,6 +82,14 @@ for (let cursor = Date.parse(start); cursor <= now.getTime(); cursor += 14 * day
     counts('Mentor Round', from, until, groups.sizes)]);
   await Promise.all([counts('Mentor Duo', from, until, groups.pairs), counts('Tracked Chat Start', from, until, persona('cohorts')),
     counts('Follow-up Same UTC Day', from, until, persona('sameDay')), counts('Follow-up Next UTC Day', from, until, persona('nextDay'))]);
+}
+// MCP usage joined the snapshot on Dec 10, 2026. The first run backfills it into the kept
+// days (assignment per key, so a re-read never double-counts); later runs follow `start`.
+const mcpFrom = saved?.days.some(row => row.tools) ? start : since;
+for (let cursor = Date.parse(mcpFrom); cursor <= now.getTime(); cursor += 14 * dayMs) {
+  const from = new Date(cursor).toISOString();
+  const until = new Date(Math.min(cursor + 14 * dayMs, now.getTime())).toISOString();
+  await Promise.all([counts('Integration Tool', from, until, groups.tools), counts('MCP Connect', from, until, groups.hosts)]);
 }
 const snapshot: StatsSnapshot = { version: 2, since, updatedAt: now.toISOString(), days: [...days.values()].sort((a,b) => a.date.localeCompare(b.date)) };
 if (printOnly) console.log(JSON.stringify(snapshot, null, 2));

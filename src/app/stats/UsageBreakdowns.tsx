@@ -90,6 +90,26 @@ function DuoRow({ pair, count, roster }: { pair: [Mentor, Mentor]; count?: numbe
     {error && <span role="status">Couldn’t open this chat. Try again.</span>}</div>;
 }
 
+const hostNames: Record<string, string> = { claude: 'Claude', 'claude-code': 'Claude Code', chatgpt: 'ChatGPT', codex: 'Codex', cursor: 'Cursor', vscode: 'VS Code / Copilot', windsurf: 'Windsurf', gemini: 'Gemini', zed: 'Zed', other: 'Other assistants' };
+const ranked = (counts: Record<string, number>) => Object.entries(counts).filter(([,n]) => n > 0).sort(([a,x],[b,y]) => y - x || a.localeCompare(b));
+
+function OtherAis({ details }: { details: Details }) {
+  const tools = ranked(details.tools), hosts = ranked(details.hosts);
+  const calls = tools.reduce((n,[,c]) => n + c, 0), sessions = hosts.reduce((n,[,c]) => n + c, 0);
+  return <>
+    <section className="index-panel"><PanelHeading number="07" label="Inside other AIs" title="Sauce tool calls">Research the assistants fetched through the Sauce MCP server and HTTP API.</PanelHeading>
+      <div className="index-detail-body">{calls ? <>
+        <div className="index-statline"><strong>{fmt(calls)}</strong><span>tool {calls === 1 ? 'call' : 'calls'} in this period</span></div>
+        <ol className="index-follow-list">{tools.slice(0,5).map(([tool, n]) => <li key={tool}><strong><code>{tool}</code></strong><span>{percent(n, calls)}</span><b>{fmt(n)}</b></li>)}</ol>
+      </> : <p className="index-detail-empty">No tool calls recorded in this window.</p>}</div></section>
+    <section className="index-panel"><PanelHeading number="08" label="Assistants" title="Which AI opened Sauce?">MCP sessions by the assistant that started them. Tracked since Dec 10, 2026.</PanelHeading>
+      <div className="index-detail-body">{sessions ? <>
+        <div className="index-statline"><strong>{fmt(sessions)}</strong><span>{sessions === 1 ? 'session' : 'sessions'} opened</span></div>
+        <ol className="index-follow-list">{hosts.slice(0,6).map(([host, n]) => <li key={host}><strong>{hostNames[host] ?? host}</strong><span>{percent(n, sessions)}</span><b>{fmt(n)}</b></li>)}</ol>
+      </> : <p className="index-detail-empty">No MCP sessions recorded in this window yet.</p>}</div></section>
+  </>;
+}
+
 export function UsageBreakdowns({ details, roster, names, suggested }: { details: Details; roster: Mentor[]; names: Map<string,Mentor>; suggested: Mentor[] }) {
   const duos = Object.entries(details.pairs).sort(([a,x],[b,y]) => y - x || a.localeCompare(b)).flatMap(([key,count]) => {
     const [a,b] = key.split('|').map(slug => names.get(slug));
@@ -117,5 +137,6 @@ export function UsageBreakdowns({ details, roster, names, suggested }: { details
         <p className="index-caption">{details.pending > 0 && <>{fmt(details.pending)} {details.pending === 1 ? 'chat is' : 'chats are'} still in the observation window. </>}
           Mentors enter the ranking after {MIN_FOLLOWUP_CHATS} eligible chats each.</p>
       </div></section>
+    <OtherAis details={details} />
   </div>;
 }

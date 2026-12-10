@@ -75,3 +75,14 @@ test('follow-ups stay with their start date at midnight and only complete cohort
   assert.deepEqual(details.pairs,{'alice|bob':2});
   assert.equal(reportDetails(snapshot,'2026-11-03','2026-11-03').followed,1);
 });
+
+test('MCP tool calls and assistant sessions add up over the report window only', () => {
+  const snap: StatsSnapshot = { ...report, days: [
+    { date: '2026-12-30', starts: 0, mentors: {}, tools: { find_mentors: 2 }, hosts: { claude: 1 } },
+    { date: '2027-01-03', starts: 0, mentors: {}, tools: { find_mentors: 1, search_sources: 4 }, hosts: { chatgpt: 2, claude: 1 } },
+    { date: '2027-01-04', starts: 0, mentors: {}, tools: { search_sources: 9 } },
+  ] };
+  const details = reportDetails(snap, '2026-12-30', '2027-01-03');
+  assert.deepEqual(details.tools, { find_mentors: 3, search_sources: 4 });
+  assert.deepEqual(details.hosts, { claude: 2, chatgpt: 2 });
+});

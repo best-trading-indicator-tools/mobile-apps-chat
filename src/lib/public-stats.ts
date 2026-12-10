@@ -1,5 +1,6 @@
 export type Counts = Record<string, number>;
-export type Breakdown = 'modes' | 'sizes' | 'pairs' | 'cohorts' | 'sameDay' | 'nextDay';
+// tools: MCP/HTTP tool calls by tool name; hosts: MCP sessions opened, by assistant label.
+export type Breakdown = 'modes' | 'sizes' | 'pairs' | 'cohorts' | 'sameDay' | 'nextDay' | 'tools' | 'hosts';
 export type StatsDay = { date: string; starts: number; mentors: Counts } & Partial<Record<Breakdown, Counts>>;
 export type StatsSnapshot = { version?: number; updatedAt: string; since: string; days: StatsDay[] };
 export type Interval = 'Daily' | 'Weekly' | 'Monthly';
@@ -92,7 +93,7 @@ function addCounts(total: Counts, counts?: Counts) {
 }
 
 export function reportDetails(snapshot: StatsSnapshot, from: string, end: string) {
-  const modes: Counts = {}, sizes: Counts = {}, pairs: Counts = {}, cohorts: Counts = {}, returns: Counts = {};
+  const modes: Counts = {}, sizes: Counts = {}, pairs: Counts = {}, cohorts: Counts = {}, returns: Counts = {}, tools: Counts = {}, hosts: Counts = {};
   const matureThrough = moveDay(snapshot.updatedAt.slice(0,10), -2);
   let pending = 0;
   for (const day of snapshot.days) {
@@ -100,6 +101,8 @@ export function reportDetails(snapshot: StatsSnapshot, from: string, end: string
       addCounts(modes, day.modes);
       addCounts(sizes, day.sizes);
       addCounts(pairs, day.pairs);
+      addCounts(tools, day.tools);
+      addCounts(hosts, day.hosts);
       if (day.date <= matureThrough) {
         addCounts(cohorts, day.cohorts);
         addCounts(returns, day.sameDay);
@@ -113,7 +116,7 @@ export function reportDetails(snapshot: StatsSnapshot, from: string, end: string
   const valid = samples.filter(s => s.followed <= s.chats);
   const eligible = valid.filter(s => s.chats >= MIN_FOLLOWUP_CHATS)
     .sort((a,b) => b.followed / b.chats - a.followed / a.chats || b.chats - a.chats || a.slug.localeCompare(b.slug));
-  return { modes, sizes, pairs, eligible, matureThrough, pending, samples: valid,
+  return { modes, sizes, pairs, tools, hosts, eligible, matureThrough, pending, samples: valid,
     chats: valid.reduce((n,s) => n + s.chats, 0), followed: valid.reduce((n,s) => n + s.followed, 0) };
 }
 

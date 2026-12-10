@@ -25,7 +25,8 @@ const snapshotSchema = z.object({
   version: z.literal(2), updatedAt: z.iso.datetime(), since: z.iso.date(),
   days: z.array(z.object({ date: z.iso.date(), starts: count, mentors: breakdown,
     modes: breakdown.optional(), sizes: breakdown.optional(), pairs: breakdown.optional(),
-    cohorts: breakdown.optional(), sameDay: breakdown.optional(), nextDay: breakdown.optional() })),
+    cohorts: breakdown.optional(), sameDay: breakdown.optional(), nextDay: breakdown.optional(),
+    tools: breakdown.optional(), hosts: breakdown.optional() })),
 });
 const firstReport = snapshotSchema.parse(baseline);
 
