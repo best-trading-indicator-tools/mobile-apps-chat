@@ -10,10 +10,10 @@ type Mentor = { name: string; slug: string };
  * carries the sourced research, the mentor team and the product context. The visitor's
  * own ChatGPT or Claude and a free tool stay as quick fallbacks, so nobody leaves empty-handed.
  */
-export function NoAiHandoff({ mentors, question, hasMedia, onConnect, onClose }: { mentors: Mentor[]; question: string; hasMedia: boolean; onConnect: () => void; onClose: () => void }) {
+export function NoAiHandoff({ mentors, question, hasMedia, productType, onConnect, onClose }: { mentors: Mentor[]; question: string; hasMedia: boolean; productType?: 'mobile' | 'saas' | 'both'; onConnect: () => void; onClose: () => void }) {
   const prompt = handoffPrompt(mentors, question, hasMedia);
   const host = mentors[0]?.slug ?? '';
-  const tool = freeToolsFor(question)[0];
+  const tool = freeToolsFor(question, productType)[0];
   const who = mentors.length > 1 ? 'the team’s' : (mentors[0]?.name ?? 'your mentor') + '’s';
   const link = 'text-text underline underline-offset-4';
   return <section aria-labelledby="no-ai-title" className="mb-2 rounded-xl bg-panel px-4 py-3 text-left text-sm hairline">

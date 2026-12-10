@@ -1,6 +1,6 @@
 // When no AI is connected, a question still gets somewhere: the visitor's own
-// ChatGPT or Claude (prefilled link, nothing installed) or a free Sauce tool
-// that answers without any model.
+// Claude or ChatGPT (prefilled link, nothing installed) or, when one clearly fits,
+// a free Sauce tool that answers without any model.
 const MAX_QUESTION = 1800;
 
 export function handoffPrompt(mentors: { name: string; slug: string }[], question: string, hasMedia = false): string {
@@ -21,20 +21,30 @@ export const HANDOFF_ASSISTANTS = [
   { id: 'chatgpt', name: 'ChatGPT', href: (prompt: string) => 'https://chatgpt.com/?q=' + encodeURIComponent(prompt) },
 ] as const;
 
-type FreeTool = { href: string; label: string; test: RegExp };
+type ProductType = 'mobile' | 'saas' | 'both';
+type FreeTool = { href: string; label: string; test: RegExp; appOnly?: boolean };
+// Ordered from most to least specific. A tool shows only on a clear match: a wrong
+// suggestion (a paywall roast for a SaaS or personal-brand question) is worse than none.
 const FREE_TOOLS: FreeTool[] = [
-  { href: '/tools/app-store-roast', label: 'Roast your App Store page', test: /apps\.apple\.com|play\.google\.com|app ?store|aso\b|screenshot|listing|keyword/i },
-  { href: '/tools/paywall-roast', label: 'Roast your paywall', test: /paywall/i },
-  { href: '/tools/onboarding-roast', label: 'Roast your onboarding', test: /onboarding|sign ?up flow|activation/i },
-  { href: '/tools/hook-roast', label: 'Roast your video hook', test: /hook|tiktok|reel|short|ugc|video|views/i },
-  { href: '/tools/retention-doctor', label: 'Diagnose your retention', test: /retention|churn|cancel|\bd(?:ay)? ?\d+\b/i },
-  { href: '/tools/subscription-pricing', label: 'Check your subscription pricing', test: /pric|annual|weekly|monthly plan|\$\d/i },
-  { href: '/tools/trial-to-paid', label: 'Trial-to-paid calculator', test: /trial/i },
-  { href: '/benchmarks/check', label: 'Check your number vs benchmarks', test: /conver|rate|%|benchmark|cpi|cpa|roas|ltv|install/i },
+  { href: '/tools/app-store-roast', label: 'Roast your App Store page', appOnly: true, test: /apps\.apple\.com|play\.google\.com|\bapp ?store (?:page|listing|screenshots?)|\baso\b/i },
+  { href: '/tools/paywall-roast', label: 'Roast your paywall', appOnly: true, test: /\bpaywalls?\b/i },
+  { href: '/tools/onboarding-roast', label: 'Roast your onboarding', appOnly: true, test: /\bonboarding\b/i },
+  { href: '/tools/retention-doctor', label: 'Diagnose your retention', appOnly: true, test: /\bretention\b|\bd(?:ay)? ?(?:1|7|30)\b/i },
+  { href: '/tools/trial-to-paid', label: 'Trial-to-paid calculator', test: /\b(?:free )?trials?\b.{0,40}\b(?:convert|conversion|paid|paying)|\btrial[- ]to[- ]paid\b/i },
+  { href: '/tools/subscription-pricing', label: 'Check your subscription pricing', test: /\b(?:pric(?:e|es|ing)|charge)\b.{0,60}\b(?:subscription|monthly|annual|yearly|weekly|plans?)\b|\b(?:subscription|monthly|annual|yearly|weekly) (?:price|pricing|plan)s?\b/i },
+  { href: '/tools/hook-roast', label: 'Roast your video hook', test: /\bhooks?\b.{0,60}\b(?:video|tiktok|reels?|shorts|ugc)\b|\b(?:video|tiktok|reels?|shorts|ugc)\b.{0,60}\bhooks?\b/i },
 ];
 
-/** Up to two free tools that fit the question; the benchmark checker when nothing does. */
-export function freeToolsFor(question: string): { href: string; label: string }[] {
-  const hits = FREE_TOOLS.filter(tool => tool.test.test(question)).slice(0, 2);
-  return (hits.length ? hits : [FREE_TOOLS[FREE_TOOLS.length - 1]]).map(({ href, label }) => ({ href, label }));
+/** Is the question about a mobile app? Explicit words in the question win over the saved product. */
+function isMobile(question: string, productType?: ProductType): boolean {
+  if (/\b(?:saas|web ?app|website|landing page|browser extension|chrome extension|stripe|b2b)\b/i.test(question)) return false;
+  if (/apps\.apple\.com|play\.google\.com|\b(?:ios|iphone|android|mobile|app ?store|google play|testflight|my app|our app|the app)\b/i.test(question)) return true;
+  return productType === 'mobile' || productType === 'both';
+}
+
+/** The one free tool that clearly fits the question, or none. */
+export function freeToolsFor(question: string, productType?: ProductType): { href: string; label: string }[] {
+  const mobile = isMobile(question, productType);
+  const tool = FREE_TOOLS.find(t => t.test.test(question) && (!t.appOnly || mobile));
+  return tool ? [{ href: tool.href, label: tool.label }] : [];
 }

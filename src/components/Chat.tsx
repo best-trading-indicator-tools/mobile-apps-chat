@@ -689,7 +689,7 @@ function ConversationView({ founder, roster, attributionArticles, about, thread,
             {preparing && <div className="mb-2 flex items-center gap-3 text-xs text-muted"><p role="status">{prepareStatus}</p><button type="button" className="text-sauce" onClick={() => prepareAbort.current?.abort()}>Cancel</button></div>}
             </div>
             <div className="relative">
-            {handoff && !conn && <NoAiHandoff mentors={handoff.mentors} question={handoff.question} hasMedia={handoff.media} onConnect={() => openSettings()} onClose={() => setHandoff(null)} />}
+            {handoff && !conn && <NoAiHandoff mentors={handoff.mentors} question={handoff.question} hasMedia={handoff.media} productType={appProfile?.productType} onConnect={() => openSettings()} onClose={() => setHandoff(null)} />}
             {error && (
               <div id="chat-composer-error" role="alert" className="mb-2 rounded-xl bg-[#361f24] px-3 py-2 text-sm text-red-200 hairline">
                 {error}{" "}
