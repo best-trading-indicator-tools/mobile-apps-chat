@@ -5042,6 +5042,30 @@
         "question": "Should I raise my app's subscription price by 10%, and how many payers can I afford to lose?",
         "guidance": "Cite Nathan Perdriau's break-even formula: price change ÷ (price change + contribution margin) is the share of volume you can lose at equal contribution, and a discount needs discount ÷ (margin − discount) more volume; test the new price in one country for at least four weeks and judge contribution per session, not conversion alone.",
         "answerBoundary": "Ecommerce example with a 47.5% margin; for subscriptions, renewals and churn also move and the formula ignores them."
+      },
+      {
+        "sourceId": "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09",
+        "sourceUrl": "https://x.com/DuncanRogoff/status/2130755314450579782",
+        "sourceTitle": "Duncan Rogoff: warm SaaS launch, $8,974 new MRR in 14 days",
+        "question": "I'm launching my SaaS to my YouTube audience next month. What should I do in the first two weeks?",
+        "guidance": "Cite Duncan Rogoff's warm launch: free masterclasses that teach first and end on the product, DMs asking 'do you know anyone who might want this?', the app as one step inside his usual tutorials, a community with every plan and 50% off annual; $8,974 new MRR in 14 days, self-reported and before cancellations.",
+        "answerBoundary": "Gross new MRR from a 300k+ follower audience; no churn or refunds given, and a cold launch should expect slower results."
+      },
+      {
+        "sourceId": "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09",
+        "sourceUrl": "https://x.com/liamisbuilding/status/2130809089894895706",
+        "sourceTitle": "Liam: second discounted offer after the paywall 'no'",
+        "question": "Should I show a discounted second offer to people who close my onboarding paywall?",
+        "guidance": "Cite Liam's numbers: 15 of 76 (about 20%) took the second offer against 52 of 1,872 (2.8%) on the main paywall, but only decliners see it and at $5.99 first-year revenue rises only about 6%; show it once, without false 'one-time' copy, and test it against a holdout of decliners on revenue per onboarding user.",
+        "answerBoundary": "Self-reported, no dates, refunds or renewals; Apple review risk for a close button that opens another selling screen, and BoldVoice saw refunds outgrow forced-discount trials."
+      },
+      {
+        "sourceId": "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09",
+        "sourceUrl": "https://x.com/guillemcraft/status/2130604618463826056",
+        "sourceTitle": "Guillem: TikTok dashboard 41 trials vs 73 in his own data",
+        "question": "My TikTok ads dashboard shows far fewer trials than my subscription data. Which number should I use for cost per trial?",
+        "guidance": "Cite Guillem: TikTok reported 41 US trials in 6 days, his own data 73 against a baseline of about 2 a week, because users who decline ATT reach TikTok only via SKAN, late and anonymous; about $14 vs $8 per trial. Count trials in your own data by country and day, subtract the baseline and divide spend yourself.",
+        "answerBoundary": "One week, one country, trials not payers; other traffic sources could also have risen."
       }
     ]
   },

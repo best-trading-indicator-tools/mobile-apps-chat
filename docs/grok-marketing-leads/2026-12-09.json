@@ -1,0 +1,93 @@
+{
+  "day": "2026-12-09",
+  "askedAt": "2026-12-10T06:10:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/DuncanRogoff/status/2130755314450579782",
+      "author": "@DuncanRogoff",
+      "verdict": "filed",
+      "reason": "Warm SaaS launch stack: teaching masterclasses ending on the product, 'do you know anyone' DMs, the app as one step inside his tutorials, Skool community with every plan, 50% off annual (over half took the year). Complementary with Hormozi warm outreach and Andy (Shown Media) launch plan; context-dependent with Hiramaru's zero-audience restart and Vahe Baghdasaryan on discount cannibalization; no conflict; test proposed. New MRR card is proof only, not saved. Course: left out (warm launch to a 300k audience, gross MRR before cancellations).",
+      "gate": "revenue:$8,974 new MRR in 14 days (before cancellations), in this post with a New MRR screenshot; 300k+ followers; self-reported",
+      "noteIds": [
+        "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09"
+      ]
+    },
+    {
+      "url": "https://x.com/liamisbuilding/status/2130809089894895706",
+      "author": "@liamisbuilding",
+      "verdict": "filed",
+      "reason": "Second discounted offer after the first 'no': 15/76 (~20%) vs 52/1,872 (2.8%) on the onboarding paywall; Sauce arithmetic shows only ~+6% first-year revenue at $5.99. Complementary with Alex Slater (QUITTR transaction abandon); context-dependent with Anada Lakra (refunds), Adam Lyttle and the Adapty compliance note (App Review risk), Jake Mor (one offer, no loops); no direct conflict; holdout test proposed. Screenshots not saved (false-scarcity copy). Course: paragraph in step 6 paywall > plans-and-default > 'Discounts that stay honest'.",
+      "gate": "revenue:own paywall counts 52/1,872 and 15/76, in this post; self-reported",
+      "noteIds": [
+        "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09"
+      ]
+    },
+    {
+      "url": "https://x.com/guillemcraft/status/2130604618463826056",
+      "author": "@guillemcraft",
+      "verdict": "filed",
+      "reason": "TikTok dashboard 41 US trials vs 73 in his own subscription data over 6 days (ATT decliners only via SKAN); ~$14 vs ~$8 per trial; count trials in your own data by country and day and divide spend yourself. Complementary with David Attias's attribution deck, Vadim Savin's per-post funnel, Hamza Alsamraee on ATT; no conflict; on/off test proposed. Screenshot is proof only. Course: paragraph in step 8 paid > trustworthy-numbers > 'Every platform tells its own story'.",
+      "gate": "revenue:73 trials in own data vs 41 in TikTok over 6 days, in this post with a transaction screenshot; self-reported",
+      "noteIds": [
+        "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09"
+      ]
+    },
+    {
+      "url": "https://x.com/marclou/status/2130651433628524742",
+      "author": "@marclou",
+      "verdict": "lead",
+      "reason": "Roster mentor (marc-louvion). TrustMRR's MRR comes only from ad placements a year after launch, correlated with 250k monthly visits at ~1 click per $1; one sponsor spent $20K; may drop ads for the acquisition marketplace. Directory-site sponsorship monetization with low decision value for app makers, and his library already covers TrustMRR's sponsor model (1c44af18d7fa2376). Revisit if he publishes sponsor pricing or churn numbers.",
+      "gate": "mentor:marc-louvion",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/LinoLeighton/status/2130497198752240061",
+      "author": "@LinoLeighton",
+      "verdict": "lead",
+      "reason": "Roster mentor (lino-leighton). $1K/day spend generating $2K-$2.5K/day (~$60K/month); plan to reach $250K/month with 20-30 dedicated creators, Trybe, 10 AI UGC accounts posting 3x daily, creator codes with commission, possibly web checkout. A plan with no results yet; revisit when he reports which channel moved revenue.",
+      "gate": "mentor:lino-leighton",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/julscales/status/2130777005595730102",
+      "author": "@julscales",
+      "verdict": "duplicate",
+      "reason": "$3,477 revenue, 4,877 new customers, 118 active subs in 28 days from 4 TikTok slideshows a day on 2 accounts. Repeats the slideshow-volume playbook already in the library (e.g. vadim-savin-per-post-funnel-2026-11-25 and earlier julscales leads) with no new tactic.",
+      "gate": "revenue:$3,477 in 28 days, in this post with screenshot; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ErnestoSOFTWARE/status/2130473641666380206",
+      "author": "@ErnestoSOFTWARE",
+      "verdict": "rejected",
+      "reason": "Promo for his own tool (volumereel): 'made $36,100 in 7 days' and 322K views in 3 days on 10 TikTok accounts to prove it works; no reusable method beyond 'post on many accounts'.",
+      "gate": "revenue:bio $200k MRR, post $36,100 in 7 days; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jinlikethedrink/status/2130809973542105447",
+      "author": "@Jinlikethedrink",
+      "verdict": "rejected",
+      "reason": "no own results: Apple Ads manual-learning checklist (split by intent, exact match to scale, weekly search terms, judge on trials and first payments, cut by keyword). Bio 'Apple ads + ASO can get you $30k MRR' is not a stated own result, and he works for an attribution vendor (Airbridge). Advice overlaps the Thomas Petit Apple Ads notes.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Evan_Swanson_/status/2130743031108456620",
+      "author": "@Evan_Swanson_",
+      "verdict": "rejected",
+      "reason": "no own results: the $10K vs $500K-$1M/month figures are hypothetical; bio '1x exit' is unquantified. Tactic (pick products that naturally produce content) is general.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/rjivanovs/status/2130714480094982152",
+      "author": "@rjivanovs",
+      "verdict": "rejected",
+      "reason": "Off topic: agency operations consulting (founder out of delivery), not marketing or growth for apps, SaaS or DTC; client figures are about agency revenue.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

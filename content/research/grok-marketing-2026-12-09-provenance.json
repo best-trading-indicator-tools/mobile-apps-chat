@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-10",
+  "label": "shared general knowledge / SaaS launch to a warm audience (Duncan Rogoff); paywall / second discounted offer after the first 'no' (Liam, @liamisbuilding); paid ads (TikTok) / attribution: dashboard vs own subscription data after ATT (Guillem, @guillemcraft) (Grok intake 2026-12-09)",
+  "requestedBy": "Daily Grok marketing intake for 2026-12-09 (docs/grok-marketing-daily.md).",
+  "coverage": "Three X text posts read in full via the FxTwitter mirror on 2026-12-10: Duncan Rogoff 2130755314450579782 (one New MRR card and chart, proof only), Liam 2130809089894895706 (offer screen and lock-screen push, not saved because the screen carries false-scarcity copy the library advises against), Guillem 2130604618463826056 (one transaction-list screenshot, proof only). No videos, no linked articles. No visual saved.",
+  "authorGates": {
+    "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09": "Post and screenshot: $8,974 new MRR in the first 14 days of SelfScale (Last 30 days New MRR card). Self-reported, gross before cancellations; sells the app and a course.",
+    "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09": "Post: own paywall counts, 52 of 1,872 on the onboarding paywall and 15 of 76 on the second offer. Self-reported.",
+    "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09": "Post and screenshot: 73 new US iPhone trials in his own subscription data vs 41 in TikTok's dashboard over 6 days of ads. Self-reported."
+  },
+  "notes": [
+    "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09",
+    "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09",
+    "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09"
+  ],
+  "course": {
+    "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09": "Left out: a warm launch to a 300k-follower audience with gross MRR before cancellations does not transfer to the course reader starting from zero.",
+    "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09": "Paragraph added to step 6 paywall > plans-and-default > 'Discounts that stay honest'.",
+    "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09": "Paragraph added to step 8 paid > trustworthy-numbers > 'Every platform tells its own story'."
+  },
+  "assets": []
+}

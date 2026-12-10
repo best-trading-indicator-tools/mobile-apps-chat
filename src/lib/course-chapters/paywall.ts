@@ -208,6 +208,7 @@ export const chapters: Chapter[] = [
         p: [
           'In 8 of his 20 roasts David asks that discount math add up and say what it is compared with, with the full billed price in one currency [house-discount]. Tim Gabe treats the billing date and what the charge is for as copy that deserves prominence, not small print [gabe-clarity].',
           'Alex Slater says QUITTR showed a yearly offer at about $20 instead of $44.99 to people who dismissed Apple’s purchase sheet, and that it made nearly double the main paywall’s revenue; the conversion figures behind it are his guesses. He admits the offer was called one-time when it was not [exit]. Do not copy that part: if a discount can come back, never call it one-time [exit].',
+          'Liam, an indie iOS maker, reports that a discounted second offer shown after the first “no” converted 15 of 76 people, about 20%, while his main onboarding paywall converted about 2.8% of the users who saw it [second-offer]. The high rate comes from who sees it: only people who already declined. If the offer bills $5.99, first-year revenue rises only about 6% [second-offer]. His screen also calls the offer one-time while the small print reads “billed yearly at $29.99 per year”, the kind of mismatch to avoid. Judge a second offer on revenue per onboarding user against a holdout of decliners, not on its own conversion rate [second-offer].',
           'Show prices in the user’s currency, adapt them to local buying power and translate the paywall for your main markets, a note in 6 of David’s 20 roasts [house-local]. Kirill Potekhin reports that localized paywalls convert 27% better on average than non-localized ones, a vendor average that does not state its method [intl].',
         ],
         fig: { visual: '/research/growth-gems-talks/adapty-localization.webp' },
@@ -230,6 +231,7 @@ export const chapters: Chapter[] = [
       'house-discount': house('discount-math'),
       'gabe-clarity': doc('tim-gabe', 'tim-gabe-paywall-clarity'),
       exit: doc('alex-slater', 'slater-blueprint-exit-discount'),
+      'second-offer': note('liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09'),
       'house-local': house('local-currency'),
       'offer-tiers': note('the-offerguy-ecom-offer-tactics-tier-list-2026-12-09'),
       intl: note('growth-gems-international-pricing-and-localization'),

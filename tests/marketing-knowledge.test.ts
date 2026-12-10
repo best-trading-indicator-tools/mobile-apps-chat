@@ -61,6 +61,7 @@ import grokDec03Provenance from '../content/research/grok-marketing-2026-12-03-p
 import grokDec04Provenance from '../content/research/grok-marketing-2026-12-04-provenance.json';
 import grokDec05Provenance from '../content/research/grok-marketing-2026-12-05-provenance.json';
 import grokDec06Provenance from '../content/research/grok-marketing-2026-12-06-provenance.json';
+import grokDec09Provenance from '../content/research/grok-marketing-2026-12-09-provenance.json';
 import nevoDirectoriesProvenance from '../content/research/nevo-david-mcp-directories-provenance.json';
 import xScoutNov27Provenance from '../content/research/x-for-you-scout-2026-11-27-provenance.json';
 import jakeCoppenProvenance from '../content/research/jake-coppen-organic-outlier-playbook-provenance.json';
@@ -2584,4 +2585,32 @@ test('Dec 10 X scout notes (Lorenzo visual hooks, Playkit 2026, Minutes AI, Perd
   assert.doesNotMatch(JSON.stringify(minutes), /RevenueCat/);
   assert.match(perdriau.summary, /73%/);
   assert.equal(xScoutDec10Provenance.assets.length, 0);
+});
+
+test('Dec 9 Grok intake notes (Duncan Rogoff launch, Liam second offer, Guillem TikTok attribution) answer their scenarios and keep their limits', () => {
+  const ids: string[] = grokDec09Provenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 3);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+    assert.ok(JSON.stringify(notes).length <= 8000);
+  }
+  const [duncan, liam, guillem] = ids.map(id => sources.find(n => n.id === id)!);
+  for (const note of [duncan, liam, guillem]) {
+    assert.match(note.summary, /^Self-reported/);
+    assert.match(note.limits, /^Self-reported/);
+    assert.match(note.limits, /Conflict of interest/);
+    assert.match(note.limits, /Proposed test/);
+    assert.match(note.limits, /Not a Sauce mentor's own experience\.$/);
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.equal(note.visuals.length, 0);
+  }
+  assert.match(duncan.summary, /\$8,974/);
+  assert.match(duncan.limits, /before cancellations/);
+  assert.match(liam.summary, /15 of 76/);
+  assert.match(liam.limits, /adapty-compliance-exit-offer/);
+  assert.match(guillem.summary, /41 trials/);
+  assert.doesNotMatch(JSON.stringify(guillem), /RevenueCat/);
+  assert.equal(grokDec09Provenance.assets.length, 0);
 });

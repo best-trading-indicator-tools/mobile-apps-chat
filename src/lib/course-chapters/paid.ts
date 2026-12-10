@@ -109,6 +109,7 @@ export const chapters: Chapter[] = [
         p: [
           'When two ad platforms claim the same customers, Tibo reconciles the claimed conversions with actual paying customers, attribution windows and channel overlap; he describes repairing his tracking and checking whether the business could fund further experiments [tibo]. If platforms together claim more conversions than you actually acquired, they cannot all be literal [hannah].',
           'Hannah Parvaz sees the gap everywhere since ATT: a CAC of $42 in one system and $67 in another, or, in examples she cites from David Vargas, 90 trials in the subscription backend against 33 in Meta. She does not try to make them match. She defines the normal disagreement instead: if Meta usually shows 35% fewer trials, investigate when it becomes 70% [hannah].',
+          'Guillem, an indie iOS maker, gives a small concrete case: in the first 6 days of his US TikTok ads, iPhone only, TikTok reported 41 trials while his own subscription data showed 73, against about 2 a week before the ads. Users who decline the ATT prompt reach TikTok only through SKAN, days late and anonymous. TikTok’s maths put a trial at about $14, his at about $8. Count trials in your own data by country and day, subtract the pre-ads baseline and divide the spend yourself [guillem-tiktok].',
           'Gessica Bicego triangulates Meta reports, a mobile measurement partner and blended business results, and shows a 20–40% Meta-versus-MMP gap from her own accounts, which she does not present as an industry benchmark. She rejects any single source as the complete truth [gessica].',
         ],
         fig: { visual: '/research/gessica-meta-2026/attribution-triangulation.webp' },
@@ -147,6 +148,7 @@ export const chapters: Chapter[] = [
       tibo: d('tibo-maker', 'Two ad platforms'),
       hannah: note('subscription-playbook-measurement-decisions'),
       gessica: note('gessica-meta-2026-measurement'),
+      'guillem-tiktok': note('guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09'),
       airbridge: note('airbridge-ad-truth-dashboard-vs-in-app'),
       'haynes-message': note('jeremy-haynes-messaging-and-payer-quality'),
       view: note('adapty-meta-q3-attribution'),

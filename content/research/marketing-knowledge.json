@@ -39320,5 +39320,142 @@
     "application": "Sauce synthesis for subscription apps: before a price rise, compute how many fewer payers you can afford with your margin after store fees (for example +10% on a 70% margin breaks even at about 12.5% fewer payers), and before a promo compute the extra payers it needs; test the new price in one country for at least four weeks and judge it on revenue per install, not paywall conversion alone. Proposal.",
     "limits": "Ecommerce economics with his illustrative 47.5% margin; returns do not apply to apps, and subscription prices also change renewal and churn, which the formula ignores. Self-reported track record; he sells audits. Complements growth-gems-price-increases-and-market-audits (raise prices, audit by market) and growth-gems-early-paywall-tests-big-swings-first, which give no break-even formula. The country-level test matches the market-audit advice. No conflict found in the material checked. Not a Sauce mentor's own experience.",
     "visuals": []
+  },
+  {
+    "id": "duncan-rogoff-selfscale-warm-launch-8974-new-mrr-14-days-2026-12-09",
+    "title": "Duncan Rogoff (SelfScale): a warm-audience SaaS launch that added $8,974 new MRR in 14 days — teaching masterclasses, 'do you know anyone' DMs, the app as one step inside his tutorials, a Skool community with every plan and 50% off annual",
+    "author": "Duncan Rogoff (@DuncanRogoff), co-founder of SelfScale (AI agents for social growth), YouTube/LinkedIn creator with 300k+ followers across channels",
+    "url": "https://x.com/DuncanRogoff/status/2130755314450579782",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "Text post read in full via the FxTwitter mirror on 2026-12-10 (about 330 views), with its one image: a 'Last 30 days' New MRR card ($8,974) and daily chart peaking at $1,568 on November 27, 2026. Proof only, not saved.",
+    "topics": [
+      "saas launch",
+      "warm launch",
+      "launch to an existing audience",
+      "masterclass webinar launch",
+      "warm outreach dms",
+      "referral ask dm",
+      "product inside content",
+      "community with subscription",
+      "black friday annual discount",
+      "new mrr first 14 days",
+      "duncan rogoff",
+      "selfscale"
+    ],
+    "activationTopics": [
+      "duncan rogoff",
+      "duncanrogoff",
+      "selfscale",
+      "saas launch",
+      "warm launch",
+      "launch to followers"
+    ],
+    "activationPhrases": [
+      "launching my saas",
+      "launch plan",
+      "launch my saas to my audience",
+      "how to launch to my followers",
+      "first two weeks after launch",
+      "free masterclass to sell my app",
+      "warm dms for launch",
+      "do you know anyone who might want",
+      "put my app inside my content",
+      "discount annual plan at launch",
+      "community with every plan"
+    ],
+    "summary": "Self-reported (X post, 9 Dec 2026): $8,974 in new MRR in the first 14 days after launching SelfScale, counted as new subscriptions before cancellations (his screenshot shows the 30-day New MRR card). He says the traffic was warm: 8 months of building with 2 partners and an audience of 300k+ followers on YouTube, LinkedIn and a Claude community, and expects slower results from zero. What he did: (1) free masterclasses in three parts: teach what he knows about making money with AI, show why content unlocks those strategies, then show the app as the best way to get that traffic; several sign-ups on every call. (2) Warm DMs that ask for a referral, not a sale: 'we just launched selfscale… do you know anyone who might be into something like that?' (3) The app as one step inside his tutorials ('how to use Claude to go viral', one step is connecting the app's MCP), not the topic of the video. (4) A Skool community with every plan: bonus credits, tech support from the founders and a weekly live strategy call; he calls it a calculated risk that is hard to scale but buys trust, fast bug reports and forgiveness for early issues. (5) A Black Friday sale at 50% off annual plans; over half of sign-ups chose the year.",
+    "application": "Sauce synthesis: if you already have an audience, launch in order of warmth — a teaching session that ends on the product, referral-style DMs, then the product embedded as a step in your usual content — and read the result as new MRR net of cancellations and refunds after 30-60 days, not gross sign-ups. Price the launch discount on the annual plan so the cash lands up front, but compare its 12-month revenue with a full-price cohort before making it permanent. Proposal.",
+    "limits": "Self-reported; $8,974 is gross new MRR before cancellations, with no churn, refund, trial or plan mix given; 50%-off annual plans counted as MRR understate the discount's long-run cost. Warm traffic from a 300k-follower creator, so it does not transfer to a cold launch. Conflict of interest: he sells the app and a $9 Claude Code course in his bio. Complementary with Alex Hormozi's warm outreach (https://www.youtube.com/watch?v=u4kgZ3pf8cU) and Andy's launch plan around trusted accounts (andy-shown-media-launch-plan-beyond-the-video-2026-12-08); context-dependent with Hiramaru's zero-audience restart (hiramaru-zero-ad-launch-demand-check-3r-onboarding-organic-cpm-2026-12-02) and with Vahe Baghdasaryan's warning that discounts can cannibalize full-price buyers (vahe-baghdasaryan library, discount-cannibalization). No direct conflict found. Proposed test: at your next launch, split the warm list in two — half get the 50%-off annual offer, half full price with a bonus (community access) — and compare paid conversions and revenue per contact at day 30; keep the discount only if revenue per contact is 20%+ higher with refunds not worse. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "liamisbuilding-second-discounted-offer-after-no-20pct-vs-2-8pct-2026-12-09",
+    "title": "Liam (indie iOS maker): a second, discounted offer after the user says no converted 15 of 76 (about 20%) against 52 of 1,872 (2.8%) on the onboarding paywall — what that adds in revenue, and the Apple and false-scarcity limits",
+    "author": "Liam (@liamisbuilding), indie iOS app maker documenting his path to $100k a month",
+    "url": "https://x.com/liamisbuilding/status/2130809089894895706",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "Text post read in full via the FxTwitter mirror on 2026-12-10 (about 2,490 views, 38 bookmarks), with its two screenshots: the offer screen ('One-time Offer… 80% off', $29.99 struck to $5.99/year, 'billed yearly at $29.99 per year' in small print) and a lock-screen push 'Limited time offer: Get 80% off… Offer expires in 24 hours'. Screenshots not saved: the screen uses false-scarcity copy the library advises against.",
+    "topics": [
+      "second offer after paywall decline",
+      "discount after no",
+      "exit offer",
+      "transaction abandon offer",
+      "winback push notification",
+      "onboarding paywall conversion",
+      "annual discount offer",
+      "false scarcity",
+      "paywall close",
+      "liamisbuilding"
+    ],
+    "activationTopics": [
+      "liamisbuilding"
+    ],
+    "activationPhrases": [
+      "show a second offer when someone closes my paywall",
+      "discount after they say no",
+      "exit offer conversion",
+      "offer after paywall dismiss",
+      "push notification discount offer",
+      "should i show a discount to people who skip the paywall",
+      "one time offer after paywall",
+      "discounted second offer",
+      "second offer to people who close",
+      "offer to people who close my",
+      "second offer after the paywall"
+    ],
+    "summary": "Self-reported (X post, 9 Dec 2026), same app, similar users: the main paywall in onboarding converted 52 of 1,872 (about 2.8%); the discounted offer shown after the first 'no' converted 15 of 76 (about 20%). His screenshots show the offer as 80% off the annual plan ($29.99 struck through to '$5.99/year', while the small print reads 'billed yearly at $29.99 per year', so the screen is ambiguous about what is charged) and a push notification 'Limited time offer: Get 80% off… expires in 24 hours', so the second offer appears to reach people after they leave, not only on the close button. Sauce arithmetic from his numbers: if the 76 are among the 1,872, paying users go from 52 to 67 (2.8% to about 3.6% of onboarding users), but if the offer bills $5.99, first-year revenue rises only from about $1,560 (52 × $29.99) to about $1,650 (+15 × $5.99), roughly +6%.",
+    "application": "Sauce synthesis: judge a second offer on revenue per onboarding user and year-two renewal, not on its own conversion rate, which is high because only decliners see it. Show it once, with a real deadline, no false 'never again' claim and a price that matches what is billed, and keep a holdout to check that full-price buyers do not learn to decline. Proposal.",
+    "limits": "Self-reported; no dates, country, trial setup, refunds or renewals; how the 76 were chosen (all decliners, or those who opened the push) is not stated, and 'similar users' is his claim. Conflict of interest: none stated. Complementary with Alex Slater's QUITTR transaction-abandon offer (about 40% vs 5%, his guesses; https://www.youtube.com/watch?v=FvY8RZHTwTU&t=10270s), which also warns against calling a repeatable discount one-time; context-dependent with Anada Lakra (BoldVoice: a forced discount on close lifted trials but refunds outgrew them; growth-gems-boldvoice-free-demo-for-paywall-closers), Adam Lyttle (stop abandon and exit offers for App Review risk) and the Adapty compliance note that a close button opening another selling screen drew a rejection (adapty-compliance-exit-offer); Jake Mor allows one tasteful offer on transaction abandon, no loops. No direct conflict on the numbers. Proposed test: 50/50 holdout of paywall decliners for 4 weeks, offer once by push within 24 hours vs no offer; keep it if revenue per onboarding user at day 60, including refunds, is 5%+ higher and full-price conversion does not drop. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "guillemcraft-tiktok-ads-dashboard-41-vs-73-trials-att-2026-12-09",
+    "title": "Guillem (iOS apps): TikTok's dashboard counted 41 US trials from his first 6 days of ads, his own subscription data showed 73 — about $14 vs $8 per trial; count trials in your own data by country and day and divide the spend yourself",
+    "author": "Guillem (@guillemcraft), builds iOS apps, 'appmaxxing my way to $30k/mo'",
+    "url": "https://x.com/guillemcraft/status/2130604618463826056",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "Text post read in full via the FxTwitter mirror on 2026-12-10 (about 1,190 views), with one screenshot: his subscription dashboard's transaction list of US Yearly Pro free trials (App Store and Play Store) for the day before. Proof only, not saved.",
+    "topics": [
+      "tiktok ads for apps",
+      "tiktok ads attribution",
+      "att opt-in",
+      "skan delay",
+      "dashboard undercounts conversions",
+      "cost per trial",
+      "measure ads with your own data",
+      "pre-ads baseline",
+      "incrementality",
+      "iphone only campaign",
+      "guillemcraft"
+    ],
+    "activationTopics": [
+      "guillemcraft"
+    ],
+    "activationPhrases": [
+      "tiktok ads dashboard shows fewer trials",
+      "tiktok undercounts conversions",
+      "my ad dashboard doesn't match my revenue data",
+      "how to calculate real cost per trial",
+      "att tracking popup tiktok ads",
+      "skan data late",
+      "are my tiktok ads working",
+      "dashboard shows far fewer trials",
+      "fewer trials than my subscription data",
+      "fewer trials than my own data",
+      "real cost per trial"
+    ],
+    "summary": "Self-reported (X post, 9 Dec 2026). First 6 days of his US TikTok ads, iPhone only: TikTok's dashboard reported 41 trials; his own subscription data showed 73 new US iPhone trials. Before the ads the US brought him about 2 trials a week, so he credits almost all 73 to the ads. His explanation for the missing 32: TikTok only learns about a user in the app who taps Allow on the tracking (ATT) prompt; if they tap no, it hears only through Apple's SKAN, days late and anonymous. TikTok's maths gave about $14 per trial, his about $8 (so spend was about $570). Trusting the dashboard, he would have thought his ads cost almost twice what they do. His rule: count conversions in your own data by country and day, then divide the spend yourself.",
+    "application": "Sauce synthesis: before judging a new paid channel, write down the pre-launch baseline for the target country and platform, then compute blended cost per trial as spend ÷ (trials in your own data − baseline) per day; use the ad dashboard only to rank ads inside the channel. Restrict the campaign to one country and one platform so the lift is readable. Proposal.",
+    "limits": "Self-reported; 6 days, one country, trials not payers, no trial-to-paid or refund data; the baseline of about 2 a week is his estimate and other traffic (organic, ASO, other ads) could also have risen. Conflict of interest: none stated. Complementary with David Attias's attribution deck on why the store cannot tell which video brought a subscriber (https://gimmethesauce.com/research/david-attias-attribution-2026-11/source-notes.html#deck-2026-11-22-attribution-why), Vadim Savin's per-post funnel tracking (vadim-savin-per-post-funnel-2026-11-25) and Hamza Alsamraee on ATT limiting advertiser data (https://x.com/HamzaAlsamraee/status/1848393672271831546). No conflict found. Proposed test: run the next channel in one new country for 7 days, pause 7 days, and compare daily trials in your own data on vs off; adopt the blended cost per trial if the off-week falls back to baseline, and judge payback on trial-to-paid at day 14. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]
