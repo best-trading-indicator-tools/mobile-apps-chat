@@ -1,6 +1,6 @@
 # Daily X "For You" sauce scout
 
-David finds most Sauce sources by chance on his X **For You** feed, which is well tuned to app and SaaS growth. On November 24, 2026 he asked for a daily scout: Claude reads his For You feed once a day, spots posts worth adding to Sauce and sends him a short French report. **Since December 9, 2026 the run also ingests the items it marks "ingérer" (David: "on a déjà discuté que tu fais tout, no need de me demander, je te fais confiance"). He can still reject an item afterwards; leads ("garder en piste") and rejects are only reported.**
+David finds most Sauce sources by chance on his X **For You** feed, which is well tuned to app and SaaS growth. On November 24, 2026 he asked for a daily scout: Claude reads his For You feed once a day, spots posts worth adding to Sauce and sends him a short French report. **Since December 9, 2026 the run also ingests the items it marks "ingérer" (David: "on a déjà discuté que tu fais tout, no need de me demander, je te fais confiance"). Leads ("garder en piste") and rejects are only reported. Never ask him to reply, confirm, reject or pick (David, 10 December 2026: "I already agreed that I don't need to intervene and that I trust you always"): no "réponds non 2 / ok 4" line in the report or the chat, no question or buttons at the end. He may still object on his own; then act on it.**
 
 A local scheduled task (`x-for-you-sauce-scout`, Claude desktop app on David's Mac, every day at 08:40 and 19:40 Paris) runs this runbook. It reads it first on every run. The evening pass exists because one morning read misses everything posted during the day (December 5, 2026: Johnny Kam's 11:57 post was missed by the 08:40 run).
 
@@ -124,8 +124,6 @@ Write the report file from step 0 (`YYYY-MM-DD.md` in the morning, `YYYY-MM-DD-s
 - Mon avis : ingérer | garder en piste | ignorer — <raison courte>
 
 ## Pistes et rejets (une ligne chacun)
-## Comment répondre
-Les points « ingérer » sont ingérés dans la même passe. Réponds « non 2 » pour en retirer un, ou « ok 4 » pour ingérer une piste.
 ```
 
 Also update `output/x-for-you-scout/seen.json` (`{"<status id>": "YYYY-MM-DD"}`) with every candidate reported or rejected, so tomorrow's run doesn't propose it again. Never put cookies, conversation URLs or anything from David's DMs or notifications in these files.
@@ -136,4 +134,4 @@ Delivery: send the report file with `SendUserFile` (`status: "proactive"`, `disp
 
 ## 6. Ingest the "ingérer" picks in the same run
 
-Right after sending the report, ingest every item it marks **ingérer** with `docs/sauce-knowledge-master-prompt.txt` and AGENTS.md, without asking David first: read the full original, transcribe videos locally (mlx-whisper or faster-whisper, never a paid service), save useful images, compare with the library, decide the course chapter, add 2-4 scenarios to `content/research/mentor-quality-baseline.json`, run the free local checks (`npm run knowledge:check`, `npm run knowledge:quality`, course tests when a chapter changes; no live DeepSeek answer check unless he asks), write a `content/research/x-for-you-scout-<date>-provenance.json`, commit and push once to `main`. Items marked "garder en piste" or "ignorer" are not ingested. The closing chat message says what was ingested, the course outcome per note and the commit. If David later says "non <n>", remove that note in a follow-up commit. Rejected posts stay in `seen.json` and are not proposed again.
+Right after sending the report, ingest every item it marks **ingérer** with `docs/sauce-knowledge-master-prompt.txt` and AGENTS.md, without asking David first: read the full original, transcribe videos locally (mlx-whisper or faster-whisper, never a paid service), save useful images, compare with the library, decide the course chapter, add 2-4 scenarios to `content/research/mentor-quality-baseline.json`, run the free local checks (`npm run knowledge:check`, `npm run knowledge:quality`, course tests when a chapter changes; no live DeepSeek answer check unless he asks), write a `content/research/x-for-you-scout-<date>-provenance.json`, commit and push once to `main`. Items marked "garder en piste" or "ignorer" are not ingested. The closing chat message says what was ingested, the course outcome per note and the commit. If David objects to a note on his own initiative, remove it in a follow-up commit. Rejected posts stay in `seen.json` and are not proposed again.
