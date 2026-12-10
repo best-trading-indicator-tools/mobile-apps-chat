@@ -87,6 +87,7 @@ import williamKastProvenance from '../content/research/william-kast-meta-flywhee
 import xScoutDec06Provenance from '../content/research/x-for-you-scout-2026-12-06-provenance.json';
 import xScoutDec08Provenance from '../content/research/x-for-you-scout-2026-12-08-provenance.json';
 import xScoutDec09Provenance from '../content/research/x-for-you-scout-2026-12-09-provenance.json';
+import xScoutDec10Provenance from '../content/research/x-for-you-scout-2026-12-10-provenance.json';
 import markOfferguyProvenance from '../content/research/mark-builds-brands-offerguy-2026-12-09-provenance.json';
 import gregAgentsGuideProvenance from '../content/research/greg-isenberg-ai-agents-guide-provenance.json';
 import anNayalProvenance from '../content/research/an-nayal-tiktok-distribution-provenance.json';
@@ -2562,4 +2563,25 @@ test('Dec 9 Mark Builds Brands and Offer guy notes answer their scenarios, stay 
   }
   for (const question of ['How do I write a cold email to investors?', 'What should my push notification strategy be?', 'How long should my app onboarding be?'])
     assert.ok(!retrieveMarketingKnowledge(question).some(n => ids.includes(n.id)), question);
+});
+
+test('Dec 10 X scout notes (Lorenzo visual hooks, Playkit 2026, Minutes AI, Perdriau price maths) answer their scenarios and stay credited', async () => {
+  const ids: string[] = xScoutDec10Provenance.notes;
+  const scenarios = qualityBaseline.sharedMarketing.decisions.filter(d => ids.includes(d.sourceId));
+  assert.equal(scenarios.length, 4);
+  for (const scenario of scenarios) {
+    const notes = retrieveMarketingKnowledge(scenario.question);
+    assert.ok(notes.some(n => n.id === scenario.sourceId), scenario.question);
+  }
+  const [lorenzo, julia, minutes, perdriau] = ids.map(id => sources.find(n => n.id === id)!);
+  for (const note of [lorenzo, julia, minutes, perdriau]) {
+    assert.match(note.application, /^Sauce synthesis/);
+    assert.match(note.limits, /Not a Sauce mentor's own experience\.$/);
+  }
+  assert.match(lorenzo.summary, /hook rate under 40%/);
+  assert.match(julia.limits, /nick-lawton-sideshift-ugc-creator-pay/);
+  assert.match(minutes.author, /^Phillip Fernandez/);
+  assert.doesNotMatch(JSON.stringify(minutes), /RevenueCat/);
+  assert.match(perdriau.summary, /73%/);
+  assert.equal(xScoutDec10Provenance.assets.length, 0);
 });

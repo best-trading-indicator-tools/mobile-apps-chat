@@ -39147,5 +39147,178 @@
         "decision": "Which offer tactics should I use, and which should I drop?"
       }
     ]
+  },
+  {
+    "id": "lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08",
+    "title": "Lorenzo Pravata (Meta ads): to extend a winning ad, change the first frame, not just the first line — a 5-point gate, 3 visual cues, 9 visual techniques, frame first, test 3 and keep 1",
+    "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads agency Growthub ('$100M+ revenue generated for clients', bio)",
+    "url": "https://x.com/lorenzo_pravata/status/2130378422618640421",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-10",
+    "coverage": "X article 'How to create banger visual hooks on Meta (for winners)' read in full via the FxTwitter mirror on 2026-12-10, including its two tables (the nine visual techniques, and frame-to-line examples), plus his 7-step summary post of 2026-12-09 (https://x.com/lorenzo_pravata/status/2130605901786624100). The article has no images.",
+    "topics": [
+      "visual hooks",
+      "first frame",
+      "hook rate",
+      "hold rate",
+      "ad fatigue",
+      "iterating winning ads",
+      "Meta Andromeda",
+      "creative testing",
+      "video ad hooks",
+      "app video ads"
+    ],
+    "activationTopics": [
+      "hook",
+      "first frame",
+      "winner",
+      "lorenzo",
+      "visual hook",
+      "hook rate"
+    ],
+    "activationPhrases": [
+      "new hooks for a winning ad",
+      "winning ad is getting tired",
+      "refresh the hook of a winner",
+      "visual hook",
+      "first frame of the ad",
+      "hook rate under 40%",
+      "change the first three seconds",
+      "how many hooks per winner",
+      "same ad new hook",
+      "extend a winning ad",
+      "video ad is getting tired",
+      "hook rate dropped",
+      "write new hooks for it",
+      "new hooks or a new ad",
+      "best ad is getting tired"
+    ],
+    "summary": "Lorenzo Pravata's article (8 Dec 2026) on adding new hooks to a Meta ad that already wins. A hook is half script, half picture, and on a winner the picture is the cheapest thing to change: under Andromeda a new first line over the same footage still looks like the same ad, so a variation only counts if both the copy and what is on screen (setting, shot type, action) change. Gate, all five must hold: the ad still spends at an acceptable cost per result; hook rate under 40%; hold rate and clicks after the hook are fine (if hold rate fell too, the body is tired and you need a new concept); you have openings that fit the ad's promise; the new hook does not contradict the body. Every first frame needs three cues: it looks like the feed, a close-up with an expression, and a situation the viewer already knows (the one teams skip). Nine techniques, a different one per new hook: movement in frame, floating head over a relevant background, a weird camera angle, hands on objects, a real reaction, an unexpected sound, a broken expectation, visual proof of the line, people doing something; the weakest is a plain talking head against a wall. Pick the frame first, then write a line that only makes sense with it, and check it with the sound off. Shoot hooks as their own scenes (two-person formats such as podcast clips, street interviews and skits make strong visual hooks), edit each hook as a separate ad that cuts cleanly into the proven body, test 3 per winner and usually keep 1, reading hook rate, hold rate and cost per result: a hook that stops more people but holds fewer is a loss. Mistakes: same frame with a new caption, a dramatic frame on a calm body, a frame that stops the wrong person, ten hooks on one winner.",
+    "application": "Sauce synthesis for apps: when a winning app video ad's hook rate sinks below about 40% while viewers who stay still watch the demo, brief three new openings with different settings and shot types (for example the user's real moment of need, hands on the phone, a reaction) that cut straight into the same demo, and judge them on cost per trial, not on hook rate alone. Proposal.",
+    "limits": "Ecommerce Meta accounts spending $100K+ a month, not apps; the 40% threshold and '1 of 3 wins' are his agency's practice, not published data; results are self-reported and the article ends with a pitch for his agency. Complements lorenzo-pravata-hook-graft-top-spender-2026-11-27 (same 40% hook-rate gate, grafting an existing opening onto the top spender) and growth-gems-creative-iteration-vs-new-concepts; consistent with robin-dormion-viral-formats-weekly-hook-variants-2026-10-25. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "julia-pintar-playkit-2026-ugc-program-changes-2026-12-09",
+    "title": "Julia Pintar (Playkit): what an app UGC agency changed across 120,800 videos in 2026 — 10 videos a week per creator, ~90% base pay, longer talking videos, judge by comments, creator-user fit, organic to test and Spark Ads to scale",
+    "author": "Julia Pintar (@juliapintar), cofounder of Playkit and UGC Trackr",
+    "url": "https://x.com/juliapintar/status/2130709340973871588",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "X post read in full via the FxTwitter mirror on 2026-12-10, with the quoted announcement of Playkit's 2026 State of Creator Marketing Report (https://x.com/juliapintar/status/2129932376549490856, 8 Dec 2026). The report itself was not read.",
+    "topics": [
+      "UGC program",
+      "creator marketing",
+      "creator pay",
+      "base pay vs bonus",
+      "video length",
+      "creator volume",
+      "comments as signal",
+      "creator-product fit",
+      "Spark Ads",
+      "app UGC"
+    ],
+    "activationTopics": [
+      "playkit"
+    ],
+    "activationPhrases": [
+      "how many videos per week per creator",
+      "ugc stopped working",
+      "posting more ugc stopped working",
+      "base pay for ugc creators",
+      "pay creators mostly base",
+      "how long should ugc videos be",
+      "judge videos by comments",
+      "videos per creator per week"
+    ],
+    "summary": "Julia Pintar (9 Dec 2026) says posting more UGC stopped working in 2026 because marketplaces made hiring creators easy, every app went always-on and feeds flooded, and lists what Playkit changed across 120,800 videos (their 2026 totals: 718.7M views, an estimated 7.8M app downloads, over $1M paid to creators). They capped creators at 10 videos a week and review in batches on Monday, Wednesday and Friday. They pay mostly base: about 90% of UGC Trackr payroll across 152 creators went to base pay and 8.8% to bonuses, so creators have time to improve each video. They went longer: clips of 10 seconds or less fell from 72.1% to 53.9% of their TikToks and videos over 30 seconds rose from 4.4% to 19.8%; talking videos where a creator makes a real point perform best for them now. They judge videos by their comments: a 15.5M-view 2025 video drew no mention of the product, while a 1.2M-view Printify video had comments asking how to use it. They hire creators the end user can see themselves in: a campaign's top creator averaged about 36% of its views, but winning on one app did not predict winning on the next. Top niches were relationships, education and AI creative tools. Organic is for testing, paid for scaling: winners are boosted as Spark Ads with the original comments intact.",
+    "application": "Sauce synthesis for apps running creators: fewer videos per creator with feedback three times a week, mostly fixed pay, room for 30-second-plus talking videos, and a weekly read of comments for product questions before views; re-test top creators on each new app instead of assuming they transfer. Proposal.",
+    "limits": "Agency data from Playkit's own campaigns, self-reported and not audited; downloads are estimated; she sells this service. The pay split is for one of their programs (UGC Trackr), not a market rate. Complements julia-ugc-101-creator-pay (base plus goal bonuses), julia-ugc-101-weekly-operations and julia-pintar-ugc-hit-rollout-ladder-2026-12-02. Context-dependent difference with nick-lawton-sideshift-ugc-creator-pay (pay per approved video with view-based bonuses): Playkit pays mostly base to buy quality time, a marketplace pays more on views to buy volume; test: split creators between ~90% base and view-weighted pay for 4 weeks and compare cost per install and share of videos with product questions in comments. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "minutes-ai-five-second-retention-creator-videos-2026-12-09",
+    "title": "Minutes AI (Phillip Fernandez): five-second viewer retention is the first number — above 50% a video will probably go viral; the hook keeps the right viewers, ~45 of 50 seconds are the demo, change 1% of a winning script",
+    "author": "Phillip Fernandez, co-founder and CEO of Minutes AI (interview clip and thread from the Sub Club podcast)",
+    "url": "https://x.com/SubClubHQ/status/2130675146868306248",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "Four-post X thread read via the FxTwitter mirror on 2026-12-10, and its 29-second interview clip transcribed locally with faster-whisper (small.en). The full podcast episode linked at the end of the thread was not watched.",
+    "topics": [
+      "five-second retention",
+      "hook",
+      "viral video",
+      "creator videos",
+      "app demo video",
+      "organic TikTok",
+      "script iteration",
+      "AI note-taker app"
+    ],
+    "activationTopics": [
+      "retention",
+      "minutes",
+      "viral"
+    ],
+    "activationPhrases": [
+      "five second retention",
+      "5 second retention",
+      "5-second viewer retention",
+      "will my video go viral",
+      "know if my video will go viral",
+      "which metric tells a video will go viral",
+      "first number to check on a tiktok",
+      "change 1% of the script"
+    ],
+    "summary": "Minutes AI, an AI meeting-notes app, reached about $500K a month in six months on creator videos alone, according to the Sub Club thread (9 Dec 2026). In the clip, co-founder and CEO Phillip Fernandez says a video is a two-part function, the hook and everything after it, which for an app is usually the demo; from his time clipping, the most important metric was five-second viewer retention: over 50% and the video will probably go viral, under it probably not. The thread adds that the hook's job is to keep the right viewers for five seconds and lose everyone else (Minutes opens on work situations such as being passed over for a promotion), that about 45 seconds of a 50-second video show the app, that when a video works they change 1% of the script (framing, wording, the screen shown), that their best month had fewer than 10 creators and over 50 million views, and that growth stalled at around $600K MRR.",
+    "application": "Sauce synthesis for apps posting creator videos: check five-second retention first in TikTok analytics, open on a situation only your user lives so the wrong viewers leave, let the demo carry most of the video, and iterate winners by changing one small element at a time. Proposal.",
+    "limits": "Founder statements in a podcast promo thread, not audited; the 50% rule comes from his clipping experience, is a rule of thumb without a sample, and depends on platform, length and niche. Revenue figures are reported, not verified. The thread was published by Sub Club, a podcast run by a subscription-infrastructure company; answers credit Phillip Fernandez and Minutes AI. Complements growth-gems-ad-creative-formats-and-benchmarks (hook-rate benchmarks) and the hook-first iteration notes such as robin-dormion-viral-formats-weekly-hook-variants-2026-10-25. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "nathan-perdriau-price-and-returns-break-even-volume-2026-12-09",
+    "title": "Nathan Perdriau: price is the fastest margin lever — break-even volume loss = price change ÷ (price change + contribution margin), a discount needs discount ÷ (margin − discount) more volume; test price by country for 4 weeks",
+    "author": "Nathan Perdriau (@PerdriauNathan), DTC paid-ads operator ('$1.2B+ generated for DTC brands through paid ads', bio)",
+    "url": "https://x.com/PerdriauNathan/status/2130678399802740923",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
+    "coverage": "X long post read in full via the FxTwitter mirror on 2026-12-10. No images.",
+    "topics": [
+      "pricing",
+      "price increase",
+      "discounts",
+      "break-even volume",
+      "contribution margin",
+      "price testing",
+      "returns cost",
+      "subscription price increase",
+      "promo math"
+    ],
+    "activationTopics": [
+      "break-even",
+      "perdriau",
+      "contribution"
+    ],
+    "activationPhrases": [
+      "raise my subscription price",
+      "how many payers can I afford to lose",
+      "how many users can I lose if I raise the price",
+      "price increase math",
+      "break-even on a discount",
+      "volume lift needed for a discount",
+      "contribution margin",
+      "raise the price by 10%"
+    ],
+    "summary": "Nathan Perdriau (9 Dec 2026) says most brands try to fix margins with better ads, while price and returns move them faster. Break-even loss volume = price change ÷ (price change + contribution margin): raising price 3% on a 47.5% contribution margin lets you lose 5.9% of volume (3 ÷ 50.5) and keep the same contribution; at +10% volume can drop by nearly 20%. Brands doing 20 to 40% less revenue than a like-for-like competitor can be the healthier business because they are positioned premium. In reverse before a sale: discount ÷ (contribution margin − discount); a 20% sitewide offer on a 47.5% margin needs a 73% volume lift (20 ÷ 27.5) just to stand still. How he tests a price: one country or one SKU, never a split test, because returning visitors see the price jump; at least 4 weeks, because a price change disrupts people already in the funnel; read conversion rate and contribution margin per session, since conversion alone drops when order value rises. On returns, the P&L line shows about $21.84 per return on his $150-order example (label, refund fee, unsellable stock), but with outbound shipping and the original payment fee it is about $34, over 50% more.",
+    "application": "Sauce synthesis for subscription apps: before a price rise, compute how many fewer payers you can afford with your margin after store fees (for example +10% on a 70% margin breaks even at about 12.5% fewer payers), and before a promo compute the extra payers it needs; test the new price in one country for at least four weeks and judge it on revenue per install, not paywall conversion alone. Proposal.",
+    "limits": "Ecommerce economics with his illustrative 47.5% margin; returns do not apply to apps, and subscription prices also change renewal and churn, which the formula ignores. Self-reported track record; he sells audits. Complements growth-gems-price-increases-and-market-audits (raise prices, audit by market) and growth-gems-early-paywall-tests-big-swings-first, which give no break-even formula. The country-level test matches the market-audit advice. No conflict found in the material checked. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

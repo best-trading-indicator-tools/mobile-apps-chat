@@ -5010,6 +5010,38 @@
         "question": "Which offer tactics actually work: bundles, free gifts, countdown timers or 50% off?",
         "guidance": "Cite The Offer guy's tier list: S tier is a bundle with a reason, a free gift with a dollar value, a post-purchase upsell, a preselected bundle and subscription first; D tier is a fake timer, 50% off everything, a 10% off pop-up and linear bundle pricing. For an app paywall, keep the billed price clear and any timer or discount real.",
         "answerBoundary": "An opinion ranking for ecommerce stores with no test data; his A/B test count is self-reported."
+      },
+      {
+        "sourceId": "lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2130378422618640421",
+        "sourceTitle": "Lorenzo Pravata: visual hooks on winning Meta ads",
+        "question": "Our winning app video ad has a hook rate under 40% but its hold rate is fine. Should we change the first frame or only the first line?",
+        "guidance": "Cite Lorenzo Pravata: if hold rate after the hook is still fine, keep the body and brief three new first frames that change setting, shot type and action (not just the caption), each with a different visual technique, frame first then line, cut as separate ads; keep the one that wins on cost per result. If hold rate fell too, the body is tired and you need a new concept.",
+        "answerBoundary": "His agency practice on large ecommerce Meta accounts; thresholds are not published data."
+      },
+      {
+        "sourceId": "julia-pintar-playkit-2026-ugc-program-changes-2026-12-09",
+        "sourceUrl": "https://x.com/juliapintar/status/2130709340973871588",
+        "sourceTitle": "Julia Pintar: Playkit's 2026 UGC program changes",
+        "question": "Posting more UGC stopped working for our app this year. How many videos per week per creator, and should we pay them mostly base?",
+        "guidance": "Cite Julia Pintar (Playkit, 120,800 videos in 2026): cap creators at about 10 videos a week with batch reviews three times a week, pay mostly base (about 90% in one of their programs), allow longer talking videos, judge videos by product questions in comments, and hire creators your users see themselves in; test organically and scale winners as Spark Ads.",
+        "answerBoundary": "Agency data, self-reported, and she sells this service; marketplaces such as Sideshift pay more on views, so test both."
+      },
+      {
+        "sourceId": "minutes-ai-five-second-retention-creator-videos-2026-12-09",
+        "sourceUrl": "https://x.com/SubClubHQ/status/2130675146868306248",
+        "sourceTitle": "Minutes AI: five-second retention and creator videos",
+        "question": "Which number should I check first to know if my app's TikTok video will go viral?",
+        "guidance": "Cite Phillip Fernandez of Minutes AI: five-second viewer retention; over 50% the video will probably go viral, under it probably not. Open on a situation only your user lives, let most of the video be the demo (about 45 of 50 seconds for Minutes), and change about 1% of a winning script at a time.",
+        "answerBoundary": "A founder's rule of thumb from clipping, not a measured threshold; revenue figures are self-reported."
+      },
+      {
+        "sourceId": "nathan-perdriau-price-and-returns-break-even-volume-2026-12-09",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2130678399802740923",
+        "sourceTitle": "Nathan Perdriau: price and returns as margin levers",
+        "question": "Should I raise my app's subscription price by 10%, and how many payers can I afford to lose?",
+        "guidance": "Cite Nathan Perdriau's break-even formula: price change ÷ (price change + contribution margin) is the share of volume you can lose at equal contribution, and a discount needs discount ÷ (margin − discount) more volume; test the new price in one country for at least four weeks and judge contribution per session, not conversion alone.",
+        "answerBoundary": "Ecommerce example with a 47.5% margin; for subscriptions, renewals and churn also move and the formula ignores them."
       }
     ]
   },

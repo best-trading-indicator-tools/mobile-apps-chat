@@ -237,11 +237,13 @@ export const chapters: Chapter[] = [
         p: [
           'Margin is what pays for ads, creators and tools. Max Crakanthorp’s example: at $100 of revenue and $50 of variable cost, you break even when ads return twice what they cost; a 30% discount raises that to 3.5 times if your costs stay the same [max-promo]. Every discount you run eats into the same margin.',
           'Ernesto Lopez reminds that higher revenue per user does not automatically mean higher profit once acquisition and running costs are counted [ernesto]. Guillem Ros learned it with Hevy: at its low prices, lifetime value did not cover paid ads, so the app had to grow without them [hevy-2023].',
+          'The same arithmetic tells you how much a price rise can cost you. Nathan Perdriau, who runs paid ads for ecommerce brands, divides the price change by the price change plus your contribution margin: on his 47.5% margin, a 10% rise breaks even even if volume drops by nearly 20%, while a 20% discount needs a 73% volume lift just to stand still. He tests a new price in one country for at least 4 weeks rather than in a split test. For a subscription, run the sum on what is left after the store’s cut, and watch renewals too, which his formula ignores [perdriau-price].',
         ],
       },
     ],
     takeaway: 'Subtract the store’s cut, taxes, payment fees and, for AI apps, the cost to serve your heaviest users: the margin that is left decides both your price and the growth you can afford.',
     sources: {
+      'perdriau-price': note('nathan-perdriau-price-and-returns-break-even-volume-2026-12-09'),
       'web-checkout': S['web-checkout'], petit: d('thomas-petit', 'How do I calculate my breakeven bid'),
       'ml-web': note('monetization-ladder-2026-web-checkout'),
       eu: note('subscription-playbook-eu-alternative-payments-2026'), tolan: S.tolan, 'josh-minutes': S['josh-minutes'],

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-10",
+  "label": "shared general knowledge / paid ads creative iteration (visual hooks on winners, Lorenzo Pravata), organic UGC operations (Playkit 2026 program changes, Julia Pintar), organic hooks (five-second retention, Minutes AI), pricing (break-even volume for price rises and discounts, Nathan Perdriau); mentor library / Ernesto Lopez (creator voice clones to re-hook and dub winning videos) (X For You scout 2026-12-10 morning)",
+  "requestedBy": "The X For You scout report of 2026-12-10 morning (output/x-for-you-scout/2026-12-10.md) marked items 1 to 5 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects in that report were not ingested.",
+  "coverage": "All five read in full via the FxTwitter mirror on 2026-12-10. Lorenzo Pravata: X article of 2026-12-08 with its two markdown tables (nine visual techniques; frame-to-line examples) and his 7-step summary post of 2026-12-09 (https://x.com/lorenzo_pravata/status/2130605901786624100); the article has no images. Julia Pintar: post of 2026-12-09 and the quoted report announcement (https://x.com/juliapintar/status/2129932376549490856); the report itself was not read. Minutes AI: four-post Sub Club thread of 2026-12-09 and its 29.0 s clip, transcribed locally with faster-whisper small.en (9 segments, read in full); the full episode was not watched. Nathan Perdriau: long post of 2026-12-09, no images. Ernesto Lopez: main post of 2026-12-09 and his four replies (https://x.com/ErnestoSOFTWARE/status/2130711988917469590, /2130712285513445767, /2130712476371079208, /2130712762481332557); attached videos and images not reviewed.",
+  "authorGate": "Lorenzo Pravata: bio '$100M+ revenue generated for clients', agency owner, on the scout watchlist; self-reported. Julia Pintar: cofounder of Playkit and UGC Trackr, 2026 totals self-reported (718.7M views, ~7.8M estimated downloads); sells the service. Phillip Fernandez: co-founder and CEO of Minutes AI, revenue figures stated in the thread, not verified; the thread is from Sub Club, a podcast run by RevenueCat, so answers never name RevenueCat (publisher filter) and credit Phillip Fernandez and Minutes AI. Nathan Perdriau: bio '$1.2B+ generated for DTC brands', on the watchlist; sells audits. Ernesto Lopez: Sauce roster mentor; the thread is sponsored by ElevenLabs.",
+  "notes": [
+    "lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08",
+    "julia-pintar-playkit-2026-ugc-program-changes-2026-12-09",
+    "minutes-ai-five-second-retention-creator-videos-2026-12-09",
+    "nathan-perdriau-price-and-returns-break-even-volume-2026-12-09"
+  ],
+  "founderDocuments": [
+    { "slug": "ernesto-lopez", "id": "ernesto-lopez-creator-voice-clones-dub-repurpose-2026-12-09", "url": "https://x.com/ErnestoSOFTWARE/status/2130711814073692587" }
+  ],
+  "updatedNotes": [],
+  "comparison": {
+    "lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08": "Complements lorenzo-pravata-hook-graft-top-spender-2026-11-27 (same 40% hook-rate gate) and growth-gems-creative-iteration-vs-new-concepts. No conflict found.",
+    "julia-pintar-playkit-2026-ugc-program-changes-2026-12-09": "Complements julia-ugc-101-creator-pay and julia-ugc-101-weekly-operations. Context-dependent difference with nick-lawton-sideshift-ugc-creator-pay (view-gated pay); both kept, test proposed in the note.",
+    "minutes-ai-five-second-retention-creator-videos-2026-12-09": "New; Minutes AI appeared only in hook datasets. Complements growth-gems-ad-creative-formats-and-benchmarks. No conflict found.",
+    "nathan-perdriau-price-and-returns-break-even-volume-2026-12-09": "Complements growth-gems-price-increases-and-market-audits and the Max Crakanthorp break-even promo maths cited in the price course. No conflict found.",
+    "ernesto-lopez-creator-voice-clones-dub-repurpose-2026-12-09": "Complements his own d730b82450741e3c (150M-view program, 2026-11-25) and f2ed14cd3fd00dc3 (voice-swap ad variants, 2026-10-20). Newer, consistent statement."
+  },
+  "course": {
+    "minutes-ai-five-second-retention-creator-videos-2026-12-09": "Updated organic > hooks-first-seconds > Hook the right viewer, not every viewer.",
+    "julia-pintar-playkit-2026-ugc-program-changes-2026-12-09": "Updated organic > creators > Pay: a base, a bonus and rules in writing.",
+    "lorenzo-pravata-visual-hooks-on-winners-nine-techniques-2026-12-08": "Updated paid > creative-testing > Test concepts, not tiny variations.",
+    "nathan-perdriau-price-and-returns-break-even-volume-2026-12-09": "Updated price > what-you-keep > Margin decides what growth you can buy.",
+    "ernesto-lopez-creator-voice-clones-dub-repurpose-2026-12-09": "Left out of the course: a narrow, sponsored, self-reported repurposing tactic; it stays in his library for chat."
+  },
+  "assets": []
+}
