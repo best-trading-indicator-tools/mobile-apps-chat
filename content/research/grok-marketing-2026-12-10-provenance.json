@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-11",
+ "label": "shared general knowledge / paid ads (Meta) / creative production cycle and budget rules (Lorenzo Pravata); shared general knowledge / paid ads (Meta) / creative prioritisation (Denis Kim) (Grok intake 2026-12-10)",
+ "requestedBy": "Daily Grok marketing intake for 2026-12-10 (docs/grok-marketing-daily.md).",
+ "coverage": "Both X articles read in full via the FxTwitter mirror on 2026-12-11. Lorenzo's article has two text tables and no images. Denis Kim's article has 11 diagrams; one saved (the four questions card); the others repeat notes already filed from his Dec 3 and Dec 8 material, and the AI movie skit chart is labelled mock data by the author.",
+ "authorGates": {
+  "lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10": "Bio: '$100M+ revenue generated for clients'; article: pet account $29K/month at $188 per purchase to $150K/month at $124 in 60 days. Self-reported; sells agency services.",
+  "denis-kim-every-brief-an-investment-upside-evidence-risk-cost-2026-12-10": "Article: creative lead at IM8 and Alpha Lion, brands spending $500K/day, ads spent 8+ figures on Meta, one brand $3K/day to $100K/day in about 8 weeks. Self-reported; runs a paid mastermind."
+ },
+ "notes": [
+  "lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10",
+  "denis-kim-every-brief-an-investment-upside-evidence-risk-cost-2026-12-10"
+ ],
+ "assets": [
+  {
+   "visualId": "denis-kim-every-brief-is-an-investment",
+   "sourcePost": "https://x.com/_deniskim/status/2131145084569563589",
+   "originalFile": "https://pbs.twimg.com/media/HZNSxf_WoAAeGeA.png?name=orig",
+   "originalSha256": "8210d06207078bd3abfe2e5bda1d45cecd824d5b4643ef9970285db8637648d1",
+   "path": "public/research/grok-marketing-2026-12-10/denis-kim-every-brief-is-an-investment.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "e6e5a9bee061a373061057c8a094ec9fd10eef3c4828bb733993679950fc4f45",
+   "decodedPixelsSha256": "5fda098dc4af4ef765a866fe4f9fdce54e7454153e0b14072af884511fdf724f",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: light card 'FIELD NOTES / 08 - DENIS KIM', title 'Every brief is an investment decision.', four numbered boxes Upside, Evidence, Risk, Cost with their questions, footer 'Be prescriptive about the problem, not necessarily the solution.' Conceptual, English, no webcam, photo or logo.",
+   "reviewed": true
+  }
+ ]
+}

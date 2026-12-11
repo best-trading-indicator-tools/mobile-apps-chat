@@ -1,0 +1,155 @@
+{
+  "day": "2026-12-10",
+  "askedAt": "2026-12-11T05:20:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/lorenzo_pravata/status/2131127561082265680",
+      "author": "@lorenzo_pravata",
+      "verdict": "filed",
+      "reason": "X article 'Our Process for 10 New Ad Concepts a Month': two 14-day cycles, 10 concepts x 5 hooks + 15 bonus ads, research from sales calls/tickets/reviews, format rules (3+ formats per sprint, none over 40%, never new angle + new format together), hook scoring, naming convention, daily budget rule. Complementary with his Dec 7 and Dec 10 notes, Johnny Kam iteration, Allinone one-CBO; context-dependent with Mark Builds Brands on hook variations; no conflict; test proposed. Tables are text, no image saved. Course: paragraph added in step 8 paid > creative-testing > 'Test concepts, not tiny variations'.",
+      "gate": "revenue:pet account $29K/month at $188 CPA to $150K/month at $124 in 60 days, in this article; bio '$100M+ revenue generated for clients'; self-reported",
+      "noteIds": [
+        "lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10"
+      ]
+    },
+    {
+      "url": "https://x.com/_deniskim/status/2131145084569563589",
+      "author": "@_deniskim",
+      "verdict": "filed",
+      "reason": "X article 'The Art of Engineering Winning Meta Ads'. Mostly restates his filed notes (variables, two diversities, opportunity map, new-visitor share); new and filed: every brief as an investment scored on upside, evidence, risk, cost; brief the problem not the ad; format concentration exposure ($700K format losing 30% = $210K gap). Complementary with denis-kim-ascension-rate and opportunity-map notes; context-dependent with Mark Builds Brands on swipes; no conflict; test proposed. Card saved (four questions). Course: paragraph added in step 8 paid > creative-testing > 'Budget the testing, not just the media'.",
+      "gate": "revenue:creative lead at brands spending $500K/day, ads spent 8+ figures on Meta, one brand $3K/day to $100K/day in ~8 weeks, in this article; self-reported",
+      "noteIds": [
+        "denis-kim-every-brief-an-investment-upside-evidence-risk-cost-2026-12-10"
+      ]
+    },
+    {
+      "url": "https://x.com/davidshamon_/status/2130958201990320244",
+      "author": "@davidshamon_",
+      "verdict": "duplicate",
+      "reason": "Four verdicts after 7 days (Loser, KPI winner, Spend winner, Breakthrough) with a fix per verdict: same framework as william-kast-meta-flywheel-testing-setup-verdicts-2026-11-21 and its iteration roadmap (https://x.com/williamkast_/status/2124167990484807723). Small difference (KPI winner: test the script in a more native format vs Kast's broader hooks) is context-dependent, not a conflict.",
+      "gate": "revenue:bio '7-9 figure brands, over $2M+ in ad spend'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/GianmarcoMan/status/2131276796138242086",
+      "author": "@GianmarcoMan",
+      "verdict": "lead",
+      "reason": "$75K+ MRR attributed to Instagram carousels at MRKT; method: copy formats from other niches, test angles, double down. Posted 2026-12-11 06:36 UTC (07:36 Paris), after DAY; method close to Denis Kim's 'follow first' and Vu's slideshow notes. Revisit in the Dec 11 run if he shares the format examples or conversion data.",
+      "gate": "revenue:$75K+ MRR added via carousels, in this post; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/fin465/status/2131065557260574749",
+      "author": "@fin465",
+      "verdict": "lead",
+      "reason": "Tier list of growth channels to $1M ARR (S: static Meta ads cloned from the Ad Library, warm outbound; F: Product Hunt, Google Ads). Own data only: Product Hunt #1 gave ~10k visitors and maybe 1 sale; no revenue figure. Opinion ranking for SaaS; complementary with the Duncan Rogoff warm-launch note. Revisit if he shares origami ARR or channel numbers.",
+      "gate": "revenue:Product Hunt #1 -> ~10k visitors, ~1 sale, in this post; self-reported; no revenue stated",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/umzrs/status/2131170355649671503",
+      "author": "@umzrs",
+      "verdict": "lead",
+      "reason": "Email/SMS 10-minute diagnostic for ecommerce (flow vs campaign revenue, welcome conversion, repeat rate, subscriber retention, click rate). DTC lifecycle email; weak transfer to app subscriptions.",
+      "gate": "revenue:bio '$300,000,000+ generated' for clients; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/negruandrei/status/2131156965787042240",
+      "author": "@negruandrei",
+      "verdict": "lead",
+      "reason": "Credit-based app at $4,500 lifetime revenue, 20,500 users, 507 customers (2.5%); automating the early content format across accounts. Small result, no tactic detail yet; revisit when he reports the automated-format results.",
+      "gate": "revenue:$4,500 lifetime, 507 customers, in this post; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/arslandevs/status/2131230648601808953",
+      "author": "@arslandevs",
+      "verdict": "lead",
+      "reason": "$20/day TikTok ads loop (3 Creative Center winners remade in CapCut, kill over $2 CPI, scale 20%). One-line playbook without results; posted 2026-12-11 03:32 UTC, after DAY.",
+      "gate": "revenue:bio '0->$10k MRR'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/sourfraser/status/2131039268210426359",
+      "author": "@sourfraser",
+      "verdict": "lead",
+      "reason": "Early winner: $3.5k spent, 169 purchases, $21 CPA, 2.7 ROAS at $300/day; no reusable tactic yet. Revisit when he reports whether it held at scale.",
+      "gate": "revenue:own campaign figures in this post; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jinlikethedrink/status/2131235779552649524",
+      "author": "@Jinlikethedrink",
+      "verdict": "rejected",
+      "reason": "no own results: bio says Apple Ads + ASO 'can get you $30k MRR' without claiming it; es-MX extra keyword field tip is a reply. Posted 2026-12-11 03:53 UTC, after DAY.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/SandroBuying/status/2131044265589440860",
+      "author": "@SandroBuying",
+      "verdict": "rejected",
+      "reason": "no own results: prospecting frequency above 2 rule, no figures of his own in post or bio.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/learn2vibecode/status/2131171803032698921",
+      "author": "@learn2vibecode",
+      "verdict": "rejected",
+      "reason": "no own results: summary of Clear30 founders' results ($10K to $30K/month, paywall preview 20% to 30%). Revisit only from the founders' own source.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/the_offerguy/status/2131175124649103463",
+      "author": "@the_offerguy",
+      "verdict": "rejected",
+      "reason": "no own results: reply analysing another advertiser's numbers (6.54% vs 1.62% purchase rate); bio claims 2000+ A/B tests without figures. His Dec 9 tier list is already filed.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/growthgirlhere/status/2131016264109928448",
+      "author": "@growthgirlhere",
+      "verdict": "rejected",
+      "reason": "no own results: analysis of 60 prediction-market videos by other brands (776M views).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/acesley040618/status/2131262791382077616",
+      "author": "@acesley040618",
+      "verdict": "rejected",
+      "reason": "no own results: 'I've seen' examples of other apps; posted after DAY.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/AlertCommerce/status/2131149752024920074",
+      "author": "@AlertCommerce",
+      "verdict": "rejected",
+      "reason": "no own results: planning example labelled 'not a benchmark'; product account.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/cindytimes_/status/2131170755379654761",
+      "author": "@cindytimes_",
+      "verdict": "rejected",
+      "reason": "no own results; off-topic (selling AI ad services via job boards).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/omarmzyan_/status/2131170092901613583",
+      "author": "@omarmzyan_",
+      "verdict": "rejected",
+      "reason": "no own results figures in post; off-topic (coaching-offer client onboarding).",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}
