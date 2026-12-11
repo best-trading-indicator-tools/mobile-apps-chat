@@ -2,7 +2,7 @@
 title: "Stripe Alternatives for SaaS: What $10K a Month Costs"
 summary: "The main Stripe alternatives for SaaS are merchants of record like Paddle, Polar and Dodo: they file sales tax and VAT for you, at $590 to $920 a month on $10K."
 date: '2026-12-08'
-updated: '2026-12-10'
+updated: '2026-12-11'
 keyword: stripe alternatives
 audience: SaaS makers
 topic: Payment providers
@@ -93,6 +93,7 @@ Switching provider is not a settings change. Before you move, list what lives in
 
 - **Stay on Stripe** if you sell mostly where you already handle sales tax and VAT yourself, or you will do it with Stripe Tax and your accountant: it is the cheapest and the most flexible.
 - **Pick a merchant of record** if you sell to consumers in many countries and don't want to register and file in each of them. At $10,000 a month the cheapest listed rates cost $20 to $90 more than Stripe; check payout fees, refunds and dispute fees too, since they aren't in the headline rate.
+- **Down to Paddle or Stripe:** [the plan price at which Paddle becomes the cheaper one](/blog/paddle-vs-stripe-saas) depends on your share of foreign cards; with 40% of them, Stripe stays cheaper at every price.
 - **Coming from Lemon Squeezy:** Managed Payments at 1.5% costs $150 a month more than plain Stripe on this example until December 1, 2027, then $350. Compare that with the cheapest merchant of record that supports what you sell before the mid-January start date.
 
 Other makers' billing questions are collected in the [subscriptions questions](/questions/topic/subscriptions) and the [bootstrapping questions](/questions/topic/bootstrapping), and the [pricing steps in the course](/course/price) cover the price itself.
