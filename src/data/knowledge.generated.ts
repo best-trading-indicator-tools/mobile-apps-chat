@@ -17309,6 +17309,27 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "organic TikTok for apps"
       ],
       "principle": true
+    },
+    {
+      "id": "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11",
+      "url": "https://x.com/maubaron/status/2131445239105593786",
+      "title": "Mau Baron: faceless AI video pages — how they make money, 20 pages to study, and his recipe for a PS2-style sitcom page that sends people to your own app",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "In an X article of December 11, 2026, Mau Baron (Prayer Lock, scaled to over $150k a month with UGC and ads, as he reports) says faceless AI video pages are where UGC was earlier this year. Views mean nothing until a page sells something, in four ways: its own product (the one he cares about), the method (course, community, files), brand deals, or platform ad revenue (long videos pay far more). He lists 20 pages checked on December 9, 2026, sorted by model; the one to copy is @ottiandollo, wordless cartoon otter couple moments, 384k followers since September, which launched its own couples app 16 days after its first reel. Most pages get one or two huge hits and then much less (Day One Films: first film near 7M views, later ones 28k-400k), so sell the moment a page blows up. Pick a format already making money and remake its best video with your own characters to learn it. His PS2 sitcom recipe: one sheet per character (front, side, back, face close-up), at least two visible differences per character, 'low poly, low resolution' in the prompt, empty sets, signs added in editing; a 5-part video prompt (characters and voices, place, every shot with timestamp and line, background sounds, what to avoid: no music, no on-screen text, only your characters talk); first line in the first second, one line per shot, end on a punchline and a reaction; about 2.5 words a second (25 words for 10 seconds). For his Christian app he chose a church small-group sitcom so the app can appear inside the jokes. The hard part is keeping your own style across 50 episodes.\nCoverage: Full X article read via the FxTwitter mirror on 2026-12-11 (about 987 views and 13 bookmarks when read); its 6 images inspected (a 20-page grid, character sheets, three screenshots of the AI assistant). The episodes and page counts were not checked independently. Limits: Sponsored by an AI assistant (Viktor) he used to research the pages, with a referral link Sauce does not repeat; follower, view and revenue figures are his own reading of public profiles; his own page had not launched yet, so there is no result for it. Complements mau-baron-remake-viral-videos-ai-guide-2026-12-10.",
+      "checkedAt": "2026-12-11",
+      "publishedAt": "2026-12-11",
+      "topics": [
+        "faceless AI video pages",
+        "AI animated characters",
+        "character consistency",
+        "PS2 style videos",
+        "audience-first app launch",
+        "faceless page monetization",
+        "AI video prompts",
+        "organic distribution for apps"
+      ],
+      "principle": true
     }
   ],
   "ilias-ism": [

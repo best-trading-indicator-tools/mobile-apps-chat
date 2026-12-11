@@ -21453,6 +21453,31 @@ export const FOUNDERS: Founder[] = [
           "ads",
           "revenue"
         ]
+      },
+      {
+        "id": "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11",
+        "title": "Mau Baron: faceless AI video pages — how they make money, 20 pages to study, and his recipe for a PS2-style sitcom page that sends people to your own app",
+        "url": "https://x.com/maubaron/status/2131445239105593786",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-11",
+        "publishedAt": "2026-12-11",
+        "topics": [
+          "faceless AI video pages",
+          "AI animated characters",
+          "character consistency",
+          "PS2 style videos",
+          "audience-first app launch",
+          "faceless page monetization",
+          "AI video prompts",
+          "organic distribution for apps",
+          "ugc",
+          "ads",
+          "ai",
+          "product",
+          "brand",
+          "revenue"
+        ]
       }
     ]
   },
