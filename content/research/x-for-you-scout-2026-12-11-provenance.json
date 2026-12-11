@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-11",
+ "label": "shared general knowledge / UGC creator pay for apps (Cedric Roberge, Pep AI); launch videos (Tuan Le); paid ads drama scripts (ecombreaker) (X For You scout 2026-12-11 morning)",
+ "requestedBy": "The X For You scout report of 2026-12-11 morning (output/x-for-you-scout/2026-12-11.md) marked items 1 to 3 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects were not ingested.",
+ "coverage": "All read in full via the FxTwitter mirror on 2026-12-11. Cedric Roberge: post of 2026-12-11, text only. Tuan Le: X article of 2026-12-10, full text and all 13 images inspected, 3 conceptual diagrams saved (the rest are case screenshots, a phone mockup and other principle cards). ecombreaker: long post of 2026-12-11, text; its short video was not reviewed.",
+ "authorGate": "Cedric Roberge: founder and CEO of Pep AI, bio '200k+ downloads', post claims $800K revenue in 9 months; self-reported. Tuan Le: founder of Shortscut, bio '4B+ views'; self-reported; already a Sauce source. ecombreaker: on the scout watchlist, bio '$12.5M+ in ad spend on my ads', says $2.8M on drama ads in 90 days; self-reported.",
+ "notes": [
+  "cedric-roberge-pep-ai-ugc-program-25-per-video-2026-12-11",
+  "tuan-le-launch-video-five-beats-hero-swap-2026-12-10",
+  "ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11"
+ ],
+ "founderDocuments": [],
+ "updatedNotes": [],
+ "comparison": {
+  "cedric-roberge-pep-ai-ugc-program-25-per-video-2026-12-11": "Complements nick-lawton-sideshift-ugc-creator-pay ($30-50 per approved video, $1 CPM from 10,000 views), julia-ugc-101-creator-pay-source (weekly base plus goal bonuses) and andrew-shin-ugc-creator-management-2026-11-17 ($25 plus $1 CPM a year ago, $50 plus $2-3 CPM now for strong creators). Roberge recruits creators who have no brand-deal pricing yet, which explains the lower rate. Context-dependent, no conflict found.",
+  "tuan-le-launch-video-five-beats-hero-swap-2026-12-10": "Complements his Nov 29 article (tuan-le-storytelling-stop and siblings) with a launch-video arc, and andrey-chernyshuk-launch-video-storyboards-2026-11-17, which keeps UI on screen throughout. Context-dependent difference: product at the turn versus product from the first second; proposed test: two cuts of the same launch, judged on completion, shares and sign-ups from the post.",
+  "ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11": "Complements alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06 (crisis or public humiliation in the first beats) and his own ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08. Context-dependent: escalation can lift hook rate without purchases; proposed test: an escalated and a realism-checked version of the same story, judged on cost per purchase or trial. Sauce does not repeat his framing of exploiting insecurities."
+ },
+ "course": {
+  "cedric-roberge-pep-ai-ugc-program-25-per-video-2026-12-11": "Updated organic > creators > Pay: a base, a bonus and rules in writing (new paragraph, source roberge-pay).",
+  "tuan-le-launch-video-five-beats-hero-swap-2026-12-10": "Left out of the course: launch and funding videos are not a step of the 8-step app course, and story beats for short videos are already taught in organic > formats-that-work (AI story videos: five beats). Stays in chat knowledge.",
+  "ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11": "Updated paid > creative-testing (paragraph after Alex Gatehouse's drama structure, source ecombreaker-drama)."
+ },
+ "retrievalTuning": "First knowledge:quality run showed the new notes displacing 5 existing shared scenarios; narrowed their activation topics (no bare 'video', 'ads', 'ugc', 'creators') and shortened summaries; all scenarios pass after.",
+ "assets": [
+  {
+   "visualId": "tuan-le-launch-video-five-beats",
+   "sourcePost": "https://x.com/tuanle/status/2131047760195670502",
+   "originalFile": "https://pbs.twimg.com/media/HZMAo91akAAAPom.png?name=orig",
+   "originalSha256": "17d828d0a04d6f187f671bf71dd8daf675933f173772245663ca30388ada2df9",
+   "path": "public/research/tuan-le-launch-video-arc/five-beats.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "6f1880d98a70858c1831501f08e113d743f061d69ba5ce5df34640d1479b1e50",
+   "decodedPixelsSha256": "8c220e273c6e2609967a42ebc2eb00fe47bb3c9b51e3ff8858e079370455e8b2",
+   "transformation": "Full original article image (PNG), no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG (RGB). No AI cleanup.",
+   "visualReview": "Inspected after saving: 1600x900 diagram on a beige grid, a black curve with five orange circled points labelled 1. Before (Show who they were), 2. Break (Interrupt the normal), 3. Climb (Raise the stakes), 4. Turn (Show the change), 5. Land (End on the peak); title 'The 5 beats of a story people can't stop watching'. All labels legible, no webcam, logo or banner.",
+   "reviewed": true
+  },
+  {
+   "visualId": "tuan-le-launch-video-hero-swap",
+   "sourcePost": "https://x.com/tuanle/status/2131047760195670502",
+   "originalFile": "https://pbs.twimg.com/media/HZMAocgagAEM5J2.png?name=orig",
+   "originalSha256": "8a4b2182a6ec3abb282ce07deab9fd1ffe64ea3d22f5e9276706b8f39daa5a70",
+   "path": "public/research/tuan-le-launch-video-arc/hero-swap.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "f7d0dfe629b887cb69db8dcefeaabb120cb9cce1fe530323a26e91de9a320011",
+   "decodedPixelsSha256": "efb8eb97d4c5f7b47a2cfe169d1781ac80b119f3cd33c92026f3af22477cc82b",
+   "transformation": "Full original article image (PNG), no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG (RGB). No AI cleanup.",
+   "visualReview": "Inspected after saving: 1600x900 diagram, tag 'Hero swap / Storytelling principle', title 'Your customer is the hero. Your product is the guide.', an orange figure labelled 'Your customer' climbs a curve to 'The turn', a grey figure labelled 'Your product' stands beside it. Labels legible, nothing to remove.",
+   "reviewed": true
+  },
+  {
+   "visualId": "tuan-le-launch-video-product-timing",
+   "sourcePost": "https://x.com/tuanle/status/2131047760195670502",
+   "originalFile": "https://pbs.twimg.com/media/HZMAok8bAAISBbi.png?name=orig",
+   "originalSha256": "82a217866d82e1ff4dbd77e978a5ddcca276d6f0cd3d5c618ea9e08dc0d339c8",
+   "path": "public/research/tuan-le-launch-video-arc/product-timing.webp",
+   "width": 1600,
+   "height": 900,
+   "savedSha256": "e4b9a7cf4bdb7e08926e50894e233138cd2d426e1c6563a2f38bfe3222c7c5e8",
+   "decodedPixelsSha256": "9425b7dab606b7a6fb772c6fe2a4d104f5190be226f6596aa93ffdc5d3ba00b3",
+   "transformation": "Full original article image (PNG), no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded PNG (RGB). No AI cleanup.",
+   "visualReview": "Inspected after saving: 1600x900 chart, tag 'Product timing', title 'Where the product shows up': bar 'Most launch videos' with 'Product' from 0:00 (scale to 2:00); bar 'Castform launch' 0:00 to 2:24 with 'Product first shows up at 0:54' and the note 'Before that: the WIRED-style interview and the internet's questions'. Labels legible.",
+   "reviewed": true
+  }
+ ],
+ "excluded": {
+  "jakecastilloooo": "https://x.com/jakecastilloooo/status/2131018951983267976 seen in the feed; excluded by standing rule (removal requested)."
+ }
+}

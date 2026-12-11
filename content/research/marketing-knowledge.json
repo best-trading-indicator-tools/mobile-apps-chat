@@ -39934,5 +39934,180 @@
         "decision": "Which creative opportunities should my team brief first?"
       }
     ]
+  },
+  {
+    "id": "cedric-roberge-pep-ai-ugc-program-25-per-video-2026-12-11",
+    "title": "Cedric Roberge (Pep AI): a UGC program for an app at $25 a video, $1 CPM only after 1,500 views and bonuses at 50K and 100K views, with creators who go viral on their own account but are new to brand deals",
+    "author": "Cedric Roberge (@Cedric_Roberge), founder and CEO of Pep AI (bio: '200k+ downloads'; self-reported)",
+    "url": "https://x.com/Cedric_Roberge/status/2131189266420240759",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "Full X post of 2026-12-11 read via the FxTwitter mirror on 2026-12-11 (about 4,469 views and 109 bookmarks when read). Text only, no images. Pep AI's download and revenue figures are the author's own and were not checked.",
+    "topics": [
+      "UGC creator pay",
+      "creator pay rates",
+      "per-video fee",
+      "view-gated CPM",
+      "view milestone bonuses",
+      "creator tracking links",
+      "picking UGC creators"
+    ],
+    "activationTopics": [
+      "pep",
+      "rates",
+      "bonus",
+      "bonuses"
+    ],
+    "activationPhrases": [
+      "how much should I pay UGC creators for my app",
+      "UGC creator pay structure",
+      "$25 per video UGC",
+      "CPM bonus for creators",
+      "which creators should I hire for UGC",
+      "how to start a UGC program for my app",
+      "how much should i pay creators",
+      "how much should i pay ugc creators",
+      "ugc program",
+      "pay ugc creators per video"
+    ],
+    "summary": "Cedric Roberge (11 Dec 2026) says he took Pep AI to 200K downloads and $800K in revenue in 9 months (self-reported) and pays UGC creators $25 a video. His setup: a big pool of candidates (he sources through SideShift); pick creators who went viral on their own accounts but are new to brand deals, since they get views and have not set prices yet, not creators who went viral for other apps; 6 to 10 creators at $25 per video, a $1 CPM that starts only after 1500 views, a $50 bonus at 50K views and $100 at 100K; one tracking link per creator, because downloads pay the bills, not views; share the winning formats with every creator, then add creators and test other rates.",
+    "application": "For a small-budget app: 6 to 10 creators with their own viral posts but no brand deals, a small fee plus a view-gated CPM and milestone bonuses, a tracked link each, judged on installs and trials per link.",
+    "limits": "Self-reported, one AI app, revenue not split by channel; names SideShift as his sourcing tool. Other pay models in the library (nick-lawton-sideshift-ugc-creator-pay, julia-ugc-101-creator-pay-source) fit other contexts; no conflict.",
+    "visuals": []
+  },
+  {
+    "id": "tuan-le-launch-video-five-beats-hero-swap-2026-12-10",
+    "title": "Tuan Le: build a launch video on five beats (before, break, climb, turn, land), keep the product off screen until the turn so the customer is the hero, and cut the outro after the payoff",
+    "author": "Tuan Le (@tuanle), founder of Shortscut (bio: '4B+ views'; says he has edited for brands such as Replit and Buldak; self-reported)",
+    "url": "https://x.com/tuanle/status/2131047760195670502",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "coverage": "X article 'A Masterclass On Video Storytelling' (2026-12-10; about 44,070 views and 1,308 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-11; all 13 images inspected, 3 conceptual diagrams saved. The Castform and Weave videos themselves were not watched; their view and impression counts are the author's.",
+    "topics": [
+      "launch video",
+      "product launch video",
+      "funding announcement video",
+      "hero swap",
+      "peak-end rule",
+      "SaaS launch",
+      "app launch video",
+      "launch video outro"
+    ],
+    "activationTopics": [
+      "launch",
+      "hero swap"
+    ],
+    "activationPhrases": [
+      "how to make a launch video",
+      "launch video for my SaaS",
+      "launch video script structure",
+      "funding announcement video",
+      "when should the product appear in the video",
+      "story arc for a product video",
+      "how to end a launch video",
+      "my launch video is a feature walkthrough"
+    ],
+    "summary": "Tuan Le (10 Dec 2026) gives five beats for launch videos people watch to the end. 1) Before: open on the opposite of how it ends, the old way the customer has put up with. 2) Break: interrupt the normal in the first 2 seconds (Weave's Series A video looks like a normal funding announcement until 0:15, when the CEO jumps out of a plane; about 800K impressions). 3) Climb: each beat costs the hero more than the last; a flat feature list gives no reason to keep watching. 4) Turn: the 'hero swap' (after Donald Miller's StoryBrand): the customer is the hero and the product the guide, brought in only when it solves the problem; Castform kept its product off screen for the first 54 seconds and got 448K+ views; Dollar Shave Club made the product the punchline (about 12,000 sign-ups in 48 hours, as he reports). 5) Land: people remember the peak and the end (Kahneman's peak-end rule), so end on the new normal and cut the outro; Castform ends 14 seconds after the payoff. Write the five beats in one line each before filming.",
+    "application": "For an app or SaaS launch or funding post: write the five lines first, bring the product in at the turn, end seconds after the payoff, and compare with a feature walkthrough on completion, shares and sign-ups.",
+    "limits": "Agency case studies he selected, counts self-reported; he flags that the oxytocin research he cites has replication problems. Not tested on paid install ads. Complements tuan-le-storytelling-stop and andrey-chernyshuk-launch-video-storyboards-2026-11-17 (UI on screen throughout): a difference to test.",
+    "visuals": [
+      {
+        "id": "tuan-le-launch-video-five-beats",
+        "title": "The 5 beats of a story people can't stop watching",
+        "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/five-beats.webp",
+        "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047752469745664",
+        "basis": "conceptual",
+        "topics": [
+          "launch video",
+          "story arc",
+          "video storytelling"
+        ],
+        "caption": "Tuan Le's arc: 1 Before (show who they were), 2 Break (interrupt the normal), 3 Climb (raise the stakes), 4 Turn (show the change), 5 Land (end on the peak).",
+        "publisher": "Tuan Le (@tuanle), Shortscut",
+        "speaker": "Tuan Le",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "How should I structure my launch video?"
+      },
+      {
+        "id": "tuan-le-launch-video-hero-swap",
+        "title": "Your customer is the hero. Your product is the guide.",
+        "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/hero-swap.webp",
+        "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047743523291137",
+        "basis": "conceptual",
+        "topics": [
+          "launch video",
+          "hero swap",
+          "storytelling"
+        ],
+        "caption": "Hero swap: the customer climbs the story; the product appears beside them at the turn.",
+        "publisher": "Tuan Le (@tuanle), Shortscut",
+        "speaker": "Tuan Le",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "When should the product appear in my launch video?"
+      },
+      {
+        "id": "tuan-le-launch-video-product-timing",
+        "title": "Where the product shows up",
+        "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/product-timing.webp",
+        "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047745788248066",
+        "basis": "conceptual",
+        "topics": [
+          "launch video",
+          "product timing",
+          "hero swap"
+        ],
+        "caption": "Most launch videos show the product from 0:00; in the 2:24 Castform launch it first shows up at 0:54, after a WIRED-style interview answering the internet's questions.",
+        "publisher": "Tuan Le (@tuanle), Shortscut",
+        "speaker": "Tuan Le",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "When should the product appear in my launch video?"
+      }
+    ]
+  },
+  {
+    "id": "ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11",
+    "title": "ecombreaker: AI drama ads sell through identification, not escalation; check every scene for realism, never confuse the viewer, make characters talk and live exactly like the buyer",
+    "author": "ecombreaker (@ecombreaker), ecommerce ad creative operator (bio: '$12.5M+ in ad spend on my ads'; says his drama ads spent over $2.8M in the last 90 days; self-reported)",
+    "url": "https://x.com/ecombreaker/status/2131181823539417391",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "Full long X post of 2026-12-11 (6,106 characters; about 4,861 views and 103 bookmarks when read) read via the FxTwitter mirror on 2026-12-11. A short video in the post was not reviewed. Ecommerce products for women, Meta.",
+    "topics": [
+      "drama ads",
+      "AI drama ads",
+      "micro-drama ads",
+      "ad scripts",
+      "viewer identification",
+      "ICP language",
+      "ad realism",
+      "hook rate versus conversion",
+      "creative strategy"
+    ],
+    "activationTopics": [
+      "drama",
+      "realism",
+      "ecombreaker"
+    ],
+    "activationPhrases": [
+      "my drama ads get views but no sales",
+      "how to write AI drama ads",
+      "drama ad hook rate high but no purchases",
+      "make the viewer feel the ad is about her",
+      "drama ad script tips",
+      "are crazier drama ads better"
+    ],
+    "summary": "ecombreaker (11 Dec 2026), who says his drama ads spent over $2.8M in the last 90 days (self-reported), says AI drama ads keep getting crazier (more screaming, crying, cheating) because strategists copy the trend; escalation lifts hook rate but does not make the viewer buy. What sells is the viewer feeling the ad is exactly about her, so the product lands as the answer to something she has felt for years. His story devices for a product aimed at older married women: humiliation in front of others rather than alone; her trying to win him back and failing; her blaming herself in the mirror; many small moments over years rather than one fight; the slight landing right when she expected to be noticed; visual contrast with a younger rival; overhearing the hurtful remark. Then the checks: go through every scene and ask whether it would really play out like that, because the moment she thinks it is made up she scrolls; never let her be confused, say what is happening in the first 3 seconds (as MrBeast does); make the characters talk exactly like the buyer and the people around her, with the slang that group actually uses; show her real everyday life visually (clothes, living room, routine) so she recognises it.",
+    "application": "For app drama or skit ads: write from the user's real recurring frustrations, run his three checks (real life, clear in 3 seconds, the user's own words and setting) and judge on cost per trial, not hook rate.",
+    "limits": "Self-reported spend; one ecommerce operator, women's products, examples only. His framing deliberately targets insecurities; Sauce keeps the realism and identification checks and does not coach amplifying insecurities beyond what the product truly addresses. Complements alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06 (crisis or public humiliation in the first beats, conflict in every scene): context-dependent, Gatehouse describes structure, ecombreaker warns that escalation without identification lifts hook rate only; proposed test: an escalated and a realism-checked version of the same story, judged on cost per purchase or trial. Also consistent with his ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08.",
+    "visuals": []
   }
 ]
