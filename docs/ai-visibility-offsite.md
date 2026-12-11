@@ -315,6 +315,41 @@ GimmeTheSauce is a free website for people who build mobile apps and SaaS: AI me
 - **Who does what:** Dave posts both himself (accounts with history matter on both sites) and stays in the thread for the day.
 - **Status:** waiting for Dave's yes.
 
+### 11. dev.to: one article by Dave on the MCP server, in the words of prompt P17
+
+- **Why (added 11 December 2026, rule 4):** dev.to was cited in both rounds for prompts where Sauce has a page: 3 answers on 4 December (Claude, Grok, Perplexity; P05 P14) and 8 on 11 December (Claude, Grok; P03 P04 P05 P15 P16 P17 P18). It is the one outside site Claude cited on the MCP prompt (P17), where no assistant named Sauce. An article there is written and owned by Dave, costs nothing and stays up.
+- **Where:** dev.to, Dave's account, one article, tags `mcp`, `ai`, `mobile`, `startup`. One link: https://gimmethesauce.com/connect
+- **Who does what:** the account and the publish click are Dave's. On his yes I paste the text into a draft with him signed in, and he publishes it.
+
+Title: `An MCP server for mobile app growth advice, with sources`
+
+Text:
+
+```
+I build subscription apps, and the growth advice I trusted most was never in a chatbot: it was in founders' interviews, posts and talks. So I built GimmeTheSauce, a free website with AI mentors built from that public material, and I exposed its research library as an MCP server.
+
+Add it to Claude, ChatGPT, Cursor, Codex or Claude Code, then ask the way you normally would: how should I price a weekly plan, why does my onboarding lose people on day one, what do top-grossing apps put on their paywall. The server returns dated, sourced research (founder interviews and posts, subscription benchmarks, real paywall examples, app ideas with revenue receipts) and your own assistant writes the answer. Nothing runs on a model I pay for: you use your own ChatGPT, Claude or Grok plan, or your own API key.
+
+The mentors are independent AI personas built from founders' public material. They are not the real people, and GimmeTheSauce is not affiliated with them.
+
+Setup takes a minute: https://gimmethesauce.com/connect
+
+If an answer cites something out of date, tell me in the comments and I will fix the source.
+```
+- **Status:** waiting for Dave's yes.
+
+## Round of 2026-12-11: what rule 4 changes in this list
+
+Domains cited in both rounds (4 and 11 December) on prompts where Sauce has a page, and what it means here:
+
+- **producthunt.com** 2 → 9 answers (ChatGPT, Claude, Grok, Perplexity; P02 P04 P09 P15 P16 P18 P19): item 8 (Product Hunt launch) moves up to second place.
+- **dev.to** 3 → 8 answers: new item 11, third place.
+- **indiehackers.com** 3 → 6 answers (ChatGPT, Grok; P02 P05 P06 P14 P18): item 10 moves up, after item 11.
+- **x.com** 13 → 11 answers: item 1 stays first. **github.com** 3 → 13 answers: item 3 is done (the public connector repository). **youtube.com** 11 → 6: item 7 unchanged.
+- Set aside, as in the section below: revenuecat.com (22 answers; never mentioned in Sauce copy), adapty.io (15; Dave's employer), superwall.com (8), airbridge.io (4 → 11), getappniche.com and mobbin.com: vendors' own pages that take no outside listing.
+
+Order of the items waiting for Dave's yes after this round: 1, 8, 11, 10, 2, 9, 7. Items 3 to 6 are said yes to and recorded in the table at the bottom.
+
 ## Looked at and set aside
 
 - **Wikipedia** (7 answers cited it). An article needs coverage of Sauce in independent, published sources. There is none after five weeks, and an article written by the owner is deleted. Come back when a newspaper or a known newsletter has written about Sauce.

@@ -193,7 +193,7 @@ Run by the Mac task `gimmethesauce-ai-visibility-weekly` every Friday at 10:30 P
 | Assistant | Private mode | Notes |
 |---|---|---|
 | ChatGPT | `https://chatgpt.com/?temporary-chat=true&hints=search` | The page must say "This chat will ignore memory". If it says it can reference memory, open "Personalization" (top right) and choose "Unpersonalized"; put it back to "Personalized" at the end of the round. |
-| Claude | `https://claude.ai/new?incognito` | Claude decides itself whether to search; record `searched` when the answer shows "Searched the web". Incognito hides the chat, not the account's connectors: Claude can still answer with them ("Used Growth Gems", "Used GimmeTheSauce"). Leave the connectors as they are and record what happened in `connector` (below). |
+| Claude | `https://claude.ai/new?incognito` | Claude decides itself whether to search; record `searched` when the answer shows "Searched the web". Incognito hides the chat, not the account's connectors: Claude can still answer with them ("Used Growth Gems", "Used GimmeTheSauce"). Leave the connectors as they are and record what happened in `connector` (below). The address stays `/new?incognito` after a prompt, and opening it again keeps the same incognito chat: before each new prompt close the incognito panel (the × at the top right), then open the address again and check that no answer is on the page (11 December 2026). |
 | Gemini | `https://gemini.google.com/app`, then the "Temporary chat" button | If the answer is "Something went wrong", open the retry menu under it and choose "Try again" once. Sources are chips inside the answer (`source-inline-chip`), not ordinary links. |
 | Grok | `https://grok.com/`, then "Switch to Private Chat" | Set the mode to "Auto" (Expert takes three minutes an answer) and put it back to "Expert" at the end. When the answer is done, open the "N sources" control to list every source, read them, press Escape. |
 | Perplexity | `https://www.perplexity.ai/` (not signed in is fine) | Read the Answer tab for names, then the "Links" tab for every source. |
@@ -249,4 +249,5 @@ Ranked list with drafts: `docs/ai-visibility-offsite.md`. The copy rules are tho
 | Date | ChatGPT | Claude | Gemini | Grok | Perplexity | Brand prompts answered correctly | Note |
 |---|---|---|---|---|---|---|---|
 | 2026-12-04 | 4/15 | 0/15 (5 more through Dave's own connector, not counted) | 0/15 | 1/15 | 1/13 | not asked | Baseline, P01 to P15 only; interrupted. |
+| 2026-12-11 | 5/22 | 0/22 (8 more answers through Dave's own connector, not counted) | 0/22 | 0/22 | 3/10 (P14–P25 not asked: free search limit) | ChatGPT 3/3, Claude 1/1 counted (2 through the connector), Gemini 3/3, Grok 3/3; Perplexity not asked | First full round. All brand answers correct. Perplexity stopped after P13 (limit). |
 <!-- ROUNDS -->

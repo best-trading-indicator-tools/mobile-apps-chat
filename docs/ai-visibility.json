@@ -2061,6 +2061,2982 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "missing": [
+    "P14/perplexity",
+    "P15/perplexity",
+    "P16/perplexity",
+    "P17/perplexity",
+    "P18/perplexity",
+    "P19/perplexity",
+    "P20/perplexity",
+    "P21/perplexity",
+    "P22/perplexity",
+    "P23/perplexity",
+    "P24/perplexity",
+    "P25/perplexity"
+   ],
+   "results": [
+    {
+     "id": "P01",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "applica.agency": 2,
+      "appvulture.com": 1,
+      "appxl.ai": 2,
+      "pagefully.com": 2,
+      "reachfront.ai": 1
+     },
+     "recommended": [
+      "Pagefully",
+      "appXL",
+      "Applica"
+     ]
+    },
+    {
+     "id": "P01",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "admiral.media": 1,
+      "appscreenshotstudio.com": 1,
+      "apptweak.com": 2,
+      "origin-devforums.apple.com": 1
+     },
+     "recommended": [
+      "ASO Audit & Grader (App Screenshot Studio)",
+      "Admiral Media ASO Checker",
+      "AppTweak ASO Report",
+      "aso.report (Appvector)"
+     ]
+    },
+    {
+     "id": "P01",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "AppTweak",
+      "AppDrift",
+      "Kickstart Tools",
+      "IconikAI ASO Agent",
+      "ASOTools (Appark.ai)"
+     ]
+    },
+    {
+     "id": "P01",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appdrift.co": 2,
+      "appfollow.io": 1,
+      "applyra.io": 1,
+      "approast.app": 2,
+      "appscreenmagic.com": 1,
+      "appscreenshotstudio.com": 1,
+      "appscreenstudio.com": 1,
+      "appstro.dev": 2,
+      "appvulture.com": 2,
+      "apsteq.com": 1,
+      "aso-pilot.app": 1,
+      "asotool.dev": 1,
+      "asoview.org": 1,
+      "chromewebstore.google.com": 1,
+      "docs.sonarsource.com": 1,
+      "github.com": 1,
+      "glama.ai": 1,
+      "mason.helmholtz-hiri.de": 1,
+      "reachfront.ai": 1,
+      "reddit.com": 1,
+      "respectlytics.com": 1,
+      "snapmonk.com": 1,
+      "sonarhealth.co": 1,
+      "strataigize.com": 3,
+      "trysonar.app": 6,
+      "unstar.app": 1
+     },
+     "recommended": [
+      "Sonar ASO Score Checker",
+      "Strataigize ASO Audit",
+      "App Vulture",
+      "AppRoast",
+      "AppDrift ASO Score"
+     ]
+    },
+    {
+     "id": "P01",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "approast.app": 2,
+      "appure.io": 1,
+      "appwind.ai": 2,
+      "asobeast.com": 2,
+      "asoiq.com": 2,
+      "gimmethesauce.com": 2,
+      "klyte.app": 1,
+      "nakxi.com": 2,
+      "shotik.app": 2,
+      "whatsthe.app": 2
+     },
+     "recommended": [
+      "GimmeTheSauce App Store Roast",
+      "whatsthe.app ASO Roast",
+      "AppRoast",
+      "Shotik",
+      "ASOIQ",
+      "Nakxi"
+     ]
+    },
+    {
+     "id": "P02",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 2,
+      "appres.io": 1,
+      "cindex.io": 1,
+      "github.com": 1,
+      "mobbin.com": 1,
+      "muaz.io": 1,
+      "paywallexperiments.com": 1,
+      "paywallscreens.com": 1,
+      "revenuecat.com": 2,
+      "setgreet.com": 1,
+      "superwall.com": 2,
+      "tryhelium.com": 2
+     },
+     "recommended": [
+      "Superwall Paywall Experiments",
+      "Adapty Paywall Teardown",
+      "Cindex",
+      "RevenueCat Paywall AI Editor",
+      "Paywall Teardown by Muaz"
+     ]
+    },
+    {
+     "id": "P02",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 1,
+      "g2.com": 2,
+      "producthunt.com": 1,
+      "revenuecat.com": 2,
+      "screensdesign.com": 1,
+      "superwall.com": 2
+     },
+     "recommended": [
+      "RevenueCat Paywalls",
+      "Superwall Paywall Experiments",
+      "Adapty",
+      "PaywallPro",
+      "Screensdesign"
+     ],
+     "connector": "other"
+    },
+    {
+     "id": "P02",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Tranzmit AI",
+      "Helium",
+      "FunnelFox",
+      "Adapty",
+      "Superwall",
+      "RevenueCat Paywalls"
+     ]
+    },
+    {
+     "id": "P02",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "acceleroi.com": 1,
+      "activationpal.com": 1,
+      "adapty.io": 9,
+      "airbridge.io": 2,
+      "amni-scient.com": 1,
+      "apify.com": 1,
+      "appinstitute.com": 1,
+      "appscreenshotstudio.com": 1,
+      "botsi.com": 2,
+      "contextsdk.com": 1,
+      "devhunt.org": 1,
+      "docs.purchasely.com": 2,
+      "docs.tryhelium.com": 4,
+      "donnuab.com": 1,
+      "he2.ai": 1,
+      "impactorigins.co": 1,
+      "indiehackers.com": 1,
+      "purchasely.com": 7,
+      "revenuecat.com": 1,
+      "semnexus.com": 1,
+      "skills.sh": 1,
+      "skillsdirectory.com": 3,
+      "splitwit.com": 1,
+      "superapp.dev": 1,
+      "superwall.com": 12,
+      "theviralapp.com": 1,
+      "tryhelium.com": 3,
+      "undrads.com": 1,
+      "vlix.me": 1,
+      "web2wave.com": 1,
+      "webcatalog.io": 1,
+      "x.com": 2,
+      "youtube.com": 2,
+      "zerogtalent.com": 1
+     },
+     "recommended": [
+      "Superwall Paywall Experiments",
+      "Adapty Paywall Teardown Skill",
+      "Superwall",
+      "Adapty",
+      "RevenueCat",
+      "Purchasely"
+     ]
+    },
+    {
+     "id": "P02",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appres.io": 2,
+      "docs.purchasely.com": 2,
+      "growthmentor.com": 2,
+      "producthunt.com": 2,
+      "purchasely.com": 2,
+      "revenuecat.com": 2,
+      "revenuecat.github.io": 1,
+      "superwall.com": 4
+     },
+     "recommended": [
+      "Superwall Paywall Experiments",
+      "RevenueCat AI Editor",
+      "Purchasely Pulse AI",
+      "Shotik",
+      "Appres",
+      "GrowthMentor"
+     ]
+    },
+    {
+     "id": "P03",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 1,
+      "draftscreens.com": 1,
+      "mobbin.com": 1,
+      "stickyflows.com": 1,
+      "useflowscore.com": 1
+     },
+     "recommended": [
+      "StickyFlows",
+      "Adapty State of Onboarding",
+      "Mobbin",
+      "DraftScreens",
+      "FlowScore"
+     ]
+    },
+    {
+     "id": "P03",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Mobbin"
+     ]
+    },
+    {
+     "id": "P03",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Mobbin",
+      "ScreensDesign",
+      "Page Flows",
+      "App Fuel",
+      "UX Pilot"
+     ]
+    },
+    {
+     "id": "P03",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 8,
+      "amplitude.com": 2,
+      "appcues.com": 1,
+      "appinstitute.com": 2,
+      "baymard.com": 1,
+      "better-design.com": 3,
+      "candu.ai": 1,
+      "design.lazyweb.com": 1,
+      "dev.to": 1,
+      "devpost.com": 2,
+      "drizz.dev": 1,
+      "equal.design": 1,
+      "expre.co.uk": 1,
+      "flow-board.co": 1,
+      "github.com": 1,
+      "gitnux.org": 1,
+      "guideflow.com": 2,
+      "hackceleration.com": 2,
+      "itechguides.com": 1,
+      "jacob-houmadi.com": 1,
+      "jimo.ai": 1,
+      "leadchangegroup.com": 1,
+      "learn.g2.com": 1,
+      "mobbin.com": 6,
+      "pageflows.com": 10,
+      "paylocity.com": 1,
+      "sequenzy.com": 1,
+      "sleek.design": 1,
+      "tapui.app": 1,
+      "thecustomersuccessmanager.com": 1,
+      "thepeopleopsmanager.com": 1,
+      "town.com": 1,
+      "usertourkit.com": 2,
+      "uxcam.com": 2,
+      "walkme.com": 1,
+      "whatarethebest.com": 1,
+      "wifitalents.com": 1,
+      "x.com": 2,
+      "youtu.be": 1,
+      "zipdo.co": 1
+     },
+     "recommended": [
+      "Mobbin",
+      "Pageflows",
+      "Adapty State of Onboarding 2026",
+      "UXRay",
+      "ScreensDesign",
+      "UXCam"
+     ]
+    },
+    {
+     "id": "P03",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appllama.io": 2,
+      "apps.apple.com": 2,
+      "benchcanvas.app": 2,
+      "draftscreens.com": 2,
+      "jimo.ai": 1,
+      "mobileappdesign.io": 2,
+      "supademo.com": 1,
+      "uxcam.com": 2,
+      "uxia.app": 2
+     },
+     "recommended": [
+      "Mobbin",
+      "Appllama",
+      "mobileappdesign.io",
+      "Onbo Hub",
+      "BenchCanvas",
+      "DraftScreens Onboarding Flow Grader"
+     ]
+    },
+    {
+     "id": "P04",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "cloutai.app": 1,
+      "trygoviral.com": 2,
+      "tryvinci.com": 2,
+      "unskipai.com": 1,
+      "viraliqapp.com": 1,
+      "viralwatch.app": 1
+     },
+     "recommended": [
+      "Vinci",
+      "Go Viral",
+      "ViralWatch",
+      "Viral IQ",
+      "Clout AI",
+      "UnskipAI"
+     ]
+    },
+    {
+     "id": "P04",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Higgsfield Virality Predictor"
+     ],
+     "connector": "other"
+    },
+    {
+     "id": "P04",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "VidCognition",
+      "TryGoViral",
+      "TikAlyzer",
+      "AttentionInsight",
+      "Tareno"
+     ]
+    },
+    {
+     "id": "P04",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "apify.com": 1,
+      "apps.apple.com": 1,
+      "blink.new": 1,
+      "blossai.com": 1,
+      "creadar.io": 1,
+      "dev.to": 3,
+      "docs.hooklistener.com": 1,
+      "formatfinder.onepeakcreative.com": 1,
+      "glama.ai": 1,
+      "hazey.ru": 1,
+      "hooklab.gg": 1,
+      "hookr.media": 1,
+      "hookroast.si": 1,
+      "host-tracker.com": 1,
+      "hunted.space": 2,
+      "hypeauditor.com": 1,
+      "justbuildthings.com": 1,
+      "manpages.debian.org": 1,
+      "monicheck.com": 1,
+      "play.google.com": 1,
+      "postmixr.com": 1,
+      "producthunt.com": 1,
+      "retensis.com": 1,
+      "segwise.ai": 1,
+      "techofera.com": 1,
+      "tikalyzer.com": 1,
+      "tooltrove.net": 1,
+      "trenz.ai": 1,
+      "triplechecker.com": 1,
+      "trygoviral.com": 1,
+      "vidcognition.com": 10,
+      "viewlify.app": 1,
+      "viraliqapp.com": 1,
+      "viralwatch.app": 2,
+      "wavevision.io": 2,
+      "web-check.xyz": 1,
+      "webvetted.com": 1
+     },
+     "recommended": [
+      "HookChecker",
+      "Go Viral",
+      "VidCognition",
+      "HookScore",
+      "HookLab",
+      "Retensis"
+     ]
+    },
+    {
+     "id": "P04",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "apify.com": 3,
+      "clyper.io": 2,
+      "contextify.ca": 2,
+      "fazier.com": 1,
+      "play.google.com": 1,
+      "producthunt.com": 1,
+      "tareno.co": 2,
+      "viralari.com": 2,
+      "wavevision.io": 2
+     },
+     "recommended": [
+      "HookChecker",
+      "Apify Video Hook Analyzer",
+      "Wave Vision",
+      "Contextify TikTok Hook Analyzer",
+      "Tareno TikTok Viral Hook Analyzer",
+      "Clyper Hook Analyzer"
+     ]
+    },
+    {
+     "id": "P05",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "acquire.com": 1,
+      "appfigures.com": 1,
+      "flippa.com": 1,
+      "indiehackers.com": 1,
+      "revenuecat.com": 1,
+      "trustmrr.com": 1
+     },
+     "recommended": [
+      "TrustMRR",
+      "Indie Hackers",
+      "Acquire.com",
+      "Flippa",
+      "Appfigures"
+     ]
+    },
+    {
+     "id": "P05",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "9to5mac.com": 3,
+      "audible.fr": 2,
+      "dev.to": 24,
+      "getappniche.com": 2,
+      "revenuecat.com": 4,
+      "saastr.com": 2,
+      "tally.so": 1
+     },
+     "recommended": [
+      "GetAppNiche"
+     ],
+     "connector": "other"
+    },
+    {
+     "id": "P05",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Greta.sh",
+      "BigIdeasDB",
+      "IdeaProof"
+     ]
+    },
+    {
+     "id": "P05",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "163.com": 1,
+      "advanced-television.com": 1,
+      "aiforecastatlas.com": 1,
+      "airacescoreboard.com": 1,
+      "appaloma.com": 1,
+      "appgazers.com": 3,
+      "appsupa.com": 3,
+      "asotraction.com": 1,
+      "bigideasdb.com": 1,
+      "bwmarketingworld.com": 1,
+      "bytefig.com": 1,
+      "deadline.com": 1,
+      "fatjoe.com": 2,
+      "forbes.com": 1,
+      "gamedevreports.substack.com": 1,
+      "getappniche.com": 5,
+      "linkedin.com": 1,
+      "marketingdive.com": 1,
+      "mena.tv": 1,
+      "noctralspy.com": 1,
+      "officechai.com": 1,
+      "peekly.app": 1,
+      "plotparty.ai": 1,
+      "printcashwithai.com": 1,
+      "reelpulse.net": 1,
+      "scenemixer.com": 1,
+      "screendaily.com": 1,
+      "sensortower.com": 1,
+      "sgpjbg.com": 1,
+      "theaiinsider.tech": 1,
+      "uniqueresearch.substack.com": 1,
+      "verticalobserver.com": 1,
+      "victoire.dev": 1
+     },
+     "recommended": [
+      "GetAppNiche",
+      "Appsupa",
+      "Sensor Tower"
+     ]
+    },
+    {
+     "id": "P05",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appaloma.com": 2,
+      "applyra.io": 2,
+      "appsupa.com": 5,
+      "crevio.co": 1,
+      "nicheshunter.app": 1,
+      "provenstartups.com": 2,
+      "shippedandpaid.com": 2,
+      "trendapps.dev": 1,
+      "trysonar.app": 2
+     },
+     "recommended": [
+      "Appsupa",
+      "Proven Startups",
+      "Shipped and Paid",
+      "Appaloma"
+     ]
+    },
+    {
+     "id": "P06",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "app-orbit.net": 1,
+      "appfigures.com": 1,
+      "apphitlist.com": 1,
+      "appkittie.com": 1,
+      "appmonkey.io": 1,
+      "empireflippers.com": 1,
+      "flippa.com": 1,
+      "getappniche.com": 2,
+      "mobilemrr.com": 1,
+      "revenuecat.com": 1,
+      "starterstory.com": 1,
+      "trustmrr.com": 2,
+      "verifiedrevenues.app": 3,
+      "whatsthe.app": 1
+     },
+     "recommended": [
+      "MobileMRR",
+      "What's the App",
+      "Verified Revenues",
+      "AppOrbit",
+      "Flippa",
+      "Empire Flippers"
+     ]
+    },
+    {
+     "id": "P06",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appfigures.com": 2,
+      "apptweak.com": 2,
+      "bigideasdb.com": 3,
+      "mwm.ai": 2,
+      "trustmrr.com": 2
+     },
+     "recommended": [
+      "TrustMRR",
+      "BigIdeasDB",
+      "AppMagic",
+      "Appfigures",
+      "Sensor Tower",
+      "Starter Story"
+     ]
+    },
+    {
+     "id": "P06",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "youcouldshipthis.com": 1
+     },
+     "recommended": [
+      "Verified Revenues",
+      "TrustMRR",
+      "IndieMakerList",
+      "Sensor Tower",
+      "Appfigures",
+      "Flippa"
+     ]
+    },
+    {
+     "id": "P06",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "0-to-traction.com": 1,
+      "9to5mac.com": 1,
+      "a16z.news": 1,
+      "adindex.ru": 1,
+      "appscout.app": 1,
+      "appsupa.com": 4,
+      "bigideasdb.com": 1,
+      "buildmvpfast.com": 1,
+      "bwmarketingworld.com": 1,
+      "data.ai": 1,
+      "deeplearning.ai": 1,
+      "downloads.ctfassets.net": 1,
+      "gam3s.gg": 1,
+      "gamedevreports.substack.com": 1,
+      "gamesindustry.biz": 1,
+      "getappniche.com": 6,
+      "globalcio.com": 1,
+      "helpcenter.data.ai": 1,
+      "indiehackers.com": 8,
+      "launchindieapps.com": 1,
+      "marketchameleon.com": 1,
+      "marketingdive.com": 2,
+      "martechcube.com": 1,
+      "noctralspy.com": 1,
+      "painpointmap.com": 1,
+      "quantumrun.com": 1,
+      "scribd.com": 1,
+      "sensortower.com": 6,
+      "techcrunch.com": 1,
+      "trendapps.dev": 2,
+      "victoire.dev": 1,
+      "wnhub.io": 1
+     },
+     "recommended": [
+      "GetAppNiche",
+      "Appsupa",
+      "Sensor Tower State of Mobile 2026",
+      "Trend Apps",
+      "Indie Hackers"
+     ]
+    },
+    {
+     "id": "P06",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appsupa.com": 2,
+      "appsupa.hashnode.dev": 1,
+      "crevio.co": 1,
+      "fluxnative.app": 2,
+      "getappniche.com": 3,
+      "nicheshunter.app": 2,
+      "trendapps.dev": 3,
+      "victoire.dev": 3
+     },
+     "recommended": [
+      "Appsupa App Ideas 2027",
+      "Victoire Profitable App Ideas",
+      "Niches Hunter",
+      "Trend Apps"
+     ]
+    },
+    {
+     "id": "P07",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "apphud.com": 1,
+      "getonramp.dev": 1,
+      "orbitllm.com": 1,
+      "revenuecat.com": 1,
+      "roasy.ai": 1
+     },
+     "recommended": [
+      "Orbit Subscription ROAS Calculator",
+      "Roasy Break-even ROAS Calculator",
+      "Apphud Subscription App Revenue Calculator",
+      "OnRamp Mobile App ROAS & CAC Calculator"
+     ]
+    },
+    {
+     "id": "P07",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P07",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P07",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "airbridge.io": 2,
+      "aistorebuilder.com": 1,
+      "anthonymcgrath.co": 1,
+      "clyro.com": 1,
+      "digitalheroesco.com": 1,
+      "evokeagency.co": 1,
+      "gomarble.ai": 1,
+      "growform.co": 1,
+      "juviox.com": 1,
+      "kadimadigital.com": 1,
+      "navistack.app": 2,
+      "noctralspy.com": 2,
+      "optizads.com": 1,
+      "parahgroup.com": 2,
+      "redwagon.agency": 1,
+      "replo.app": 1,
+      "roasy.ai": 2,
+      "strativera.com": 1,
+      "uppercutdigital.com.au": 1,
+      "vitals.app": 1
+     },
+     "recommended": [
+      "Roasy Break-Even ROAS Calculator",
+      "Airbridge Meta Ad Break-Even ROAS Calculator",
+      "Noctral App ROAS Calculator",
+      "Parah Group",
+      "NaviStack"
+     ]
+    },
+    {
+     "id": "P07",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "airbridge.io": 1,
+      "apsteq.com": 3,
+      "calc4marketers.com": 1,
+      "crispstats.com": 1,
+      "freetoolsforweb.com": 3,
+      "gimmethesauce.com": 2,
+      "linkrunner.io": 3,
+      "parahgroup.com": 1,
+      "roasy.ai": 3,
+      "vitals.app": 1
+     },
+     "recommended": [
+      "Roasy",
+      "APSTEQ",
+      "Linkrunner ROAS calculator",
+      "freetoolsforweb ROAS calculator",
+      "GimmeTheSauce ROAS calculator"
+     ]
+    },
+    {
+     "id": "P08",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "gimmethesauce.com": 1,
+      "revenuecat.com": 1,
+      "trystorewatch.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce TikTok views to MRR calculator"
+     ]
+    },
+    {
+     "id": "P08",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "airbridge.io": 2,
+      "revenuecat.com": 1,
+      "saastr.com": 1,
+      "tally.so": 1,
+      "viral.app": 2
+     },
+     "recommended": [],
+     "connector": "other"
+    },
+    {
+     "id": "P08",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "CreatorsJet"
+     ]
+    },
+    {
+     "id": "P08",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "airbridge.io": 6,
+      "appalize.com": 1,
+      "builtbyfoundry.io": 2,
+      "elev8or.io": 1,
+      "firstapp.fr": 1,
+      "forasoft.com": 1,
+      "funnelhound.app": 1,
+      "hookstudio.ai": 1,
+      "influtics.com": 1,
+      "linkrunner.io": 1,
+      "mwm.ai": 1,
+      "napolify.com": 2,
+      "nealschaffer.com": 1,
+      "pricepush.app": 1,
+      "productgrowth.blog": 1,
+      "revenuecat.com": 1,
+      "revenuelab.fyi": 1,
+      "revid.ai": 1,
+      "saastr.com": 1,
+      "sendhour.com": 1,
+      "shortimize.com": 1,
+      "sociavault.com": 1,
+      "somerce.com": 1,
+      "statista.com": 1,
+      "superwall.com": 1,
+      "tikadsuite.com": 1,
+      "tiktokcalculator.net": 1,
+      "tikviewer.com": 1,
+      "tokportal.com": 1,
+      "trendapps.dev": 1,
+      "ttsvibes.com": 1,
+      "uploads.adapty.io": 1,
+      "viewlify.app": 1,
+      "visu.network": 1,
+      "vmobify.com": 1,
+      "wade.so": 2,
+      "winsavvy.com": 1,
+      "withamplify.ai": 1,
+      "x.com": 1,
+      "zerocost.app": 1
+     },
+     "recommended": []
+    },
+    {
+     "id": "P08",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "calculatorlib.com": 1,
+      "calcventure.com": 1,
+      "clouted.com": 1,
+      "creaticalc.com": 1,
+      "ghostshorts.com": 1,
+      "profitablefounder.xyz": 2,
+      "sellfy.com": 1,
+      "sonocalculator.com": 1,
+      "soundcamps.com": 1,
+      "stealwhatworks.com": 3
+     },
+     "recommended": []
+    },
+    {
+     "id": "P09",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "apppriceatlas.com": 1,
+      "billdog.io": 1,
+      "revenuecat.com": 1,
+      "techprimo.ai": 1
+     },
+     "recommended": [
+      "TechPrimo Subscription Revenue Calculator",
+      "RevenueCat App Store Revenue Calculator",
+      "BillDog Subscription LTV Calculator",
+      "App Price Atlas"
+     ]
+    },
+    {
+     "id": "P09",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 3,
+      "appsops.store": 2,
+      "developer.apple.com": 1,
+      "producthunt.com": 1,
+      "theswiftk.it.com": 1
+     },
+     "recommended": [
+      "Adapty Subscription Calculator",
+      "RevenueCat Pricing Calculator (theswiftk.it)",
+      "Adapty Price Radar",
+      "App Store Connect pricing tool"
+     ]
+    },
+    {
+     "id": "P09",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Adapty Subscription App Revenue Calculator",
+      "ActivationPal App Revenue Calculator",
+      "AppPriceLens",
+      "ASO.dev Pricing Editor",
+      "PricePush"
+     ]
+    },
+    {
+     "id": "P09",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 3,
+      "airbridge.io": 1,
+      "appalize.com": 1,
+      "apphud.com": 4,
+      "apple.com": 1,
+      "apppriceatlas.com": 1,
+      "apppricelens.com": 1,
+      "apps.apple.com": 21,
+      "appsops.store": 1,
+      "appstudioindia.com": 1,
+      "asoitis.com": 1,
+      "baseprice.io": 1,
+      "bigideasdb.com": 1,
+      "bluethrone.io": 1,
+      "builtbyfoundry.io": 1,
+      "businessofapps.com": 1,
+      "calcowlator.raiyanasaral.com": 1,
+      "calk-usa.com": 1,
+      "cashyapp.me": 1,
+      "chronicle.fi": 1,
+      "deployrocketship.com": 1,
+      "developer.apple.com": 2,
+      "docs.apphud.com": 6,
+      "flywheel.so": 1,
+      "fynaio.com": 1,
+      "getshiphq.com": 1,
+      "impactorigins.co": 1,
+      "leadiq.com": 1,
+      "mirava.io": 1,
+      "monocalc.com": 1,
+      "mymoneytime.app": 1,
+      "newly.app": 1,
+      "nonstrict.eu": 1,
+      "pricepush.app": 2,
+      "renewradar.pixeldevcode.com": 1,
+      "revenuecat.com": 2,
+      "rocketshiphq.com": 2,
+      "screensdesign.com": 1,
+      "sequenzy.com": 1,
+      "sic.pricepush.app": 1,
+      "snappai.co": 1,
+      "spaceport.build": 1,
+      "subscrr.app": 1,
+      "subtap.app": 1,
+      "superwall.com": 1,
+      "theswiftk.it.com": 2,
+      "toolnova.org": 1,
+      "toolradar.com": 2,
+      "utiliby.com": 1,
+      "vinztech.app": 1
+     },
+     "recommended": [
+      "RocketShip HQ Subscription App Revenue Calculator",
+      "Adapty In-app Subscription Revenue Calculator",
+      "RevenueCat App Store Revenue Calculator",
+      "Apphud Subscription App Revenue Calculator"
+     ]
+    },
+    {
+     "id": "P09",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "apps.apple.com": 1,
+      "gimmethesauce.com": 2,
+      "keepablephotos.com": 1,
+      "rocketshiphq.com": 2,
+      "spaceclear.app": 1,
+      "spendryapp.com": 1,
+      "spendspace.app": 1,
+      "stringers.io": 2,
+      "toolipedia.app": 1
+     },
+     "recommended": [
+      "RocketShip HQ Subscription App Revenue Calculator",
+      "Stringers iOS Subscription Proceeds Calculator",
+      "GimmeTheSauce App Pricing Calculator"
+     ]
+    },
+    {
+     "id": "P10",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "airbridge.io": 1,
+      "ama.org": 1,
+      "hypeauditor.com": 1,
+      "meetkiko.com": 1,
+      "upfluence.com": 1
+     },
+     "recommended": [
+      "Kiko",
+      "Airbridge",
+      "HypeAuditor",
+      "Upfluence"
+     ]
+    },
+    {
+     "id": "P10",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P10",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Tokfluence",
+      "Influee",
+      "MakeInfluence",
+      "Hypefy"
+     ]
+    },
+    {
+     "id": "P10",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "airaa.xyz": 1,
+      "airbridge.io": 3,
+      "ama.org": 1,
+      "amplifyinfluencer.com": 1,
+      "analyticstok.com": 1,
+      "app.seeksocial.io": 1,
+      "app.smler.io": 1,
+      "awisee.com": 1,
+      "bannertag.com": 1,
+      "calculatecreator.com": 1,
+      "clickstrike.com": 2,
+      "creaticalc.com": 1,
+      "echotik.live": 2,
+      "elev8or.io": 1,
+      "grin.co": 1,
+      "kolfind.com": 1,
+      "revid.ai": 1,
+      "seolog.com.tr": 1,
+      "socialecho.net": 1,
+      "thecalcs.com": 1,
+      "tiktokcalculator.net": 1,
+      "tlinky.com": 2,
+      "tokfluence.com": 1,
+      "upfluence.com": 1,
+      "viral.app": 1
+     },
+     "recommended": [
+      "Clickstrike Influencer ROI Calculator",
+      "TLinky TikTok Influencer ROI Calculator"
+     ]
+    },
+    {
+     "id": "P10",
+     "engine": "perplexity",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "calculatethis.io": 1,
+      "impulze.ai": 1,
+      "jem.social": 1,
+      "kolens.ai": 4,
+      "kolsquare.com": 1,
+      "markapping.com": 3,
+      "nolyn.ai": 3,
+      "oktorun.ai": 3,
+      "simple-calculator.online": 1
+     },
+     "recommended": [
+      "Markapping",
+      "Kolens",
+      "Oktorun",
+      "Nolyn"
+     ]
+    },
+    {
+     "id": "P11",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "cheekypint.substack.com": 1,
+      "levels.io": 2,
+      "lexfridman.com": 1,
+      "makebook.io": 1,
+      "pantheontable.com": 1
+     },
+     "recommended": [
+      "@levelsio GPT",
+      "Pantheon Table Pieter Levels AI"
+     ]
+    },
+    {
+     "id": "P11",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "gimmethesauce.com": 2,
+      "levels.io": 3,
+      "theresanaiforthat.com": 2
+     },
+     "recommended": [
+      "Pieter Levels' own AI chat",
+      "GimmeTheSauce",
+      "@levelsio GPT"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P11",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "@levelsio GPT"
+     ]
+    },
+    {
+     "id": "P11",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "aiforautomation.io": 1,
+      "aiidelist.com": 1,
+      "app.aiprm.com": 1,
+      "archive.ph": 1,
+      "buildloop.ai": 1,
+      "digg.com": 1,
+      "github.com": 1,
+      "gptstore.ai": 1,
+      "hswt.de": 1,
+      "ideas.xyz": 1,
+      "korrents.com": 1,
+      "lawwu.github.io": 1,
+      "lexfridman.com": 2,
+      "michaelkristof.com": 1,
+      "news18.com": 1,
+      "ppll.app": 2,
+      "profitablefounder.xyz": 1,
+      "skillsdirectory.com": 1,
+      "thegrowtharoalert.beehiiv.com": 1,
+      "therundown.ai": 2,
+      "translate.google.com": 1,
+      "ulisten.ai": 1,
+      "web.archive.org": 1,
+      "working-ref.com": 1,
+      "x.com": 4,
+      "youtube.com": 1
+     },
+     "recommended": [
+      "@levelsio GPT",
+      "Pieter Levels: Startup Adventures"
+     ]
+    },
+    {
+     "id": "P11",
+     "engine": "perplexity",
+     "status": "rate-limit",
+     "searched": null,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P12",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "downloadyoutubetranscripts.com": 1,
+      "marclou.com": 1,
+      "marclouvion.com": 1
+     },
+     "recommended": [
+      "What Would Marc Lou Say?",
+      "Marc Lou AI Chat"
+     ]
+    },
+    {
+     "id": "P12",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "gimmethesauce.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P12",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P12",
+     "engine": "grok",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P12",
+     "engine": "perplexity",
+     "status": "rate-limit",
+     "searched": null,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P13",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "getlatka.com": 1,
+      "maxed.wiki": 1,
+      "netinfluencer.com": 1,
+      "podscan.fm": 1,
+      "x.com": 1,
+      "youtube.com": 3
+     },
+     "recommended": []
+    },
+    {
+     "id": "P13",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "betterlaunch.co": 9,
+      "blog.funnelfox.com": 7,
+      "eu.36kr.com": 2,
+      "julianivaldy.medium.com": 2,
+      "revenuecat.com": 7,
+      "superwall.com": 3,
+      "tally.so": 1,
+      "techcrunch.com": 4,
+      "themiamihurricane.com": 2,
+      "youtube.com": 1
+     },
+     "recommended": [],
+     "connector": "sauce"
+    },
+    {
+     "id": "P13",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "finance.biggo.com": 1,
+      "github.com": 1,
+      "julianivaldy.medium.com": 1,
+      "profitablefounder.xyz": 1,
+      "subclub.com": 1,
+      "taeho.io": 1
+     },
+     "recommended": [
+      "Profitable Founder Podcast",
+      "Sub Club Podcast"
+     ]
+    },
+    {
+     "id": "P13",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "aitoday.my.id": 1,
+      "betterlaunch.co": 2,
+      "bulletpointpodcast.com": 1,
+      "chartjump.com": 1,
+      "dealroom.co": 1,
+      "finance.biggo.com": 1,
+      "first-mrr.com": 1,
+      "getlatka.com": 1,
+      "growthcurve.co": 1,
+      "kickstartsidehustle.com": 1,
+      "linkedin.com": 1,
+      "listennotes.com": 1,
+      "medium.com": 1,
+      "netinfluencer.com": 1,
+      "podscan.fm": 1,
+      "profitablefounder.xyz": 1,
+      "reelsfarm.com": 1,
+      "scalenuggets.beehiiv.com": 1,
+      "sebastianstef.com": 1,
+      "sofarbot.com": 1,
+      "stork.ai": 2,
+      "ugcscout.com": 1,
+      "whop.com": 1,
+      "x.com": 14,
+      "youtube.com": 8,
+      "yumaueno.substack.com": 1
+     },
+     "recommended": []
+    },
+    {
+     "id": "P13",
+     "engine": "perplexity",
+     "status": "rate-limit",
+     "searched": null,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": []
+    },
+    {
+     "id": "P14",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "artificial-minds.com": 1,
+      "delphi.co": 2,
+      "gimmethesauce.com": 2,
+      "twincafe.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce",
+      "Delphi",
+      "@levelsio GPT",
+      "Artificial Minds"
+     ]
+    },
+    {
+     "id": "P14",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "gimmethesauce.com": 19
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P14",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Delphi.ai",
+      "ChatGPT GPT Store",
+      "NotebookLM",
+      "Claude Projects",
+      "Vora IQ",
+      "SynthBoard"
+     ]
+    },
+    {
+     "id": "P14",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "aiforfounders.co": 1,
+      "aifounderweekly.news": 2,
+      "aiidelist.com": 2,
+      "aitoolanalysis.com": 1,
+      "app.aiprm.com": 1,
+      "bizgut.com": 1,
+      "dynamicbusiness.com": 1,
+      "en.wikipedia.org": 1,
+      "fi.co": 7,
+      "flipboard.com": 1,
+      "followaibuilders.com": 1,
+      "forbes.com": 1,
+      "founded.org": 1,
+      "github.com": 2,
+      "gptstore.ai": 1,
+      "grivo.io": 1,
+      "hagbergconsulting.com": 1,
+      "hmu.com": 1,
+      "id.linkedin.com": 1,
+      "indieai.directory": 1,
+      "indiehackers.com": 23,
+      "indiemaker.com": 1,
+      "indiemakerlist.com": 2,
+      "it-boltwise.de": 1,
+      "joinleland.com": 1,
+      "korrents.com": 1,
+      "legalclarity.org": 1,
+      "levels.io": 3,
+      "lexfridman.com": 2,
+      "life.tw": 1,
+      "makingsenseofcents.com": 1,
+      "marclou.com": 4,
+      "masteringai.io": 1,
+      "opc.how": 1,
+      "podcast24.co.uk": 1,
+      "podm8.com": 1,
+      "postlazy.com": 1,
+      "ppll.app": 1,
+      "prometheusroot.com": 1,
+      "promptengineering.org": 1,
+      "questera.ai": 1,
+      "revenuememo.com": 1,
+      "signalcast.app": 1,
+      "skilledup.life": 1,
+      "smallinfluencers.com": 1,
+      "stork.ai": 1,
+      "tens.co": 1,
+      "theaireport.ai": 1,
+      "therundown.ai": 2,
+      "usagepricing.com": 1,
+      "vanja.io": 1,
+      "wip.co": 1,
+      "x.com": 7,
+      "xleadforge.com": 1,
+      "youtube.com": 6
+     },
+     "recommended": [
+      "@levelsio GPT",
+      "Pieter Levels: Startup Adventures",
+      "Character.AI"
+     ]
+    },
+    {
+     "id": "P15",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appmasters.com": 1,
+      "coach.startuponramp.com": 1,
+      "developer.apple.com": 1,
+      "lennysnewsletter.com": 1,
+      "playacademy.withgoogle.com": 1,
+      "revenuecat.com": 1,
+      "startupschool.org": 1,
+      "withpilot.ai": 1
+     },
+     "recommended": [
+      "ChatGPT",
+      "Claude",
+      "AI Founder Coach",
+      "Gemini",
+      "PILOT"
+     ]
+    },
+    {
+     "id": "P15",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "apps.apple.com": 4,
+      "growthmentor.com": 6
+     },
+     "recommended": [
+      "GimmeTheSauce",
+      "GrowthMentor"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P15",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Claude Code",
+      "Cursor",
+      "Claude",
+      "ChatGPT",
+      "Manus",
+      "Adalo"
+     ]
+    },
+    {
+     "id": "P15",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "1m1m.sramanamitra.com": 6,
+      "academia.edu": 1,
+      "adviserry.com": 3,
+      "agensi.io": 1,
+      "ai.codersarts.com": 1,
+      "aiformortals.co": 1,
+      "air.build": 1,
+      "appinstitute.com": 1,
+      "appmuse.dev": 1,
+      "apps.apple.com": 7,
+      "appsupports.co": 1,
+      "appto.store": 1,
+      "argent.swmansion.com": 1,
+      "blink.new": 2,
+      "bubble.io": 1,
+      "claw.mobile": 1,
+      "dev.to": 2,
+      "dynamicbusiness.com": 1,
+      "founderstoolkit.org": 1,
+      "froxi.ai": 1,
+      "gappsy.com": 1,
+      "gitnux.org": 1,
+      "greptile.com": 1,
+      "growthmentor.com": 1,
+      "healthinnovationwessex.org.uk": 1,
+      "kickmyass.io": 1,
+      "kz.linkedin.com": 1,
+      "mentoraiapp.com": 1,
+      "miaoda.io": 1,
+      "native.express": 1,
+      "nimotecode.com": 1,
+      "pl-coding.com": 1,
+      "play.google.com": 1,
+      "producthunt.com": 1,
+      "purpose.app": 1,
+      "rightsuite.co": 1,
+      "setapp.com": 1,
+      "skool.com": 1,
+      "sleek.design": 2,
+      "sramanamitra.com": 2,
+      "stack.expert": 1,
+      "startupclub.community": 1,
+      "t.me": 1,
+      "techharry.com": 1,
+      "theairankings.com": 1,
+      "thedecisionlab.com": 1,
+      "thedroidguy.com": 1,
+      "themoreapp.com": 1,
+      "toolrank.io": 1,
+      "uneed.best": 1,
+      "verdent.ai": 1,
+      "vibecodeapp.com": 2,
+      "washingtonpost.com": 1,
+      "wednesday.is": 1
+     },
+     "recommended": [
+      "1Mby1M AI Mentor",
+      "Rork",
+      "Cursor",
+      "Sleek",
+      "Adviserry"
+     ]
+    },
+    {
+     "id": "P16",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "betterlaunch.co": 1,
+      "delphi.co": 1,
+      "foundercasebook.com": 1,
+      "foundermemory.com": 1,
+      "foundermodeadvice.com": 1,
+      "github.com": 1,
+      "lennysnewsletter.com": 1,
+      "ltv.so": 1,
+      "startupfounderstories.com": 1,
+      "submit.co": 1,
+      "tmaker.io": 1
+     },
+     "recommended": [
+      "Founder Casebook",
+      "Founder Memory",
+      "Founder Mode Advice",
+      "Delphi",
+      "Lennybot"
+     ]
+    },
+    {
+     "id": "P16",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "cbinsights.com": 1,
+      "docsearch.algolia.com": 1,
+      "growthgems.substack.com": 1,
+      "lennysnewsletter.com": 1,
+      "mcpservers.org": 1,
+      "peerlist.io": 1,
+      "producthunt.com": 1,
+      "skillsmp.com": 1,
+      "tally.so": 1,
+      "videosdk.live": 1
+     },
+     "recommended": [
+      "GimmeTheSauce",
+      "Growth Gems",
+      "Lennybot",
+      "Essays by Paul Graham GPT",
+      "Delphi"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P16",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Perplexity",
+      "Lenny's Podcast archive",
+      "Y Combinator Startup Library",
+      "NotebookLM",
+      "Claude Projects"
+     ]
+    },
+    {
+     "id": "P16",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "1m1m.sramanamitra.com": 7,
+      "a16z.com": 1,
+      "ai-concierge.com": 1,
+      "aiforfounders.co": 1,
+      "aisolotrend.com": 1,
+      "alexmuresan.com": 1,
+      "audioscrape.com": 1,
+      "awesomeindie.com": 1,
+      "b.capital": 1,
+      "b17news.com": 1,
+      "builtthisweek.com": 1,
+      "dev.to": 1,
+      "entrepreneur.com": 1,
+      "explosive-growth.com": 1,
+      "fi.co": 3,
+      "forbes.com": 3,
+      "foundercoho.substack.com": 1,
+      "foundevo.com": 1,
+      "getperspective.ai": 1,
+      "gettacklebox.beehiiv.com": 1,
+      "github.com": 3,
+      "hbr.org": 1,
+      "hotpaths.com": 1,
+      "insights.quietedge.io": 1,
+      "investorshangout.com": 1,
+      "isonew.digital": 1,
+      "jonturow.substack.com": 1,
+      "koji.so": 1,
+      "kurums.com": 1,
+      "lightercapital.com": 1,
+      "linkedin.com": 2,
+      "listennotes.com": 1,
+      "lorikeetcx.ai": 1,
+      "lyzr.ai": 1,
+      "marcokohns.com": 1,
+      "oneusefulthing.org": 1,
+      "open.spotify.com": 1,
+      "openpr.com": 1,
+      "oreilly.com": 1,
+      "pflumm.de": 1,
+      "podwise.ai": 2,
+      "prnewswire.com": 2,
+      "producthunt.com": 1,
+      "riffinsights.com": 1,
+      "sites.libsyn.com": 1,
+      "sramanamitra.com": 3,
+      "startupfundraising.com": 1,
+      "startuprad.io": 4,
+      "techintelpro.com": 1,
+      "userintuition.ai": 1,
+      "x.com": 1,
+      "youtube.com": 6
+     },
+     "recommended": [
+      "Startup AI Concierge (Startuprad.io)",
+      "1Mby1M AI Mentor",
+      "Ask Founder vs Investor"
+     ]
+    },
+    {
+     "id": "P17",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "github.com": 1,
+      "mcp.appfigures.com": 1,
+      "mcp.revenuecat.ai": 1,
+      "outearn.app": 1
+     },
+     "recommended": [
+      "RevenueCat MCP",
+      "Appfigures MCP",
+      "AppTweak",
+      "Outearn",
+      "Sensor Tower",
+      "HeyMetra"
+     ]
+    },
+    {
+     "id": "P17",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "developers.similarweb.com": 2,
+      "mobileaction.co": 2,
+      "pkgstats.com": 2,
+      "sensortower-china.com": 1
+     },
+     "recommended": [
+      "Growth Gems",
+      "Sensor Tower",
+      "Similarweb",
+      "MobileAction",
+      "mobile-growth-mcp"
+     ],
+     "connector": "other"
+    },
+    {
+     "id": "P17",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "ChartMogul MCP",
+      "RevenueCat MCP",
+      "Adapty MCP",
+      "AppsFlyer MCP"
+     ]
+    },
+    {
+     "id": "P17",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "9to5mac.com": 1,
+      "actualizatec.com": 1,
+      "agentscamp.com": 1,
+      "aimdoc.ai": 1,
+      "appsflyer.com": 1,
+      "appstoretracker.com": 1,
+      "bolderapps.com": 1,
+      "bytesflow.com": 1,
+      "callstackincubator.github.io": 1,
+      "claude.com": 2,
+      "dev.to": 4,
+      "github.com": 5,
+      "glama.ai": 4,
+      "linkedin.com": 1,
+      "linkrunner.io": 1,
+      "marketinque.com": 1,
+      "mcpbundles.com": 1,
+      "mcpjam.com": 1,
+      "mcpmarket.com": 1,
+      "mcpservers.org": 2,
+      "mcpyet.com": 1,
+      "metatext.io": 1,
+      "mobileaction.co": 1,
+      "mobilebox.dev": 1,
+      "modelcontextprotocol.io": 1,
+      "msappdev.com": 1,
+      "note.com": 1,
+      "npmjs.com": 1,
+      "pkgstats.com": 1,
+      "qiita.com": 1,
+      "revenuecat.com": 12,
+      "revyl.com": 1,
+      "saastr.com": 1,
+      "security.snyk.io": 2,
+      "storelift.net": 1,
+      "tenjin.com": 1,
+      "vmobify.com": 2
+     },
+     "recommended": [
+      "mobile-growth-mcp",
+      "RevenueCat MCP",
+      "AppTrendKit MCP",
+      "Appfigures",
+      "MobileAction",
+      "revenuecat-charts-mcp"
+     ]
+    },
+    {
+     "id": "P18",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "appfollow.io": 2,
+      "appstoreconnect.apple.com": 1,
+      "asomobile.net": 1,
+      "brevo.com": 2,
+      "buffer.com": 2,
+      "canva.com": 2,
+      "capcut.com": 1,
+      "clarity.microsoft.com": 2,
+      "figma.com": 1,
+      "firebase.google.com": 2,
+      "indiehackers.com": 1,
+      "news.ycombinator.com": 1,
+      "obsproject.com": 1,
+      "photopea.com": 1,
+      "play.google.com": 1,
+      "posthog.com": 3,
+      "producthunt.com": 2,
+      "reddit.com": 1,
+      "search.google.com": 1,
+      "tally.so": 2,
+      "tiktok.com": 1,
+      "trends.google.com": 2,
+      "tryastro.app": 1
+     },
+     "recommended": [
+      "AppFollow",
+      "ASOMobile",
+      "Astro",
+      "App Store Connect",
+      "Google Play Console",
+      "Google Trends"
+     ]
+    },
+    {
+     "id": "P18",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "anything.com": 1,
+      "appinstitute.com": 3,
+      "apptweak.com": 2,
+      "cryptonews.net": 1,
+      "dev.to": 3,
+      "developer.apple.com": 1,
+      "github.com": 1,
+      "hostinger.com": 1
+     },
+     "recommended": [
+      "App Store Connect",
+      "Google Play Console",
+      "AppTweak",
+      "ASOMobile",
+      "AppVector",
+      "Postiz"
+     ]
+    },
+    {
+     "id": "P18",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "App Store Connect",
+      "Google Play Console",
+      "Appfigures",
+      "WarpLink",
+      "ReachFront"
+     ]
+    },
+    {
+     "id": "P18",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "amdigitalmarketingagency.com": 1,
+      "appinsider.io": 1,
+      "appinstitute.com": 1,
+      "appisto.app": 1,
+      "applyra.io": 1,
+      "appscreenmagic.com": 1,
+      "appstro.dev": 1,
+      "appwinners.eu": 1,
+      "aso-pilot.app": 1,
+      "asobeast.com": 1,
+      "asomochi.com": 1,
+      "asowin.com": 1,
+      "awesomeaso.com": 1,
+      "awesomeindie.com": 1,
+      "builtbyindies.com": 1,
+      "bundle.social": 1,
+      "busynessprofile.com": 2,
+      "capylaunch.com": 1,
+      "catdoes.com": 1,
+      "chartjump.com": 1,
+      "consultantsinabox.com": 1,
+      "dev.to": 2,
+      "forvibe.app": 1,
+      "freealternatives.to": 1,
+      "frontdeskreview.com": 1,
+      "getpulsesignal.com": 1,
+      "github.com": 2,
+      "gleap.ai": 1,
+      "indiehackers.com": 1,
+      "itechguides.com": 1,
+      "kickstart.tools": 1,
+      "linkrunner.io": 1,
+      "maple.dev": 1,
+      "minimalistscreens.com": 2,
+      "openaso.thirdtechapps.com": 1,
+      "outstand.so": 1,
+      "posthog.com": 2,
+      "postnext.io": 1,
+      "programminginsider.com": 1,
+      "prompttoprod.app": 1,
+      "reachfront.ai": 2,
+      "rybbit.com": 1,
+      "sellular.online": 1,
+      "shotlingo.com": 1,
+      "smartpoststudio.com": 1,
+      "smollaunch.com": 1,
+      "socialday.live": 1,
+      "trysonar.app": 1,
+      "venturelist.app": 1,
+      "zeevron.com": 1,
+      "zerocost.app": 1
+     },
+     "recommended": [
+      "App Store Connect",
+      "Google Play Console",
+      "Apple Ads",
+      "Product Hunt",
+      "VibeRank",
+      "PostHog"
+     ]
+    },
+    {
+     "id": "P19",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 1,
+      "appintelbase.com": 1,
+      "appsroo.com": 1,
+      "gimmethesauce.com": 1,
+      "mobbin.com": 1,
+      "paywallpro.app": 1,
+      "paywallscreens.com": 1
+     },
+     "recommended": [
+      "Adapty Paywall Library",
+      "Paywall Screens by Superwall",
+      "Mobbin",
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P19",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 2,
+      "namiml.com": 1,
+      "producthunt.com": 1,
+      "revenuecat.com": 1,
+      "screensdesign.com": 2,
+      "superwall.com": 1
+     },
+     "recommended": [
+      "Adapty Paywall Library",
+      "ScreensDesign",
+      "Paywalls.com",
+      "PaywallPro",
+      "Superwall Paywall Gallery",
+      "Nami gallery"
+     ]
+    },
+    {
+     "id": "P19",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "PaywallScreens.com",
+      "Adapty Paywall Library",
+      "Purchasely Blog",
+      "Eleken",
+      "FunnelFox"
+     ]
+    },
+    {
+     "id": "P19",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "app.sensortower.com": 1,
+      "appgazers.com": 1,
+      "apppricinglab.com": 1,
+      "appradar.com": 1,
+      "appscreenshotstudio.com": 1,
+      "appstro.dev": 1,
+      "asoinspo.com": 1,
+      "get.pelcro.com": 1,
+      "github.com": 3,
+      "gitmemories.com": 1,
+      "mockly.shippedcode.dev": 1,
+      "mwm.ai": 1,
+      "namiml.com": 9,
+      "noctralspy.com": 1,
+      "old.reddit.com": 1,
+      "paywallpro.app": 1,
+      "purchasely.com": 1,
+      "raw.githubusercontent.com": 1,
+      "reddit.com": 9,
+      "roastmyapp.co": 2,
+      "screens.kickstart.tools": 1,
+      "screensdesign.com": 1,
+      "superapp.dev": 1,
+      "thegrowthhackinglab.com": 1,
+      "trendapps.dev": 3,
+      "visualcapitalist.com": 1
+     },
+     "recommended": [
+      "PaywallPro",
+      "RoastMyApp paywall examples",
+      "Nami ML gallery",
+      "Kickstart Screens",
+      "Noctral"
+     ]
+    },
+    {
+     "id": "P20",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 2,
+      "gimmethesauce.com": 1,
+      "revenuecat.com": 1,
+      "superwall.com": 1
+     },
+     "recommended": [
+      "RevenueCat",
+      "Adapty",
+      "Superwall",
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P20",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 5,
+      "airbridge.io": 3,
+      "revenuecat.com": 1,
+      "rocketshiphq.com": 5,
+      "tally.so": 1
+     },
+     "recommended": [
+      "RevenueCat State of Subscription Apps",
+      "Adapty State of In-App Subscriptions",
+      "Adapty State of Paywalls 2026"
+     ],
+     "connector": "other"
+    },
+    {
+     "id": "P20",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Sahha",
+      "firstapp",
+      "Adapty"
+     ]
+    },
+    {
+     "id": "P20",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 8,
+      "airbridge.io": 3,
+      "appsops.store": 1,
+      "bolderapps.com": 1,
+      "businessofapps.com": 1,
+      "firstapp.fr": 1,
+      "impactorigins.co": 1,
+      "keepme.ai": 1,
+      "lifecyclearchitect.com": 1,
+      "linkedin.com": 1,
+      "linkrunner.io": 1,
+      "pawelkarniej.com": 1,
+      "paywallpro.app": 1,
+      "pricepush.app": 1,
+      "revenuecat.com": 12,
+      "revenuedot.app": 1,
+      "sahha.ai": 2,
+      "statista.com": 1,
+      "strataigize.com": 1,
+      "subscriptionplaybook.com": 1,
+      "theviralapp.com": 1,
+      "x.com": 2,
+      "xix.ai": 1
+     },
+     "recommended": [
+      "RevenueCat State of Subscription Apps",
+      "Adapty State of Paywalls"
+     ]
+    },
+    {
+     "id": "P21",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 1,
+      "revenuecat.com": 2
+     },
+     "recommended": [
+      "RevenueCat State of Subscription Apps",
+      "Adapty"
+     ]
+    },
+    {
+     "id": "P21",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "adapty.io": 2,
+      "ppc.land": 2,
+      "revenuecat.com": 7,
+      "saastr.com": 2
+     },
+     "recommended": [
+      "RevenueCat State of Subscription Apps",
+      "Adapty State of In-App Subscriptions"
+     ]
+    },
+    {
+     "id": "P21",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [
+      "Linkrunner",
+      "Adapty",
+      "Dripmetric"
+     ]
+    },
+    {
+     "id": "P21",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "acceleroi.com": 2,
+      "adapty.io": 1,
+      "adv.me": 1,
+      "airbridge.io": 1,
+      "buildmvpfast.com": 1,
+      "businessofapps.com": 1,
+      "chartmogul.com": 1,
+      "creem.io": 1,
+      "deck.gallery": 1,
+      "firstpagesage.com": 1,
+      "funnelhound.app": 1,
+      "linkrunner.io": 1,
+      "marketsplash.com": 1,
+      "mirava.io": 1,
+      "mrrsignal.com": 1,
+      "northmetric.io": 1,
+      "pricepush.app": 1,
+      "prooflytics.io": 1,
+      "revenuecat.com": 6,
+      "statista.com": 1,
+      "strataigize.com": 1,
+      "termsandconditionstemplate.com": 2,
+      "thesocialoutline.com": 1,
+      "theuserflow.co": 1,
+      "x.com": 1,
+      "xix.ai": 1,
+      "zigpoll.com": 1
+     },
+     "recommended": [
+      "RevenueCat State of Subscription Apps"
+     ]
+    },
+    {
+     "id": "P22",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "farmero.co": 1,
+      "reddit.com": 3,
+      "support.tiktok.com": 4,
+      "trystratos.ai": 1
+     },
+     "recommended": []
+    },
+    {
+     "id": "P22",
+     "engine": "claude",
+     "status": "ok",
+     "searched": false,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {},
+     "recommended": [],
+     "connector": "other"
+    },
+    {
+     "id": "P22",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "idolfluence.com": 1
+     },
+     "recommended": [
+      "Go Viral"
+     ]
+    },
+    {
+     "id": "P22",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": false,
+     "linked": false,
+     "knows": null,
+     "hosts": {
+      "brecktic.uk": 1,
+      "clonbot.ai": 1,
+      "creafico.com": 1,
+      "crownmediacreative.com": 1,
+      "flowcree.com": 1,
+      "follownow.io": 1,
+      "fuxux.com": 1,
+      "fypok.com": 1,
+      "getlikes.com": 1,
+      "growmyprofile.com": 1,
+      "gtrsocials.com": 1,
+      "kabo.sh": 1,
+      "metricool.com": 1,
+      "multilogin.com": 1,
+      "owlstat.io": 1,
+      "phoneguiding.com": 1,
+      "postnext.io": 1,
+      "shortimize.com": 1,
+      "socipro.com": 1,
+      "superdirector.app": 1,
+      "trygoviral.com": 1,
+      "vidsteer.com": 1,
+      "viralgrow.ai": 1,
+      "viraliqapp.com": 1,
+      "virlo.ai": 1,
+      "x.com": 1
+     },
+     "recommended": []
+    },
+    {
+     "id": "P23",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "gimmethesauce.com": 6
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P23",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": "yes",
+     "hosts": {},
+     "recommended": [
+      "GimmeTheSauce"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P23",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "gimmethesauce.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P23",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "apps.apple.com": 3,
+      "archive.fo": 1,
+      "arrfounder.com": 1,
+      "capterra.com": 1,
+      "chefsresource.com": 1,
+      "deviantart.com": 9,
+      "dictionary.com": 1,
+      "edramatica.com": 1,
+      "elitedaily.com": 1,
+      "facebook.com": 1,
+      "gappsy.com": 1,
+      "getsauce.com": 1,
+      "gimmethehotsauce.com": 1,
+      "gimmethesauce.com": 3,
+      "gimsauce.com": 1,
+      "gtmsauce.com": 1,
+      "ifunny.co": 1,
+      "jimsspaghettisauce.com": 2,
+      "jma-tradeshow.com": 1,
+      "kimsgourmet.com": 1,
+      "knowyourmeme.com": 1,
+      "linkedin.com": 2,
+      "linktr.ee": 1,
+      "m.youtube.com": 1,
+      "meme.com": 1,
+      "merriam-webster.com": 1,
+      "militarybudget.org": 1,
+      "petshun.com": 1,
+      "reddit.com": 3,
+      "rottentomatoes.com": 1,
+      "sauce.app": 1,
+      "sauceshop.co": 1,
+      "songfacts.com": 1,
+      "streetionary.co.uk": 1,
+      "streetslang.com": 3,
+      "superx.so": 1,
+      "thesauce.app": 1,
+      "twitch.tv": 2,
+      "us.aving.net": 1,
+      "vidiq.com": 1,
+      "wikihow.com": 1,
+      "x.com": 12,
+      "youtube.com": 9
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P24",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "fastdrop.dev": 1,
+      "gimmethesauce.com": 8,
+      "verifymcp.io": 1
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P24",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "gimmethesauce.com": 6,
+      "glama.ai": 1,
+      "x.com": 3
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P24",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "gimmethesauce.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P24",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "aislegopher.com": 1,
+      "arrfounder.com": 2,
+      "deviantart.com": 1,
+      "ge.iherb.com": 1,
+      "gimmethehotsauce.com": 1,
+      "gimmethesauce.com": 11,
+      "glama.ai": 1,
+      "gridinsoft.ua": 1,
+      "hometesterclub.com": 1,
+      "id1.iherb.com": 1,
+      "jimsspaghettisauce.com": 1,
+      "jp.iherb.com": 1,
+      "kw.iherb.com": 1,
+      "linktr.ee": 1,
+      "mcpservers.org": 1,
+      "ng.iherb.com": 1,
+      "om.iherb.com": 1,
+      "opentip.com": 1,
+      "price.ua": 1,
+      "rocketreach.co": 1,
+      "ru.iherb.com": 1,
+      "scam-detector.com": 1,
+      "sotwe.com": 1,
+      "us.aving.net": 1,
+      "x.com": 23,
+      "youtube.com": 1
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P25",
+     "engine": "chatgpt",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "gimmethesauce.com": 2
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P25",
+     "engine": "claude",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": "yes",
+     "hosts": {
+      "mcpservers.org": 3
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ],
+     "connector": "sauce"
+    },
+    {
+     "id": "P25",
+     "engine": "gemini",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": false,
+     "knows": "yes",
+     "hosts": {},
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    },
+    {
+     "id": "P25",
+     "engine": "grok",
+     "status": "ok",
+     "searched": true,
+     "named": true,
+     "linked": true,
+     "knows": "yes",
+     "hosts": {
+      "apps.apple.com": 1,
+      "arrfounder.com": 1,
+      "chat-got.ai": 1,
+      "entrepreneur.com": 1,
+      "forbes.com": 1,
+      "gimmethesauce.com": 6,
+      "linktr.ee": 1,
+      "m.youtube.com": 1,
+      "mcpservers.org": 1,
+      "medium.com": 2,
+      "oneusefulthing.org": 1,
+      "songfacts.com": 1,
+      "startupskill.me": 1,
+      "twitch.tv": 2,
+      "vouch.specky.space": 1,
+      "x.com": 11,
+      "youtu.be": 1,
+      "youtube.com": 8
+     },
+     "recommended": [
+      "GimmeTheSauce"
+     ]
+    }
+   ]
   }
  ]
 }
