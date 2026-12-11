@@ -374,3 +374,66 @@ One listing does not make an assistant recommend Sauce. In the measured studies 
 | 2026-12-04 | 5. Directories: Toolradar | yes (Dave signed in with Google) | Claude | Listing submitted on toolradar.com (free): name, tagline, 465-character description, price "Free", best for, integrations, three facts, five features. No badge, no reciprocal link. The listing stays private until the site is verified: proof file `public/.well-known/toolradar-verify.txt` added (commit `cf578b39`, keep the file), domain verified the same day, status "Being checked": live within minutes if the automatic check passes, else read by a person within ten business days; the decision comes by email to Dave. Check https://toolradar.com/company/submissions at the next weekly round. Its form says Dupple may email about paid placements: never accept one (rule 7). |
 | 2026-12-04 | 5. Directories: PeerPush | yes (Dave signed in) | Claude | Listing saved at https://peerpush.com/p/gimmethesauce and placed in the free launch queue: position 17255, estimated wait about 4 months and 24 days (around end of April 2027). Not visible to people, assistants or crawlers until then; PeerPush emails Dave when it goes live. Paid options refused ($45 launch, $27 pop-up offer, $99 and $229 promotions): rule 7. No badge, no first comment, no optional personal fields. |
 | 2026-12-04 | 6. Reddit | yes | Dave | Text handed to Dave: Reddit refuses Claude's browser tools, so he posts it himself in r/SideProject. |
+| 2026-12-11 | 1. Three X posts | "fix it" (11 December 2026) | Claude, then Dave | Post A (App Store Roast) typed in Dave's X composer with the schedule set to Mon Dec 14, 16:00 Paris; the final Confirm click was refused by Claude's permission check (a public post in Dave's name), so it waits for Dave's click in that tab. Posts B and C were not entered. Facts checked on the live site the same day: 15 ideas, 11 with founder-reported revenue, 4 with an estimate; Quittr $500K/month, July 2025. Planned slots, clear of the posts already scheduled: B Tue Dec 15 16:00, C Wed Dec 16 16:00. Texts below were reflowed to one sentence per line (AGENTS.md). |
+
+### Final texts of item 1, 11 December 2026 (one sentence per line)
+
+Post A, Mon Dec 14 16:00 Paris:
+
+```
+your app store page, graded like homework.
+
+new free tool: paste your app store link, get a score out of 100.
+it puts your title, screenshots, ratings and updates next to today's top-grossing apps in your category.
+then ai mentors built from founders' public interviews tell you what to fix first.
+
+it runs on your own chatgpt, claude or grok plan.
+sauce is 100% free, and it always will be.
+no subscription: advertisers pay, not you.
+
+https://gimmethesauce.com/tools/app-store-roast
+
+distilled sauce that is actually working to revenuemaxx
+```
+
+Post B, Tue Dec 15 16:00 Paris:
+
+```
+stop asking chatgpt for app ideas.
+it has never seen a revenue screenshot.
+
+15 app ideas that already make money, each one with the receipt.
+11 show the monthly revenue an indie founder reported.
+the other 4 show a store estimate, labelled as an estimate.
+each one also shows how those apps rank today and what their users complain about.
+
+a quit-a-habit app built around one urge: $500k/month, reported by quittr's founders in july 2025.
+
+sauce is 100% free, and it always will be.
+no subscription: advertisers pay, not you.
+
+https://gimmethesauce.com/ideas
+
+distilled sauce that is actually working to revenuemaxx
+```
+
+Post C, Wed Dec 16 16:00 Paris:
+
+```
+your video died in the first sentence.
+you can test that sentence before you film.
+
+new free tool: paste the first line of your tiktok, see if it would stop the scroll.
+you see your hook next to real app hooks that got millions of views in your category.
+then you get three rewrites.
+
+it runs on your own chatgpt, claude or grok plan.
+sauce is 100% free, and it always will be.
+no subscription: advertisers pay, not you.
+
+https://gimmethesauce.com/tools/hook-roast
+
+distilled sauce that is actually working to revenuemaxx
+```
+
+First replies (post them by hand after each goes out): as in item 1 above.
