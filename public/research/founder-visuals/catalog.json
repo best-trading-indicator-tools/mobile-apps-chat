@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-11",
-  "count": 466,
+  "count": 469,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -21908,6 +21908,100 @@
           "stage": "strategy",
           "kind": "framework",
           "decision": "Which creative opportunities should my team brief first?"
+        }
+      ]
+    },
+    {
+      "id": "tuan-le-launch-video-five-beats-hero-swap-2026-12-10",
+      "title": "Tuan Le: build a launch video on five beats (before, break, climb, turn, land), keep the product off screen until the turn so the customer is the hero, and cut the outro after the payoff",
+      "author": "Tuan Le (@tuanle), founder of Shortscut (bio: '4B+ views'; says he has edited for brands such as Replit and Buldak; self-reported)",
+      "url": "https://x.com/tuanle/status/2131047760195670502",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
+      "coverage": "X article 'A Masterclass On Video Storytelling' (2026-12-10; about 44,070 views and 1,308 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-11; all 13 images inspected, 3 conceptual diagrams saved. The Castform and Weave videos themselves were not watched; their view and impression counts are the author's.",
+      "topics": [
+        "launch video",
+        "product launch video",
+        "funding announcement video",
+        "hero swap",
+        "peak-end rule",
+        "SaaS launch",
+        "app launch video",
+        "launch video outro"
+      ],
+      "activationTopics": [
+        "launch",
+        "hero swap"
+      ],
+      "activationPhrases": [
+        "how to make a launch video",
+        "launch video for my SaaS",
+        "launch video script structure",
+        "funding announcement video",
+        "when should the product appear in the video",
+        "story arc for a product video",
+        "how to end a launch video",
+        "my launch video is a feature walkthrough"
+      ],
+      "summary": "Tuan Le (10 Dec 2026) gives five beats for launch videos people watch to the end. 1) Before: open on the opposite of how it ends, the old way the customer has put up with. 2) Break: interrupt the normal in the first 2 seconds (Weave's Series A video looks like a normal funding announcement until 0:15, when the CEO jumps out of a plane; about 800K impressions). 3) Climb: each beat costs the hero more than the last; a flat feature list gives no reason to keep watching. 4) Turn: the 'hero swap' (after Donald Miller's StoryBrand): the customer is the hero and the product the guide, brought in only when it solves the problem; Castform kept its product off screen for the first 54 seconds and got 448K+ views; Dollar Shave Club made the product the punchline (about 12,000 sign-ups in 48 hours, as he reports). 5) Land: people remember the peak and the end (Kahneman's peak-end rule), so end on the new normal and cut the outro; Castform ends 14 seconds after the payoff. Write the five beats in one line each before filming.",
+      "application": "For an app or SaaS launch or funding post: write the five lines first, bring the product in at the turn, end seconds after the payoff, and compare with a feature walkthrough on completion, shares and sign-ups.",
+      "limits": "Agency case studies he selected, counts self-reported; he flags that the oxytocin research he cites has replication problems. Not tested on paid install ads. Complements tuan-le-storytelling-stop and andrey-chernyshuk-launch-video-storyboards-2026-11-17 (UI on screen throughout): a difference to test.",
+      "visuals": [
+        {
+          "id": "tuan-le-launch-video-five-beats",
+          "title": "The 5 beats of a story people can't stop watching",
+          "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/five-beats.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047752469745664",
+          "basis": "conceptual",
+          "topics": [
+            "launch video",
+            "story arc",
+            "video storytelling"
+          ],
+          "caption": "Tuan Le's arc: 1 Before (show who they were), 2 Break (interrupt the normal), 3 Climb (raise the stakes), 4 Turn (show the change), 5 Land (end on the peak).",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "How should I structure my launch video?"
+        },
+        {
+          "id": "tuan-le-launch-video-hero-swap",
+          "title": "Your customer is the hero. Your product is the guide.",
+          "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/hero-swap.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047743523291137",
+          "basis": "conceptual",
+          "topics": [
+            "launch video",
+            "hero swap",
+            "storytelling"
+          ],
+          "caption": "Hero swap: the customer climbs the story; the product appears beside them at the turn.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "When should the product appear in my launch video?"
+        },
+        {
+          "id": "tuan-le-launch-video-product-timing",
+          "title": "Where the product shows up",
+          "url": "https://gimmethesauce.com/research/tuan-le-launch-video-arc/product-timing.webp",
+          "sourceUrl": "https://x.com/tuanle/article/2131047760195670502/media/2131047745788248066",
+          "basis": "conceptual",
+          "topics": [
+            "launch video",
+            "product timing",
+            "hero swap"
+          ],
+          "caption": "Most launch videos show the product from 0:00; in the 2:24 Castform launch it first shows up at 0:54, after a WIRED-style interview answering the internet's questions.",
+          "publisher": "Tuan Le (@tuanle), Shortscut",
+          "speaker": "Tuan Le",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "When should the product appear in my launch video?"
         }
       ]
     },
