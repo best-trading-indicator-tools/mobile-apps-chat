@@ -3,7 +3,7 @@
  "url": "https://themobiletakeaway.com/",
  "archive": "https://themobiletakeaway.com/archive",
  "policy": "Daily public issues of The Mobile Takeaway (themobiletakeaway.com), ingested automatically every weekday. Each video or podcast summary and each news item is one shared-knowledge note labeled curated: the newsletter’s condensation, attributed to the original speaker or publisher with the original link. The linked videos, episodes and articles were not reviewed by Sauce, so figures and quotes are unaudited claims. News notes are only offered for questions about recent developments and carry their issue date. Earlier persona-specific notes from the October 28, 2026 snapshot remain in content/research/mobile-takeaway.json.",
- "coverage": "85 issues from 2026-08-13 to 2026-12-10; 688 notes (251 video/podcast summaries, 437 news items). Last archive check 2026-12-10.",
+ "coverage": "86 issues from 2026-08-13 to 2026-12-11; 694 notes (252 video/podcast summaries, 442 news items). Last archive check 2026-12-11.",
  "issues": [
   {
    "date": "2026-08-13",
@@ -598,6 +598,13 @@
    "url": "https://themobiletakeaway.com/i/2026-12-10-the-mobile-takeaway",
    "subject": "Google pilots Gemini 4 in agents · Scaling a $6M creator engine",
    "checkedAt": "2026-12-10",
+   "notes": 6
+  },
+  {
+   "date": "2026-12-11",
+   "url": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "subject": "App Store rejections cost 1 month · How Tinder added $30M ARR",
+   "checkedAt": "2026-12-11",
    "notes": 6
   }
  ],
@@ -26233,6 +26240,220 @@
    "visuals": [],
    "issueUrl": "https://themobiletakeaway.com/i/2026-12-10-the-mobile-takeaway",
    "section": "Platform"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-news-app-store-rejections-now-cost-founders-one-month-of-launch-t",
+   "title": "App Store rejections now cost founders one month of launch time (Monetization, December 11, 2026)",
+   "author": "Adapty Blog via The Mobile Takeaway",
+   "url": "https://adapty.io/blog/app-store-review-myths/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "Adapty Blog",
+    "resolution",
+    "center",
+    "App Store review",
+    "Apple and iOS",
+    "Adapty",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "rejection",
+    "adapty",
+    "resolution",
+    "center"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 11, 2026 (Adapty Blog): App Store rejections now cost founders one month of launch time. Adapty reports that two-week review queues and back-and-forth in the Resolution Center mean a single rejection now delays a new app launch by four weeks.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway. Sauce did not read the linked Adapty Blog page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-11; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-news-measuring-true-incrementality-to-stop-dashboards-from-over-c",
+   "title": "Measuring true incrementality to stop dashboards from over-crediting ads (Monetization, December 11, 2026)",
+   "author": "App Growth Summit via The Mobile Takeaway",
+   "url": "https://appgrowthsummit.com/mobile-app-growth-articles/incrementality-testing-data-white-lies/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "App Growth Summit",
+    "growth and distribution"
+   ],
+   "activationTopics": [
+    "takeaway"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 11, 2026 (App Growth Summit): Measuring true incrementality to stop dashboards from over-crediting ads. Growth teams are using controlled tests and multiple measurement methods to identify ads that claim credit for users who would have installed the app anyway.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway. Sauce did not read the linked App Growth Summit page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-11; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-news-meta-s-muse-reaches-top-free-app-spot-in-all-27-eu-countries",
+   "title": "Meta’s Muse reaches top free app spot in all 27 EU countries (Platform, December 11, 2026)",
+   "author": "9to5Mac via The Mobile Takeaway",
+   "url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "platform news",
+    "9to5Mac",
+    "muse",
+    "european",
+    "union",
+    "Meta ads",
+    "Apple and iOS",
+    "downloads and charts"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "meta",
+    "iphone",
+    "charts",
+    "muse",
+    "european",
+    "union"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 11, 2026 (9to5Mac): Meta’s Muse reaches top free app spot in all 27 EU countries. Meta’s new app climbed to the top of the App Store’s free iPhone charts across the entire European Union just three days after its regional rollout.",
+   "coverage": "Platform item in https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway. Sauce did not read the linked 9to5Mac page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-11; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Platform"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-news-prioritizing-app-features-when-ai-makes-building-them-nearly",
+   "title": "Prioritizing app features when AI makes building them nearly free (Monetization, December 11, 2026)",
+   "author": "RevenueCat Blog via The Mobile Takeaway",
+   "url": "https://www.revenuecat.com/blog/growth/ai-product-prioritization",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "RevenueCat Blog",
+    "AI",
+    "RevenueCat",
+    "app revenue",
+    "founders and indie developers"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "ai",
+    "revenuecat"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 11, 2026 (RevenueCat Blog): Prioritizing app features when AI makes building them nearly free. RevenueCat warns that AI speed makes shipping low-value ideas easier, suggesting founders prioritize customer opportunities and test learning before writing code.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway. Sauce did not read the linked RevenueCat Blog page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-11; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-news-tinder-s-dynamic-paywall-added-30m-arr-by-reducing-choice-ov",
+   "title": "Tinder’s dynamic paywall added $30M ARR by reducing choice overload (Monetization, December 11, 2026)",
+   "author": "Retention.Blog via The Mobile Takeaway",
+   "url": "https://www.retention.blog/p/30-how-tinder-built-a-dynamic-paywall-da156650",
+   "type": "article",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "app industry news",
+    "monetization news",
+    "Retention.Blog",
+    "arr",
+    "tinder",
+    "shawn",
+    "gong",
+    "paywall",
+    "app revenue"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "paywall",
+    "arr",
+    "tinder",
+    "shawn",
+    "gong"
+   ],
+   "activationScope": "app-platform-news",
+   "summary": "December 11, 2026 (Retention.Blog): Tinder’s dynamic paywall added $30M ARR by reducing choice overload. Former Tinder lead Shawn Gong details how an ML model recommending one specific plan per user added $30M in ARR by reducing choice overload.",
+   "coverage": "Monetization item in https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway. Sauce did not read the linked Retention.Blog page.",
+   "application": "Dated development: give its date and source; check current Apple/Google documentation before advising on it.",
+   "limits": "Short newsletter summary as of 2026-12-11; details may have changed since and figures are unverified.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Monetization"
+  },
+  {
+   "id": "mobile-takeaway-2026-12-11-you-will-want-to-steal-every-single-business-idea-in-this-vi",
+   "title": "My First Million: You will want to steal every single business idea in this video (YouTube video, via The Mobile Takeaway 2026-12-11)",
+   "author": "My First Million; summarized by The Mobile Takeaway",
+   "url": "https://www.youtube.com/watch?v=8bcxnn6b9No",
+   "type": "youtube",
+   "evidence": "curated",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-11",
+   "topics": [
+    "the mobile takeaway",
+    "video interview",
+    "My First Million",
+    "levin",
+    "arr",
+    "pricing",
+    "TikTok",
+    "app revenue",
+    "monetization",
+    "acquisitions and exits",
+    "mobile games",
+    "SaaS",
+    "founders and indie developers",
+    "growth and distribution"
+   ],
+   "activationTopics": [
+    "takeaway",
+    "arr",
+    "game",
+    "levin"
+   ],
+   "summary": "71 min YouTube video by My First Million, summarized December 11, 2026.\nKey takeaway: Peter Levin generates $3.6M ARR with a two-person physical newsletter and $200M in game sales by \"popularity hijacking\" existing trends rather than inventing new mechanics.\n- Levin’s Incohearent game franchise has sold 10 million units and generated up to $200 million in gross revenue using a 10% royalty licensing model.\n- The \"Future of SaaS is Souvenirs\" framework suggests giving software away for free to acquire customers, then monetizing through high-margin physical products like baby milestone books or verified weightlifting gear.\n- Retail economics for a $19.99 physical product include a $2.35 production cost and $11-$14 wholesale price, leaving roughly $9 for marketing and profit.\n- Popularity Hijacking involves renaming existing behaviors; Levin captured Gen Z interest by naming a game \"Put A Finger Down\" after the TikTok trend replaced \"Never Have I Ever\" phrasing.\n- The 2.4-second rule: In a crowded retail aisle or digital store, a familiar phrase is the only way to grab attention before a user moves on.\n- The Funday Press, a physical games-only newspaper, reached 20,000 subscribers and $300,000 in monthly revenue using simple \"caveman marketing\" on TikTok.\n- Levin abandoned full-scale publishing to return to licensing because managing inventory and shipping containers destroyed his productivity compared to pure invention.\nNewsletter's view: It provides a blueprint for app founders to hedge against software commoditization by building physical revenue streams around their digital audiences.",
+   "coverage": "Newsletter summary from https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway; Sauce did not watch or hear the YouTube video. publishedAt is the newsletter date.",
+   "application": "Attributed lead: name the speaker, link the original, adapt only what fits the user; open the original before quoting a number.",
+   "limits": "Speakers’ unaudited claims, condensed by a newsletter; may omit context or promote their product.",
+   "visuals": [],
+   "issueUrl": "https://themobiletakeaway.com/i/2026-12-11-the-mobile-takeaway",
+   "section": "Watch and listen"
   }
  ]
 }
