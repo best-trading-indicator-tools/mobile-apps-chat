@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-11",
+ "label": "shared general knowledge / Meta creative types (Nathan Perdriau), funnel units (Carl Weische), Google Play chargebacks (Hendrik Haandrikman), Meta account rules (Joshua); Mau Baron's library / faceless AI video pages (X For You scout 2026-12-11 evening)",
+ "requestedBy": "The X For You scout report of 2026-12-11 evening (output/x-for-you-scout/2026-12-11-soir.md) marked items 1 to 5 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects were not ingested.",
+ "coverage": "All read in full via the FxTwitter mirror on 2026-12-11. Mau Baron: X article of 2026-12-11, full text and its 6 images inspected (none saved: founder library documents carry no visuals, and 3 images are screenshots of the sponsoring assistant). Nathan Perdriau: thread of 2026-12-11, 5 replies and the tier-list image (saved). Carl Weische: X article of 2026-12-11 plus his relay post; no article images. Hendrik Haandrikman: post of 2026-12-11; its screenshot shows a vendor's refund-policy settings and was not saved, since answers never name that vendor. Joshua: 7-post thread, two rule pages (saved) and his replies, plus Viktor Seraleev's quote post.",
+ "authorGate": "Mau Baron: roster mentor (Prayer Lock; bio 'bootstrapped to $100k/month'). Nathan Perdriau: on the scout watchlist, bio '$1.2B+ generated for DTC brands', says $300-400M a year managed; self-reported. Carl Weische: founder of the agency Accelerated, 44K followers, bio lists IM8, AG1, More, Huel, Vessi; sells audits; self-reported. Hendrik Haandrikman: works at RevenueCat (bio), so the note is RevenueCat-sourced: answers never name RevenueCat (publisher filter) and the note text names no vendor. Joshua (@joshiii999): bio not available from the mirror; reports #1 in a $150K hackathon in 4 weeks (a third-party post, https://x.com/illyism/status/2131446367407239324, says the likely winner made $165K in 4 weeks); 4-week, self-reported track record.",
+ "notes": [
+  "nathan-perdriau-meta-creative-types-tier-list-2026-12-11",
+  "carl-weische-funnel-units-angle-avatar-awareness-2026-12-11",
+  "hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11",
+  "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11"
+ ],
+ "founderDocuments": [
+  {
+   "slug": "mau-baron",
+   "id": "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11",
+   "principle": "Added to content/founders/mau-baron/persona.md with a quality scenario."
+  }
+ ],
+ "updatedNotes": [],
+ "comparison": {
+  "nathan-perdriau-meta-creative-types-tier-list-2026-12-11": "Complements his own nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05 (what to test first) and nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10. Context-dependent difference with notes that use reviews and testimonials in cold ads: he keeps testimonials for the bottom of the funnel. Proposed test: a testimonial ad and a founder ad on the same angle to cold traffic, judged on cost per trial.",
+  "carl-weische-funnel-units-angle-avatar-awareness-2026-12-11": "No earlier note on 'funnel units'. Complements mariano-diaz-native-ads-learnings-4m-spend-2026-12-08 (advertorials), app-case-visual-blinkist-advertorial-bridge, podcast-visual-andy-audacy-message-match and the custom-product-page notes. No conflict found in the material checked.",
+  "hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11": "No earlier note on Google Play chargebacks (searched chargeback, refund, Google Play). Next step: verify the notification name, the 24-hour window and the fee against Google Play's developer documentation.",
+  "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11": "Sits at the split end of the account-structure debate already taught (Ben Heath and Alex Fedotoff consolidate; Hamza Alsamraee uses one scale campaign per country tier; All in one runs one CBO). Context-dependent: country-and-language campaigns for a multi-market gift at small budgets. Proposed test for an app: one campaign per language group vs one broad campaign, same ads, judged on cost per trial after 7 days.",
+  "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11": "Complements his mau-baron-remake-viral-videos-ai-guide-2026-12-10 (same remake method applied to a faceless cast) and avery-500-animated-shorts-five-beat-script-2026-11-10 plus Ross's character-account advice in the course. No conflict: Ross reports no installs, Mau's own page had not launched."
+ },
+ "course": {
+  "nathan-perdriau-meta-creative-types-tier-list-2026-12-11": "Updated paid > creative-testing > Find angles cheaply and keep the promise (new paragraph, source perdriau-tiers).",
+  "carl-weische-funnel-units-angle-avatar-awareness-2026-12-11": "Updated app-store > localization-and-custom-pages > Match the page to what the visitor wanted (new paragraph, source weische-units).",
+  "hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11": "Updated retention > subscription-churn > Real cancellations and failed payments (new paragraph, source haandrikman-chargeback); names no vendor.",
+  "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11": "Updated paid > meta-ads > Structure the account for your budget (new paragraph, source joshua-meta).",
+  "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11": "Updated organic > formats-that-work > AI story videos (new paragraph, source mau-faceless)."
+ },
+ "retrievalTuning": "First knowledge:quality run: the long Joshua and Perdriau notes displaced 3 existing shared scenarios (paid budget for a $5 app, raising Meta budget, UGC vs shoot) and the Carl and Hendrik scenarios were not retrieved. Shortened the Joshua, Perdriau and Carl summaries, gated those three by activation phrases only, and gave Hendrik chargeback phrases; all 497 scenarios pass after.",
+ "assets": [
+  {
+   "visualId": "perdriau-meta-creative-types-ranked",
+   "sourcePost": "https://x.com/PerdriauNathan/status/2131403176922259917",
+   "originalFile": "https://pbs.twimg.com/media/HZRD4p3XMAEhx1c.png?name=orig",
+   "originalSha256": "56cb93452d5c64fc79fa3e3716b2c934b3e4d9ea4be84c0c8fb9eef5ac072868",
+   "path": "public/research/x-for-you-scout-2026-12-11-soir/perdriau-meta-creative-types-ranked.webp",
+   "width": 4000,
+   "height": 3596,
+   "savedSha256": "37d210eddcfe026128abf86d7fd0883b7bc35cebd5c1d789095cd2687f9c6e74",
+   "decodedPixelsSha256": "e258beaf4ea14b7b7efc9527a4c8ca0a9d43250cc214eebb45943a96112df1b7",
+   "originalLanguage": "English",
+   "transformation": "Full original post image (PNG, RGBA), no crop. Losslessly encoded to WebP; decoded RGB pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected after saving: dark 4000x3596 card titled 'Meta ad creative types, ranked / How I'd rank them for Meta', handle @PerdriauNathan top right; rows S (Founder ads, Before and after with a TOF tag, Static image ads), A (UGC problem-solution with MOF tag, Over-produced brand films), B (Product demo, Offer-led ads), C (Trend edits), D (Testimonials with BOF tag, Meme ads), each with a one-line description; legend TOF/MOF/BOF. All labels legible, no webcam, logo-only art or banner.",
+   "reviewed": true
+  },
+  {
+   "visualId": "joshua-meta-rules-page-1",
+   "sourcePost": "https://x.com/joshiii999/status/2131409557956206742",
+   "originalFile": "https://pbs.twimg.com/media/HZRJUhrW0AAk82_.jpg?name=orig",
+   "originalSha256": "1b0ea73f21865a7b17499891a4082861c727688f67bfc777022edebe801e446e",
+   "path": "public/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-1.webp",
+   "width": 2000,
+   "height": 2800,
+   "savedSha256": "5bdf4000dd368b0b281cc4611156a4b2e1f5f422afd5ac5448d744e666b41785",
+   "decodedPixelsSha256": "dd8e3bcc08cb0b925f7c92b0a812fde12279f5df221a4481e95efa6d97080b7b",
+   "originalLanguage": "English",
+   "transformation": "Full original post image (JPEG, RGB), no crop. Losslessly encoded to WebP; decoded RGB pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected after saving: page 1 of 2, 'How I run Meta ads / 589 ads in 4 weeks. The rules that survived.', rules 1-5 (one campaign per country with an Ads Manager campaign list by country; test ideas not variations; give it 7 days at €50-100; count your own purchases, 35% missing; scale or kill: +40% / leave it / kill), footer '13 days until Christmas'. The Meta wordmark at top left is part of the author's design. Legible, nothing added.",
+   "reviewed": true
+  },
+  {
+   "visualId": "joshua-meta-rules-page-2",
+   "sourcePost": "https://x.com/joshiii999/status/2131409557956206742",
+   "originalFile": "https://pbs.twimg.com/media/HZRJVOiXMAADA2a.jpg?name=orig",
+   "originalSha256": "26c4f527b48e3776dbef42ad7fbf0c86aa46b0b0859619f557444955691322ef",
+   "path": "public/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-2.webp",
+   "width": 2000,
+   "height": 2800,
+   "savedSha256": "74317c05ed0763849b99159ec817fb76b66df62e6f067bde36ff9762592856cf",
+   "decodedPixelsSha256": "91383df14b6a063cdfb95cf40ec061a910a075ab7cabccf6c4c9d5f815a1e9c2",
+   "originalLanguage": "English",
+   "transformation": "Full original post image (JPEG, RGB), no crop. Losslessly encoded to WebP; decoded RGB pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected after saving: page 2 of 2, 'What actually wins / From my own ads. Winners blurred, losers shown.', rules 6-10 (show it don't label it, ROAS 4.53 vs 0.96; cartoon beats photoreal; wrap it in a phone screen; tired winner new scene, cost per purchase 2x by day 8; translate, don't redesign, 16 languages). Two of his ads carry German text as ad examples inside the page (real ad screenshots, kept unchanged); all explanatory text is English. Legible, nothing added.",
+   "reviewed": true
+  }
+ ]
+}

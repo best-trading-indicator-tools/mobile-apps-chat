@@ -311,6 +311,7 @@ export const chapters: Chapter[] = [
           'Ira Bodnar reports that the SaaS Ryze AI cut monthly churn from 30% to 15% in two months. Payment retries and looser fraud rules cut churn by about half; failed payments were still about 30% of churn, and an email right after a failure wins back about 15%. Eight changes shipped at once, so no single one is isolated [ira].',
           'App Store and Google Play subscriptions are billed by the store, so Ryze’s web-payment fixes do not apply there. What carries over is the order of work: separate failed payments from real cancellations before acting, then find the step churned users skipped. At Ryze, 80% of churned users had never connected an ad platform or SEO tool [ira].',
           'With a free trial that takes a card, a failed charge at the end of the trial can cost more than real cancellations. Antoine Blanco, whose SaaS PlugKit shows its revenue verified on TrustMRR, counted one week of kept trials: 51 paid, 34 cancelled and 40 had their card declined. Those people did not say no; their bank did, so the fix is payment recovery, not a new offer. He also corrected himself: a jump he had read from two good days was worth 3 points over the full week, 40% against 37%. His funnel numbers are self-reported from one young SaaS billed on the web, so judge a change on at least a full week of trial cohorts [blanco].',
+          'Chargebacks are a third case on Android. Hendrik Haandrikman says Google Play notifies the developer when a buyer disputes a payment with their bank and gives 24 hours to answer; without an answer the payment is refunded and the chargeback fee is charged too. Check that your billing backend or subscription tool answers those notifications and that a ‘prefer no refund’ rule for Android sits at the top of your refund rules. It is one post from a vendor employee, not checked against Google’s documentation [haandrikman-chargeback].',
         ],
       },
       {
@@ -324,6 +325,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Treat a day-one cancellation as an activation problem, welcome new payers to a first premium win, separate failed payments from real churn, and check usage before you believe “too expensive”.',
     sources: {
+      'haandrikman-chargeback': note('hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11'),
       'adapty-trials': doc('adapty-onboarding', 'adapty-onboarding-trial-region-plan'), alice: note('subscription-playbook-premium-win-lifecycle'),
       'jake-mor': d('jake-mor', 'People start a trial then cancel'), 'adapty-onb-d': d('adapty-onboarding', 'Most of our weekly trials'),
       anada: d('anada-lakra', 'A harder paywall increased'), slater: doc('alex-slater', 'slater-blueprint-retention'),

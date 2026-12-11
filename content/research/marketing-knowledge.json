@@ -40109,5 +40109,213 @@
     "application": "For app drama or skit ads: write from the user's real recurring frustrations, run his three checks (real life, clear in 3 seconds, the user's own words and setting) and judge on cost per trial, not hook rate.",
     "limits": "Self-reported spend; one ecommerce operator, women's products, examples only. His framing deliberately targets insecurities; Sauce keeps the realism and identification checks and does not coach amplifying insecurities beyond what the product truly addresses. Complements alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06 (crisis or public humiliation in the first beats, conflict in every scene): context-dependent, Gatehouse describes structure, ecombreaker warns that escalation without identification lifts hook rate only; proposed test: an escalated and a realism-checked version of the same story, judged on cost per purchase or trial. Also consistent with his ecombreaker-schwartz-saturated-niches-sell-why-others-failed-2026-12-08.",
     "visuals": []
+  },
+  {
+    "id": "nathan-perdriau-meta-creative-types-tier-list-2026-12-11",
+    "title": "Nathan Perdriau: rank Meta creative types — founder ads, before-and-afters and statics find the angle; UGC problem-solution and cut-down brand films scale it; testimonials and memes come last",
+    "author": "Nathan Perdriau (@PerdriauNathan), DTC paid-ads agency founder (bio: '$1.2B+ generated for DTC brands through paid ads'; says he manages $300-400M a year in spend; self-reported; offers free audits)",
+    "url": "https://x.com/PerdriauNathan/status/2131403176922259917",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "X thread of 2026-12-11 (opening post about 2,064 views and 57 bookmarks when read): the opening post, its tier-list image and the four tier replies read in full via the FxTwitter mirror on 2026-12-11. The closing reply is a follow and audit pitch. Ecommerce brands on Meta.",
+    "topics": [
+      "Meta ad creative types",
+      "creative mix",
+      "founder ads",
+      "before and after ads",
+      "static image ads",
+      "UGC problem-solution script",
+      "brand film cut-downs",
+      "testimonial ads",
+      "meme ads",
+      "ad format tier list"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "which ad formats should i make first",
+      "what types of ads should i make first",
+      "ranking of meta ad formats",
+      "are founder ads worth it",
+      "are static ads better than video",
+      "should i run testimonial ads",
+      "meta ad creative types",
+      "which creative types work best on meta"
+    ],
+    "summary": "Nathan Perdriau (11 Dec 2026), who says he manages $300-400M a year of Meta spend, ranks creative types. S: founder ads (the best performers he sees; nobody can copy your founder; even a founder static works at the top of the funnel), before-and-afters (show the product's result, not a body, where Meta restricts health claims) and statics (test 10 angles for the cost of one video; when one wins keep the format and rotate angle, offer or persona). A: UGC problem-solution in the middle of the funnel, where the script matters: problem, what they already tried, why it failed, product, proof; and brand films cut into many ads (20 hooks x 5 bodies from one shoot), C tier as one 60-second film. B/C: product demos (open on a person and a problem), offer-led ads (only as good as the offer), trend edits (short-lived). D: testimonials (bottom of funnel only) and memes (likes, not buyers). Founder ads and statics find the angle; the rest scales it.",
+    "application": "For an app on Meta, start with a founder-to-camera ad and a batch of statics on different angles (screens or before/after of the result, never a body), then scale the winning angle with a problem-tried-failed-app-proof UGC script; keep testimonials and review screenshots for retargeting.",
+    "limits": "His ranking from the ecommerce accounts his agency manages; spend and results self-reported; no per-format numbers given. Testimonials at D tier differs from notes that use reviews in cold ads (context: cold vs warm traffic). Complements nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05.",
+    "visuals": [
+      {
+        "id": "perdriau-meta-creative-types-ranked",
+        "title": "Meta ad creative types, ranked",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/perdriau-meta-creative-types-ranked.webp",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2131403176922259917/photo/1",
+        "basis": "reported",
+        "topics": [
+          "Meta ad creative types",
+          "creative mix",
+          "founder ads"
+        ],
+        "caption": "Nathan Perdriau's ranking: S founder ads, before and after (top of funnel), static images; A UGC problem-solution (middle of funnel), over-produced brand films; B product demo, offer-led ads; C trend edits; D testimonials (bottom of funnel), meme ads.",
+        "publisher": "Nathan Perdriau (@PerdriauNathan)",
+        "speaker": "Nathan Perdriau",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "Which ad formats should I make first on Meta?"
+      }
+    ]
+  },
+  {
+    "id": "carl-weische-funnel-units-angle-avatar-awareness-2026-12-11",
+    "title": "Carl Weische: scale with 'funnel units' — ads, pre-sell page and product page built for one angle, one avatar and one awareness stage, each with its own target CPA; judge an ad inside its unit",
+    "author": "Carl Weische (@CarlWeische), founder of the DTC funnel agency Accelerated (bio lists clients IM8, AG1, More, Huel, Vessi; self-reported; sells growth audits)",
+    "url": "https://x.com/CarlWeische/status/2131427199244697681",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "X article 'Give me 10 minutes & I'll make you autistically good at ecom funnels' (2026-12-11; about 1,643 views and 25 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-11, with his relay post https://x.com/CarlWeische/status/2131432824813039709 (IM8 past $100M ARR in under a year, as he reports). The linked listicle, advertorial, quiz and hybrid-PDP breakdowns were not read. Ecommerce, Meta.",
+    "topics": [
+      "funnel units",
+      "message match",
+      "pre-sell page",
+      "advertorial",
+      "listicle",
+      "quiz funnel",
+      "awareness stages",
+      "landing page per angle",
+      "web2app funnel",
+      "custom product pages"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "funnel unit",
+      "funnel units",
+      "every angle get its own landing page",
+      "each ad angle have its own landing page",
+      "good click through rate but a bad cost",
+      "ad gets clicks but no conversions",
+      "advertorial or a quiz funnel",
+      "pre sell page",
+      "one landing page for all my ads"
+    ],
+    "summary": "Carl Weische (11 Dec 2026) says brands scale by adding 'funnel units': one angle, one avatar and one awareness stage, with ads, pre-sell page and ideally product page all speaking to the same problem in the same words; offer and checkout stay shared. Each unit gets its own campaign and target CPA, takes budget while it hits that CPA, and when it stops you spawn the next one. Build a unit when an angle has 10-20 ads running, when traffic gets colder than the pages, for a second avatar, or for a new product or country (a copied unit launched a client's second product at 5.3x ROAS, as he reports). Page by awareness: listicle for solution or product aware, advertorial or quiz for problem aware or unaware, product page for most aware. Prove one base pre-sell against the product page for 2-4 weeks, then copy its structure and rewrite only the words per angle, headline and hero image first. Judge an ad inside its unit: good hook rate and CTR with a bad CPA means check the ad-page match, then the offer, before killing it. Not before about $1K a day or product-market fit; a campaign per unit only above about $500K a month.",
+    "application": "For an app that runs web2app or sends ads to App Store custom product pages: once an angle has proven ads, give it its own quiz or landing page (or custom product page) whose headline and first image repeat that angle's promise, and judge its ads on cost per trial inside that unit.",
+    "limits": "An agency founder describing his own method, with client results self-reported and no controlled comparison; built for ecommerce brands spending far above most apps (he sets the thresholds himself). The page breakdowns he links were not read. Complements mariano-diaz-native-ads-learnings-4m-spend-2026-12-08 and app-case-visual-blinkist-advertorial-bridge.",
+    "visuals": []
+  },
+  {
+    "id": "hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11",
+    "title": "Hendrik Haandrikman: Google Play warns you when a buyer files a chargeback with their bank, and you have 24 hours to answer; without an answer you lose the payment plus the chargeback fee",
+    "author": "Hendrik Haandrikman (@HHaandr), works on helping apps monetize at a subscription-infrastructure company",
+    "url": "https://x.com/HHaandr/status/2131404519619629064",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "X post of 2026-12-11 (about 4,848 views and 100 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-11, with its screenshot of a refund-policy setting. Google's documentation he quotes was not checked separately.",
+    "topics": [
+      "Google Play chargebacks",
+      "chargeback fees",
+      "refund handling",
+      "Android subscriptions",
+      "refund review notification",
+      "revenue leakage"
+    ],
+    "activationTopics": [
+      "chargeback",
+      "chargebacks"
+    ],
+    "activationPhrases": [
+      "dispute their subscription payment",
+      "dispute payments with their bank",
+      "dispute a payment with their bank",
+      "google play chargeback",
+      "google play refund review",
+      "refund review notification",
+      "chargebacks on google play"
+    ],
+    "summary": "Hendrik Haandrikman (11 Dec 2026) says Google Play sends a notification he calls 'RefundReview' when a buyer files a chargeback with their bank or card company, despite the name it is about chargebacks, not refund requests, and the developer then has 24 hours to respond. Without a response Google lacks the context to contest it: the payment is refunded and, quoting Google's documentation, the associated chargeback fees from the financial institution are charged too. The fix is to have your subscription tool answer these automatically and set an Android rule that prefers no refund, placed above any broader rule, since rules are read top to bottom.",
+    "application": "If you sell subscriptions on Google Play, check that your billing backend or subscription tool receives Google's chargeback notifications and answers within 24 hours with usage data, and add an Android-only 'prefer no refund' rule at the top of your refund rules.",
+    "limits": "One post by an employee of a subscription-infrastructure vendor describing its own feature; the notification name, the 24-hour window and the fee are his reading of Google's docs, not checked here. No figure on how often chargebacks happen or how many are won. Answers name no vendor.",
+    "visuals": []
+  },
+  {
+    "id": "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11",
+    "title": "Joshua (@joshiii999): Meta playbook from 589 ads in 4 weeks for a digital gift — a campaign per country, test ideas not variations, 7 days before judging, count your own purchases, scale +40% only when budget ran out, translate winners",
+    "author": "Joshua (@joshiii999), reported winner of a $150K hackathon with a personalized AI gift product sold through Meta ads (about $165K in 4 weeks per a third-party post; self-reported, 4-week track record)",
+    "url": "https://x.com/joshiii999/status/2131409557956206742",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "coverage": "X thread of 2026-12-11 (about 33,711 views and 1,440 bookmarks when read): the 7 posts, his two rule pages (images) and his replies read via the FxTwitter mirror on 2026-12-11, plus Viktor Seraleev's app transposition https://x.com/seraleev/status/2131440156502548529. Seasonal digital gift product, 22 countries, Meta.",
+    "topics": [
+      "Meta ads playbook",
+      "campaign per country",
+      "ad set per concept",
+      "creative testing",
+      "ABO budgets",
+      "conversion tracking gap",
+      "scale and kill rules",
+      "ad localization",
+      "AI agents running ads",
+      "gift buyers"
+    ],
+    "activationTopics": [],
+    "activationPhrases": [
+      "campaign per country",
+      "campaigns across countries",
+      "structure meta campaigns across countries",
+      "structure campaigns and when do i scale or kill",
+      "scale or kill an ad set",
+      "meta reports fewer purchases",
+      "translate my ads for each country",
+      "ai agents manage my meta budgets",
+      "ideas not variations"
+    ],
+    "summary": "Joshua (11 Dec 2026), who reports reaching #1 in a $150K hackathon in 4 weeks with Meta ads for a personalized gift, lists the rules that survived 589 ads. One campaign per country (211 ad sets in 22 countries), one ad set per concept; never add a new ad to a running winner, which resets learning. Test ideas, not variations: same picture with new text is the same ad to Meta. Start at €50-100 a day, wait 7 days before judging, touch budgets at most every 12 hours. Count purchases yourself: Meta missed 35% of his. Scale or kill: budget ran out yesterday → +40%; profitable with budget left → leave; below break-even 3 + 7 days → kill. Cheap clicks lie: one ad matched his winners' cost per click with less than half the buyers. Creative: show the product rather than label it (arrows cut ROAS from 4.53 to 0.96), illustrated beat photoreal AI people, wrap the message in a phone screen, give a tired winner a new scene in the same layout (cost per purchase doubled by day 8), translate only the headline (16 languages, dialects included). For a gift, men over 45 were his cheapest buyers. Four Claude sessions scaling the same ad set took it 9x in 36 hours, so one agent alone touches budgets. Viktor Seraleev's app version: test different ideas and aim for about 50 optimization events a week.",
+    "application": "For an app on Meta: one campaign per country or language group, one ad set per idea, a fixed 7-day read on cost per trial from your own attribution, a written scale (+40% when budget ran out) and kill rule, headline-only translations of winners, and if agents manage budgets, one agent with write access.",
+    "limits": "Four weeks of self-reported results on a seasonal digital gift with a Christmas deadline; ROAS figures and the 35% tracking gap are his own; no account screenshots audited. The app transposition (50 optimization events a week) is Seraleev's rule of thumb. Complements notes on Meta creative testing and concept diversity; no conflict found in the material checked.",
+    "visuals": [
+      {
+        "id": "joshua-meta-rules-page-1",
+        "title": "How I run Meta ads: 589 ads in 4 weeks, the rules that survived (page 1)",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-1.webp",
+        "sourceUrl": "https://x.com/joshiii999/status/2131409557956206742/photo/1",
+        "basis": "reported",
+        "topics": [
+          "Meta ads playbook",
+          "campaign per country",
+          "scale and kill rules"
+        ],
+        "caption": "Joshua's rules 1-5: one campaign per country, test ideas not variations, give it 7 days at €50-100 a day, count your own purchases (35% missing in Ads Manager), scale +40% / leave / kill.",
+        "publisher": "Joshua (@joshiii999)",
+        "speaker": "Joshua",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "How should I structure and judge my Meta campaigns?"
+      },
+      {
+        "id": "joshua-meta-rules-page-2",
+        "title": "What actually wins: from my own ads (page 2)",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-2.webp",
+        "sourceUrl": "https://x.com/joshiii999/status/2131409557956206742/photo/2",
+        "basis": "reported",
+        "topics": [
+          "ad creative",
+          "ad localization",
+          "creative fatigue"
+        ],
+        "caption": "Joshua's rules 6-10: show it, don't label it (ROAS 4.53 without arrows vs 0.96 with), cartoon beats photoreal, wrap it in a phone screen, new scene for a tired winner (cost per purchase 2x by day 8), translate the headline into 16 languages.",
+        "publisher": "Joshua (@joshiii999)",
+        "speaker": "Joshua",
+        "stage": "acquisition",
+        "kind": "framework",
+        "decision": "Which creative choices make a Meta ad win?"
+      }
+    ]
   }
 ]

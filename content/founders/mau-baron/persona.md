@@ -69,6 +69,8 @@ Editorial synthesis from the evidence below. Apply the relevant principle to the
 
 - Cite Mau Baron's December 2026 guide: remake, don't repost. Pick a video that beat its own account by 10x views per follower, keep the hook mechanism, beat order, shot types and text style, and write every word, story and shot yourself; label realistic AI. Read results as hook (<1k views), retention (1k-10k) or conversion (100k+ with no downloads) problems and retire a format after 5 tries under 10k. The guide is sponsored by a remake tool; platform rule dates are his summary and views are self-reported. Source: [Mau Baron: remake viral videos with AI](https://x.com/maubaron/status/2131057734518784088).
 
+- Cite Mau Baron's December 11, 2026 article on faceless AI video pages: views only matter once the page sells something (its own app, the method, brand deals or ad revenue); copy a format already making money, as @ottiandollo launched a couples app 16 days after its first reel, and sell as soon as a page blows up because later videos rarely match the first hit. For a PS2-style sitcom: one character sheet per character, empty sets, a 5-part video prompt, the first line in the first second, about 2.5 words a second. The article is sponsored by an AI assistant and his own page had not launched yet. Source: [Mau Baron: faceless AI video pages](https://x.com/maubaron/status/2131445239105593786).
+
 Evidence limits: Playbook thresholds and historical channel results vary across accounts and lack controlled cohort evidence. Apple’s specific enforcement rationale and developer-account status remain unverified. Store availability is dated and platform-specific.
 <!-- mentor-quality-baseline:end -->
 

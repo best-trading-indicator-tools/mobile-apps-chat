@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-11",
-  "count": 469,
+  "count": 472,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -22002,6 +22002,139 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "When should the product appear in my launch video?"
+        }
+      ]
+    },
+    {
+      "id": "nathan-perdriau-meta-creative-types-tier-list-2026-12-11",
+      "title": "Nathan Perdriau: rank Meta creative types — founder ads, before-and-afters and statics find the angle; UGC problem-solution and cut-down brand films scale it; testimonials and memes come last",
+      "author": "Nathan Perdriau (@PerdriauNathan), DTC paid-ads agency founder (bio: '$1.2B+ generated for DTC brands through paid ads'; says he manages $300-400M a year in spend; self-reported; offers free audits)",
+      "url": "https://x.com/PerdriauNathan/status/2131403176922259917",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-11",
+      "coverage": "X thread of 2026-12-11 (opening post about 2,064 views and 57 bookmarks when read): the opening post, its tier-list image and the four tier replies read in full via the FxTwitter mirror on 2026-12-11. The closing reply is a follow and audit pitch. Ecommerce brands on Meta.",
+      "topics": [
+        "Meta ad creative types",
+        "creative mix",
+        "founder ads",
+        "before and after ads",
+        "static image ads",
+        "UGC problem-solution script",
+        "brand film cut-downs",
+        "testimonial ads",
+        "meme ads",
+        "ad format tier list"
+      ],
+      "activationTopics": [],
+      "activationPhrases": [
+        "which ad formats should i make first",
+        "what types of ads should i make first",
+        "ranking of meta ad formats",
+        "are founder ads worth it",
+        "are static ads better than video",
+        "should i run testimonial ads",
+        "meta ad creative types",
+        "which creative types work best on meta"
+      ],
+      "summary": "Nathan Perdriau (11 Dec 2026), who says he manages $300-400M a year of Meta spend, ranks creative types. S: founder ads (the best performers he sees; nobody can copy your founder; even a founder static works at the top of the funnel), before-and-afters (show the product's result, not a body, where Meta restricts health claims) and statics (test 10 angles for the cost of one video; when one wins keep the format and rotate angle, offer or persona). A: UGC problem-solution in the middle of the funnel, where the script matters: problem, what they already tried, why it failed, product, proof; and brand films cut into many ads (20 hooks x 5 bodies from one shoot), C tier as one 60-second film. B/C: product demos (open on a person and a problem), offer-led ads (only as good as the offer), trend edits (short-lived). D: testimonials (bottom of funnel only) and memes (likes, not buyers). Founder ads and statics find the angle; the rest scales it.",
+      "application": "For an app on Meta, start with a founder-to-camera ad and a batch of statics on different angles (screens or before/after of the result, never a body), then scale the winning angle with a problem-tried-failed-app-proof UGC script; keep testimonials and review screenshots for retargeting.",
+      "limits": "His ranking from the ecommerce accounts his agency manages; spend and results self-reported; no per-format numbers given. Testimonials at D tier differs from notes that use reviews in cold ads (context: cold vs warm traffic). Complements nathan-perdriau-meta-test-order-angle-offer-persona-format-2026-12-05.",
+      "visuals": [
+        {
+          "id": "perdriau-meta-creative-types-ranked",
+          "title": "Meta ad creative types, ranked",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/perdriau-meta-creative-types-ranked.webp",
+          "sourceUrl": "https://x.com/PerdriauNathan/status/2131403176922259917/photo/1",
+          "basis": "reported",
+          "topics": [
+            "Meta ad creative types",
+            "creative mix",
+            "founder ads"
+          ],
+          "caption": "Nathan Perdriau's ranking: S founder ads, before and after (top of funnel), static images; A UGC problem-solution (middle of funnel), over-produced brand films; B product demo, offer-led ads; C trend edits; D testimonials (bottom of funnel), meme ads.",
+          "publisher": "Nathan Perdriau (@PerdriauNathan)",
+          "speaker": "Nathan Perdriau",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Which ad formats should I make first on Meta?"
+        }
+      ]
+    },
+    {
+      "id": "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11",
+      "title": "Joshua (@joshiii999): Meta playbook from 589 ads in 4 weeks for a digital gift — a campaign per country, test ideas not variations, 7 days before judging, count your own purchases, scale +40% only when budget ran out, translate winners",
+      "author": "Joshua (@joshiii999), reported winner of a $150K hackathon with a personalized AI gift product sold through Meta ads (about $165K in 4 weeks per a third-party post; self-reported, 4-week track record)",
+      "url": "https://x.com/joshiii999/status/2131409557956206742",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-11",
+      "coverage": "X thread of 2026-12-11 (about 33,711 views and 1,440 bookmarks when read): the 7 posts, his two rule pages (images) and his replies read via the FxTwitter mirror on 2026-12-11, plus Viktor Seraleev's app transposition https://x.com/seraleev/status/2131440156502548529. Seasonal digital gift product, 22 countries, Meta.",
+      "topics": [
+        "Meta ads playbook",
+        "campaign per country",
+        "ad set per concept",
+        "creative testing",
+        "ABO budgets",
+        "conversion tracking gap",
+        "scale and kill rules",
+        "ad localization",
+        "AI agents running ads",
+        "gift buyers"
+      ],
+      "activationTopics": [],
+      "activationPhrases": [
+        "campaign per country",
+        "campaigns across countries",
+        "structure meta campaigns across countries",
+        "structure campaigns and when do i scale or kill",
+        "scale or kill an ad set",
+        "meta reports fewer purchases",
+        "translate my ads for each country",
+        "ai agents manage my meta budgets",
+        "ideas not variations"
+      ],
+      "summary": "Joshua (11 Dec 2026), who reports reaching #1 in a $150K hackathon in 4 weeks with Meta ads for a personalized gift, lists the rules that survived 589 ads. One campaign per country (211 ad sets in 22 countries), one ad set per concept; never add a new ad to a running winner, which resets learning. Test ideas, not variations: same picture with new text is the same ad to Meta. Start at €50-100 a day, wait 7 days before judging, touch budgets at most every 12 hours. Count purchases yourself: Meta missed 35% of his. Scale or kill: budget ran out yesterday → +40%; profitable with budget left → leave; below break-even 3 + 7 days → kill. Cheap clicks lie: one ad matched his winners' cost per click with less than half the buyers. Creative: show the product rather than label it (arrows cut ROAS from 4.53 to 0.96), illustrated beat photoreal AI people, wrap the message in a phone screen, give a tired winner a new scene in the same layout (cost per purchase doubled by day 8), translate only the headline (16 languages, dialects included). For a gift, men over 45 were his cheapest buyers. Four Claude sessions scaling the same ad set took it 9x in 36 hours, so one agent alone touches budgets. Viktor Seraleev's app version: test different ideas and aim for about 50 optimization events a week.",
+      "application": "For an app on Meta: one campaign per country or language group, one ad set per idea, a fixed 7-day read on cost per trial from your own attribution, a written scale (+40% when budget ran out) and kill rule, headline-only translations of winners, and if agents manage budgets, one agent with write access.",
+      "limits": "Four weeks of self-reported results on a seasonal digital gift with a Christmas deadline; ROAS figures and the 35% tracking gap are his own; no account screenshots audited. The app transposition (50 optimization events a week) is Seraleev's rule of thumb. Complements notes on Meta creative testing and concept diversity; no conflict found in the material checked.",
+      "visuals": [
+        {
+          "id": "joshua-meta-rules-page-1",
+          "title": "How I run Meta ads: 589 ads in 4 weeks, the rules that survived (page 1)",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-1.webp",
+          "sourceUrl": "https://x.com/joshiii999/status/2131409557956206742/photo/1",
+          "basis": "reported",
+          "topics": [
+            "Meta ads playbook",
+            "campaign per country",
+            "scale and kill rules"
+          ],
+          "caption": "Joshua's rules 1-5: one campaign per country, test ideas not variations, give it 7 days at €50-100 a day, count your own purchases (35% missing in Ads Manager), scale +40% / leave / kill.",
+          "publisher": "Joshua (@joshiii999)",
+          "speaker": "Joshua",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "How should I structure and judge my Meta campaigns?"
+        },
+        {
+          "id": "joshua-meta-rules-page-2",
+          "title": "What actually wins: from my own ads (page 2)",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-11-soir/joshua-meta-rules-page-2.webp",
+          "sourceUrl": "https://x.com/joshiii999/status/2131409557956206742/photo/2",
+          "basis": "reported",
+          "topics": [
+            "ad creative",
+            "ad localization",
+            "creative fatigue"
+          ],
+          "caption": "Joshua's rules 6-10: show it, don't label it (ROAS 4.53 without arrows vs 0.96 with), cartoon beats photoreal, wrap it in a phone screen, new scene for a tired winner (cost per purchase 2x by day 8), translate the headline into 16 languages.",
+          "publisher": "Joshua (@joshiii999)",
+          "speaker": "Joshua",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Which creative choices make a Meta ad win?"
         }
       ]
     },

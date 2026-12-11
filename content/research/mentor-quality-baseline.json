@@ -5162,6 +5162,38 @@
         "question": "Our AI drama ads get a great hook rate but almost no purchases. Should we make them more dramatic?",
         "guidance": "Cite ecombreaker: escalation lifts hook rate, not sales; check every scene for realism, make it clear in 3 seconds, make characters talk and live like the buyer. Contrast with Alex Gatehouse's crisis-first structure and propose a test on cost per purchase.",
         "answerBoundary": "Self-reported ecommerce spend; Sauce does not coach amplifying insecurities."
+      },
+      {
+        "sourceId": "nathan-perdriau-meta-creative-types-tier-list-2026-12-11",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2131403176922259917",
+        "sourceTitle": "Nathan Perdriau: Meta ad creative types, ranked",
+        "question": "Which ad formats should I make first for my app on Meta: founder video, statics, UGC or testimonials?",
+        "guidance": "Cite Nathan Perdriau's ranking: founder ads, before-and-afters (show the product's result, not a body) and statics first to find the angle; then UGC problem-solution (problem, what they tried, why it failed, product, proof) and cut-down brand films to scale it; testimonials only at the bottom of the funnel, memes last.",
+        "answerBoundary": "His ranking from ecommerce accounts, spend self-reported, no per-format numbers; judge app ads on cost per trial."
+      },
+      {
+        "sourceId": "carl-weische-funnel-units-angle-avatar-awareness-2026-12-11",
+        "sourceUrl": "https://x.com/CarlWeische/status/2131427199244697681",
+        "sourceTitle": "Carl Weische: funnel units",
+        "question": "My ad gets a good click-through rate but a bad cost per trial. Should I kill it, and should every angle get its own landing page?",
+        "guidance": "Cite Carl Weische: judge the ad inside its funnel unit (one angle, avatar and awareness stage with matching ads and pages); good hook rate and CTR with a bad CPA means check the ad-page match, then the offer, before calling it a loser; give an angle its own page once it has 10-20 proven ads, but not before about $1K a day.",
+        "answerBoundary": "An agency's ecommerce method with self-reported client results; for apps the page is a web2app quiz or a custom product page."
+      },
+      {
+        "sourceId": "hendrik-haandrikman-google-play-chargeback-24h-refund-review-2026-12-11",
+        "sourceUrl": "https://x.com/HHaandr/status/2131404519619629064",
+        "sourceTitle": "Hendrik Haandrikman: Google Play chargebacks",
+        "question": "Users on Android sometimes dispute their subscription payment with their bank. Can I do anything about it?",
+        "guidance": "Cite Hendrik Haandrikman: Google Play notifies you of a chargeback and you have 24 hours to respond; without a response the payment is refunded and the chargeback fee is charged too. Make sure your subscription backend answers automatically and put an Android 'prefer no refund' rule at the top of your refund rules.",
+        "answerBoundary": "One post from a vendor employee; the 24-hour window and fee are his reading of Google's docs. Name no vendor."
+      },
+      {
+        "sourceId": "joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11",
+        "sourceUrl": "https://x.com/joshiii999/status/2131409557956206742",
+        "sourceTitle": "Joshua: Meta playbook from 589 ads in 4 weeks",
+        "question": "I'm launching my app on Meta in several countries. How should I structure campaigns and when do I scale or kill an ad set?",
+        "guidance": "Cite Joshua (@joshiii999): one campaign per country, one ad set per idea (not text variations), €50-100 a day and 7 days before judging, count conversions in your own tracking (Meta missed 35% of his), +40% only when budget ran out yesterday, kill below break-even, translate only the headline; one AI agent at most touches budgets.",
+        "answerBoundary": "Four weeks of self-reported results on a seasonal digital gift; adapt the thresholds to cost per trial."
       }
     ]
   },
@@ -7403,6 +7435,14 @@
           "answerBoundary": "The guide is sponsored by a remake tool; platform rule dates are his summary and views are self-reported.",
           "sourceUrl": "https://x.com/maubaron/status/2131057734518784088",
           "sourceTitle": "Mau Baron: remake viral videos with AI"
+        },
+        {
+          "sourceId": "mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11",
+          "question": "Should I start a faceless AI cartoon page to promote my app, and how do I keep the characters consistent?",
+          "guidance": "Cite Mau Baron's December 11, 2026 article on faceless AI video pages: views only matter once the page sells something (its own app, the method, brand deals or ad revenue); copy a format already making money, as @ottiandollo launched a couples app 16 days after its first reel, and sell as soon as a page blows up because later videos rarely match the first hit. For a PS2-style sitcom: one character sheet per character, empty sets, a 5-part video prompt, the first line in the first second, about 2.5 words a second.",
+          "answerBoundary": "The article is sponsored by an AI assistant and his own page had not launched yet.",
+          "sourceUrl": "https://x.com/maubaron/status/2131445239105593786",
+          "sourceTitle": "Mau Baron: faceless AI video pages"
         }
       ],
       "reviewedAt": "2026-11-03",

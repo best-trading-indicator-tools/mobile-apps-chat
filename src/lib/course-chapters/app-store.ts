@@ -310,6 +310,7 @@ export const chapters: Chapter[] = [
         h: 'Match the page to what the visitor wanted',
         p: [
           'Max Crakanthorp picks the destination of an ad from the buyer’s intent: a direct offer for a ready buyer, a short finder for someone unsure what fits, an explainer for someone whose problem is still unresolved. His case is Google Ads and websites, and he judges the choice on downstream paid outcomes, not engagement [max]. Ask the same question of each custom page.',
+          'Carl Weische, whose agency builds funnels for ecommerce brands, turns that into a scaling rule he calls funnel units: once an angle has 10-20 ads running, give it its own page whose headline and first image repeat that angle’s promise, with its own target cost per acquisition. An ad with a good hook rate and click-through but a bad cost per acquisition may have the wrong page behind it, so check the match before killing it. He sets this for brands past about $1K a day of spend; for an app the page is a custom product page or a web quiz [weische-units].',
           'For your own brand, the Thomas Petit playbook runs a low-bid brand campaign so a competitor’s ad does not sit above your organic result, puts a custom page on that brand ad and designs its screens 4 to 6 for the organic slot below. In one public case a brand page with a lower ad tap rate won, because its high-contrast screen 4 sent taps to the free organic listing; it is a single reported example [petit-brand].',
           'Daniel Kwon shows the risk of a mismatch: Meta Muse’s homepage, App Store page and partner videos sell productivity, while Meta says shopping is the most common use [muse]. A page that sells what people do not come for wastes the visit.',
         ],
@@ -318,6 +319,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Localize first where buyers already pay, adapt prices and examples to each market, and send each ad or keyword theme to a page that repeats its promise.',
     sources: {
+      'weische-units': note('carl-weische-funnel-units-angle-avatar-awareness-2026-12-11'),
       'asa-cpp': note('adapty-apple-ads-2026-custom-product-pages'),
       'house-localize': house('localize'),
       razmadze: note('david-razmadze-aso-localization-2026-11-24'),

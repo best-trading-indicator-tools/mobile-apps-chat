@@ -253,6 +253,7 @@ export const chapters: Chapter[] = [
         p: [
           'Some apps grow through a story account instead of a person: a recurring cartoon, stickman or AI character in short episodes. Avery studied the 500 most-viewed animated YouTube Shorts he could find: the median ran 24 seconds and the scripts shared five beats. Open mid-conflict, show one setting and one rule, repeat the same action three times bigger each time, break the pattern with a snap, and end on a frame that loops back to the first second, with 40 to 70 spoken words. It is a pattern among winners, not a test, and it says nothing about installs [avery-500].',
           'To promote an app that way, Ross suggests running the character for a week or two without the app, remaking proven formats daily with the same look, then showing the app on a phone mid-video with one campaign link per account. He reports no installs from it, so judge it on tracked installs, not followers. Swap the character only into footage you own, and on Instagram turn on the AI-generated profile label when the person on screen is AI, or the account can lose recommendations [ross-character][ig-ai-label].',
+          'Mau Baron, who reports scaling Prayer Lock to over $150k a month with UGC and ads, makes the case for selling your own app from such a page: @ottiandollo, a wordless cartoon otter couple, launched its own couples app 16 days after its first reel. Most faceless pages get one or two big hits and much less after, so sell the moment one lands. To keep a cast consistent he makes one sheet per character (front, side, back, face) and empty sets, and writes a prompt that lists every shot with its line, the first line in the first second, at about 2.5 words a second. His own page had not launched when he wrote it, and the article is sponsored [mau-faceless].',
         ],
         fig: { visual: '/research/avery-500-animated-shorts/five-beat-script.webp' },
       },
@@ -281,6 +282,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Start with a person talking or a cheap slideshow, make the product’s visible result the payoff, and copy the reason a format works, never its footage.',
     sources: {
+      'mau-faceless': doc('mau-baron', 'mau-baron-faceless-ai-pages-own-app-ps2-sitcom-2026-12-11'),
       'tuan-stop': note('tuan-le-storytelling-stop'),
       'tuan-feel': note('tuan-le-storytelling-feel'),
       'tuan-finish': note('tuan-le-storytelling-finish'),
