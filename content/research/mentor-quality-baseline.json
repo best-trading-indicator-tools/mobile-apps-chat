@@ -5250,6 +5250,38 @@
         "question": "Should I pay my UGC creators to comment 'what app is this?' on each other's videos?",
         "guidance": "Cite Playkit's comment bounties ($5-10 per comment, optional like threshold and bonus) as what some programs do, then say Sauce does not coach paid comments posing as spontaneous viewers (undisclosed endorsement, platform inauthentic-engagement rules) and give the honest version: open replies and a pinned comment naming the app, or disclosed creator comments.",
         "answerBoundary": "Vendor claim with no conversion data; legal and platform risk must be stated."
+      },
+      {
+        "sourceId": "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2131762780097196386",
+        "sourceTitle": "Nathan Perdriau: 14 lessons from a $500K-a-month subscription Meta audit",
+        "question": "Our cost per subscriber keeps rising on Meta and new subscribers are dropping. Where do I start?",
+        "guidance": "Cite Nathan Perdriau's audit: fix new-customer acquisition first because the loss shows up about 4 months later in renewal revenue, check how few ads carry the spend (top 20% held 93%), never turn off a winning test when copying it to scaling, and only split persona campaigns once each is proven. Say numbers are from one DTC subscription brand.",
+        "answerBoundary": "One self-reported DTC audit; not app data."
+      },
+      {
+        "sourceId": "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12",
+        "sourceUrl": "https://x.com/PerdriauNathan/status/2131762780097196386",
+        "sourceTitle": "Nathan Perdriau: brand searches inside Performance Max",
+        "question": "My Google Performance Max campaign has a great CPA. Should I trust it?",
+        "guidance": "Cite Perdriau: in his audit a third of PMax spend went to brand searches and claimed a third of conversions; cold CAC was $245, not $173. Exclude brand gradually over about 2 weeks, capture it with brand search, exclude existing customers from YouTube, and test new channels with a geo holdout.",
+        "answerBoundary": "Web DTC PMax; Google App campaigns differ."
+      },
+      {
+        "sourceId": "lorenzo-pravata-drama-ads-timing-20-skincare-dramas-2026-12-12",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2131703601705713672",
+        "sourceTitle": "Lorenzo Pravata: timing of 20 skincare drama ads",
+        "question": "I'm writing an AI drama ad for my app. When should the app and the price show up?",
+        "guidance": "Cite Lorenzo Pravata's timing of top skincare dramas: humiliation in the first 5%, dialogue in the first second, often another character speaks first, no product word in the first three lines, brand name around 69% when a third person asks, offer, price and guarantee in the last 10%. Suggest timing the draft against a proven drama with a stopwatch.",
+        "answerBoundary": "Small self-selected ecommerce sample with no per-beat performance data."
+      },
+      {
+        "sourceId": "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12",
+        "sourceUrl": "https://x.com/lorenzo_pravata/status/2131763213419044890",
+        "sourceTitle": "Lorenzo Pravata: CAC rises with budget = creative supply",
+        "question": "Every time we raise the ad budget for our app, cost per trial goes up. Should we stop scaling?",
+        "guidance": "Cite Lorenzo Pravata: on Meta this is usually a creative supply problem; check the red flags (top ad over 15% of spend, fewer than 10 new concepts last month, last top-4 winner older than a month) and add genuinely new concepts per persona before more budget; his pet case went from $29K to $150K a month while cost per purchase fell from $188 to $124. Raise 10-20% only after a day above target. Below about $20K a month, look at offer and page first.",
+        "answerBoundary": "Self-reported agency case; ecommerce, no counterfactual."
       }
     ]
   },

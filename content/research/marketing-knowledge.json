@@ -40647,5 +40647,171 @@
     "application": "Sauce synthesis: after a 4.3(a), change all three layers in the next build (distinct icon, screenshots and title; real feature differences, and remove generic template parts or shared third-party components that look like other apps), write in the Resolution Center what changed, and keep appeals for when you cannot find anything left to change. Proposal.",
     "limits": "One developer's account of one informal call; not an official Apple position, and the 30,000-40,000 a day figure is the reviewer's as reported. A game, not a subscription app. Complements burak-apple-developer-account-termination-risks-2026-11-23 (practices that can get an account terminated, mapped to guidelines); no conflict found. Next step: check against Apple's current App Review Guidelines 4.3 and Resolution Center guidance before advising. Not a Sauce mentor's own experience.",
     "visuals": []
+  },
+  {
+    "id": "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12",
+    "title": "Nathan Perdriau: 14 lessons from auditing a subscription brand spending $500K a month on Meta whose CAC rose from $150 to $200 in 4 months (new-customer decline, winner concentration, persona campaigns, brand inside Performance Max)",
+    "author": "Nathan Perdriau (@PerdriauNathan), paid-ads operator for DTC brands (bio: '$1.2B+ generated for DTC brands through paid ads'; self-reported; sells free audits for brands doing $5M+ a year)",
+    "url": "https://x.com/PerdriauNathan/status/2131762780097196386",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "coverage": "X thread of 16 posts by the author (2026-12-12 14:47 UTC; about 2,292 views and 46 bookmarks on the first post when read) read in full via the FxTwitter conversation mirror on 2026-12-12. Text only; the last post links to his audit page.",
+    "topics": [
+      "cost per subscriber rising",
+      "new subscribers dropping",
+      "meta ads audit",
+      "subscription brand",
+      "rising cac",
+      "new customer acquisition",
+      "attribution window",
+      "7-day click 1-day engaged view",
+      "winner concentration",
+      "scaling campaign",
+      "test campaign",
+      "persona campaigns",
+      "static ad readability",
+      "curiosity ads and landing pages",
+      "nathan perdriau"
+    ],
+    "activationTopics": [
+      "perdriau",
+      "pmax",
+      "audit"
+    ],
+    "activationPhrases": [
+      "my cac keeps rising on meta",
+      "cac went up and new customers are dropping",
+      "should i turn off the test after moving the winner",
+      "when should personas get their own campaign",
+      "performance max is eating my brand searches",
+      "pmax claims brand conversions",
+      "competitor bidding on my brand name",
+      "exclude existing subscribers from youtube",
+      "how do i test demand gen",
+      "audit my paid ads account",
+      "cost per subscriber keeps rising",
+      "new subscribers are dropping",
+      "new customers are dropping",
+      "performance max campaign has a great cpa",
+      "can i trust performance max",
+      "trust my pmax cpa"
+    ],
+    "summary": "Nathan Perdriau (12 Dec 2026) lists 14 lessons from auditing a subscription brand spending $500K a month on Meta, whose CAC rose from $150 to $200 in 4 months as new customers fell (numbers specific to that brand). Fix new-customer acquisition first: the loss lands about 4 months later in returning revenue. Optimise on 7-day click plus 1-day engaged view; 0.62x 7-day click ROAS was fine because subscribers pay back CAC in 3-4 months. Never turn off a winning test after copying it to scaling. Get more winners into scaling: 2-3 of 15 ads carried $8K a day and the top 20% of ads held 93% of spend. Give personas their own campaigns only once proven (about $15K a day on a supplement brand) and match creative to the persona. Statics must be readable on a phone; a curiosity ad needs a page that pre-sells. Google: a third of the top Performance Max spend went to brand searches and claimed a third of conversions, so cold CAC was $245, not $173; raise the target CPA over about 2 weeks, then exclude brand and capture it in brand search. Exclude existing customers from YouTube, watch competitors bidding on the brand ($2.37 CPCs), get Shopping approved, and test Demand Gen with a geo holdout.",
+    "application": "Sauce synthesis for subscription apps: when cost per subscriber rises, check new-subscriber volume and its delayed effect on renewal revenue first, then how few ads carry the spend; on Google App campaigns and Performance Max, compare conversions from brand searches with cold ones before trusting the blended CPA, and test any new channel with a holdout. Proposal; app campaigns on Google differ from DTC PMax.",
+    "limits": "One audit of one unnamed DTC subscription brand, self-reported by an agency that sells audits; numbers are specific to that account, as he says. Not an app; app store attribution (SKAdNetwork, App campaigns) differs from web PMax. Complements nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12 (sub-1x front-end ROAS when cohorts pay back) and nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10 (make more ads like the winner); no conflict found in the material checked. Test proposal: exclude brand terms from one PMax or App campaign for 4 weeks (after a 2-week target ramp) and compare cold CAC and total new subscribers with a brand search campaign capturing the brand traffic; guardrail total new subscribers. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "lorenzo-pravata-drama-ads-timing-20-skincare-dramas-2026-12-12",
+    "title": "Lorenzo Pravata: timing of 20 top skincare drama ads on Meta: humiliation in the first 5% of runtime, dialogue in the first second, someone else speaks first, no product word in the first three lines, brand name at about 69%, offer, price and guarantee in the last 10%",
+    "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads and performance creative agency owner (Growthub; bio: 'Scaling brands past $1M/month profitably', '$100M+ revenue generated for clients'; self-reported)",
+    "url": "https://x.com/lorenzo_pravata/status/2131703601705713672",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "coverage": "X post of 2026-12-12 10:51 UTC (about 849 views and 20 bookmarks when read) read in full via the FxTwitter mirror on 2026-12-12. The underlying ads and the stopwatch sheet are not published; text only.",
+    "topics": [
+      "drama ads",
+      "AI drama ads",
+      "ad script structure",
+      "ad timing",
+      "when to show the product",
+      "when to say the brand name",
+      "where to put the offer",
+      "first second of an ad",
+      "skincare ads",
+      "meta ads creative",
+      "lorenzo pravata"
+    ],
+    "activationTopics": [
+      "drama",
+      "pravata",
+      "timing"
+    ],
+    "activationPhrases": [
+      "how do i structure a drama ad",
+      "when should the product appear in a drama ad",
+      "when to say the app name in a drama ad",
+      "where to put the price in a drama ad",
+      "how to open a drama ad",
+      "my drama ad feels like an ad",
+      "write a skit ad for my app"
+    ],
+    "summary": "Lorenzo Pravata (12 Dec 2026) timed the top skincare drama ads his team found on Meta (19 or 20, depending on the count) and lists where each beat lands. The humiliation lands in the first 5% of the runtime (11 of the 19 that have one). Dialogue starts inside the first second (13 of 20). Someone other than the hero speaks first, a waiter, a clerk or the husband (13 of 20). No product word appears in the first three lines (none of the 20 breaks this). The brand name is held until a third person asks about it (median 69% of the runtime). The offer, price and guarantee come in the last 10% (medians 90%, 92% and 94%). His method: put your drama next to one of theirs, run both with a stopwatch and mark the second each beat lands.",
+    "application": "Sauce synthesis for app drama or skit ads: open on the embarrassing moment and a line of dialogue from another character, keep the app out of the first lines, let another character ask what the app is, and keep price, trial or offer for the end card; time your draft against one proven drama with a stopwatch. Proposal; based on skincare ecommerce ads, not app ads.",
+    "limits": "A small self-selected sample (19-20 skincare dramas chosen as top ads by the author's agency), no performance data per beat, so it describes what winners share, not what causes the win. Ecommerce, Meta. Self-reported agency. Complements ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11 (realism and identification over escalation) and alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06; no conflict found in the material checked. Test proposal: two cuts of the same app drama, one naming the app in the first lines and one holding it until another character asks; metric cost per install or trial, guardrail 3-second hold rate. Not a Sauce mentor's own experience.",
+    "visuals": []
+  },
+  {
+    "id": "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12",
+    "title": "Lorenzo Pravata: when CAC rises every time you raise the Meta budget it is usually a creative supply problem; pet account scaled from $29K to $150K a month while cost per purchase fell from $188 to $124; a 9-line sheet with red flags before any budget increase",
+    "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads and performance creative agency owner (Growthub; bio: '$100M+ revenue generated for clients'; self-reported)",
+    "url": "https://x.com/lorenzo_pravata/status/2131763213419044890",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-12",
+    "coverage": "X article 'The Economics of Scaling Creative on Meta' (2026-12-12; about 1,108 views, 28 bookmarks) read in full via FxTwitter on 2026-12-12, with the infographic post https://x.com/lorenzo_pravata/status/2131816291728003365; its sheet section saved as a visual.",
+    "topics": [
+      "raise meta budget",
+      "cost per trial goes up when scaling",
+      "stop scaling",
+      "rising cac when scaling",
+      "budget increase",
+      "creative supply",
+      "creative volume",
+      "andromeda",
+      "top ad share of spend",
+      "new concepts per month",
+      "hook iterations vs concepts",
+      "ad fatigue",
+      "budget rule",
+      "lorenzo pravata"
+    ],
+    "activationTopics": [
+      "pravata",
+      "andromeda",
+      "supply"
+    ],
+    "activationPhrases": [
+      "every time we increase the budget our cac goes up",
+      "cac rises when i scale meta",
+      "should i raise my meta budget",
+      "how many new concepts do i need to scale",
+      "top ad takes most of the spend",
+      "we test 100 ads a month and don't grow",
+      "why does scaling make ads more expensive",
+      "raise our meta budget",
+      "cost per trial goes up",
+      "cost per purchase goes up when we scale",
+      "should we stop scaling",
+      "costs rise when we raise the budget"
+    ],
+    "summary": "Lorenzo Pravata (12 Dec 2026): when CAC rises each time the Meta budget goes up, it is almost always a creative supply problem. With Andromeda, budget spreads across more ads and look-alikes count as one: on a pet account the top ad went from about 50% of spend to 5-15%, so extra budget with few genuinely different ads reaches the same buyers at a higher cost. Case: that account went from $29,000 a month at $188 per purchase to $150,000 at $124 in 60 days with the same CBO, about 95% from creative (personas rebuilt by health condition, symptom-first openings, one angle spread over more formats and pages). His floor: 10 new concepts a month with 5 hooks each plus 15 extras (65 ads); an app account needed 5-10 concepts a week per persona; AI concepts capped at $100. Budget rule: above target yesterday raise 10-20%, below yesterday but above over 3 days wait, below on both cut 5-10%. Red flags before raising budget: top ad over 15% of spend, under 10 new concepts last month, last top-4 winner older than a month. Below about $20K a month the problem is usually offer, margin or page; creative volume takes about a month to show.",
+    "application": "Sauce synthesis for apps: before raising Meta budget, check top-ad share, new concepts last month (apart from hook variants) and age of the last winner; on a red flag add new concepts per persona first. Below about $20K a month, look at paywall, price and store page first. Proposal.",
+    "limits": "Self-reported agency case (one unnamed pet account, no counterfactual); the agency sells creative production. Ecommerce; the app account has no numbers. Budget rule already in lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10; new here: the top-ad share shift and the red-flag sheet. No conflict found. Test: hold budget a month while launching 10+ new concepts, then raise 10-20% on days above target; metric cost per subscriber, guardrail cost per winner.",
+    "visuals": [
+      {
+        "id": "lorenzo-pravata-creative-supply-one-page-sheet",
+        "title": "The one-page sheet to fill in before a Meta budget increase",
+        "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-12-soir/lorenzo-pravata-creative-supply-one-page-sheet.webp",
+        "basis": "reported",
+        "topics": [
+          "budget increase",
+          "creative supply",
+          "top ad share of spend",
+          "new concepts per month"
+        ],
+        "caption": "Lorenzo Pravata's nine lines before raising a Meta budget, with red flags: top ad over 15% of spend, under 10 new concepts a month, no format over 40%, last winner older than a month; AI concepts capped at $100.",
+        "publisher": "Lorenzo Pravata",
+        "speaker": "Lorenzo Pravata",
+        "stage": "acquisition",
+        "kind": "table",
+        "decision": "Should I raise my Meta budget now or add new creative concepts first?"
+      }
+    ]
   }
 ]

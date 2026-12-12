@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-12",
+  "label": "shared general knowledge / paid ads: subscription Meta and Google audit (Nathan Perdriau); drama ad timing and creative supply before budget increases (Lorenzo Pravata) (X For You scout 2026-12-12 evening)",
+  "requestedBy": "The X For You scout report of 2026-12-12 evening (output/x-for-you-scout/2026-12-12-soir.md) marked items 1 to 3 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects were not ingested.",
+  "coverage": "All read in full via the FxTwitter mirror on 2026-12-12. Nathan Perdriau: 16-post thread of 2026-12-12 read through the conversation endpoint. Lorenzo Pravata: post of 2026-12-12 10:51 UTC (drama timing, text only); X article 'The Economics of Scaling Creative on Meta' (2026-12-12 14:48 UTC) and his post sharing its one-page infographic (https://x.com/lorenzo_pravata/status/2131816291728003365).",
+  "authorGate": "Both authors are on the scout watchlist (docs/x-for-you-scout-watchlist.json). Nathan Perdriau: bio '$1.2B+ generated for DTC brands through paid ads'; self-reported; sells audits. Lorenzo Pravata: bio 'Scaling brands past $1M/month', '$100M+ revenue generated for clients'; self-reported; sells creative production.",
+  "notes": [
+    "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12",
+    "lorenzo-pravata-drama-ads-timing-20-skincare-dramas-2026-12-12",
+    "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12"
+  ],
+  "updatedNotes": [],
+  "assets": [
+    {
+      "path": "public/research/x-for-you-scout-2026-12-12-soir/lorenzo-pravata-creative-supply-one-page-sheet.webp",
+      "note": "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12",
+      "originalUrl": "https://pbs.twimg.com/media/HZW7Z9OXEAA8kkn.jpg?name=orig",
+      "sourcePost": "https://x.com/lorenzo_pravata/status/2131816291728003365",
+      "originalSha256": "a22f5765ab43d6c9798ab016ced05dcf3424e95e95534b8a7a1d09eb6de32fbf",
+      "originalDimensions": "1227x4096",
+      "savedSha256": "27602a06af5e5b0fae9bb8a464401f45d0d80cdb252f82dca3d913c103586044",
+      "savedDimensions": "1227x778",
+      "transformation": "Cropped section 03 'The one-page sheet' (rows 1372-2150 of the original JPEG) out of the full infographic, saved as lossless WebP. No text changed; English original.",
+      "review": "Inspected after saving: all 9 rows, column headers and red-flag column complete and readable; no presenter image or branding band; the rest of the infographic repeats the article text."
+    }
+  ],
+  "excluded": [
+    {
+      "sourcePost": "https://x.com/lorenzo_pravata/status/2131816291728003365",
+      "reason": "Rest of the infographic (sections 01, 02, 04-08) repeats the article's text and numbers already in the note."
+    }
+  ],
+  "comparison": {
+    "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12": "Complements nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12 and nathan-perdriau-one-ad-takes-the-budget-four-paths-2026-12-10; Google brand-in-PMax part new. No conflict found in the material checked.",
+    "lorenzo-pravata-drama-ads-timing-20-skincare-dramas-2026-12-12": "Complements ecombreaker-drama-ads-realism-identification-not-escalation-2026-12-11 and alex-gatehouse-ai-micro-drama-song-ads-story-beats-2026-12-06. No conflict found.",
+    "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12": "Budget rule duplicates lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10; concept floor in lorenzo-pravata-share-of-spend-by-team-creative-bottleneck-2026-12-07; new: top-ad share shift, red-flag sheet. No conflict found."
+  },
+  "course": {
+    "nathan-perdriau-subscription-meta-audit-14-lessons-pmax-brand-2026-12-12": "Updated step 8 paid > trustworthy numbers > 'Attributed is not incremental' with the brand-in-PMax numbers and the 2-week exclusion.",
+    "lorenzo-pravata-drama-ads-timing-20-skincare-dramas-2026-12-12": "Updated step 8 paid > creative testing > 'Budget the testing, not just the media' (drama ads passage) with the timing benchmarks.",
+    "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12": "Left out: the course already teaches the same pet-account case and his concept cycle (lorenzo-cycle); the red-flag sheet stays in chat knowledge."
+  }
+}
