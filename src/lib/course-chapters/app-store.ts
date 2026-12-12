@@ -380,6 +380,7 @@ export const chapters: Chapter[] = [
         p: [
           'Start with the exact message in App Store Connect and clarify the issue there. If it stays unresolved, Apple’s guidance is to appeal, addressing the exact terms cited with relevant evidence, with one appeal per rejected or removed app that covers all the cited issues [appeal].',
           'Do not judge your case by someone else’s. Another developer’s rejected appeal does not prove yours will be rejected for the same reason: separate a founder’s account from the actual correspondence and the official rules, and look at what your own notice cites [appeal-other].',
+          'A 4.3(a) spam rejection rarely says what triggered it. Cihad Turhan, an Apple developer of more than 10 years, reports a call with an App Review reviewer: the cause can sit in the metadata, the concept or the code, the reviewer could not see which, and the advice was to change the next build for real, removing generic parts as well as adding features, rather than resubmit the same binary, and to appeal only once nothing reasonable is left to change. It is one reviewer’s informal view, not Apple’s position [cihad-43].',
         ],
       },
     ],
@@ -397,6 +398,7 @@ export const chapters: Chapter[] = [
       appeal: doc('apple-reviewer', 'apple-account-appeal'),
       'appeal-other': d('apple-reviewer', 'Does another developer’s rejected appeal'),
       burak: note('burak-apple-developer-account-termination-risks-2026-11-23'),
+      'cihad-43': note('cihad-turhan-apple-4-3a-spam-rejection-reviewer-call-2026-12-11'),
     },
     quiz: [
       { q: 'What does Adam Lyttle attach to each new submission or major update?', options: ['A letter to the reviewer', 'A list of competitors', 'A demo video of the app in use', 'Extra screenshots'], answer: 2, why: 'He records a demo video with every new app or major change and says it has substantially reduced his rejections, a claim he does not quantify [lyttle-demo].' },

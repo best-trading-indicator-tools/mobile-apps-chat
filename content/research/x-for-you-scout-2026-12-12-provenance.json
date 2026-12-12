@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-12",
+ "label": "shared general knowledge / paid ads hooks: negative framing and objections (Alex Cooper, Adam Taylor); paid ads economics: front-end ROAS vs cohort LTV (Nathan Perdriau, unc ecom); organic UGC operations: comment bounties and their disclosure limits (Playkit); App Store review: 4.3(a) spam rejections (Cihad Turhan) (X For You scout 2026-12-12 morning)",
+ "requestedBy": "The X For You scout report of 2026-12-12 morning (output/x-for-you-scout/2026-12-12.md) marked items 1 to 5 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Item 1 (Alex Olim's article) had been ingested minutes earlier by the Grok marketing intake (alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11, commit e9c08c9d), so this run reused that note and added nothing for it. Leads and rejects were not ingested.",
+ "coverage": "All read in full via the FxTwitter mirror on 2026-12-12. Alex Olim: X article read in full, then found already ingested by the Grok intake; not filed again. Alex Cooper: post of 2026-12-05; Adam Taylor: quote post of 2026-12-11; text only. Nathan Perdriau: quote post of 2026-12-12 and the quoted unc ecom post of 2026-12-11; no image despite 'here's a visual'. Playkit (Nico): post of 2026-12-11 and its 4 min 28 s video, transcribed locally with faster-whisper small.en and read in full. Cihad Turhan: long post of 2026-12-11; its call screenshot was not saved.",
+ "authorGate": "Alex Cooper: runs the agency Adcrate, 35K followers, no figure. Adam Taylor: bio 'scale Meta brands past $1M/mo spend'; self-reported. Nathan Perdriau: on the scout watchlist, bio '$1.2B+ generated for DTC brands'; sells audits. unc ecom: bio '$100m+ ecom since 08'; self-reported. Nico: COO of Playkit, '1B+ views, $2M+ paid to creators in 2026'; sells the Trackr tool. Cihad Turhan: Apple developer 10+ years; one informal call.",
+ "notes": [
+  "alex-cooper-adam-taylor-negative-framing-objection-hooks-2026-12-11",
+  "nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12",
+  "playkit-comment-bounties-pay-creators-per-comment-2026-12-11",
+  "cihad-turhan-apple-4-3a-spam-rejection-reviewer-call-2026-12-11"
+ ],
+ "updatedNotes": [],
+ "assets": [],
+ "excluded": [
+  {
+   "sourcePost": "https://x.com/CihadTurhan/status/2131507328843210790",
+   "reason": "Screenshot of the incoming call (Tokyo, 19 minutes) in Turkish UI; proves the call happened, no decision content."
+  },
+  {
+   "sourcePost": "https://x.com/alexolim_/status/2131519985763991968",
+   "reason": "Duplicate: already ingested with two of its images by the Grok marketing intake of 2026-12-11 (alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11)."
+  }
+ ],
+ "comparison": {
+  "alex-cooper-adam-taylor-negative-framing-objection-hooks-2026-12-11": "No close note on negative or objection-led hooks. Consistent with william-kast-meta-flywheel-awareness-hook-script-2026-11-21 (match the hook to awareness). No conflict found.",
+  "nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12": "Two authors disagree; context-dependent difference (subscription repeat revenue vs one-time purchases), both kept. Complements growth-gems-payback-ltv-and-when-to-pay-for-users and the course's Hormozi 30-day cash rule. Proposed test: day-0 cap vs 80% of measured day-90 cohort revenue for 4 weeks.",
+  "playkit-comment-bounties-pay-creators-per-comment-2026-12-11": "Complements eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09, an-nayal-sweatmates-comment-seeding-2026-11-19 and holly-frick-ugc-campaign-rules-2026-11-19 with a paid, roster-wide version. Sauce keeps its position (carl-open-book-tiktok-ads-guide-2026-06-20): no coaching of undisclosed paid testimonials.",
+  "cihad-turhan-apple-4-3a-spam-rejection-reviewer-call-2026-12-11": "Complements burak-apple-developer-account-termination-risks-2026-11-23 and the course's appeal guidance (apple-account-appeal); no conflict found. Next step: check against current App Review Guideline 4.3."
+ },
+ "course": {
+  "alex-cooper-adam-taylor-negative-framing-objection-hooks-2026-12-11": "Updated paid › creative-testing › Find angles cheaply and keep the promise: one paragraph (objection hooks and their two conditions).",
+  "nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12": "Updated paid › ready-to-pay › What a paying customer is worth: one paragraph with both positions.",
+  "playkit-comment-bounties-pay-creators-per-comment-2026-12-11": "Left out of the course: the honest version is already taught in organic › views-to-users › Read intent in the comments, and Sauce does not teach paid undisclosed comments.",
+  "cihad-turhan-apple-4-3a-spam-rejection-reviewer-call-2026-12-11": "Updated app-store › app-review › If you are rejected: one paragraph (4.3(a), one reviewer's informal view)."
+ }
+}
