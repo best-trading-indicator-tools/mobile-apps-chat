@@ -2,6 +2,7 @@
 title: "What Is a Good ROAS for an App: The Day-7 Target"
 summary: "A good ROAS beats your break-even: about 118% over your payback window for an app paying a 15% store fee, which can mean 47% by day 7 against a 39% Meta median."
 date: '2026-12-11'
+updated: '2026-12-12'
 keyword: what is a good roas
 audience: App makers
 topic: Judging paid ads
@@ -99,7 +100,7 @@ Read these as context, not as your target. They are medians of apps that may sel
 
 - **Above target:** the campaign pays back within your window. Raise the budget in steps and watch whether day-7 ROAS holds as spend grows.
 - **Between your target and about half of it:** wait for the day-30 number before cutting, unless the cost per paying user is well above what the median app in your category pays.
-- **Far below target for two weeks of spend:** cut it or change the creative, the country or the Meta optimization event. The US often looks worst on day 7 because reach costs the most there; test whether a cheaper country passes your target before you conclude the app can't run ads.
+- **Far below target for two weeks of spend:** cut it or change the creative, the country or the Meta optimization event. If you test creator videos, judge [each UGC ad on its own cost per trial](/blog/ugc-ads-for-apps) rather than on the campaign's blend. The US often looks worst on day 7 because reach costs the most there; test whether a cheaper country passes your target before you conclude the app can't run ads.
 - **Recheck the multiple each quarter.** A price change, a new trial length or a new plan changes it, and with it every target.
 
 More answers on bids, budgets and creatives are in the [paid acquisition questions](/questions/topic/paid-acquisition), and the [subscription questions](/questions/topic/subscriptions) cover how plans and renewals shape revenue. The [paid growth course step](/course/paid) puts ROAS next to CAC and payback, and the [Apple Search Ads first-campaign guide](/blog/apple-search-ads-first-campaign) applies the same reasoning to the price of a tap.
