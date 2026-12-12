@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-12",
+ "label": "shared general knowledge / organic growth (UGC) / creator program fit, test and scaling (Alex Olim); shared general knowledge / paid ads (Google Ads for SaaS) / conversion goal (Jure Fužul); shared general knowledge / paid ads (Meta) / seasonality (kate) (Grok intake 2026-12-11)",
+ "requestedBy": "Daily Grok marketing intake for 2026-12-11 (docs/grok-marketing-daily.md).",
+ "coverage": "Alex Olim's X article read in full via the FxTwitter mirror on 2026-12-12, 7 images inspected and 2 saved. Jure Fužul's and kate's text posts read in full; no images.",
+ "authorGates": {
+  "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11": "Article: 'my agency has driven over 30M users for apps', 'helped 10+ apps reach #1 in the App Store', working on this since 2023. Self-reported; sells UGC agency services.",
+  "jure-fuzul-google-ads-saas-bid-on-second-payment-2026-12-11": "Bio: '$10M+/mo with Google Ads' (unclear whether revenue or managed spend). Self-reported; sells Google Ads services.",
+  "kate-meta-q5-cheapest-window-scale-budget-2026-12-11": "Post: 'in b2c I scaled budgets 7x for it'. Self-reported."
+ },
+ "notes": [
+  "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11",
+  "jure-fuzul-google-ads-saas-bid-on-second-payment-2026-12-11",
+  "kate-meta-q5-cheapest-window-scale-budget-2026-12-11"
+ ],
+ "assets": [
+  {
+   "visualId": "alex-olim-ugc-app-scoring-worksheet",
+   "sourcePost": "https://x.com/alexolim_/status/2131519985763991968",
+   "originalFile": "https://pbs.twimg.com/media/HZSsHEaWwAEJ4d6.jpg?name=orig",
+   "originalSha256": "55daeb5e9c8bed8e02c05d77db5b786d1d3cb41ea69b62dd90cc2299ad40fa65",
+   "path": "public/research/grok-marketing-2026-12-11/alex-olim-ugc-app-scoring-worksheet.webp",
+   "width": 2703,
+   "height": 1587,
+   "savedSha256": "0393fefaba746a22722d2a46fe6919d399127cebfc0c20346fc2dd9c19debb2a",
+   "decodedPixelsSha256": "38c1ecb9c456d899f12cbb458b097caa5ef67963bfa05a71f67110d57d85a0bb",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: title 'APP SCORING WORKSHEET', 'Score 0, 1, or 2 on each', eight rows (Fast result, Your user is there, Strong feeling, Daily use, Paid proof, Easy to find, Real words, 50+ angles) with their questions and No/Partly/Yes circles; right-hand bar 'YOUR TOTAL' 0-16 with bands '14 or more: strong fit', '10 to 13: test carefully', 'Under 10: try founder videos, search ads, or partnerships first'. All labels complete; no webcam, logo-only art or credit band."
+  },
+  {
+   "visualId": "alex-olim-ugc-numbers-that-matter",
+   "sourcePost": "https://x.com/alexolim_/status/2131519985763991968",
+   "originalFile": "https://pbs.twimg.com/media/HZStHGPW4AAnlkp.jpg?name=orig",
+   "originalSha256": "2ff240958285c0df9f55599167dfaf0cb225a1012e0eb527948fa9634a747bf6",
+   "path": "public/research/grok-marketing-2026-12-11/alex-olim-ugc-numbers-that-matter.webp",
+   "width": 2715,
+   "height": 1628,
+   "savedSha256": "cfb7be9a61e271e4a7a444a25545e4963cf3cd498d9696a23cd45f3d67b7206c",
+   "decodedPixelsSha256": "2f107989f42c4641d4dc4412c7b7e2f1770446b4792dcedb24c57e9ecc6c98ad",
+   "originalLanguage": "English",
+   "transformation": "Full original image, no crop. Losslessly encoded to WebP; decoded pixels verified identical to the decoded original. No AI cleanup.",
+   "visualReview": "Inspected: title 'NUMBERS THAT MATTER'; table 3-second hold 30% early / 40%+ strong, breakout post 10,000+ early / 100,000+ at scale, viral hit rate 1% early / 1% to 3% when working, cost per 1K views under $2 early / under $1 strong; left a grid of creator post thumbnails with three highlighted at 386.6K, 479K and 1.9M views and the line '1 to 3 in every 100 posts go viral'. These are the author's example posts, not a presenter webcam. All labels complete."
+  }
+ ],
+ "notSaved": "Creator-team stages, 30-day test timeline and 'what kills UGC' slides repeat the article text kept in the note; one slide appears twice in the article."
+}

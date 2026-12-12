@@ -335,6 +335,7 @@ export const chapters: Chapter[] = [
         p: [
           'Alex Slater’s rule is not to hire for a role until you have cracked it yourself: do the work alongside the first hire until it produces results, then hand it over gradually. Joseph Choi gives zero-revenue founders the same warning about agencies: learn the channel first, and judge a format by conversion and repeatability as well as reach [slater-hire][joseph-agency].',
           'Julia Pintar suggests testing UGC for roughly three months with one or two closely supported creators before paying an agency: prepare and test in week one, find useful outliers in week two, tighten the product connection in weeks three and four, and check repeatability in month two. Her target is three to five repeatable formats that convert [julia-pilot].',
+          'Alex Olim, who runs a UGC agency for apps, asks founders to make the first 100 videos themselves before adding anyone, then grow in stages: 1-3 accounts of your own, a test group of 5-30 creators, a managed team of 30-100, then 100+. He pays $125-175 a week for 15 posts, plus $100 at 100K views, $500 at 500K and $1K at 1M, with one coach per 15-20 creators. These are his self-reported agency rates, and he sells UGC services [alex-program].',
           'Nicole’s answer to a founder tempted to recruit twenty creators at once: learn a format you can demonstrate and teach it to a small first group, because a bigger roster only scales a process you already understand [nicole].',
           'Robin Dormion makes the same point from the other end. He says 80% of the views on his app Blow Up came from only 10 creators, and that what keeps creators is the format you hand them: with a strong format a newcomer breaks through on video 2, 3 or 4 instead of video 20, and a creator who posts ten videos in a row with no views leaves. So count how many posts your new creators need before a first hit, and fix the list of formats before you recruit more people. His numbers are self-reported views with no installs, and Daniel Kwon cites a study in which the type of creator mattered about twice as much as the format, so look at both [dormion-flywheel][kwon-study].',
         ],
@@ -392,6 +393,7 @@ export const chapters: Chapter[] = [
       'julia-2026': note('julia-pintar-playkit-2026-ugc-program-changes-2026-12-09'),
       'dormion-flywheel': note('robin-dormion-viral-formats-format-quality-creator-flywheel-2026-10-25'), 'kwon-study': note('daniel-kwon-story-market-fit-kaleidoscoping-2026-11-18'),
       'alex-network': note('alex-olim-music-friend-app-micro-creator-network-2026-11-27'),
+      'alex-program': note('alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11'),
       'park-find': note('david-park-creator-playbook-find-bet-convert-2026-11-27'), 'park-2024': doc('david-park', 'growth-channel-playbook'),
       'eglitis-pay': note('eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26'),
       'slater-hire': d('alex-slater', 'Should I hire someone to run influencers'), 'joseph-agency': d('joseph-choi', 'Should a zero-revenue founder'),

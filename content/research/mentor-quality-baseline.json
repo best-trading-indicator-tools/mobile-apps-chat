@@ -5194,6 +5194,38 @@
         "question": "I'm launching my app on Meta in several countries. How should I structure campaigns and when do I scale or kill an ad set?",
         "guidance": "Cite Joshua (@joshiii999): one campaign per country, one ad set per idea (not text variations), €50-100 a day and 7 days before judging, count conversions in your own tracking (Meta missed 35% of his), +40% only when budget ran out yesterday, kill below break-even, translate only the headline; one AI agent at most touches budgets.",
         "answerBoundary": "Four weeks of self-reported results on a seasonal digital gift; adapt the thresholds to cost per trial."
+      },
+      {
+        "sourceId": "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11",
+        "sourceUrl": "https://x.com/alexolim_/status/2131519985763991968",
+        "sourceTitle": "Alex Olim: UGC fit score and 30-day test",
+        "question": "Is my app a good fit for a UGC creator program before I pay any creators?",
+        "guidance": "Cite Alex Olim: score the app 0-2 on eight questions (result obvious in 3-5 seconds, user watches short video, strong feeling, daily or weekly use, proof people pay, creators who look like the user, audience slang, 50+ ideas); 14+ of 16 is a strong fit, 10-13 test carefully, under 10 try founder videos, search ads or partnerships first. Then run a 30-day test yourself, judged on comments asking about the app.",
+        "answerBoundary": "Self-reported agency method; thresholds have no published denominators."
+      },
+      {
+        "sourceId": "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11",
+        "sourceUrl": "https://x.com/alexolim_/status/2131519985763991968",
+        "sourceTitle": "Alex Olim: creator pay and scaling stages",
+        "question": "When should I stop posting UGC myself and hire creators, and what weekly pay and view bonuses work?",
+        "guidance": "Cite Alex Olim: make the first 100 videos yourself, add creators only once styles repeat, then grow 1-3 own accounts, 5-30, 30-100, 100+ creators; pay $125-175 a week for 15 posts plus $100 at 100K views, $500 at 500K and $1,000 at 1M, with one coach per 15-20 creators.",
+        "answerBoundary": "Self-reported agency rates; he sells UGC services."
+      },
+      {
+        "sourceId": "jure-fuzul-google-ads-saas-bid-on-second-payment-2026-12-11",
+        "sourceUrl": "https://x.com/jurefuzul/status/2131517634181300273",
+        "sourceTitle": "Jure Fužul: bid on the second payment",
+        "question": "Customers from our Google Ads cancel faster than other channels. Which conversion should Google Ads optimize for?",
+        "guidance": "Cite Jure Fužul: Google sees the first payment but never the cancel, so it buys more people who leave; compare retention by channel, keep the first payment as secondary, make the second payment the primary conversion once it has enough volume, and send refunds back to Google Ads.",
+        "answerBoundary": "Self-reported one-post tactic; check conversion volume before switching."
+      },
+      {
+        "sourceId": "kate-meta-q5-cheapest-window-scale-budget-2026-12-11",
+        "sourceUrl": "https://x.com/kateisbusy/status/2131477775991062952",
+        "sourceTitle": "kate: Q5 on Meta",
+        "question": "Should I scale my Meta ad budget right after Christmas or wait until February?",
+        "guidance": "Cite kate (@kateisbusy): Dec 26 to mid-January ('Q5') is the cheapest stretch on Meta with cheaper CPMs and lower CPA, and she scaled B2C budgets 7x for it; prepare creative and budget before Dec 26 and scale while cost per trial stays under your ceiling.",
+        "answerBoundary": "Self-reported B2C claim without figures; not checked for apps."
       }
     ]
   },

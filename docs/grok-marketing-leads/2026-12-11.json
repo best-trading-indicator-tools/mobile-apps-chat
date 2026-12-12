@@ -1,0 +1,157 @@
+{
+  "day": "2026-12-11",
+  "askedAt": "2026-12-12T05:40:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/alexolim_/status/2131519985763991968",
+      "author": "@alexolim_",
+      "verdict": "filed",
+      "reason": "X article 'How to Turn Canvas UGC into Your Best Install Channel': 8-question UGC fit score (14+ of 16), five rules, 30-day style test judged on comments asking about the app, 50/25/25 mix, benchmarks (3-s hold, breakout, viral rate, cost per 1K views), first 100 videos yourself, creator stages and pay ($125-175/week for 15 posts + view bonuses). Complementary with Julia Pintar (UGC fit), eglitis and Holly Frick (comments as signal); context-dependent with eglitisX on posting volume; no conflict; test proposed. Two slides saved. Course: paragraph added in step 4 organic > creators > 'Make it work yourself, then start small'. Earlier Nov 23 rejection was a summary of other apps; this article is his own agency method.",
+      "gate": "revenue:article 'my agency has driven over 30M users for apps', '10+ apps to #1 in the App Store'; self-reported",
+      "noteIds": [
+        "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11"
+      ]
+    },
+    {
+      "url": "https://x.com/jurefuzul/status/2131517634181300273",
+      "author": "@jurefuzul",
+      "verdict": "filed",
+      "reason": "Google Ads for SaaS: Google sees the first payment, never the cancel; compare channel retention, keep first payment secondary, make the second payment the primary conversion once it has volume, send refunds back. New in the library (no note on second-payment or refund conversions). Complementary with the Google search playbook and Meta signal-volume notes; no conflict; test proposed. Course: sentence added in step 8 paid > meta-ads > 'Optimize for payers, not cheap trials'.",
+      "gate": "revenue:bio '$10M+/mo with Google Ads' (revenue or managed spend unclear); self-reported",
+      "noteIds": [
+        "jure-fuzul-google-ads-saas-bid-on-second-payment-2026-12-11"
+      ]
+    },
+    {
+      "url": "https://x.com/kateisbusy/status/2131477775991062952",
+      "author": "@kateisbusy",
+      "verdict": "filed",
+      "reason": "'Q5' (Dec 26 to mid-January) as the cheapest Meta stretch: cheaper CPMs, higher conversion, lower CPA; she scaled B2C budgets 7x for it. No seasonality note existed; thin evidence kept in limits; test proposed. Course: left out, a 4-line post without figures is too weakly evidenced to teach.",
+      "gate": "revenue:post 'in b2c I scaled budgets 7x for it'; self-reported",
+      "noteIds": [
+        "kate-meta-q5-cheapest-window-scale-budget-2026-12-11"
+      ]
+    },
+    {
+      "url": "https://x.com/joshiii999/status/2131409557956206742",
+      "author": "@joshiii999",
+      "verdict": "duplicate",
+      "reason": "Already filed by the Dec 11 evening X scout (marketing-knowledge.json, x-for-you-scout-2026-12-11-soir).",
+      "gate": "revenue:hackathon win on paid ads, in the thread; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/maubaron/status/2131445239105593786",
+      "author": "@maubaron",
+      "verdict": "duplicate",
+      "reason": "Roster mentor; already in content/founders/mau-baron/library.json from the Dec 11 evening X scout.",
+      "gate": "mentor:mau-baron",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/eglitisX/status/2131445389362647425",
+      "author": "@eglitisX",
+      "verdict": "duplicate",
+      "reason": "Organic trial reels to find the creative, pick by bio-link taps per view, run it raw as a Meta ad: same method as his filed notes eglitis-trial-reels-us-targeting-3x-mrr-2026-11-26 and the Dec 8 note on picking the Meta ad from organic videos; new figure ($457.99 for 167 conversions at $2.74) is one screenshot.",
+      "gate": "revenue:post '$457.99 = 167 conversions = $2.74 CPR'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/SandroBuying/status/2131346255225712876",
+      "author": "@SandroBuying",
+      "verdict": "duplicate",
+      "reason": "Consolidating many small ad sets so Meta exits learning: already covered by allinone-ecom-one-cbo-volume-190k-day-2026-12-08, johnny-kam-cracking-new-market-four-mechanisms-2026-12-05 and Ben Heath's pooling advice in the course; his $2k/day at 0.5 ROAS to $13k/day at 1.23 is an extra anecdote without detail.",
+      "gate": "revenue:post '$2k a day at 0.5 ROAS to $13k a day at 1.23 ROAS'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/maestrotimk/status/2131479227773927641",
+      "author": "@maestrotimk",
+      "verdict": "lead",
+      "reason": "B2B SaaS ads playbook ($16k spend to $260k pipeline in 6 weeks) but the content is gated behind 'comment FIX'; the post only lists chapter titles (switch off ads, mine sales calls, $20k LTV line). Revisit if he publishes the resource openly.",
+      "gate": "revenue:post '$16k ad spend -> $260k of pipeline'; bio 'sold a $2.5m agency'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jibran_05/status/2131505520808734940",
+      "author": "@Jibran_05",
+      "verdict": "lead",
+      "reason": "List of UGC format families for 2027 (variable slideshows, props, relationship disappointment, Claude-generated videos, movement + hook); bio 'built multiple #1 apps' is vague and the post has no numbers; formats overlap with existing slideshow and skit notes.",
+      "gate": "revenue:bio 'built multiple #1 apps' (no figure); self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/MaxHirsch13/status/2131475452644487608",
+      "author": "@MaxHirsch13",
+      "verdict": "lead",
+      "reason": "Roster mentor (max-hirsch), but a one-line event observation ('90% of successful apps run ads break even; profitable apps dominate UGC') with no figures or method; not filed to his library to avoid an unsourced generalisation.",
+      "gate": "mentor:max-hirsch",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jinlikethedrink/status/2131473353932210436",
+      "author": "@Jinlikethedrink",
+      "verdict": "rejected",
+      "reason": "no own results: Apple Ads search-terms to exact-match ad groups and into the title/keyword field; bio 'can get you $30k MRR' is not a claim about his own app (same reason as Dec 4, 9 and 10).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Jinlikethedrink/status/2131514111426977795",
+      "author": "@Jinlikethedrink",
+      "verdict": "rejected",
+      "reason": "no own results: summary of Apple Ads help pages for pre-order apps.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/om_patel5/status/2131216386684793272",
+      "author": "@om_patel5",
+      "verdict": "rejected",
+      "reason": "no own results for the tactics: his $1,009 day is his own, but every tactic summarises other founders' Reddit threads.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/thisisdjen/status/2131462781257789703",
+      "author": "@thisisdjen",
+      "verdict": "rejected",
+      "reason": "no own results: article on Meta auctions and Andromeda; bio 'ticket size up to 5M' is investing, not a result; Andromeda angle advice is covered by mark-builds-brands and Denis Kim notes.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/calebcanales_/status/2131310094134526067",
+      "author": "@calebcanales_",
+      "verdict": "rejected",
+      "reason": "Promotion of his own tool (runads.ai) inside an AI prompt; '$0-$150k per day' claim with no method beyond the prompt; ecommerce product testing, not transferable as written.",
+      "gate": "revenue:post '$0-$150k per day within 2 months'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/cesaralvarezll/status/2131446716901581014",
+      "author": "@cesaralvarezll",
+      "verdict": "rejected",
+      "reason": "no own results: teardown of another founder's $1M MRR Bible app.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/Basedballa/status/2131449332368830692",
+      "author": "@Basedballa",
+      "verdict": "rejected",
+      "reason": "Tool endorsement (trybe + atria) with no tactic; 33 views.",
+      "gate": "revenue:bio '7-fig DTC subscription box'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/jakecastilloooo/status/2131495831647789356",
+      "author": "@jakecastilloooo",
+      "verdict": "rejected",
+      "reason": "Jake Castillo requested removal on November 4, 2026; also a list of accounts to follow.",
+      "gate": "none",
+      "noteIds": []
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "reviewedAt": "2026-12-11",
-  "count": 472,
+  "reviewedAt": "2026-12-12",
+  "count": 474,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -22135,6 +22135,79 @@
           "stage": "acquisition",
           "kind": "framework",
           "decision": "Which creative choices make a Meta ad win?"
+        }
+      ]
+    },
+    {
+      "id": "alex-olim-ugc-creator-program-fit-score-30-day-test-2026-12-11",
+      "title": "Alex Olim: score your app for UGC fit (14+ of 16), run a 30-day style test judged on 'what app is this' comments, make the first 100 videos yourself, then add creators at $125-175 a week plus view bonuses",
+      "author": "Alex Olim (@alexolim_), UGC agency owner; says his agency drove 30M+ app users and 10+ apps to #1 in the App Store (self-reported)",
+      "url": "https://x.com/alexolim_/status/2131519985763991968",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
+      "coverage": "X article read in full via the FxTwitter mirror on 2026-12-12; 7 images inspected, 2 saved.",
+      "topics": [
+        "UGC fit score",
+        "UGC 30-day test",
+        "UGC weekly retainer and view bonuses",
+        "UGC benchmarks",
+        "when to hire UGC creators"
+      ],
+      "activationTopics": [
+        "olim",
+        "fit",
+        "bonuses",
+        "worksheet"
+      ],
+      "activationPhrases": [
+        "is my app a good fit for ugc",
+        "when should i hire ugc creators",
+        "weekly pay and view bonuses for ugc creators",
+        "what numbers should a ugc program hit",
+        "30 day ugc test",
+        "hire creators",
+        "weekly pay",
+        "view bonuses"
+      ],
+      "summary": "Self-reported (X article, 11 Dec 2026). Score the app 0-2 on eight questions (result obvious in 3-5 s, user watches short video, pain/money/status feeling, daily or weekly use, proof people pay, creators who look like the user, audience slang, 50+ ideas): 14+ of 16 strong fit, 10-13 test carefully, under 10 try founder videos, search ads or partnerships first. 30-day test: days 1-3 comment and learn the words; days 4-14 post 2-3 a day across styles (hook plus demo, long text, story, POV, reaction, skit, talking while doing); days 15-21 keep 4 styles ranked on comments asking about the app, not views; days 22-30 remake winners with fresh footage, keep 3. Mix 50% proven, 25% one-change tweaks, 25% wild; max 3 posts a day per account. Targets: 3-second hold 30% early, 40%+ strong; breakout 10K then 100K+ views; viral rate 1%, then 1-3%; under $2 per 1,000 views, under $1 strong. Make the first 100 videos yourself, then grow 1-3 own accounts, 5-30, 30-100, 100+ creators; pay $125-175 a week for 15 posts plus $100 at 100K views, $500 at 500K, $1,000 at 1M; one coach per 15-20 creators. Match store screenshots to the winning videos.",
+      "application": "Sauce synthesis: score the app before paying anyone, run the 30-day test yourself on 1-3 accounts logging what each post tested and its 'what app is this' comments, and hire a 5-creator test group only once 3 styles repeat. Proposal.",
+      "limits": "Self-reported agency figures without denominators; he sells UGC services (conflict of interest). Complementary with julia-ugc-101-ugc-fit-source on fit, eglitis-seed-what-app-comment-reply-store-screenshot-2026-12-09 and holly-frick-ugc-campaign-rules-2026-11-19 on comments as the signal; context-dependent with eglitisX's 10-15 trial reels a day against his 3 posts a day per account. No conflict found. Proposed test: run the plan on two accounts and keep a style only if comments asking about the app per 1,000 views and installs by day both rank it top 3. Not a Sauce mentor's own experience.",
+      "visuals": [
+        {
+          "id": "alex-olim-ugc-app-scoring-worksheet",
+          "title": "App scoring worksheet: is your app a fit for UGC?",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-11/alex-olim-ugc-app-scoring-worksheet.webp",
+          "basis": "conceptual",
+          "topics": [
+            "UGC fit",
+            "creator program",
+            "TikTok for apps"
+          ],
+          "caption": "Alex Olim's UGC fit worksheet: score 0-2 on fast result, your user is there, strong feeling, daily use, paid proof, easy to find, real words, 50+ angles. 14+ strong fit, 10-13 test carefully, under 10 try other channels first.",
+          "publisher": "Alex Olim",
+          "speaker": "Alex Olim",
+          "stage": "acquisition",
+          "kind": "framework",
+          "decision": "Is my app a good fit for a UGC creator program?"
+        },
+        {
+          "id": "alex-olim-ugc-numbers-that-matter",
+          "title": "UGC numbers that matter: early and strong thresholds",
+          "url": "https://gimmethesauce.com/research/grok-marketing-2026-12-11/alex-olim-ugc-numbers-that-matter.webp",
+          "basis": "reported",
+          "topics": [
+            "UGC benchmarks",
+            "creator program",
+            "cost per 1,000 views"
+          ],
+          "caption": "Alex Olim's UGC targets: 3-second hold 30% early, 40%+ strong; breakout 10,000+ then 100,000+ views; viral hit rate 1%, then 1-3%; cost per 1K views under $2, under $1 strong. Self-reported.",
+          "publisher": "Alex Olim",
+          "speaker": "Alex Olim",
+          "stage": "acquisition",
+          "kind": "benchmark",
+          "decision": "Is my UGC program on track or should I change it?"
         }
       ]
     },
