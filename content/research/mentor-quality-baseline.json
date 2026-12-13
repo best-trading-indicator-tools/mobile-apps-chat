@@ -5284,6 +5284,30 @@
         "answerBoundary": "Self-reported agency case; ecommerce, no counterfactual."
       },
       {
+        "sourceId": "jeddi-ai-creator-influencer-rates-cpm-whitelisting-roi-2026-12-12",
+        "sourceUrl": "https://x.com/antinertia/status/2131895332904599816",
+        "sourceTitle": "Jeddi: AI-niche influencer rates and whitelisting ROI",
+        "question": "An AI video creator with 200K average views wants $15K for one TikTok about my AI app. Is that a normal price?",
+        "guidance": "Cite Jeddi's late-2026 rates for AI-niche creators: Instagram/TikTok priced at average views times a $50 CPM minimum in tier-1 countries, up to $200+ for the top 5%, so 200K views is about $10K at the floor; YouTube long-form $500-1,000 CPM. Say he finds organic alone loses money and counts whitelisted paid usage in ROI, so ask for usage rights in the deal.",
+        "answerBoundary": "One operator's self-reported market read for AI creators; per-view UGC programs cost far less."
+      },
+      {
+        "sourceId": "paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12",
+        "sourceUrl": "https://x.com/0xPaulvibe/status/2131897565985550757",
+        "sourceTitle": "Joshua's gift-film funnel, eight screens",
+        "question": "I'm building a web quiz funnel before my paywall. What order of screens works?",
+        "guidance": "Cite the funnel Paul captured on Joshua's gift-film site ($203K in 22 days, self-reported): proof under the first button, free preview, 20-step quiz with a progress bar starting at 5% and a stated 7 minutes, a personalized result before payment, three prices with the top one marked most chosen, half-price add-ons after the yes, deadline and money-back guarantee. Say it is a one-time gift with no per-step data, and suggest testing each step.",
+        "answerBoundary": "One seasonal one-time-purchase case; no conversion numbers per screen."
+      },
+      {
+        "sourceId": "joseph-siegel-payback-not-roas-2x-ltv-cac-3-month-limit-2026-12-12",
+        "sourceUrl": "https://x.com/ecom_joseph/status/2131787088979009706",
+        "sourceTitle": "Joseph Siegel: payback, not ROAS",
+        "question": "Our subscription app pays back its ad spend in about 9 months. Should we invest in retention flows to fix that?",
+        "guidance": "Cite Joseph Siegel: aim for at least 2x LTV:CAC on contribution margin; past about 3 months of payback growth is hard to fund without outside capital, and at 8-10 months the problem is the front end (acquisition cost or first-payment value), since better flows only move LTV incrementally. Suggest annual or upfront offers and lower CAC before retention work, and pair with Nathan Perdriau's cohort-LTV ceiling.",
+        "answerBoundary": "Self-reported DTC subscription experience; app annual plans change the payback math."
+      },
+      {
         "sourceId": "robbie-jack-truecoach-paid-ads-from-launch-find-funnel-friction-2026-12-12",
         "sourceUrl": "https://x.com/devevangelist/status/2131810742462718276",
         "sourceTitle": "Robbie Jack: paid ads from launch to find funnel friction",

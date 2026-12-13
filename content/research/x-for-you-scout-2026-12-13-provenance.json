@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-13",
+  "label": "shared general knowledge / creators and influencers: AI-niche influencer rates and whitelisting ROI (Jeddi); paywall and web funnel: Joshua's gift-film funnel screen by screen (Paul); paid ads economics: payback over ROAS (Joseph Siegel); update of Johnny Kam's DTC scaling notes from his X article (X For You scout 2026-12-13)",
+  "requestedBy": "The X For You scout report of 2026-12-13 morning (output/x-for-you-scout/2026-12-13.md) marked items 1 to 4 'ingérer'; under David's standing rule of 9 December 2026 they were ingested in the same run without asking. Leads and rejects were not ingested.",
+  "coverage": "All read in full via the FxTwitter mirror on 2026-12-13: Jeddi's post of 2026-12-12 with Jake Block's quoted post; Paul's post of 2026-12-12, its quoted post and the attached image; Joseph Siegel's post of 2026-12-12 with unc ecom's quoted post; Johnny Kam's X article 'The Last Playbook You Need to Reach $30K+/Day in Ecom' (2026-12-12, 131 blocks).",
+  "authorGate": "Johnny Kam is on the scout watchlist (bio: $1M a month of ad spend for 9-figure DTC brands). Jeddi: bio 'growth for AI startups' listing HeyGen, Polsia and others; says he manages high six figures a month on influencers. Joseph Siegel: bio lists IM8, Physicians Choice, Instant Hydration, RYZE as retention clients. Paul: builder, no revenue figure; his post analyses Joshua's public site and Joshua's self-reported revenue. All claims self-reported.",
+  "notes": [
+    "jeddi-ai-creator-influencer-rates-cpm-whitelisting-roi-2026-12-12",
+    "paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12",
+    "joseph-siegel-payback-not-roas-2x-ltv-cac-3-month-limit-2026-12-12"
+  ],
+  "updatedNotes": [
+    "johnny-kam-awareness-matrix-spend-buckets-2026-12-05",
+    "johnny-kam-iteration-framework-net-new-detrimental-2026-12-05",
+    "johnny-kam-cracking-new-market-four-mechanisms-2026-12-05"
+  ],
+  "assets": [
+    {
+      "path": "public/research/x-for-you-scout-2026-12-13/joshua-gift-film-funnel-eight-screens.webp",
+      "note": "paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12",
+      "originalUrl": "https://pbs.twimg.com/media/HZYFiD-WQAAXSRT.jpg?name=orig",
+      "sourcePost": "https://x.com/0xPaulvibe/status/2131897565985550757",
+      "originalSha256": "ca31c0ec0a9cc0d68ae14ac877ce850a63d55f27bd8bb1de01464f5936592dd7",
+      "originalDimensions": "2400x2760",
+      "savedSha256": "14d525c329e8e3e3828d83eea662b774188aba9d6bff80bcf24d5cfa39aa0a94",
+      "savedDimensions": "1600x1567",
+      "transformation": "Cropped rows 0-2350 of the original to drop the bottom promotional band (summary chips and a link to the author's paid page, plus his handle), resized to 1600 px wide, saved as lossless WebP. No text changed.",
+      "language": "Paul's headings and notes are in English; the eight captured screens are the real German site and are kept unchanged as product screenshots, translated in the caption.",
+      "review": "Inspected after saving: all eight screens, headings and handwritten notes complete and readable; prices and labels legible; no presenter image."
+    }
+  ],
+  "excluded": [
+    {
+      "sourcePost": "https://x.com/0xPaulvibe/status/2131897565985550757",
+      "reason": "Bottom band of the image: promotional link to the author's paid page; its funnel order is repeated in the note."
+    },
+    {
+      "sourcePost": "https://x.com/johnnykam20/status/2131828291971764541",
+      "reason": "Article images not saved: the Dec 5 notes already carry his framework visuals; the article adds proportions only."
+    }
+  ],
+  "comparison": {
+    "jeddi-ai-creator-influencer-rates-cpm-whitelisting-roi-2026-12-12": "New on rates. Context-dependent difference with nick-lawton-sideshift-ugc-creator-pay and hector-serrano-paid-ugc-roster-model (per-view UGC on creator-run accounts, far cheaper); complements growth-gems-micro-creators-and-influencer-economics and thomas-petit-x-organic-ugc-as-paid-creative. No direct conflict.",
+    "paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12": "Complements joshua-meta-ads-playbook-campaign-per-country-ideas-not-variations-2026-12-11 (the ads) with the post-click funnel. No conflict found in the material checked.",
+    "joseph-siegel-payback-not-roas-2x-ltv-cac-3-month-limit-2026-12-12": "Complements nathan-perdriau-front-end-roas-vs-cohort-ltv-cac-ceiling-2026-12-12 (same unc ecom debate) and growth-gems-payback-ltv-and-when-to-pay-for-users. No conflict found.",
+    "johnny-kam-updates": "Same playbook as his 2026-12-05 video already in the library; the article adds the 60-70% iteration share, 5-10 and 3-5 iterations per winner, Spanish translation, split awareness buckets and comparison/ingredient-attack formats. Duplicate otherwise."
+  },
+  "course": {
+    "jeddi-ai-creator-influencer-rates-cpm-whitelisting-roi-2026-12-12": "Updated step 4 organic > creators > 'Pay: a base, a bonus and rules in writing' with AI-niche influencer rates and the whitelisting ROI rule.",
+    "paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12": "Updated step 6 paywall > web-to-app > 'Build the web funnel' with the eight-screen order.",
+    "joseph-siegel-payback-not-roas-2x-ltv-cac-3-month-limit-2026-12-12": "Updated step 8 paid > ready-to-pay (paragraph after Perdriau's cohort ceiling) with the 2x LTV:CAC and 3-month payback limit.",
+    "johnny-kam-updates": "Updated step 8 paid Johnny Kam paragraph with the 60-70% iteration share and iterations per winner."
+  }
+}

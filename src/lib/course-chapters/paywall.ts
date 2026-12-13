@@ -524,6 +524,7 @@ export const chapters: Chapter[] = [
           'Mirror what people already know. Zumba lets users pick monthly or yearly in the app, then shows a stripped-down web page that mirrors Apple’s purchase sheet, which the team says helped conversion a lot, without giving a figure [w2a]. Andrey Shakhtin of FunnelFox says web funnels commonly offer three plans: a month, three months and a year, or a week, a month and three months [planmix].',
           'On the web you can drop the free trial. Rise Science mostly offers a heavily discounted first period instead, such as half price for the first month, because a free trial teaches the ad algorithm to find people who start it and cancel a minute later. Some companies find web trials work as well, so test it [rise]. A money-back guarantee mostly lives in web funnels, because the stores control in-app refunds: Reading.com replaced the trial with a 30-day guarantee on part of its web funnel, and conversion fell but buyers had higher intent [guarantee].',
           'Watch the step the store used to do for you. After paying on the web, people still have to install the app and log in, and Sylvain Gauchet warns to watch that purchase-to-login funnel [w2a]. Thomas Petit’s rules of thumb: about 50% bouncing on the first page is reasonable, judge conversion from visitors who stayed to payment, and remember that harder web paywalls can raise short-term conversion but also refunds and chargebacks [mailbag].',
+          'Joshua’s personalized Christmas-film site, which he reports at about $203K in 22 days, shows one order for a quiz funnel, as Paul (@0xPaulvibe) captured it screen by screen: proof right under the first button (over eighteen hundred films delivered, 4.6 stars), a free preview, a 20-step quiz whose progress bar starts at 5% and promises 7 minutes, the buyer’s own film poster before any payment, three prices where the longest film costs only EUR 5 more than the middle one and is marked most chosen, add-ons at about half price right after the yes, then a delivery deadline and a 14-day money-back guarantee. It is a one-time seasonal gift, not a subscription, and Paul shows no conversion per step, so test each idea on its own [joshua-funnel].',
         ],
       },
       {
@@ -548,6 +549,7 @@ export const chapters: Chapter[] = [
     ],
     takeaway: 'Build a web funnel when your product needs explaining, add a paywall link-out where the storefront allows it and the math works, and judge both on net revenue after fees, refunds and the buyers lost between payment and login.',
     sources: {
+      'joshua-funnel': note('paulvibe-joshua-gift-film-funnel-eight-screens-2026-12-12'),
       'david-web': { kind: 'doc', mentor: 'david-attias', id: 'deck-2026-11-22-web-to-app' },
       journeys: note('thomas-petit-x-app-journey-matrix'),
       'ml-web': note('monetization-ladder-2026-web-checkout'),
