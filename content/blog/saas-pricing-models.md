@@ -2,7 +2,7 @@
 title: "SaaS Pricing Models: Which One Fits Your Product"
 summary: "The five SaaS pricing models are flat rate, per seat, tiered, usage-based and hybrid: pick the one whose unit grows with the value each customer gets from you."
 date: '2026-12-06'
-updated: '2026-12-10'
+updated: '2026-12-13'
 keyword: saas pricing models
 audience: SaaS makers
 topic: Choosing a pricing model
@@ -85,6 +85,8 @@ Under volume pricing, the customer who adds a 21st seat pays $34 less than with 
 3. **Check your costs per unit.** If each booking, message or AI call costs you money, a flat or per-seat price can lose money on your heaviest users. That is the case for usage or a hybrid with included credits; the [AI app usage cap example](/blog/ai-app-heavy-users-usage-cap) shows the same math on a $20 plan.
 4. **Prefer what the buyer can predict.** Between two models that fit, choose the one whose invoice the customer can guess before it arrives. Surprise invoices show up later as [churn](/glossary/churn-rate).
 5. **Decide monthly and annual separately.** The model is how you charge; the billing period is a different choice, covered in [annual vs monthly pricing](/blog/annual-discount-cash-versus-contribution). To test the numbers with your own retention, use the [Subscription Pricing calculator](/tools/subscription-pricing).
+
+The model tells you what to charge for, not how much. Once it is chosen, [setting the price level](/blog/saas-pricing) starts from what one account costs you and what the product saves each type of customer, then puts three tiers between the two.
 
 The model also shapes [lifetime value](/glossary/ltv): with per seat or usage, an account that grows pays more without a sales conversation; with flat rate, it only pays more if you sell it an upgrade.
 

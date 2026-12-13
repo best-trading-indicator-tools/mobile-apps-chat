@@ -1,6 +1,6 @@
 {
   "reviewedAt": "2026-12-12",
-  "count": 474,
+  "count": 475,
   "notes": [
     {
       "id": "adapty-apple-ads-2026-vs-other-paid",
@@ -22208,6 +22208,75 @@
           "stage": "acquisition",
           "kind": "benchmark",
           "decision": "Is my UGC program on track or should I change it?"
+        }
+      ]
+    },
+    {
+      "id": "lorenzo-pravata-cac-rises-with-budget-creative-supply-sheet-2026-12-12",
+      "title": "Lorenzo Pravata: when CAC rises every time you raise the Meta budget it is usually a creative supply problem; pet account scaled from $29K to $150K a month while cost per purchase fell from $188 to $124; a 9-line sheet with red flags before any budget increase",
+      "author": "Lorenzo Pravata (@lorenzo_pravata), Meta ads and performance creative agency owner (Growthub; bio: '$100M+ revenue generated for clients'; self-reported)",
+      "url": "https://x.com/lorenzo_pravata/status/2131763213419044890",
+      "type": "x",
+      "evidence": "verified",
+      "publishedAt": "2026-12-12",
+      "checkedAt": "2026-12-12",
+      "coverage": "X article 'The Economics of Scaling Creative on Meta' (2026-12-12; about 1,108 views, 28 bookmarks) read in full via FxTwitter on 2026-12-12, with the infographic post https://x.com/lorenzo_pravata/status/2131816291728003365; its sheet section saved as a visual.",
+      "topics": [
+        "raise meta budget",
+        "cost per trial goes up when scaling",
+        "stop scaling",
+        "rising cac when scaling",
+        "budget increase",
+        "creative supply",
+        "creative volume",
+        "andromeda",
+        "top ad share of spend",
+        "new concepts per month",
+        "hook iterations vs concepts",
+        "ad fatigue",
+        "budget rule",
+        "lorenzo pravata"
+      ],
+      "activationTopics": [
+        "pravata",
+        "andromeda",
+        "supply"
+      ],
+      "activationPhrases": [
+        "every time we increase the budget our cac goes up",
+        "cac rises when i scale meta",
+        "should i raise my meta budget",
+        "how many new concepts do i need to scale",
+        "top ad takes most of the spend",
+        "we test 100 ads a month and don't grow",
+        "why does scaling make ads more expensive",
+        "raise our meta budget",
+        "cost per trial goes up",
+        "cost per purchase goes up when we scale",
+        "should we stop scaling",
+        "costs rise when we raise the budget"
+      ],
+      "summary": "Lorenzo Pravata (12 Dec 2026): when CAC rises each time the Meta budget goes up, it is almost always a creative supply problem. With Andromeda, budget spreads across more ads and look-alikes count as one: on a pet account the top ad went from about 50% of spend to 5-15%, so extra budget with few genuinely different ads reaches the same buyers at a higher cost. Case: that account went from $29,000 a month at $188 per purchase to $150,000 at $124 in 60 days with the same CBO, about 95% from creative (personas rebuilt by health condition, symptom-first openings, one angle spread over more formats and pages). His floor: 10 new concepts a month with 5 hooks each plus 15 extras (65 ads); an app account needed 5-10 concepts a week per persona; AI concepts capped at $100. Budget rule: above target yesterday raise 10-20%, below yesterday but above over 3 days wait, below on both cut 5-10%. Red flags before raising budget: top ad over 15% of spend, under 10 new concepts last month, last top-4 winner older than a month. Below about $20K a month the problem is usually offer, margin or page; creative volume takes about a month to show.",
+      "application": "Sauce synthesis for apps: before raising Meta budget, check top-ad share, new concepts last month (apart from hook variants) and age of the last winner; on a red flag add new concepts per persona first. Below about $20K a month, look at paywall, price and store page first. Proposal.",
+      "limits": "Self-reported agency case (one unnamed pet account, no counterfactual); the agency sells creative production. Ecommerce; the app account has no numbers. Budget rule already in lorenzo-pravata-14-day-cycle-10-concepts-format-rules-2026-12-10; new here: the top-ad share shift and the red-flag sheet. No conflict found. Test: hold budget a month while launching 10+ new concepts, then raise 10-20% on days above target; metric cost per subscriber, guardrail cost per winner.",
+      "visuals": [
+        {
+          "id": "lorenzo-pravata-creative-supply-one-page-sheet",
+          "title": "The one-page sheet to fill in before a Meta budget increase",
+          "url": "https://gimmethesauce.com/research/x-for-you-scout-2026-12-12-soir/lorenzo-pravata-creative-supply-one-page-sheet.webp",
+          "basis": "reported",
+          "topics": [
+            "budget increase",
+            "creative supply",
+            "top ad share of spend",
+            "new concepts per month"
+          ],
+          "caption": "Lorenzo Pravata's nine lines before raising a Meta budget, with red flags: top ad over 15% of spend, under 10 new concepts a month, no format over 40%, last winner older than a month; AI concepts capped at $100.",
+          "publisher": "Lorenzo Pravata",
+          "speaker": "Lorenzo Pravata",
+          "stage": "acquisition",
+          "kind": "table",
+          "decision": "Should I raise my Meta budget now or add new creative concepts first?"
         }
       ]
     },
