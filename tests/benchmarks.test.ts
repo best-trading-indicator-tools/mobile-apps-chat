@@ -41,3 +41,17 @@ test('question pages are unique, sourced and attributed', () => {
   assert.ok(relatedQuestions(sample).every(r => r.slug !== sample.slug));
   assert.ok(Array.isArray(benchmarksFor(sample)));
 });
+
+test('every schema.org Dataset carries a description (Google Search Console requires it)', async () => {
+  const { readFileSync, readdirSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(join(d, e.name)) : /\.tsx?$/.test(e.name) ? [join(d, e.name)] : []);
+  let found = 0;
+  for (const file of walk('src')) for (const line of readFileSync(file, 'utf8').split('\n')) {
+    if (!line.includes("'@type': 'Dataset'")) continue;
+    found++;
+    assert.match(line, /\bdescription\b/, file);
+  }
+  assert.ok(found >= 4, 'expected the Dataset nodes to be found');
+  for (const b of BENCHMARKS) assert.ok(b.description && b.description.length >= 50, b.slug);
+});

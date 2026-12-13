@@ -156,7 +156,7 @@ function CategoryPage({ category }: { category: Category }) {
   return <main className="mx-auto max-w-4xl px-5 pb-20 pt-9 sm:px-8">
     <JsonLd nodes={[organization,
       breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Benchmarks', path: '/benchmarks' }, { name: category, path: '/benchmarks/' + p.slug }]),
-      { '@type': 'Dataset', '@id': url + '#dataset', name: `${category} app benchmarks 2026`, url, creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE, isBasedOn: Object.values(REPORTS).map(r => r.url), variableMeasured: shown.map(r => r.label) },
+      { '@type': 'Dataset', '@id': url + '#dataset', name: `${category} app benchmarks 2026`, description: `2026 subscription benchmarks for apps in the App Store’s ${category} category: ${shown.map(r => r.label.charAt(0).toLowerCase() + r.label.slice(1)).join(', ')}. ${answer}`, url, creator: { '@id': ORIGIN + '/#organization' }, license: DATASET_LICENSE, isBasedOn: Object.values(REPORTS).map(r => r.url), variableMeasured: shown.map(r => r.label) },
       faqPage([{ question, answer }])]} />
     <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Benchmarks', href: '/benchmarks' }, { name: category }]} />
     <header className="mt-6">
