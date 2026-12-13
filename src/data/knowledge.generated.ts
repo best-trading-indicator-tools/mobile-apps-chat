@@ -14400,6 +14400,29 @@ export const KNOWLEDGE: Record<string, KnowledgeDocument[]> = {
         "Fish Audio S3 Pro",
         "ElevenLabs"
       ]
+    },
+    {
+      "id": "max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12",
+      "url": "https://x.com/MaxHirsch13/status/2131896531254919190",
+      "title": "Max Hirsch: when paid ads fell below 1 ROAS against bigger-budget fitness apps, he niched Maxed AI down to couples and friend groups, rebuilt the app around partner accountability and restarted ads on the narrower ICP (Dec 2026)",
+      "type": "x",
+      "evidence": "verified",
+      "summary": "Max Hirsch (Maxed AI, AI lifting app), X post of 12 Dec 2026 with a screenshot of the new App Store page. Self-reported: Maxed AI had a $15K month in August 2026; by mid-September CPMs had risen, competitors had improved and his paid ads were below 1 ROAS. He says he was fighting apps such as Hevy, Liftoff and Stronger that spend thousands a day at a loss and can pay UGC creators nearly 3x what he could. His decision: niche down as far as possible. Over two months he rebuilt nearly every part of the app; a solo mode stays, but the main ICP is now couples and friend groups serious about lifting: you sign up with a partner or friends, get notified when they lift, make a commitment together (stakes such as 'loser cooks dinner' on the store screenshots), and couples can turn on a calorie mode to see what the other eats. The store page was renamed 'Maxed AI - Partner Workouts', subtitle 'Fitness for Couples & Friends' (284 ratings, 4.7, on the screenshot). He turned paid ads on again on the new positioning and reports download-to-paid 'up significantly' (no figure); revenue is back to about $3,000 over the last 28 days, but 'much more profitable'. He says he will build in public again.\nCoverage: post text and its single 2302x1466 App Store screenshot read via FxTwitter on 2026-12-13 (about 11,100 views, 65 bookmarks). The image was inspected but not saved: library entries carry no visuals and it is a store page of his own app.\nLimits: self-reported, no ROAS, CPM, CAC or conversion figures after the pivot, 28 days of data, and the post ends with a download ask. Recency: this is his current position on paid ads for Maxed AI and supersedes his 15 Oct 2026 'Hard Paywall + Meta Ads ... It could not be easier right now' stack post (https://x.com/MaxHirsch13/status/2111637861481259445), now possibly outdated; his no-trial hard-paywall stance (https://x.com/MaxHirsch13/status/2125048284905390255) is not contradicted. Complementary with Ben Heath's advice to niche down hard on small Meta budgets and Alex Becker's 'niche down hard when starting so ads break even' (content/founders/alex-becker), and with An Nayal's Sweatmates couples-fitness UGC note in shared knowledge. No conflict found. Proposed test: run the narrow-ICP ads (partner-workout angle) against the old broad lifting angle at equal budget for 2-3 weeks; metric revenue per install at day 14 net of refunds, guardrail cost per install.",
+      "checkedAt": "2026-12-13",
+      "publishedAt": "2026-12-12",
+      "topics": [
+        "niche down",
+        "pivot",
+        "paid ads below 1 roas",
+        "rising cpms",
+        "competing with bigger budgets",
+        "icp",
+        "couples fitness app",
+        "accountability feature",
+        "repositioning",
+        "maxed ai"
+      ],
+      "principle": true
     }
   ],
   "adapty": [],

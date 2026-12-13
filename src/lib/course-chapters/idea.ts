@@ -46,6 +46,7 @@ export const chapters: Chapter[] = [
         p: [
           'A crowded category can still hide a narrow job nobody serves well. In February 2026 Adam Lyttle started from search demand and found Bible commentary as a narrower job inside the crowded Bible category, with tool scores of 33 popularity and 63 difficulty that day. His product idea was easier access to real scholarly commentaries, not generated answers [lyttle][lyttle-crowded].',
           'His more recent posts temper that optimism. In November 2026 he wrote that an app strategy that worked before AI is harder now, because categories are saturated and simple apps are harder to get approved, and that the next step is to treat apps as real products [lyttle-sat]. He also wrote that utility apps relying on App Store search are not as viable anymore [lyttle-aso]. Read his earlier example as a method, and his latest view as the current warning: a narrow job still needs a real product difference and a way to reach people beyond search.',
+          'The same move works after launch, when bigger rivals start to outspend you. Max Hirsch says Maxed AI had a $15K month, then his paid ads fell below 1 ROAS as CPMs rose and fitness apps such as Hevy paid creators nearly 3x what he could. In December 2026 he niched down to couples and friend groups who lift together, rebuilt the app around shared commitments and renamed the store page. He reports download-to-paid up significantly on new ads, at only about $3K over 28 days but more profitable, a self-reported early result [maxed-niche].',
         ],
       },
     ],
@@ -54,6 +55,7 @@ export const chapters: Chapter[] = [
       'ep-market': note('ep-signal-business-strategy--how-do-i-pick-a-market-and-problem-to-solve'),
       'ml-tiers': note('monetization-ladder-2026-revenue-tiers'),
       'slater-doc': doc('alex-slater', 'slater-blueprint-idea-validation'),
+      'maxed-niche': doc('max-hirsch', 'max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12'),
       slater: d('alex-slater', 'How do I check on Sensor Tower'),
       lino: doc('lino-leighton', 'f96b78ae6d456203'),
       'rodri-demand': doc('jacob-rodri', 'demand-before-build'),

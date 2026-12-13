@@ -17821,6 +17821,32 @@ export const FOUNDERS: Founder[] = [
           "product",
           "revenue"
         ]
+      },
+      {
+        "id": "max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12",
+        "title": "Max Hirsch: when paid ads fell below 1 ROAS against bigger-budget fitness apps, he niched Maxed AI down to couples and friend groups, rebuilt the app around partner accountability and restarted ads on the narrower ICP (Dec 2026)",
+        "url": "https://x.com/MaxHirsch13/status/2131896531254919190",
+        "type": "x",
+        "evidence": "verified",
+        "checkedAt": "2026-12-13",
+        "publishedAt": "2026-12-12",
+        "topics": [
+          "niche down",
+          "pivot",
+          "paid ads below 1 roas",
+          "rising cpms",
+          "competing with bigger budgets",
+          "icp",
+          "couples fitness app",
+          "accountability feature",
+          "repositioning",
+          "maxed ai",
+          "ai",
+          "ads",
+          "ugc",
+          "revenue",
+          "paywall"
+        ]
       }
     ]
   },

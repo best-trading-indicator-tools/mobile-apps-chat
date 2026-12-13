@@ -5282,6 +5282,22 @@
         "question": "Every time we raise the ad budget for our app, cost per trial goes up. Should we stop scaling?",
         "guidance": "Cite Lorenzo Pravata: on Meta this is usually a creative supply problem; check the red flags (top ad over 15% of spend, fewer than 10 new concepts last month, last top-4 winner older than a month) and add genuinely new concepts per persona before more budget; his pet case went from $29K to $150K a month while cost per purchase fell from $188 to $124. Raise 10-20% only after a day above target. Below about $20K a month, look at offer and page first.",
         "answerBoundary": "Self-reported agency case; ecommerce, no counterfactual."
+      },
+      {
+        "sourceId": "robbie-jack-truecoach-paid-ads-from-launch-find-funnel-friction-2026-12-12",
+        "sourceUrl": "https://x.com/devevangelist/status/2131810742462718276",
+        "sourceTitle": "Robbie Jack: paid ads from launch to find funnel friction",
+        "question": "We just launched our self-serve SaaS with billing. Is it too early to run paid ads?",
+        "guidance": "Cite Robbie Jack (TrueCoach): they ran ads from the day v1 and billing launched to get cold users and find friction in the ad, landing page, onboarding and emails; trial-to-paid went from about 10% to 40% by exit as TrueCoach reached $10M ARR in four years. Present it as using ads as a diagnostic, and note the organic-first view for B2C.",
+        "answerBoundary": "Self-reported B2B SaaS case; the conversion gain spans four years of product work."
+      },
+      {
+        "sourceId": "robbie-jack-truecoach-paid-ads-from-launch-find-funnel-friction-2026-12-12",
+        "sourceUrl": "https://x.com/devevangelist/status/2131810742462718276",
+        "sourceTitle": "Robbie Jack: paid ads from launch to find funnel friction",
+        "question": "Our trial-to-paid is stuck around 10% and most signups come from friends and our waitlist. How do we find where the funnel breaks?",
+        "guidance": "Cite Robbie Jack: warm users hide friction, so TrueCoach bought cold traffic early and fixed the ad message, landing page, onboarding and onboarding emails one by one, reporting trial-to-paid from about 10% to 40% by exit.",
+        "answerBoundary": "Self-reported; no budget or per-fix numbers."
       }
     ]
   },
@@ -7098,6 +7114,22 @@
           "answerBoundary": "The interview does not provide a controlled ad-versus-subscription comparison or current unit economics.",
           "sourceUrl": "https://www.youtube.com/watch?v=aLidq3_FwW0",
           "sourceTitle": "Max Hirsch: make the first creatives yourself, then scale the winners"
+        },
+        {
+          "sourceId": "max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12",
+          "question": "My fitness app's paid ads dropped below 1 ROAS because bigger competitors outspend me and pay creators more. What should I do?",
+          "guidance": "When bigger-budget competitors push paid ads below 1 ROAS, do not try to outspend them: niche down to a narrower ICP and rebuild the product and store page around it. In December 2026 Max niched Maxed AI down to couples and friend groups who lift together (partner notifications, shared commitments, a couples calorie mode), renamed the store page and restarted paid ads on that ICP, reporting download-to-paid up significantly and more profitable revenue of about $3,000 over 28 days.",
+          "answerBoundary": "Self-reported, no ROAS or conversion figures after the pivot and only 28 days of data.",
+          "sourceUrl": "https://x.com/MaxHirsch13/status/2131896531254919190",
+          "sourceTitle": "Max Hirsch: niche down when bigger apps outspend you"
+        },
+        {
+          "sourceId": "max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12",
+          "question": "Max, is running Meta ads on a hard-paywall app still easy money?",
+          "guidance": "Running Meta ads on a hard-paywall app is not easy money any more in Max's latest view (12 Dec 2026): his Maxed AI ads fell below 1 ROAS by mid-September 2026 as CPMs rose and better-funded competitors pushed harder, and he restarted ads only after niching down. His 15 Oct 2026 'could not be easier' stack post is older and possibly outdated.",
+          "answerBoundary": "His own app only; no figures on CPM, CAC or post-pivot ROAS.",
+          "sourceUrl": "https://x.com/MaxHirsch13/status/2131896531254919190",
+          "sourceTitle": "Max Hirsch: niche down when bigger apps outspend you"
         }
       ],
       "reviewedAt": "2026-11-01",

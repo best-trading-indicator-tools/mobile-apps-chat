@@ -40813,5 +40813,50 @@
         "decision": "Should I raise my Meta budget now or add new creative concepts first?"
       }
     ]
+  },
+  {
+    "id": "robbie-jack-truecoach-paid-ads-from-launch-find-funnel-friction-2026-12-12",
+    "title": "Robbie Jack: TrueCoach turned on paid ads the day v1 and billing launched, to get cold self-serve users and find friction in ad, landing page, onboarding and emails; trial-to-paid went from about 10% to 40% by exit ($0 to $10M ARR in four years)",
+    "author": "Robbie Jack (@devevangelist), co-founder of TrueCoach (exited), now runs Meta and Google ads for DTC and SaaS brands (self-reported)",
+    "url": "https://x.com/devevangelist/status/2131810742462718276",
+    "type": "x",
+    "evidence": "verified",
+    "publishedAt": "2026-12-12",
+    "checkedAt": "2026-12-13",
+    "coverage": "Text post (2026-12-12 17:57 UTC, about 56 views when read) read in full via the FxTwitter mirror on 2026-12-13. No image.",
+    "topics": [
+      "paid ads at launch",
+      "when to start paid ads",
+      "cold traffic",
+      "funnel friction",
+      "trial to paid",
+      "self-serve saas",
+      "onboarding emails",
+      "landing page",
+      "truecoach"
+    ],
+    "activationTopics": [
+      "truecoach",
+      "friction",
+      "cold traffic"
+    ],
+    "activationPhrases": [
+      "should i run paid ads at launch",
+      "when should a saas start paid ads",
+      "paid ads before product market fit",
+      "use ads to find funnel friction",
+      "is it too early to run ads",
+      "cold users to test onboarding",
+      "improve trial to paid for self serve saas",
+      "too early to run paid ads",
+      "where the funnel breaks",
+      "signups come from friends",
+      "signups from our waitlist",
+      "trial to paid is stuck"
+    ],
+    "summary": "Self-reported (X post, 12 Dec 2026). At TrueCoach (a B2B SaaS for fitness coaches) the team started paid ads the day it launched version 1 and turned on billing, because it needed cold traffic to convert fully self-serve. The paid traffic showed where the friction was: the ad message and creative, the landing page copy, the in-product onboarding and the onboarding emails, and from then on they had real cold users to run experiments on. He reports trial-to-paid rose from about 10% early on to 40% at exit, while TrueCoach grew from $0 to $10M ARR and 20,000 subscribers in four years. His claim: this applies to any B2B SaaS.",
+    "application": "Sauce synthesis: treat a small launch ad budget as a research cost, not an acquisition channel. Spend it on cold users who never heard of you, then read the funnel step by step (ad click-through, landing page, signup, onboarding completion, first-week emails, trial-to-paid) and fix the worst step before scaling spend. Friends, waitlists and followers convert better than strangers, so they hide the friction a self-serve funnel will meet. Proposal.",
+    "limits": "Self-reported; no budget, CAC or timeline for each fix, and the 10% to 40% jump spans four years of product work, not ads alone. B2B SaaS with fitness coaches as buyers; he now sells ad services (conflict of interest). Context-dependent with James Smith, who says paid ads are hard for most B2C products and organic should come first (https://www.youtube.com/watch?v=zFhqPmZf6a0), and with the Sauce course order that puts paid ads after organic growth for consumer apps; complementary with Hector Serrano (Wispr), paid can start early once the product pulls because cold traffic quickly shows whether the message converts (https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the). No direct conflict: the disagreement is about ads as a growth channel, while here ads are a diagnostic. Proposed test: a capped launch budget (for example $30 a day for 3 weeks) on cold traffic; metric completion rate per funnel step versus warm users, decision rule fix the step with the biggest cold-vs-warm gap before raising spend; guardrail total test spend. Not a Sauce mentor's own experience.",
+    "visuals": []
   }
 ]

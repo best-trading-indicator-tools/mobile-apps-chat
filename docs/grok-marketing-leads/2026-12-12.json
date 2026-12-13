@@ -1,0 +1,119 @@
+{
+  "day": "2026-12-12",
+  "askedAt": "2026-12-13T06:53:00Z",
+  "grok": "answered",
+  "candidates": [
+    {
+      "url": "https://x.com/MaxHirsch13/status/2131896531254919190",
+      "author": "@MaxHirsch13",
+      "verdict": "filed",
+      "reason": "Roster mentor. Maxed AI pivot: $15K month in August, paid ads below 1 ROAS by mid-September against bigger-budget fitness apps, niched down to couples and friend groups (partner accountability, calorie mode), renamed store page, restarted ads; download-to-paid up (no figure), about $3,000 over 28 days but more profitable. Filed in his library with two principles; supersedes his 15 Oct 'could not be easier' stack post (recency rule). Complementary with Ben Heath and Alex Becker on niching down; no conflict. Store screenshot inspected, not saved (library entries carry no visuals). Course: paragraph added in step 1 idea > 'Crowded does not always mean closed'.",
+      "gate": "mentor:max-hirsch",
+      "noteIds": ["max-hirsch-maxed-ai-niche-down-couples-after-paid-roas-fell-2026-12-12"]
+    },
+    {
+      "url": "https://x.com/devevangelist/status/2131810742462718276",
+      "author": "@devevangelist",
+      "verdict": "filed",
+      "reason": "Robbie Jack (TrueCoach co-founder): paid ads from the day v1 and billing launched, as a diagnostic on cold self-serve users (ad, landing page, onboarding, emails); trial-to-paid about 10% to 40% by exit. Context-dependent with James Smith's organic-first view for B2C and the course's organic-before-paid order; complementary with Hector Serrano (Wispr). No direct conflict; test proposed. Course: paragraph added in step 8 paid > 'Budget to learn, not to win'.",
+      "gate": "revenue:post 'TrueCoach had grown from $0 to $10M ARR and 20,000 subscribers in four years', bio 'Co-founded TrueCoach (20K coaches, exit)'; self-reported",
+      "noteIds": ["robbie-jack-truecoach-paid-ads-from-launch-find-funnel-friction-2026-12-12"]
+    },
+    {
+      "url": "https://x.com/BalitskiyDenis/status/2131771801520754974",
+      "author": "@BalitskiyDenis",
+      "verdict": "lead",
+      "reason": "Onboarding survey (pro vs personal use) plus a separate pixel event per segment to optimize ads for high-LTV cohorts. A hypothetical suggestion to another founder, no result of applying it; value-based optimization already covered by Hamza Alsamraee's notes. Revisit if he posts a case.",
+      "gate": "revenue:bio 'Led growth at Leonardo AI (0→15M users)'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ErnestoSOFTWARE/status/2131871169125007403",
+      "author": "@ErnestoSOFTWARE",
+      "verdict": "lead",
+      "reason": "Roster mentor. 8-10 TikTok accounts, competitor-format scrape, 2 posts a day per account, spark ads from $10K/mo. Largely a funnel to his own tool (volumereel) and relies on bulk account creation with virtual SMS and temp mail, which Sauce does not adopt (see yanme-ai-ugc-phone-farm-cpm-economics); multi-account volume already in his library and shared notes.",
+      "gate": "mentor:ernesto-lopez",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/alexcooldev/status/2131907200897462489",
+      "author": "@alexcooldev",
+      "verdict": "duplicate",
+      "reason": "14 one-line tips (10 hooks per idea, slideshows scale/videos convert, repost winners, multiple niche accounts) already covered by matheus-gobbi-carousel-distribution-system-2026-11-18 and growth-gems-organic-validation-vs-organic-scale; no case numbers tied to the tips.",
+      "gate": "revenue:bio '400K+ users (notewave), 70K+ users (meddeep)'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/joshelizetxe/status/2131541837190205844",
+      "author": "@joshelizetxe",
+      "verdict": "lead",
+      "reason": "DTC affiliate engine (1,000 sample kits a week, 20% commission, $400-500 retainers, Partnership Ads at 19% lower CPM, Amazon lift); physical-product mechanics transfer weakly to apps and the post ends with a 'comment ARMY' lead magnet.",
+      "gate": "revenue:post '$84M in affiliate sales'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/roshanp/status/2131574761574830249",
+      "author": "@roshanp",
+      "verdict": "lead",
+      "reason": "Raise the first-purchase price 20% before touching ads; agency and B2B call-funnel context, pricing already covered in the course price step.",
+      "gate": "revenue:bio 'spending $1M/mo+ on meta ads'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/growthnoir/status/2131769589130240013",
+      "author": "@growthnoir",
+      "verdict": "lead",
+      "reason": "Result only ($48.5K peak Meta spend day in 73 days, CPA on target) with no method, plus an agency pitch; same pattern as the Dec 6 lead.",
+      "gate": "revenue:post '$48.5k peak day in meta ad spend'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/parthvora/status/2131764755404914734",
+      "author": "@parthvora",
+      "verdict": "lead",
+      "reason": "Results (5M Threads impressions, 21K users, $3.5K revenue in 90 days) but no reusable method in the post.",
+      "gate": "revenue:post '21k users ($3.5k revenue)'; self-reported",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/freddyfvng/status/2131868398250295460",
+      "author": "@freddyfvng",
+      "verdict": "rejected",
+      "reason": "no own results: summary of advice from interviewed founders.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/starter_story/status/2131930453192126810",
+      "author": "@starter_story",
+      "verdict": "rejected",
+      "reason": "no own results: interview summary of another founder (Stacker).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/PTRVDA/status/2131758740277699064",
+      "author": "@PTRVDA",
+      "verdict": "rejected",
+      "reason": "no own results: one-line reply (3-purchase volume gate for Meta winners).",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/andreilunev/status/2131840189152874506",
+      "author": "@andreilunev",
+      "verdict": "rejected",
+      "reason": "Promo pointing to a presentation in the comments; no content in the post.",
+      "gate": "none",
+      "noteIds": []
+    },
+    {
+      "url": "https://x.com/ErnestoSOFTWARE/status/2131882467028029581",
+      "author": "@ErnestoSOFTWARE",
+      "verdict": "rejected",
+      "reason": "Pure product promo for his own tool (402 buyers of volumereel); no reusable method.",
+      "gate": "mentor:ernesto-lopez",
+      "noteIds": []
+    }
+  ]
+}
