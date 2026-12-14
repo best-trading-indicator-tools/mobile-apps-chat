@@ -2,7 +2,7 @@
 title: "App Store Screenshot Rejection 2.3.3: Audit Each Set"
 summary: "For a 2.3.3 rejection, count the images that show the app in use within each device and language set, because two useful screens out of four are not a majority."
 date: '2026-11-09'
-updated: '2026-11-27'
+updated: '2026-12-14'
 audience: App makers
 topic: Screenshot review
 section: app-review
@@ -46,7 +46,7 @@ Suppose image 4 says “Export every report” while exporting requires an addit
 
 Also distinguish screenshots from **creative assets** for product-page headers and search placements. Apple's October 2026 announcement describes these as additions to screenshots and previews. A brand illustration designed for a header should not be assumed to serve the same purpose in a screenshot set. [Apple's asset announcement](https://developer.apple.com/news/?id=ljpl7kyn)
 
-Before resubmitting, use App Store Connect's preview to inspect the relevant device, orientation and language. Check scaled variants too: Apple's asset-management guide notes that deleting an image also removes it from display sizes using that scaled version. Record the exact replacements so your review response can name what changed. [Manage App Store assets](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets)
+Before resubmitting, use App Store Connect's preview to inspect the relevant device, orientation and language. Check scaled variants too: Apple's asset-management guide notes that deleting an image also removes it from display sizes using that scaled version. Record the exact replacements so your review response can name what changed. [Manage App Store assets](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets) If App Store Connect refuses a replacement file before it even reaches review, [check the pixel sizes it accepts for each device class](/blog/app-store-screenshot-sizes).
 
 After the review issue is resolved, test acquisition changes separately. If downloads move, [check the traffic mix before crediting the new screenshots](/blog/app-store-conversion-traffic-mix). Passing a screenshot check and improving conversion are different outcomes.
 

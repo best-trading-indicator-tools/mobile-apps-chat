@@ -2,6 +2,13 @@
   "about": "Phrases seen in Google Keyword Planner, Google Trends, autocomplete, Reddit, Quora or Search Console that nobody has measured yet. Written by `npm run blog:research` (docs/seo-keyword-research.md): do not edit by hand. A candidate is not a reason to write; only a measured keyword in content/seo-keywords.json is.",
   "candidates": [
     {
+      "keyword": "ai app ideas to make money",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
       "keyword": "app advertising",
       "sources": [
         "keyword-planner"
@@ -35,6 +42,48 @@
       "google": "100-1K"
     },
     {
+      "keyword": "app paywall best practices",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "app paywall examples",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "app store screenshot dimensions",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "app store screenshot examples",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "app store screenshot requirements",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "app store screenshot template",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
       "keyword": "apple ads benchmarks",
       "sources": [
         "search-console"
@@ -64,6 +113,20 @@
       ],
       "seen": "2026-12-04",
       "google": "100-1K"
+    },
+    {
+      "keyword": "best app store screenshots",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "best saas onboarding flows",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
     },
     {
       "keyword": "build in public",
@@ -127,6 +190,37 @@
       "seen": "2026-12-05"
     },
     {
+      "keyword": "how to add paywall to app",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "how to evaluate an app idea",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-14",
+      "signal": "r/startups 76 comments"
+    },
+    {
+      "keyword": "how to get first saas customers",
+      "sources": [
+        "reddit",
+        "hn"
+      ],
+      "seen": "2026-12-14",
+      "signal": "r/SaaS 64 comments; r/microsaas 15 comments; HN 43 comments; Ask HN 25 comments"
+    },
+    {
+      "keyword": "how to make money from an app you created",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
       "keyword": "ideas to start a startup",
       "sources": [
         "keyword-planner"
@@ -142,6 +236,13 @@
       "seen": "2026-12-05"
     },
     {
+      "keyword": "indie app ideas",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
       "keyword": "interesting app ideas",
       "sources": [
         "keyword-planner"
@@ -150,11 +251,26 @@
       "google": "100-1K"
     },
     {
+      "keyword": "is making an app worth it",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
       "keyword": "matt moss locket",
       "sources": [
         "search-console"
       ],
       "seen": "2026-12-05"
+    },
+    {
+      "keyword": "measure paid ios installs without mmp",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-14",
+      "signal": "r/iOSProgramming 24 comments"
     },
     {
       "keyword": "mobile app advertising",
@@ -227,6 +343,21 @@
       ],
       "seen": "2026-12-04",
       "google": "100-1K"
+    },
+    {
+      "keyword": "saas onboarding examples",
+      "sources": [
+        "autocomplete"
+      ],
+      "seen": "2026-12-14"
+    },
+    {
+      "keyword": "signups but no paying customers",
+      "sources": [
+        "reddit"
+      ],
+      "seen": "2026-12-14",
+      "signal": "r/microsaas 33 comments"
     },
     {
       "keyword": "single page app ideas",

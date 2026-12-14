@@ -36,7 +36,7 @@
     {"keyword": "retention rate calculator", "volume": 260, "difficulty": 7, "google": "100-1K", "measured": "2026-12-04", "kind": "tool", "status": "open"},
     {"keyword": "ai app ideas", "volume": 210, "difficulty": 3, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
     {"keyword": "app store review guidelines", "volume": 210, "difficulty": 7, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open", "note": "Apple's own page leads this result: write the checklist of the rules that reject indie apps most."},
-    {"keyword": "app store screenshot sizes", "volume": 210, "difficulty": 6, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
+    {"keyword": "app store screenshot sizes", "volume": 210, "difficulty": 6, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "target": "/blog/app-store-screenshot-sizes", "status": "live"},
     {"keyword": "how to sell an app", "volume": 170, "difficulty": 14, "google": "100-1K", "measured": "2026-12-04", "kind": "article", "status": "open"},
     {"keyword": "mrr calculator", "volume": 140, "difficulty": 4, "google": "100-1K", "measured": "2026-12-04", "kind": "tool", "status": "open", "note": "Same page as \"arr calculator\"."},
     {"keyword": "app retention rate", "volume": 90, "difficulty": 5, "measured": "2026-12-04", "kind": "article", "status": "open"},
