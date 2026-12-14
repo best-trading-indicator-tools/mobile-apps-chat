@@ -2,6 +2,8 @@
 
 Bing IndexNow runs from the cloud (`search-indexing.yml`, 23:37 and 11:37 UTC), but neither Google Search Console nor Bing Webmaster Tools is reachable from there yet. This local scheduled task, `gimmethesauce-seo-daily` in the Claude desktop app, runs every day at 08:07 Paris on Dave's Mac using his signed-in Chrome. It submits today's articles, reads the Google and Bing numbers, and adds a dated "Search engines" entry to [the editorial performance log](editorial-performance.md). The daily editorial run reads that log before choosing topics, so this is how search data changes what gets written. It complements the cloud editorial task; it does not replace it.
 
+In Dave's Chrome, the default Google account has no access to the Search Console property: open it with `?authuser=daveatt.attias%40gmail.com`. Two Chrome instances can be connected, and the Yandex session may live only in the second one (`list_connected_browsers`, `select_browser`).
+
 Chrome and the desktop app must be open. An expired Google or Microsoft session, a CAPTCHA or a modal dialog stops the run until Dave handles it. A missed run catches up once when the Mac wakes.
 
 ## What the task does
