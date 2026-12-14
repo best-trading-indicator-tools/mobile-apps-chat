@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { cacheLife } from 'next/cache';
 import { notFound } from 'next/navigation';
 import { questionTopics, topicHubPath, topicQuestions, benchmarksFor } from '@/lib/seo/questions';

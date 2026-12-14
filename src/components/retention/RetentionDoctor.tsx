@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useRouter } from 'next/navigation';
 import type { AppMemory } from '@/lib/app-memory';
 import { stashTeamRoast, teamRoastUrl } from '@/lib/roast-entry';

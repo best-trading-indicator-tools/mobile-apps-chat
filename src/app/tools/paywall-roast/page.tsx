@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { PaywallRoast } from '@/components/roast/PaywallRoast';
 import { roastRoster } from '@/lib/roast/roster';
 import { PAYWALL_NICHES } from '@/lib/roast/paywall';

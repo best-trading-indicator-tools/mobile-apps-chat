@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { APP_IDEAS, IDEA_SOURCES, IDEAS_CHECKED, headlineReceipt, ideaCard } from '@/lib/ideas';
 import { IDEA_CATEGORIES } from '@/lib/ideas/catalog';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';

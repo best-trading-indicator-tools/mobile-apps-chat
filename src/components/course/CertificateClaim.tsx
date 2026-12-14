@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { CERT_COURSE, CERT_NAME_KEY, CERT_NAME_MAX, certPath, certRef, cleanName, encodeCertificate, type Certificate } from '@/lib/course-certificate';
 import { CertificateCard } from './Certificate';

@@ -1,7 +1,7 @@
 import { JsonLd } from '@/components/seo/JsonLd';
 import { breadcrumbs } from '@/lib/seo/site';
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { connection } from 'next/server';
 import { notFound } from 'next/navigation';
 import { isReleasedToolPath } from '@/lib/tool-calendar';

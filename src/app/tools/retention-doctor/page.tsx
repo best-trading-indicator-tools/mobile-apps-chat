@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { RetentionDoctor } from '@/components/retention/RetentionDoctor';
 import { retentionReference } from '@/lib/retention/data';
 import { STAGE_ADVICE } from '@/lib/retention/advice';

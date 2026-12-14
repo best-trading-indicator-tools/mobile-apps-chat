@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { HANDOFF_ASSISTANTS, freeToolsFor, handoffPrompt } from '@/lib/no-ai-handoff';
 import { trackHandoff } from '@/lib/datafast-browser';
 

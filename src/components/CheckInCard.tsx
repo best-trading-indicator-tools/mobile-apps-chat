@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import type { CheckInLink } from '@/lib/chat-history';
 import { originalReplyHref } from '@/lib/workspace/experiments';
 import { useAppProfiles } from './app-profile-store';

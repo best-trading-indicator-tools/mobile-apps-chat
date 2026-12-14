@@ -118,8 +118,9 @@ export function HookRoast({ roster, categories, wall, month, intro }: { roster: 
       <div className="hk-tabs" role="tablist" aria-label="Viral hooks by category">
         {tabs.map((t, i) => <button key={t.id} type="button" role="tab" aria-selected={shown === t.id} className={shown === t.id ? 'is-on' : ''} onClick={() => pick(t.id)}>
           <b>{i === 0 ? '★' : i}</b>
+          {/* Lazy: most of the 18 tabs sit off-screen in the scroller, and each icon is a CDN request. */}
           {/* eslint-disable-next-line @next/next/no-img-element -- category's top hook frame */}
-          {t.image && <img src={t.image} alt="" width={28} height={28} />}
+          {t.image && <img src={t.image} alt="" width={28} height={28} loading="lazy" decoding="async" />}
           <span>{t.label}<small>{t.count} hooks</small></span>
         </button>)}
         <button type="button" className="hk-pause" onClick={() => setCycling(c => !c)} aria-label={cycling ? 'Stop cycling categories' : 'Cycle categories'}>{cycling ? 'Ⅱ' : '▶'}</button>

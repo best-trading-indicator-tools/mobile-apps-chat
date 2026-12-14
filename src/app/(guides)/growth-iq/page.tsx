@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { Suspense } from 'react';
 import { cacheLife } from 'next/cache';
 import { readBoard, type Player } from '@/lib/growth-iq/board';

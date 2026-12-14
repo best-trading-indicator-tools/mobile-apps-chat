@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { formatMoney } from '@/lib/founders';
 import { CORRECTIONS, REVENUE_ROWS, revenueStats } from '@/lib/seo/revenue-index';
 import { breadcrumbs, DATASET_LICENSE, ORIGIN, organization } from '@/lib/seo/site';

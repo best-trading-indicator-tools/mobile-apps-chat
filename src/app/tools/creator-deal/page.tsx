@@ -1,7 +1,7 @@
 import { JsonLd } from '@/components/seo/JsonLd';
 import { breadcrumbs } from '@/lib/seo/site';
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { CreatorCalculator } from '@/components/decision-tools/CreatorCalculator';
 import { PERSONA_ROSTER } from '@/lib/founders';
 import '@/components/decision-tools/decision-tools.css';

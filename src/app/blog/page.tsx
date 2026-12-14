@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { BlogCover } from '@/components/BlogCover';
 import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { displayArticleDate, publishedArticles } from '@/lib/blog';

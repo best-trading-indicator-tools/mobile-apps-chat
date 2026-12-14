@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useState } from 'react';
 
 export type FunnelRegion = { region: string; trialStart: string; cancel24h: string; trialToPaid: string; viewToPaid: string };

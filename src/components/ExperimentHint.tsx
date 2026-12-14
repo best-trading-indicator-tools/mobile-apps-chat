@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import styles from "./ExperimentHint.module.css";
 
 const STORAGE_KEY = "sauce.experiment-onboarding.v1";

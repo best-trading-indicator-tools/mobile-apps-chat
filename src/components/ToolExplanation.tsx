@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { publishedArticles } from '@/lib/blog';
 
 export async function ToolExplanation({ tool }: { tool: 'views' | 'ads' }) {

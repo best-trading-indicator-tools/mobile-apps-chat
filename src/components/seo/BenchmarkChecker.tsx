@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useId, useState } from 'react';
 import { positionOf, type CheckerMetric } from '@/lib/seo/benchmark-position';
 

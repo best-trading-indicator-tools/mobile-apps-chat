@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import type { ToolArt, ToolCard } from '@/lib/seo/page-tools';
 import s from './PageTools.module.css';
 

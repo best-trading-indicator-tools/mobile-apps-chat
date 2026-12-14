@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { BENCHMARKS, BENCHMARK_TABLES as T, CATEGORIES, REPORTS, categoryProfile, categorySlug, getTable } from '@/lib/seo/benchmarks';
 import { breadcrumbs, DATASET_LICENSE, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';

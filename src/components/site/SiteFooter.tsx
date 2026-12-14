@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { SauceLogo } from '@/components/SauceLogo';
 import { GROWTH_TOOLS } from '@/lib/growth-tools';
 import { FOOTER_EXTRA, NAV_GROUPS, TOOLS_GROUP_LABEL, type NavGroup } from '@/lib/site-nav';

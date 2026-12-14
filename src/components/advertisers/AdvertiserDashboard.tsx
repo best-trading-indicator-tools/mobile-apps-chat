@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { SauceLogo } from '../SauceLogo';
 
 type Daily = { day: string; impressions: number; clicks: number; deliveries: number; assistant_clicks: number; spend_cents: number };

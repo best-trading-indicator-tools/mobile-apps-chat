@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useId, useState, type CSSProperties } from 'react';
 import type { websiteTeamPrompts } from '@/lib/team-prompt-catalog';
 import { Avatar } from './Avatar';

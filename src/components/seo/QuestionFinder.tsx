@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useDeferredValue, useId, useState } from 'react';
 
 export type QuestionItem = { slug: string; href: string; question: string; mentor: string; answer: string };

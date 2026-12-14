@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { PLAYBOOKS, playbookMentors } from '@/lib/seo/playbooks';
 import { JsonLd } from '@/components/seo/JsonLd';

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { workspaceFetch } from "@/lib/workspace/client";
 import { useSearchParams } from "next/navigation";
 import { AccountSignIn } from "./AccountSignIn";

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { connection } from 'next/server';
 import entries from '../../../../content/changelog.json';
 import { publicGrowthTools } from '@/lib/growth-tools-server';

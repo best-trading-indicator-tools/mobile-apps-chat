@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { GALLERY_NICHES, PAYWALL_COUNT, paywallSummary, paywallTags, paywallsForNiche } from '@/lib/seo/paywall-library';
 import { breadcrumbs, ORIGIN, organization } from '@/lib/seo/site';
 import { JsonLd } from '@/components/seo/JsonLd';

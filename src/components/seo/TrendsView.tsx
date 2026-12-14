@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import type { Trends, TrendWeek } from '@/lib/seo/trends';
 import { getPlaybook, playbookMentors } from '@/lib/seo/playbooks';
 import { SectionTitle, displayDay } from '@/components/seo/PageParts';

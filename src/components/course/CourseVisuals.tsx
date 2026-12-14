@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { APP_IDEAS, headlineReceipt } from '@/lib/ideas';
 import type { GrowthTool } from '@/lib/growth-tools';
 

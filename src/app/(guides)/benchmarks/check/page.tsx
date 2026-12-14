@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { checkerMetrics } from '@/lib/seo/benchmark-checker';
 import { getFounder } from '@/lib/founders';
 import { breadcrumbs, faqPage, ORIGIN, organization } from '@/lib/seo/site';

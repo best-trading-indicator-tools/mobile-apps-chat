@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useEffect, useRef, useState } from 'react';
 import { refreshAccount, useAccount } from '@/components/AccountState';
 import { handleProblem, rankTitle, type TrackId } from '@/lib/growth-iq/tracks';

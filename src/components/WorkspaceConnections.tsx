@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useRef, useState } from 'react';
 import { ChoicePicker } from './ChoicePicker';
 import { CopyConnection } from './CopyConnection';

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { PERSONA_ROSTER } from "@/lib/founders";
 import { discoveryPersona } from "@/lib/persona-discovery";
 import { MentorDirectory } from "./MentorDirectory";

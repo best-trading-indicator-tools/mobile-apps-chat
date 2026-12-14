@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { APP_ENTITIES, getApp, relatedApps } from '@/lib/seo/apps';

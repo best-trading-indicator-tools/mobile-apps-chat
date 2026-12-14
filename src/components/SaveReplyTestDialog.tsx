@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useEffect, useRef, useState } from 'react';
 import type { AppMemory } from '@/lib/app-memory';
 import { ExperimentEditor, type CheckInSaveResult } from './ExperimentEditor';

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { ProviderConnectionSetup } from '@/components/ProviderConnectionSetup';
 import { CopyConnection } from '@/components/CopyConnection';
 import { ConnectDemoVideo } from '@/components/ConnectDemoVideo';

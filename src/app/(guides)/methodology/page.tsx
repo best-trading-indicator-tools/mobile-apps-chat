@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { EVIDENCE_LABEL } from '@/lib/knowledge';
 import { PERSONA_ROSTER } from '@/lib/founders';
 import { breadcrumbs, DATA_TERMS, ORIGIN, organization } from '@/lib/seo/site';

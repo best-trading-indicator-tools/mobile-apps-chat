@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { formatMonthlyRevenue, personaDisclosure, personaProfile, personaSubtitle, type Founder } from '@/lib/founders';
 import { breadcrumbs, isoDateTime, ORIGIN, organization } from '@/lib/seo/site';
 import { datedDecisions, isPersonProfile, lastChecked, profileDescription } from '@/lib/seo/founder-profile';

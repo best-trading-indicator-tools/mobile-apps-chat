@@ -1,7 +1,7 @@
 import { ArticleAnalytics } from '@/components/ArticleAnalytics';
 import { NewsletterSignup } from '@/components/NewsletterSignup';
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { cache } from 'react';
 import Markdown from 'react-markdown';

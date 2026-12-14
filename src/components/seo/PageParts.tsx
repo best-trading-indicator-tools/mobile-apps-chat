@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { Avatar } from '@/components/Avatar';
 import { BlogMentorLink } from '@/components/BlogMentorLink';
 import { PERSONA_ROSTER, type Founder } from '@/lib/founders';

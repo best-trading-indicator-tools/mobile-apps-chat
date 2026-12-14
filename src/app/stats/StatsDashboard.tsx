@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useState } from 'react';
 import { Avatar } from '@/components/Avatar';
 import { activityWindow, mentorTrends, reportDay, reportDetails, periodStart, periodTotals, shortDate, type Interval, type StatsSnapshot } from '@/lib/public-stats';

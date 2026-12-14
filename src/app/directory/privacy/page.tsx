@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 
 export const metadata = { title: 'Founder research connector privacy policy', description: 'What the GimmeTheSauce directory MCP connector receives from your assistant, how requests are processed in memory, and how to ask for deletion.', alternates: { canonical: '/directory/privacy' } };
 

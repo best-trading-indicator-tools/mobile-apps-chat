@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { AppStoreRoast } from '@/components/roast/AppStoreRoast';
 import { roastRoster } from '@/lib/roast/roster';
 import { JsonLd } from '@/components/seo/JsonLd';

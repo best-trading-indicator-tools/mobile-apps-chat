@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { formatMoney, getFounder } from '@/lib/founders';
 import { APP_IDEAS, IDEA_SOURCES, IDEAS_CHECKED, STRENGTH_LABEL, getIdea, headlineReceipt, ideaCard, moreIdeas, shortName } from '@/lib/ideas';

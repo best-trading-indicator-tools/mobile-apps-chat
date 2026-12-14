@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { TrackedSponsor } from './advertisers/TrackedSponsor';
 import type { SponsorAd } from '@/lib/sponsors/types';
 

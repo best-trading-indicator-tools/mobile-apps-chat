@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { OnboardingRoast } from '@/components/roast/OnboardingRoast';
 import { roastRoster } from '@/lib/roast/roster';
 import { ONBOARDING_CATEGORIES, ONBOARDING_REF } from '@/lib/roast/onboarding-data';

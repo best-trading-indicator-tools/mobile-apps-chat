@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { GALLERY_NICHES, PAYWALL_FILTERS, galleryCards, gallerySentence, getGalleryNiche, paywallSource, paywallSummary, paywallsForNiche } from '@/lib/seo/paywall-library';
 import { breadcrumbs, faqPage, ORIGIN, organization, thirdPartyImageRights } from '@/lib/seo/site';

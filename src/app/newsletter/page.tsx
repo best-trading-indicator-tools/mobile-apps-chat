@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { Avatar } from '@/components/Avatar';
 import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { connection } from 'next/server';

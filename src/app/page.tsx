@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import actions from "./HeroActions.module.css";
 import { Avatar } from "@/components/Avatar";
 import { WelcomeButton } from "@/components/WelcomeTour";

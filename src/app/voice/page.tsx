@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { SiteHeader } from '@/components/site/SiteHeader';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import type { ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { Avatar } from '@/components/Avatar';
 import { CallIcon } from '@/components/CallIcon';
 import { FeaturedVoiceClip, VoiceWall, type VoiceClip } from '@/components/VoiceClips';

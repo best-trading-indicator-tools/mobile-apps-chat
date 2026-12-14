@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { connection } from 'next/server';
 import { COURSE_STEPS } from '@/lib/course';
 import { stepChapters } from '@/lib/course-chapters';

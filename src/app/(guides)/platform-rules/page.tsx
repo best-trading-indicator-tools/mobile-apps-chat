@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import apple from '../../../../content/policies/apple-review.json';
 import { publishedArticles } from '@/lib/blog';
 import { PLATFORMS, releasedRules } from '@/lib/seo/platform-rules';

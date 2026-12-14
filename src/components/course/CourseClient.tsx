@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { chapterOpen, chapterPassed, nextChapter, quizKey, stepFinished, stepOpen, updateCourse, useCourse, type CourseMap } from './progress';
 

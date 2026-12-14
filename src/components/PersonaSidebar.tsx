@@ -1,7 +1,7 @@
 "use client";
 
 import { ChatSyncControl } from "./CloudChats";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { SauceLogo } from "./SauceLogo";
 import { openAppProfiles } from "./app-profile-store";
 import { useEffect, useMemo, useRef, useState } from "react";

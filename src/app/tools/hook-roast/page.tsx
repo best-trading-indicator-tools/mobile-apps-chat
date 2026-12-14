@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { HookRoast, type WallCategory, type WallHook } from '@/components/roast/HookRoast';
 import { roastRoster } from '@/lib/roast/roster';
 import { HOOK_BASE, HOOK_CATEGORIES, allHooks, hooksFor, recentHooks, viewsLabel } from '@/lib/roast/hook-data';

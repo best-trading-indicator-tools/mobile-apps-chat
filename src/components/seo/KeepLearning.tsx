@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { COURSE_STEPS, type CourseStep } from '@/lib/course';
 import { termLabel, type GlossaryTerm } from '@/lib/seo/glossary';
 import type { Playbook } from '@/lib/seo/playbooks';

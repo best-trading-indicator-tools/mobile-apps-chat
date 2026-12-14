@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
 import { MODELS, NICHES, TEMPLATES, getTemplate, modelsFor, templateSources, templateVariants } from '@/lib/seo/templates';

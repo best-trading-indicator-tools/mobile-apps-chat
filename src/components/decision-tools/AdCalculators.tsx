@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { CPM_DEFAULTS, CPM_MODES, ROAS_DEFAULTS, cpmModel, roasModel, type CpmInput, type RoasInput } from '@/lib/ad-math';
 import { positionOf, type Quartiles } from '@/lib/seo/benchmark-position';
 import { Examples, Mentor, useScenario } from './GrowthCalculators';

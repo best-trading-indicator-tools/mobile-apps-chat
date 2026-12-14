@@ -4,7 +4,7 @@ import { AssistantHandoff } from './AssistantHandoff';
 
 
 import { useRouter, useSearchParams } from "next/navigation";
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { ChatSponsorPlacement } from './ChatSponsorPlacement';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { SupportLink } from './SupportLink';

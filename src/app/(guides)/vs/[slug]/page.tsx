@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { notFound } from 'next/navigation';
 import { COMPARISONS, getComparison } from '@/lib/seo/comparisons';
 import { getMcpClient } from '@/lib/seo/mcp-clients';

@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { cleanAppMemories, MAX_APP_MEMORIES, type AppMemory } from '@/lib/app-memory';
 import { getAppProfiles, useAppProfiles } from './app-profile-store';
-import Link from 'next/link';
+import Link from '@/components/Link';
 import styles from './ProductLog.module.css';
 import { useAccount } from './AccountState';
 import { trapDialogFocus } from './dialog-focus';
