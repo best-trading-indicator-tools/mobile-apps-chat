@@ -3,7 +3,7 @@
 // day, each one billed build minutes and kept function storage). Prints `skip=true|false` for
 // $GITHUB_OUTPUT.
 // - push: deploy straight away only when production is older than COOLDOWN_MINUTES. Otherwise skip;
-//   the scheduled run (every two hours) deploys main. A commit message with [deploy now] skips the wait.
+//   the scheduled run (once a day, 05:53 UTC) deploys main. A commit message with [deploy now] skips the wait.
 // - schedule: deploy only when main differs from the production commit by files that need a deploy
 //   (not docs/tests/research records, not knowledge-only paths, which knowledge-index.yml deploys).
 // Any error or missing data deploys: the cooldown must never leave main unpublished.
@@ -56,7 +56,7 @@ async function main() {
     console.error(`Event ${event}; production ${prod.sha?.slice(0, 7) ?? 'unknown commit'} created ${Number.isFinite(prod.createdAt) ? `${Math.round((Date.now() - prod.createdAt) / 60_000)} minutes ago` : 'at an unknown time'}.`);
     if (event === 'push') {
       skip = pushDecision({ productionCreatedAt: prod.createdAt, now: Date.now(), message: process.env.COMMIT_MESSAGE });
-      if (skip) console.error(`Production was deployed less than ${COOLDOWN_MINUTES} minutes ago; the scheduled run deploys this push within two hours. Put [deploy now] in the commit message to skip the wait.`);
+      if (skip) console.error(`Production was deployed less than ${COOLDOWN_MINUTES} minutes ago; the daily scheduled run (05:53 UTC) deploys this push. Put [deploy now] in the commit message to skip the wait.`);
     } else if (event === 'schedule') {
       const head = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
       const changed = prod.sha && prod.sha !== head ? await changedSince(prod.sha, head) : [];

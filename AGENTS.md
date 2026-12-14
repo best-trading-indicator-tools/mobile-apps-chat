@@ -1,3 +1,12 @@
+# Maintenance mode (since 14 December 2026)
+
+Dave is stepping back from Sauce: keep the site live, cut what costs money or minutes ("s'il y a des trucs trop lourds, tu peux les kill"). This overrides the older rules below wherever they ask for daily or weekly jobs.
+
+- Disabled in GitHub Actions (re-enable only if Dave asks: `gh workflow enable <file>`): `knowledge-index.yml`, `conversation-scenarios.yml`, `integration-check.yml`, `knowledge-health.yml`, `mobile-takeaway-daily.yml`, `founder-refresh.yml`. No knowledge ingestion, founder refresh, scenario runs or paid research.
+- Paused scheduled tasks on Dave's Mac: `gimmethesauce-seo-daily`, `gimmethesauce-ai-visibility-weekly` (the editorial, newsletter, Grok and X-scout Sauce tasks were already off).
+- Still on: `blog-edition.yml` (deploys on push; its schedule now runs once a day), `search-indexing.yml`, `public-stats.yml`, the Vercel cron `/api/checkins/dispatch`.
+- Vercel CDN (December 2026): the project passed its 1M-request Flat Rate CDN tier. Links prefetch on hover only (`src/components/Link.tsx`, lint-enforced). Don't add viewport prefetching, eager image walls or polling back.
+
 # Repository workflow
 
 - Canonical repository: https://github.com/best-trading-indicator-tools/mobile-apps-chat

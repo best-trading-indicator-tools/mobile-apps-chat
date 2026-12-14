@@ -2,10 +2,11 @@ name: Publish reviewed blog edition
 on:
   workflow_dispatch:
   # Deploy cooldown (10 December 2026, Vercel bill): a push deploys straight away only when
-  # production is more than two hours old; otherwise this schedule deploys main within two hours.
+  # production is more than two hours old; otherwise this daily schedule deploys main (once a day
+  # since 14 December 2026, maintenance mode: it ran every two hours).
   # Put [deploy now] in a commit message to skip the wait (scripts/deploy-cooldown.mjs).
   schedule:
-    - cron: '53 */2 * * *'
+    - cron: '53 5 * * *'
   # Every push to main deploys the site, so nobody has to dispatch by hand. Docs-only and
   # test-only pushes are skipped, and so are knowledge-only pushes, which the scheduled
   # knowledge-index.yml deploys (see the guard step). A run that main has already overtaken
