@@ -4,7 +4,8 @@ Dave is stepping back from Sauce: keep the site live, cut what costs money or mi
 
 - Disabled in GitHub Actions (re-enable only if Dave asks: `gh workflow enable <file>`): `knowledge-index.yml`, `conversation-scenarios.yml`, `integration-check.yml`, `knowledge-health.yml`, `mobile-takeaway-daily.yml`, `founder-refresh.yml`. No knowledge ingestion, founder refresh, scenario runs or paid research.
 - Paused scheduled tasks on Dave's Mac: `gimmethesauce-seo-daily`, `gimmethesauce-ai-visibility-weekly` (the editorial, newsletter, Grok and X-scout Sauce tasks were already off).
-- Still on: `blog-edition.yml` (deploys on push; its schedule now runs once a day), `search-indexing.yml`, `public-stats.yml`, the Vercel cron `/api/checkins/dispatch`.
+- 22 December 2026, Dave: "stop all gimmethesauce vercel activities apart the website". Also off now: the Vercel cron `/api/checkins/dispatch` (removed from `vercel.json` and disabled on the project, so mentor check-in emails/pushes no longer go out), `search-indexing.yml` and `public-stats.yml` (disabled in Actions).
+- Still on: only the website itself and `blog-edition.yml` (deploys on push; its daily schedule deploys only when main changed). Don't add Vercel crons, scheduled jobs or background work back without Dave.
 - Vercel CDN (December 2026): the project passed its 1M-request Flat Rate CDN tier. Links prefetch on hover only (`src/components/Link.tsx`, lint-enforced). Don't add viewport prefetching, eager image walls or polling back.
 
 # Repository workflow
